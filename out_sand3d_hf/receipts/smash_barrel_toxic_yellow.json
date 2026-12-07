@@ -1,0 +1,25 @@
+{
+  "id": "smash_barrel_toxic_yellow",
+  "prompt": "Smashable yellow hazard toxic waste steel drum at z=0 (590x590x890mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 32 kg). Use facets(12): hazard-yellow painted_metal drum with rolled chimes, twin rolling ribs, a bold dark rubber/painted_metal central hazard band, sealed bolted steel clamp-ring top drum head, and a subtle oozing bright-green glossy_plastic puddle/drip lip around the bung cap. Materials: painted_metal, steel, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      590.0,
+      590.0,
+      890.0
+    ],
+    "world_xyz_mm": [
+      590.0,
+      890.0,
+      590.0
+    ],
+    "tris": 412,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_barrel_toxic_yellow.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

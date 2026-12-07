@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_rollin_bank_3x3",
+  "prompt": "C12 3000x3000x1500 mm straight 28-degree concrete roll-in bank seated at z=0: 200 mm `concrete` (#d6d2c6) slab rising via a clean angled flat bank to a 600 mm upper entry deck at z=1500 mm with a flush `steel` (#8c939b) transition plate at the toe and chamfered 300 mm side shoulders.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      3000.0
+    ],
+    "tris": 72,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_rollin_bank_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

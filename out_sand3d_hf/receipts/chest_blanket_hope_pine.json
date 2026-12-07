@@ -1,0 +1,27 @@
+{
+  "id": "chest_blanket_hope_pine",
+  "prompt": "Foot-of-bed solid pine blanket hope chest with hinged lid 1120x480x520mm, front at -Y, floor z=0. Paneled pine box body (1080x450x470mm at z=0..470, pine #BA8D57) with 50mm notched bracket feet, recessed front panel frames, brass side bail handles (brass #C99A3B), and real hollow interior blanket cavity (1020x390x390mm clear). Overhanging chamfered pine lid (1120x480x50mm at z=470..520) hinges open along +Y rear edge via s3d.joint('chest_lid', lid, kind='revolute', axis='X', range=(0, 92)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      520.0,
+      1120.0
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      520.0,
+      480.0
+    ],
+    "tris": 352,
+    "nodes": 11,
+    "joints": [
+      "chest_lid"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\chest_blanket_hope_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

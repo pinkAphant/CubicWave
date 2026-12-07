@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_deck_narrow_1500",
+  "prompt": "C12-hybrid 1500x2600x1500 mm compact exterior timber deck stair seated at z=0 (exact C12 upper deck hanger root at +Y, free yard footing at -Y): 1200 mm clear width, 10 separate pressure-treated `pine` (#aa8152) plank treads (150 mm rise x 260 mm going), triple notched `pine` stringers, and twin outer timber handrails with square balusters.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      1500.0,
+      2600.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1500.0,
+      2600.0
+    ],
+    "tris": 600,
+    "nodes": 31,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_deck_narrow_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

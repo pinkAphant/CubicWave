@@ -1,0 +1,25 @@
+{
+  "id": "wild_pigeon_pecking",
+  "prompt": "City plaza pigeon pitched nose-down pecking sidewalk crumbs at z=0 (140x330x185mm). Reddish plastic legs planted at z=0, plump blue-grey 8-facet body tilted 30 deg forward with tail plank angled upward, folded grey-and-charcoal wing plates, teal iridescent neck ring, and lowered blocky head whose conical beak touches z=15 right above the ground. Materials: fabric, velvet, glossy_plastic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      185.99,
+      329.68
+    ],
+    "world_xyz_mm": [
+      140.0,
+      185.99,
+      329.68
+    ],
+    "tris": 252,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_pigeon_pecking.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wild_opossum_alley",
+  "prompt": "Grumpy blunt-faceted backyard & alley opossum shuffling at z=0 (220x680x240mm) \u2014 peak rural highway oddness. Hunched pale grey-white scruffy fabric/foam oval torso on four short dark rubber legs at z=0, crisp white conical snout ending in a pink plastic nose, tiny shiny black eyes, round dark paper-thin-look (12mm) ears, and a long naked pink-tan segmented curved rat tail trailing behind along -Y. Materials: fabric, foam, rubber, plastic, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      240.0,
+      682.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      240.0,
+      682.0
+    ],
+    "tris": 400,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_opossum_alley.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wild_squirrel_scampering",
+  "prompt": "Outstretched scampering red-brown squirrel caught mid-dash at z=0 (140x380x155mm). Low horizontally stretched russet leather/velvet 8-facet body with front and back splayed paws touching z=0, sleek head thrust forward along +Y, dark bead eyes, small pointed ears, and a long undulating horizontal bushy faceted tail streaming behind along -Y. Materials: leather, velvet, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      156.23,
+      380.0
+    ],
+    "world_xyz_mm": [
+      140.0,
+      156.23,
+      380.0
+    ],
+    "tris": 300,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_squirrel_scampering.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

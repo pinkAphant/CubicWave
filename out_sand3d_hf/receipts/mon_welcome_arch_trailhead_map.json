@@ -1,0 +1,25 @@
+{
+  "id": "mon_welcome_arch_trailhead_map",
+  "prompt": "Park trailhead timber welcome arch & side map kiosk at z=0 (3600x900x3100mm). Two walnut posts (180x180, z=0..2550) at x=-1500 and x=+700 framing a 2020mm footpath opening under a pitched pine gable roof beam (z=2550..3100), plus an attached right-side glass-fronted trail-map display board (x=+700..+1700, z=900..2100) supported by a third walnut post at x=+1700. Materials: walnut, pine, glass, painted_metal.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      900.0,
+      3100.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3600.0,
+      3100.0,
+      900.0
+    ],
+    "tris": 556,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_welcome_arch_trailhead_map.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

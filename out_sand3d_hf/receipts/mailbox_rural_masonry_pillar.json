@@ -1,0 +1,28 @@
+{
+  "id": "mailbox_rural_masonry_pillar",
+  "prompt": "Suburban driveway concrete-and-rock pillar mailbox with real hinged door and brass flag at z=0 (560x620x1420mm). Stacked faceted rock & concrete pier (520x520, z=0..1300) topped by a beveled overhanging concrete pyramid cap (z=1300..1420), with a genuine through-cavity tunnel cut near z=960..1210 housing a recessed black painted_metal & brass mailbox liner, real pull-down front mailbox door with brass knob (joint door_hinge, revolute axis X, range 0..100 deg), and side-mounted pivoting brass flag (joint flag_hinge, revolute axis X, range 0..90 deg). Materials: rock, concrete, painted_metal, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      620.0,
+      1420.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      1420.0,
+      620.0
+    ],
+    "tris": 204,
+    "nodes": 12,
+    "joints": [
+      "door_hinge",
+      "flag_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mailbox_rural_masonry_pillar.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

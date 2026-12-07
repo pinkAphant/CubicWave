@@ -1,0 +1,25 @@
+{
+  "id": "sink_pedestal_classic_ceramic",
+  "prompt": "Classic fluted white ceramic pedestal bathroom sink 600x480x860mm, front at -Y, wall back at +Y, floor z=0. Stepped octagonal pedestal foot (280x260x70mm, ceramic #F4F5F6), tapered fluted column (d=170..135mm, z=70..680mm, s3d.facets(10)), wide beveled D-shaped basin deck (600x480x160mm at z=680..840, basin top z=840mm) with real hollowed oval bowl (440x300x120mm deep), chrome drain ring, arched chrome spout, and twin hot/cold knobs (chrome #D0D7DE).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      600.0,
+      859.27
+    ],
+    "world_xyz_mm": [
+      600.0,
+      859.27,
+      480.0
+    ],
+    "tris": 372,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sink_pedestal_classic_ceramic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

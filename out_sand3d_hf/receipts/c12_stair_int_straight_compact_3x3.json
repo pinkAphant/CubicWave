@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_int_straight_compact_3x3",
+  "prompt": "C12 3000x3000x3000 mm compact single-cell straight interior staircase seated at z=0: 1050 mm wide run along -X composed of 15 separate solid `oak` (#bc8d56) treads (200 mm rise x 200 mm going spanning y=-1500..+1500 mm) framed by closed `birch` (#f2efe8) side stringers and a sloped `walnut` (#613e25) wall handrail.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 300,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_int_straight_compact_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

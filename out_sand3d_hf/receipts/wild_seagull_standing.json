@@ -1,0 +1,25 @@
+{
+  "id": "wild_seagull_standing",
+  "prompt": "Coastal blunt-faceted harbor seagull standing boldly at z=0 (180x420x340mm). Orange webbed plastic triangle feet at z=0, tall slender legs, clean white ceramic/fabric 8-facet breast & belly, slate-grey folded wing mantles tipped with dark rubber/velvet black flight-feather wedges extending past the white tail, proud white neck & boxy head, and a bright yellow hooked beak wedge with tiny red lower-tip dot. Materials: fabric, ceramic, velvet, plastic, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      340.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      340.0,
+      420.0
+    ],
+    "tris": 248,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_seagull_standing.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

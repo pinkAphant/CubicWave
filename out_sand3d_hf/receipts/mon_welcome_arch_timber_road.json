@@ -1,0 +1,25 @@
+{
+  "id": "mon_welcome_arch_timber_road",
+  "prompt": "Rustic rural town welcome timber gateway arch spanning a 6000mm road on a 9000x1400mm C12 footprint at z=0 (h=5600mm). Two flared rock-faced concrete pylon bases (1200x1200x1200 at x=+-3900) supporting twin heavy bark-log vertical columns per side (facets(10), d=320, z=1200..4700) braced with diagonal walnut struts. Overhead double pine cross-beams span x=-4400..4400 at z=4500..5200 leaving 4400mm clear vehicle headroom, suspending a wide painted_metal welcome signboard with raised cream birch border trim and a pitched walnut shingle-look sign-cap hood to z=5600. Materials: concrete, rock, bark, walnut, pine, painted_metal, birch.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1400.0,
+      5600.0,
+      9000.0
+    ],
+    "world_xyz_mm": [
+      9000.0,
+      5600.0,
+      1400.0
+    ],
+    "tris": 912,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_welcome_arch_timber_road.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_screen_wall_3x3",
+  "prompt": "C12 3000x160x2400 mm screened-in sun-porch perimeter wall panel seated at z=0 (mounts on top of 750 mm porch deck): 750 mm solid `pine` (#d7d0c1) clapboard knee wall with white `birch` (#f3f0e8) sill cap, three vertical `birch` mullions, and fine dark charcoal mesh screen glazing (`glass` #3b4248, opacity 0.25) above.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      2400.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2400.0,
+      160.0
+    ],
+    "tris": 84,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_screen_wall_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

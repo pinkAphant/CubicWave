@@ -1,0 +1,25 @@
+{
+  "id": "mon_fountain_wall_lion_basin",
+  "prompt": "Wall-mounted civic marble drinking fountain with a chunky faceted lion-head relief and semicircular catch basin (960x580x1420mm, floor-seated pedestal leg at z=0 backing flush to y=0). Build a chamfered marble backplate (960x120x1420), half-octagonal hollowed catch basin (d=780, z=720..920) on a tapered marble corbel leg (z=0..720), water pool disc inside basin, and a blunt-faceted marble lion mane plaque + brass spout tube at z=1160 angled downward into the water. Materials: marble, brass, water.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      960.0,
+      1420.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      1420.0,
+      580.0
+    ],
+    "tris": 256,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_fountain_wall_lion_basin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

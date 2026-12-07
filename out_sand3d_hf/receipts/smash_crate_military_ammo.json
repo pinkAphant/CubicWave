@@ -1,0 +1,27 @@
+{
+  "id": "smash_crate_military_ammo",
+  "prompt": "Olive-drab surplus supply/ammo trunk crate with REAL hinged lid at z=0 (1080x480x440mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 22 kg). Hollow pine plank chest body (z=0..370, 35mm walls, clear open interior cavity 1010x410x320) armored with dark painted_metal corner brackets, side rope-handle cleats, and front steel latch clasps. Real battened pine lid (1080x480x70 at z=370..440) mounted along rear top edge via joint lid_hinge (revolute axis -X, range 0..115 deg). Materials: pine, painted_metal, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      480.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      440.0,
+      480.0
+    ],
+    "tris": 232,
+    "nodes": 16,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_crate_military_ammo.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

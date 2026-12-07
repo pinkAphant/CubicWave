@@ -1,0 +1,25 @@
+{
+  "id": "smash_barricade_timber_aframe",
+  "prompt": "Smashable Type-I folding A-frame timber street barricade at z=0 (1240x680x1060mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 18 kg). Twin angled steel-bolted pine A-frame legs (z=0..960, spread 680mm at floor) bolted to two horizontal pine reflector boards (1240x32x200 at z=740 and z=440) painted with alternating white & safety-orange chevron blocks, crowned by an amber circular barricade flasher lamp box at z=960..1060. Materials: pine, steel, painted_metal, glossy_plastic, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      679.95,
+      1060.0,
+      1240.0
+    ],
+    "world_xyz_mm": [
+      1240.0,
+      1060.0,
+      679.95
+    ],
+    "tris": 428,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_barricade_timber_aframe.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

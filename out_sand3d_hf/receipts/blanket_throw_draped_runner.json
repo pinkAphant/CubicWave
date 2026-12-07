@@ -1,0 +1,25 @@
+{
+  "id": "blanket_throw_draped_runner",
+  "prompt": "Separate draped bed-foot throw blanket runner 1680x560x260mm, base edges at z=0, arch top z=225..260mm. Inverted U-bridge faceted fabric drape (32mm thick across top span 1540mm wide x 560mm deep, dropping 230mm cleanly down both +/-X sides with soft beveled bends, fabric #C79246) with twin dark stripe accents (fabric #4A3828) and chunky woven fringe strips along both hanging ends.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      560.0,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      1680.0,
+      260.0,
+      560.0
+    ],
+    "tris": 252,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blanket_throw_draped_runner.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

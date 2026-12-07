@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_rail_flat_down_flat_3x6",
+  "prompt": "C12 3000x6000x1950 mm double-kinked flat-down-flat square-tube grind rail seated at z=0: terraced `concrete` (#d6d2c6) street deck (z=1500 mm upper deck stepping down a bank to z=200 mm flat) carrying a centered 60x60 mm dark `steel` (#383e46) square grind rail that starts flat at z=1950 mm, drops at 25 degrees down the bank, and kinks flat again for 1400 mm at z=620 mm on five flanged posts.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1950.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1950.0,
+      6000.0
+    ],
+    "tris": 192,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_rail_flat_down_flat_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

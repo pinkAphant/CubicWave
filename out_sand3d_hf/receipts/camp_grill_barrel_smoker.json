@@ -1,0 +1,28 @@
+{
+  "id": "camp_grill_barrel_smoker",
+  "prompt": "Horizontal offset steel barrel BBQ smoker grill with TWO real hinged lids at z=0 (1460x740x1340mm). Angle-iron steel four-leg cart (two steel wheels on left, wire firewood shelf at z=220), horizontal hollowed matte-black steel main drum (l=860, d=480, z=620..1100) containing an internal chrome grill grate and front fold-out pine prep shelf, tall left-end vertical steel smokestack rising to z=1340, and right-side offset firebox cylinder (l=420, d=360, z=520..880). Upper curved barrel half opens via joint main_lid_hinge (revolute axis -X, range 0..100 deg) and firebox top lid opens via joint firebox_lid_hinge (revolute axis -X, range 0..100 deg), both with coiled chrome handles. Materials: steel, painted_metal, chrome, pine.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      1340.0,
+      1460.0
+    ],
+    "world_xyz_mm": [
+      1460.0,
+      1340.0,
+      740.0
+    ],
+    "tris": 1158,
+    "nodes": 31,
+    "joints": [
+      "firebox_lid_hinge",
+      "main_lid_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_grill_barrel_smoker.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

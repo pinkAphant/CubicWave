@@ -1,0 +1,28 @@
+{
+  "id": "mailbox_rural_timber_post",
+  "prompt": "Classic American rural arched steel mailbox on a pine timber post with REAL hinged door and REAL pivoting red flag at z=0 (360x620x1280mm). Vertical 110x110 pine post (z=0..1020) set in a concrete soil collar, horizontal pine mounting arm shelf (z=980..1040) with 45-deg diagonal pine knee brace. Hollow arched brushed_steel/galvanized tunnel mailbox body (210x520x240 at z=1040..1280, open front cavity >=180x480x210, 14mm walls). Front face closed by a real pull-down arched galvanized door with latch tab on bottom hinge (joint door_hinge, revolute axis X, range 0..105 deg); right side carries a real red painted_metal L-shaped outgoing-mail flag pivoting upright-to-flat via joint flag_hinge (revolute axis X, range 0..90 deg). Materials: concrete, pine, brushed_steel, painted_metal.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      621.02,
+      1280.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      1280.0,
+      621.02
+    ],
+    "tris": 236,
+    "nodes": 8,
+    "joints": [
+      "door_hinge",
+      "flag_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mailbox_rural_timber_post.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

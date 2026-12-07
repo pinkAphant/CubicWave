@@ -1,0 +1,25 @@
+{
+  "id": "wild_pigeon_standing",
+  "prompt": "Plump blunt-faceted city street pigeon standing upright at z=0 (140x310x240mm). Pinkish-red plastic splayed feet & stub legs at z=0, chubby blue-grey fabric/velvet 8-facet breasted body, distinct dark-teal glossy_plastic iridescent neck collar ring, double charcoal bar stripes across folded wing shields, sloped grey tail plank, small blocky head with amber bead eyes, and short conical grey beak. Materials: fabric, velvet, glossy_plastic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      240.0,
+      308.47
+    ],
+    "world_xyz_mm": [
+      140.0,
+      240.0,
+      308.47
+    ],
+    "tris": 248,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_pigeon_standing.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

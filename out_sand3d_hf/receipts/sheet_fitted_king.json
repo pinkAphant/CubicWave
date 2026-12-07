@@ -1,0 +1,25 @@
+{
+  "id": "sheet_fitted_king",
+  "prompt": "Separate fitted sheet shell sized to wrap a king mattress (1930x2030x255mm), outer dims 1960x2060x270mm, skirt rim at z=0. Hollow inverted box shell (15mm thick walls & top layer, fabric #D7E0DA) with soft 20mm top chamfers and clean elastic corner creases.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      270.0,
+      1960.0,
+      2060.0
+    ],
+    "world_xyz_mm": [
+      1960.0,
+      270.0,
+      2060.0
+    ],
+    "tris": 172,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sheet_fitted_king.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

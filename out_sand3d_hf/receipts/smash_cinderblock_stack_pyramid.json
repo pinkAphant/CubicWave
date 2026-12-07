@@ -1,0 +1,25 @@
+{
+  "id": "smash_cinderblock_stack_pyramid",
+  "prompt": "Construction-site stacked cluster of nine two-core hollow concrete cinderblocks at z=0 (1240x440x600mm), heavy smashable prop (PIECE_META dynamic_root=True, dynamic mass 144 kg). Bottom row of 6 blocks (3x2 at z=0..200), second course of 2 offset blocks (z=200..400), and 1 crooked top block rotated 12 deg at z=400..600, every block showing honest vertical hollow cores. Materials: concrete.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      600.0,
+      1239.0
+    ],
+    "world_xyz_mm": [
+      1239.0,
+      600.0,
+      440.0
+    ],
+    "tris": 468,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_cinderblock_stack_pyramid.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mon_kiosk_bulletin_civic",
+  "prompt": "European-style hexagonal civic poster & bulletin kiosk at z=0 (1400x1400x3150mm). Use facets(6): stepped concrete base skirt (d=1360, z=0..460), fluted dark-green painted_metal drum column (d=1120, z=460..2360) with five recessed poster display frames plus one real recessed showcase bay on +Y fitted with a hinged brass-and-glass service door (joint poster_case_door_hinge, revolute axis Z, range 0..105 deg) revealing a warm cork-colored pine pinboard inside. Crowned by a ribbed copper dome roof (z=2360..3000) and brass finial spire to z=3150. Materials: concrete, painted_metal, brass, glass, pine, copper.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1400.0,
+      1400.0,
+      3150.0
+    ],
+    "world_xyz_mm": [
+      1400.0,
+      3150.0,
+      1400.0
+    ],
+    "tris": 504,
+    "nodes": 9,
+    "joints": [
+      "poster_case_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_kiosk_bulletin_civic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

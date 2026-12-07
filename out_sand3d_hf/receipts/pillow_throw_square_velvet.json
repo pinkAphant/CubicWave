@@ -1,0 +1,25 @@
+{
+  "id": "pillow_throw_square_velvet",
+  "prompt": "Separate decorative square velvet throw pillow 440x180x420mm, slightly tilted upright, base z=0 for beds, sofas, or armchairs. Plump faceted diamond-puff silhouette with subtly karate-chopped top crease and pinched corners (velvet #B85C42), trimmed cleanly flat along z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      420.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      180.0,
+      420.0
+    ],
+    "tris": 220,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pillow_throw_square_velvet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

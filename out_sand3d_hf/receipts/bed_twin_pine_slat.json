@@ -1,0 +1,25 @@
+{
+  "id": "bed_twin_pine_slat",
+  "prompt": "Twin pine slat-headboard bed with bare mattress 1080x2000x960mm, headboard at +Y, foot at -Y, floor z=0. Pine frame (pine #C59B65): four square corner posts (55x55mm; foot posts h=560mm, head posts h=960mm), side rails (z=200..340mm) with 180mm under-bed clearance, and 5-slat vertical headboard (z=500..940mm). Bare chamfered twin mattress (990x1900x220mm seated at z=300..520, foam #EBE7DF) providing exact flat mattress top surface z=520mm for separate sheets, comforters, and pillows.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1080.0,
+      2000.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      960.0,
+      2000.0
+    ],
+    "tris": 296,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_twin_pine_slat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

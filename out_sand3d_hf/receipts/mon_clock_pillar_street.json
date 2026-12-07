@@ -1,0 +1,25 @@
+{
+  "id": "mon_clock_pillar_street",
+  "prompt": "Freestanding cast-iron-style sidewalk four-face civic street clock at z=0 (900x900x3900mm). Octagonal concrete anchor pad (900x900x120), tapered 8-facet dark painted_metal pedestal base (d=480..280, z=120..1200), fluted steel column (d=220, z=1200..2900), flared capital collar (z=2900..3080), and square hooded clock head (640x640x680 at z=3080..3760) with four recessed glowing light dial discs, brass rim rings, dark steel clock hands, and a stepped brass finial cap to z=3900. Materials: concrete, painted_metal, steel, brass, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      900.0,
+      900.0,
+      3900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      3900.0,
+      900.0
+    ],
+    "tris": 1000,
+    "nodes": 32,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_clock_pillar_street.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "towel_bar_double_with_towel",
+  "prompt": "Double-rail wall-mount brushed_steel towel bar holding a neatly draped bath towel 660x140x560mm, wall back at +Y, front at -Y. Twin stepped wall brackets supporting two parallel horizontal bars (d=20mm L=620mm, brushed_steel #A8B0B7) at z=510mm and z=450mm; thick folded ribbed cotton bath towel draped cleanly over the front bar (460x55x480mm, fabric #4F7584) with soft beveled top fold and woven border stripe.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      560.0,
+      660.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      560.0,
+      140.0
+    ],
+    "tris": 388,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\towel_bar_double_with_towel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

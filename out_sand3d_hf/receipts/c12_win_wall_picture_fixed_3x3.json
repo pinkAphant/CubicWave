@@ -1,0 +1,25 @@
+{
+  "id": "c12_win_wall_picture_fixed_3x3",
+  "prompt": "C12 3000x240x3000 mm contemporary floor-to-lintel fixed picture window wall seated at z=0: sage `pine` (#95a193) wall framing a dramatic 2200x2100 mm clear glazed bay at z=350..2450 mm (explicitly fixed non-operable picture glazing, no moving sash) divided by slim dark `walnut` (#5c3b23) architectural mullions and translucent `glass` (#9ed0ec, opacity 0.42).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      240.0
+    ],
+    "tris": 156,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_picture_fixed_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

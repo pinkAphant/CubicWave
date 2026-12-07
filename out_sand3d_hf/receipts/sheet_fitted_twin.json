@@ -1,0 +1,25 @@
+{
+  "id": "sheet_fitted_twin",
+  "prompt": "Separate fitted sheet shell sized to wrap a twin mattress (990x1900x200mm), outer dims 1020x1930x220mm, skirt rim resting at z=0. Hollow inverted box shell (15mm thick walls & top membrane, fabric #DCE6EE) with soft 18mm chamfered top corners and subtle elastic corner tuck indents so it drops cleanly over bare twin bed mattresses.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      1020.0,
+      1930.0
+    ],
+    "world_xyz_mm": [
+      1020.0,
+      220.0,
+      1930.0
+    ],
+    "tris": 172,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sheet_fitted_twin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

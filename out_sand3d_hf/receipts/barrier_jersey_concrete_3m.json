@@ -1,69 +1,25 @@
 {
   "id": "barrier_jersey_concrete_3m",
   "prompt": "Standard 3000mm concrete highway New Jersey median barrier at z=0 (3000x610x820mm). Extrude the iconic symmetric stepped-slope Jersey cross-section (610mm base, 75mm vertical toe, 55-deg lower slope to z=330, steep upper slope narrowing to 150mm crown at z=820) along X for 3000mm; cut two rectangular drainage/forklift scupper slots (260x640x110) through the bottom edge and add top amber glossy_plastic reflector tabs. Materials: concrete, glossy_plastic.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "wall_apartment_brick_3x3",
-    "prop_heavy_steel_crate"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_3m.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
       610.0,
-      3000.0,
-      3084.51
+      820.0,
+      3000.0
     ],
     "world_xyz_mm": [
       3000.0,
-      3084.51,
+      820.0,
       610.0
     ],
-    "tris": 92,
-    "nodes": 2,
+    "tris": 120,
+    "nodes": 4,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "world sorted extents [610.0, 3000.0, 3084.51] mm != target [610.0, 820.0, 3000.0] mm (tol 120.0 mm)"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_3m.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 855,
-      "elapsed_sec": 15.89,
-      "tok_per_sec": 53.8,
-      "ok": false,
-      "problems": [
-        "world floor Y=-1.5000 m (must be 0.000 m; seat base at z=0)",
-        "world sorted extents [2925.38, 3000.0, 4120.0] mm != target [610.0, 820.0, 3000.0] mm (tol 120.0 mm)"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 990,
-      "elapsed_sec": 18.15,
-      "tok_per_sec": 54.5,
-      "ok": false,
-      "problems": [
-        "world floor Y=-1.5000 m (must be 0.000 m; seat base at z=0)",
-        "world sorted extents [685.0, 2620.0, 3107.11] mm != target [610.0, 820.0, 3000.0] mm (tol 120.0 mm)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 762,
-      "elapsed_sec": 14.0,
-      "tok_per_sec": 54.4,
-      "ok": false,
-      "problems": [
-        "world sorted extents [610.0, 3000.0, 3084.51] mm != target [610.0, 820.0, 3000.0] mm (tol 120.0 mm)"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

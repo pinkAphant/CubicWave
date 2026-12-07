@@ -1,0 +1,25 @@
+{
+  "id": "towel_rack_heated_ladder",
+  "prompt": "Wall-mounted heated chrome ladder towel warmer rack 560x110x1180mm, wall back at +Y, front at -Y. Two vertical chrome side rails (d=32mm h=1180mm at x=+/-250mm, s3d.facets(10), chrome #CFD6DD) anchored to wall by four 75mm standoff brackets, bridged by 10 horizontal round crossbars (d=22mm L=480mm, grouped in 3-3-4 warming tiers) with a small lower-right switch cap.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      560.0,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      1180.0,
+      110.0
+    ],
+    "tris": 620,
+    "nodes": 35,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\towel_rack_heated_ladder.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

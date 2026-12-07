@@ -1,0 +1,25 @@
+{
+  "id": "trash_can_corrugated_tipped",
+  "prompt": "Knocked-over corrugated galvanized steel trash can spilling alley rubbish at z=0 (1080x620x510mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 8 kg). Hollow fluted brushed_steel can lying horizontally on its side with open mouth facing +X, detached dented lid resting tilted against the rim, and a lumpy spilled scatter of 3 crumpled plastic bags, 2 dented red/blue aluminium cans, and a crushed box emerging from inside the mouth. Materials: brushed_steel, steel, plastic, glossy_plastic, birch.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      510.36,
+      619.62,
+      1079.33
+    ],
+    "world_xyz_mm": [
+      1079.33,
+      510.36,
+      619.62
+    ],
+    "tris": 380,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\trash_can_corrugated_tipped.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

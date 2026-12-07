@@ -1,0 +1,25 @@
+{
+  "id": "container_20ft_flat_rack",
+  "prompt": "20ft open-side flat-rack heavy-cargo shipping container at z=0 (6058x2438x2591mm) \u2014 completely open cargo deck with no doors. Deep steel I-beam flatbed chassis (z=0..440) inlaid with heavy oak deck planks and side lashing D-rings, plus twin heavy braced steel end-bulkhead corner walls rising to z=2591 with ISO twistlock corner castings. Materials: steel, painted_metal, oak.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      2438.0,
+      2591.0,
+      6058.0
+    ],
+    "world_xyz_mm": [
+      6058.0,
+      2591.0,
+      2438.0
+    ],
+    "tris": 992,
+    "nodes": 48,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\container_20ft_flat_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "smash_pallet_leaning_stack",
+  "prompt": "Staggered stack of four pine shipping pallets bound with plastic straps at z=0 (1260x880x620mm), heavy dynamic prop (PIECE_META dynamic_root=True, dynamic mass 88 kg). Four 1200x800x144 Euro pallets stacked flush at z=0, 144, 288, and 432 with slight +-3 deg alternating yaw offsets and twin black plastic tension straps hugging the stack cleanly. Materials: pine, oak, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      880.66,
+      1260.0
+    ],
+    "world_xyz_mm": [
+      1260.0,
+      620.0,
+      880.66
+    ],
+    "tris": 576,
+    "nodes": 48,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_pallet_leaning_stack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

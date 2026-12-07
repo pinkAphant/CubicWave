@@ -1,0 +1,25 @@
+{
+  "id": "fence_chainlink_straight_6m",
+  "prompt": "C12 double-bay 6000mm galvanized chainlink industrial fence run at z=0 (6000x120x2200mm). Three vertical steel line posts (facets(8), d=76, z=0..2200 at x=-2960, 0, +2960) with concrete base collars, continuous top and bottom tubular rails (d=48 at z=2140 and z=120), center rail, and crisp diagonal crisscrossing steel diamond-mesh lattice bars (16mm thick) filling both 2960mm bays with zero coplanar overlap. Materials: concrete, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      2200.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      2200.0,
+      120.0
+    ],
+    "tris": 996,
+    "nodes": 75,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_straight_6m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bed_full_oak_platform",
+  "prompt": "Full/double oak platform bed with bare mattress 1460x2020x980mm, headboard at +Y, floor z=0. Four sturdy tapered oak legs (60x60x200mm, oak #A27446), chamfered platform apron (1460x2000x130mm at z=200..330), and cleanly beveled horizontal-plank headboard (1460x55x650mm at z=330..980). Bare chamfered full mattress (1370x1900x240mm at z=310..550, fabric #EAE6DE, exact bedding mount top z=550mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      980.0,
+      1460.0,
+      2021.0
+    ],
+    "world_xyz_mm": [
+      1460.0,
+      980.0,
+      2021.0
+    ],
+    "tris": 508,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_full_oak_platform.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

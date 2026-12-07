@@ -1,0 +1,27 @@
+{
+  "id": "trash_bin_concrete_plaza",
+  "prompt": "Heavy brutalist octagonal concrete civic plaza waste bin with real swinging push-flap hood at z=0 (640x640x1080mm). Thick chamfered 8-facet concrete body (d=640, z=0..760, hollow interior cavity), crowned by a sloped dark painted_metal steel hood canopy (z=760..1080) with a cut front disposal slot (340x190) fitted with a real inward-swinging brushed_steel push flap (joint flap_hinge, revolute axis X, range 0..85 deg). Materials: concrete, painted_metal, brushed_steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      640.0,
+      640.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      1080.0,
+      640.0
+    ],
+    "tris": 244,
+    "nodes": 5,
+    "joints": [
+      "flap_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\trash_bin_concrete_plaza.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

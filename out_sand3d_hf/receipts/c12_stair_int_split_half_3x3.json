@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_int_split_half_3x3",
+  "prompt": "C12 3000x3000x1500 mm American split-level half-flight staircase seated at z=0 (exact ySteps=6 rise): 1200 mm wide centered flight of 10 separate `oak` (#be8f58) treads (150 mm rise x 240 mm going, 2400 mm run + 600 mm top landing slab), white `birch` (#f3f0e8) closed risers, and open side balustrade with chunky `walnut` (#5e3c24) newel posts.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      3000.0
+    ],
+    "tris": 492,
+    "nodes": 41,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_int_split_half_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

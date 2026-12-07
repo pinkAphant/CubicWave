@@ -1,0 +1,25 @@
+{
+  "id": "bed_queen_walnut_midcentury",
+  "prompt": "Mid-century queen walnut platform bed with bare mattress 1620x2140x1020mm, headboard at +Y, floor z=0. Four splayed tapered walnut legs (d=52mm h=210mm, s3d.facets(8), walnut #5C3A21), crisp bevel-edged walnut bed frame (1620x2120x120mm at z=210..330), gently angled paneled walnut headboard (1620x60x690mm at z=330..1020). Bare chamfered queen mattress (1520x2030x250mm at z=310..560, fabric #ECE8E0, exact bedding mount top z=560mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1020.0,
+      1620.0,
+      2140.0
+    ],
+    "world_xyz_mm": [
+      1620.0,
+      1020.0,
+      2140.0
+    ],
+    "tris": 264,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_queen_walnut_midcentury.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

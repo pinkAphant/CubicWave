@@ -1,0 +1,30 @@
+{
+  "id": "dresser_4drawer_tallboy_oak",
+  "prompt": "Four-drawer oak tallboy chest of drawers 860x480x1140mm, front at -Y, floor z=0, top surface z=1140mm. Oak carcass (oak #A57848) with 80mm recessed plinth base and chamfered overhanging top slab, cut with four uniform drawer cavities (each 800x440x230mm). Four full box drawers with twin brushed_steel bar pulls (brushed_steel #A4ACB3) slide forward via s3d.joint('drawer_1'|'drawer_2'|'drawer_3'|'drawer_4', d, kind='prismatic', axis='-Y', range=(0, 320)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      860.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      860.0,
+      1140.0,
+      480.0
+    ],
+    "tris": 324,
+    "nodes": 7,
+    "joints": [
+      "drawer_1",
+      "drawer_2",
+      "drawer_3",
+      "drawer_4"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dresser_4drawer_tallboy_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

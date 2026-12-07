@@ -1,0 +1,27 @@
+{
+  "id": "wardrobe_single_oak",
+  "prompt": "Single-door narrow oak bedroom wardrobe 640x580x1980mm, front at -Y, floor z=0. Oak carcass with 80mm plinth and cornice top (oak #A57849), deep clear interior cavity (592x530x1820mm) fitted with an upper hat shelf at z=1600mm (clear 280mm above) and a chrome hanging garment rod at z=1520mm (d=28mm, s3d.facets(8), chrome #C6CFD6). Full-height paneled oak door with steel handle (steel #34383D) hinges via s3d.joint('door_main', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      640.0,
+      1980.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      1980.0,
+      580.0
+    ],
+    "tris": 332,
+    "nodes": 10,
+    "joints": [
+      "door_main"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wardrobe_single_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

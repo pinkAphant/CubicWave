@@ -1,0 +1,29 @@
+{
+  "id": "dresser_3drawer_low_nursery",
+  "prompt": "Low three-drawer birch nursery/bedroom dresser 1000x480x840mm, front at -Y, floor z=0, top z=840mm. Warm light birch carcass (birch #DFCEB5) on 90mm splayed birch legs with three wide cut drawer cavities (each 940x440x215mm). Three full box drawers with round pine knobs (pine #B68754) slide forward via s3d.joint('drawer_1'|'drawer_2'|'drawer_3', d, kind='prismatic', axis='-Y', range=(0, 320)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      840.0,
+      1000.0
+    ],
+    "world_xyz_mm": [
+      1000.0,
+      840.0,
+      480.0
+    ],
+    "tris": 844,
+    "nodes": 8,
+    "joints": [
+      "drawer_1",
+      "drawer_2",
+      "drawer_3"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dresser_3drawer_low_nursery.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

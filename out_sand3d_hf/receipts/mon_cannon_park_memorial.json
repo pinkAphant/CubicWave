@@ -1,0 +1,25 @@
+{
+  "id": "mon_cannon_park_memorial",
+  "prompt": "Historic municipal park brass cannon display on a heavy timber-and-concrete carriage at z=0 (1450x2650x1380mm). Chamfered concrete display pad (1450x2650x140), twin stepped walnut naval/field gun cheeks bolted with steel cross-transoms, two 10-facet spoked walnut wheels (d=920, steel tires) resting squarely on the pad, and a tapered 12-facet dark-patina copper/brass cannon barrel (l=2100, breech d=340, muzzle d=230 with recessed bore hole) pitched upward 12 deg plus a stacked pyramid of 4 cast-steel cannonballs seated beside the trail. Materials: concrete, walnut, steel, copper, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1379.6,
+      1450.0,
+      2650.0
+    ],
+    "world_xyz_mm": [
+      1450.0,
+      1379.6,
+      2650.0
+    ],
+    "tris": 1360,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_cannon_park_memorial.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

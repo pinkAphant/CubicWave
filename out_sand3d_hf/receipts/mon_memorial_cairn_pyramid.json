@@ -1,0 +1,25 @@
+{
+  "id": "mon_memorial_cairn_pyramid",
+  "prompt": "Trailhead faceted stacked-rock memorial pyramid cairn at z=0 (1800x1800x2200mm). Six nested coarse-faceted rock courses tapering from 1800x1800 at z=0 to 420x420 at z=2020 with slight alternating rotations and mortar-recess grooves, inset tilted brass historical marker plaque at z=950, and a small copper survey-cap dome to z=2200. Materials: rock, concrete, brass, copper.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1800.0,
+      1800.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      2200.0,
+      1800.0
+    ],
+    "tris": 348,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_memorial_cairn_pyramid.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wild_mallard_duck_swimming",
+  "prompt": "Floating blunt-faceted mallard drake duck resting flat on water level z=0 (220x480x260mm). Boat-shaped flat-bottomed 8-facet body (grey-tan fabric flanks, deep chestnut leather chest, dark curled tail tip), crisp white neck ring, glossy emerald-green leaf/glossy_plastic blocky head perched atop short curved neck, dark bead eyes, and a wide flat bright-yellow plastic duck bill extending +Y. Materials: fabric, leather, leaf, glossy_plastic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      260.0,
+      480.45
+    ],
+    "world_xyz_mm": [
+      220.0,
+      260.0,
+      480.45
+    ],
+    "tris": 300,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_mallard_duck_swimming.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

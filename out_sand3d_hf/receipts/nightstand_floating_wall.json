@@ -1,0 +1,27 @@
+{
+  "id": "nightstand_floating_wall",
+  "prompt": "Minimalist floating wall-mount birch nightstand with 1 real sliding drawer 480x360x240mm, wall back at +Y, front at -Y. Clean 20mm-wall birch box carcass (birch #D5B586) with top surface z=240mm and cut front drawer cavity (440x330x190mm). Full box drawer with recessed chamfered finger-grip top edge slides via s3d.joint('drawer_slide', drawer, kind='prismatic', axis='-Y', range=(0, 230)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      360.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      240.0,
+      360.0
+    ],
+    "tris": 152,
+    "nodes": 6,
+    "joints": [
+      "drawer_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\nightstand_floating_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,59 +1,27 @@
 {
   "id": "bath_wastebasket_pedal",
   "prompt": "Small cylindrical brushed_steel bathroom step-pedal wastebasket 220x260x320mm, foot pedal at -Y front, floor z=0. 12-facet hollow brushed_steel drum body (d=220mm h=290mm, s3d.facets(12), brushed_steel #B4BCC2) with real interior trash bucket cavity (d=190mm, plastic #2B2F34 liner), projecting front foot pedal lever (55x40x24mm, rubber #232629), and domed circular steel lid (d=224mm h=30mm at z=290..320) hinging open along +Y via s3d.joint('lid_hinge', lid, kind='revolute', axis='X', range=(0, 90)).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
-    "ok": false,
-    "stage": "sand3d_compile",
-    "problems": [
-      "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.py\", line 117\n    LIP = s3d.material(s3d.at(s3d.extr\n                             ^\nSyntaxError: '(' was never closed"
-    ]
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 698,
-      "elapsed_sec": 12.67,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.py\", line 18\n    return BODY\n    ^^^^^^^^^^^\nSyntaxError: 'return' outside function"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 686,
-      "elapsed_sec": 12.43,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.py:16: UserWarning: join (line 16): 'body' keeps its 'brushed_steel #b4bcc2', and the parts joined into it lose theirs: 'steel #8a919e' on 'lid' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  BODY = s3d.join(BODY, LID_PART)\nTraceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.py\", line 22, in <module>\n    BODY = s3d.join(BODY, HUB)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 544, in join\n    _solids(\"join\", ob, *others)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 669, in _solids\n    raise TypeError(f\"{verb}: {_core.given_name(ob)!r} is a group, not a solid: give its parts, or join them \"\n                    f\"into one first\")\nTypeError: join: 'body_group' is a group, not a solid: give its parts, or join them into one first"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1469,
-      "elapsed_sec": 26.62,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.py\", line 39\n    return s3d.assembly(\"bath_wastebasket_pedal\", BODY, Pedal, Lid)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: 'return' outside function"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 2600,
-      "elapsed_sec": 47.3,
-      "tok_per_sec": 55.0,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.py\", line 117\n    LIP = s3d.material(s3d.at(s3d.extr\n                             ^\nSyntaxError: '(' was never closed"
-      ]
-    }
-  ]
+    "world_dims_sorted_mm": [
+      220.0,
+      259.0,
+      320.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      320.0,
+      259.0
+    ],
+    "tris": 196,
+    "nodes": 4,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bath_wastebasket_pedal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
 }

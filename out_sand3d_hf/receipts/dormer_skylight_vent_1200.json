@@ -1,0 +1,27 @@
+{
+  "id": "dormer_skylight_vent_1200",
+  "prompt": "Metric 1200x1500x420 mm pitched-roof operable venting skylight unit seated at z=0: 180 mm tall dark `aluminium` (#353b42) flashed roof curb leaving a clear 960x1260 mm daylight shaft, weather gasket, and a real top-hinged glazed `aluminium`/`glass` (#a6d7f2) skylight sash (`s3d.joint('roof_skylight_hinge', skylight_sash, kind='revolute', axis='X', range=(0, 42))`) with crank-chain strut detail.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      1200.0,
+      1500.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      420.0,
+      1500.0
+    ],
+    "tris": 640,
+    "nodes": 11,
+    "joints": [
+      "roof_skylight_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dormer_skylight_vent_1200.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

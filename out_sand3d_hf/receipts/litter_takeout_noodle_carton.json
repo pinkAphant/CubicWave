@@ -1,0 +1,25 @@
+{
+  "id": "litter_takeout_noodle_carton",
+  "prompt": "Folded pagoda-style white takeout noodle carton pail with wire handle & propped chopsticks at z=0 (128x128x152mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.3 kg). Tapered trapezoidal ceramic/foam-white box widening from 86x86 base to 118x118 top (z=0..112) with 4 splayed folded top flaps, red painted side accent band, arched thin steel wire bail handle, and twin tapered birch chopstick rods protruding diagonally from the open interior. Materials: ceramic, painted_metal, steel, birch.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      127.61,
+      127.61,
+      152.08
+    ],
+    "world_xyz_mm": [
+      127.61,
+      152.08,
+      127.61
+    ],
+    "tris": 184,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_takeout_noodle_carton.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

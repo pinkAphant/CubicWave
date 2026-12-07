@@ -1,0 +1,25 @@
+{
+  "id": "bathroom_robe_hook_double",
+  "prompt": "Wall-mounted brushed_steel double bathrobe hook 100x75x90mm, wall back at +Y, hooks projecting toward -Y. Beveled circular backplate (d=66mm h=16mm, s3d.facets(10), brushed_steel #A8B0B7) branching into twin angled upturned cylindrical hook prongs (d=14mm) with chamfered spherical tips.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      73.39,
+      91.0,
+      100.0
+    ],
+    "world_xyz_mm": [
+      100.0,
+      91.0,
+      73.39
+    ],
+    "tris": 116,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bathroom_robe_hook_double.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

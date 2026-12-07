@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_open_riser_timber_3x3",
+  "prompt": "C12 3000x3000x3000 mm Rust/cabin open-riser twin-stringer timber stair seated at z=0: twin heavy 70x260 mm sloped `pine` (#b88a54) side stringers carrying 15 separate 55 mm thick `oak` (#9e7242) open treads (200 mm rise, 200 mm going, 1100 mm wide) with clear sightlines underneath, bolted steel gussets, and a rugged square `walnut` (#5e3d24) side rail.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 656,
+    "nodes": 54,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_open_riser_timber_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

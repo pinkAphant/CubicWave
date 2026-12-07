@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_sidewalk_driveway_3x6",
+  "prompt": "C12 3000x6000x150 mm residential cobble sidewalk with dropped driveway apron seated at z=0 (curb facing +X): 150 mm heritage `rock` (#7b7770) sidewalk interrupted by a 3200 mm wide depressed `concrete` (#94938d) vehicle crossover tapering from z=150 mm back-edge down to z=100 mm gutter lip with tapered granite `rock` (#928e86) cheek curbs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      150.0,
+      6000.0
+    ],
+    "tris": 388,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_driveway_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

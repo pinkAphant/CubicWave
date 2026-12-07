@@ -1,0 +1,28 @@
+{
+  "id": "laundry_hamper_dual_sorter",
+  "prompt": "Dual-compartment laundry sorter hamper with split hinged lids 660x380x660mm, front at -Y, floor z=0. Dark oak frame and divided twin-cavity fabric hamper body (oak #7B5434, fabric #D7D1C5, two interior bays each 295x320x580mm clear for lights/darks). Twin independent padded fabric lids (each 324x380x32mm at z=628..660, fabric #8D9499) hinge up along +Y via s3d.joint('lid_l', ll, kind='revolute', axis='X', range=(0, 95)) and s3d.joint('lid_r', lr, kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      660.0,
+      660.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      660.0,
+      380.0
+    ],
+    "tris": 300,
+    "nodes": 25,
+    "joints": [
+      "lid_l",
+      "lid_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_hamper_dual_sorter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

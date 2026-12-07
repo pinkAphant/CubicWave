@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_stair_gap_4_set_3x3",
+  "prompt": "C12 3000x3000x1480 mm street-plaza 4-step skate stair with center rail and side ledges seated at z=0: 200 mm `concrete` (#d4d0c5) base, four individual `concrete` steps rising 600 mm to an 800 mm upper deck, a centered sloped 55 mm round `steel` (#454c54) handrail on three stanchions, and 450 mm wide concrete curb ledges along \u00b1X.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1480.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1480.0,
+      3000.0
+    ],
+    "tris": 320,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_stair_gap_4_set_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

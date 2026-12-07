@@ -1,0 +1,27 @@
+{
+  "id": "trash_bin_recycling_dual",
+  "prompt": "Side-by-side civic blue-and-green dual recycling kiosk bin at z=0 (1120x560x1060mm). Rectangular steel cabinet base (z=0..820, hollowed interior for twin bins) with a real hinged front emptying service door (joint service_door_hinge, revolute axis Z, range 0..105 deg), capped by two color-coded painted_metal sloped hoods (blue left with circular bottle drop hole d=160, green right with wide paper slot 340x70) up to z=1060. Materials: steel, painted_metal, brushed_steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      1060.0,
+      1120.0
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      1060.0,
+      560.0
+    ],
+    "tris": 684,
+    "nodes": 5,
+    "joints": [
+      "service_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\trash_bin_recycling_dual.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

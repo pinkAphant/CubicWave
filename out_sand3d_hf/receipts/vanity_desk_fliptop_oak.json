@@ -1,0 +1,28 @@
+{
+  "id": "vanity_desk_fliptop_oak",
+  "prompt": "Compact flip-top oak vanity desk 920x460x760mm, front at -Y, floor z=0. Four splayed oak legs (oak #A67948) supporting a box apron (z=610..735mm): left section hollowed into a compartmentalized jewelry/makeup tray (480x380x95mm clear), right section cut for a sliding side drawer (320x400x110mm) via s3d.joint('drawer_r', dr, kind='prismatic', axis='-Y', range=(0, 260)). Left hinged oak flip-top lid (520x460x25mm at z=735..760) with inset underside mirror pane (glass #D0DFE8) opens via s3d.joint('lid_mirror', lid, kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      760.0,
+      920.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      760.0,
+      460.0
+    ],
+    "tris": 304,
+    "nodes": 10,
+    "joints": [
+      "drawer_r",
+      "lid_mirror"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\vanity_desk_fliptop_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

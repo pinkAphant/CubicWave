@@ -1,0 +1,25 @@
+{
+  "id": "litter_can_scatter_sixpack",
+  "prompt": "Loose curb/campsite scatter of six mixed-color beverage cans (3 upright, 1 rolling on its side, 2 stomped flat) at z=0 (420x360x126mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.8 kg). Use facets(8) red, teal, and gold painted_metal bodies with bare aluminium rims, all resting cleanly at z=0. Materials: painted_metal, aluminium.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      126.0,
+      360.61,
+      419.0
+    ],
+    "world_xyz_mm": [
+      419.0,
+      126.0,
+      360.61
+    ],
+    "tris": 336,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_can_scatter_sixpack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_owl_library",
+  "prompt": "Scholarly marble library owl statue perched atop a stack of three chunky carved marble books at z=0 (760x760x1680mm). Square fluted concrete-and-marble pedestal (760x760, z=0..780), three rotated chamfered marble book slabs (z=780..1040), and a compact blunt-faceted seated white marble owl (z=1040..1680) with folded wing shields, round recessed eye sockets with brass pupils, wedge beak, and short ear tufts. Materials: concrete, marble, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      760.0,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      1680.0,
+      760.0
+    ],
+    "tris": 920,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_owl_library.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

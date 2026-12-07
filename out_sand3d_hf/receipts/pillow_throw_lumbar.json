@@ -1,0 +1,25 @@
+{
+  "id": "pillow_throw_lumbar",
+  "prompt": "Separate rectangular lumbar accent throw pillow 520x160x300mm, upright base at z=0. Chamfered plump rectangular body (fabric #4A6862) with contrasting central woven stripe band (fabric #DFD4BF) and 20mm corner tassel nubs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      300.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      160.0,
+      300.0
+    ],
+    "tris": 152,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pillow_throw_lumbar.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

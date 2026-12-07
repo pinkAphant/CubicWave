@@ -1,0 +1,25 @@
+{
+  "id": "wild_crow_perched",
+  "prompt": "Alert hunched black crow perched solidly at z=0 (160x380x290mm) \u2014 classic fencepost and trash-can sentinel. Two splayed dark rubber/plastic three-toe feet seated at z=0, stout angled tarsus legs, hunched glossy-black velvet/leather 8-facet torso pitched 35 deg upward, overlapping angular folded wing plates tapering into a straight flat black tail plank, slightly cocked blocky head, dark glossy_plastic bead eyes, and a heavy chisel-shaped beak. Materials: velvet, leather, rubber, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.08,
+      290.0,
+      380.17
+    ],
+    "world_xyz_mm": [
+      160.08,
+      290.0,
+      380.17
+    ],
+    "tris": 304,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_crow_perched.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

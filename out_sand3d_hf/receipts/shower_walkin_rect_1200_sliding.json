@@ -1,0 +1,27 @@
+{
+  "id": "shower_walkin_rect_1200_sliding",
+  "prompt": "1200x900mm rectangular walk-in glass shower with real sliding barn-roller glass door 1220x920x2140mm, front at -Y, floor z=0. Low ceramic curb pan (1220x920x85mm, recessed basin + chrome linear drain, ceramic #F4F5F6), three tile-grooved walls (ceramic #ECEEEB) with matte steel shower column and handheld wand (steel #2B2F34), fixed right front glass panel (600x14x1980mm, glass #D8ECEF, opacity 0.32) and top matte steel roller header rail; left sliding clear glass door (610x14x1960mm) with twin top roller wheels and pull handle gliding across via s3d.joint('shower_door_slide', door, kind='prismatic', axis='X', range=(0, 560)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      1220.0,
+      2140.0
+    ],
+    "world_xyz_mm": [
+      1220.0,
+      2140.0,
+      920.0
+    ],
+    "tris": 520,
+    "nodes": 11,
+    "joints": [
+      "shower_door_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\shower_walkin_rect_1200_sliding.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

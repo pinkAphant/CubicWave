@@ -1,0 +1,27 @@
+{
+  "id": "mon_civic_flagpole_plaza",
+  "prompt": "Municipal plaza flagpole at z=0 (1200x1200x8800mm). Stepped octagonal concrete anchor plinth (d=1200, z=0..520), tapered 10-facet aluminium pole (d=180..90, z=520..8600) with lower halyard cleat collar and gilded brass finial sphere at z=8600..8800. Mount a faceted billowing fabric municipal banner (1600x40x980) near z=7400 on a real revolute wind-pivot joint around the mast (joint flag_flutter, revolute axis Z, range -180..180 deg). Materials: concrete, aluminium, brass, fabric.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1200.0,
+      1200.0,
+      8800.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      8800.0,
+      1200.0
+    ],
+    "tris": 400,
+    "nodes": 7,
+    "joints": [
+      "flag_flutter"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_civic_flagpole_plaza.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

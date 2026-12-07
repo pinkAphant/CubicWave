@@ -1,0 +1,25 @@
+{
+  "id": "camp_chair_folding_canvas",
+  "prompt": "Classic X-frame folding canvas camp chair at z=0 (760x620x920mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 4 kg). Four crossed tubular aluminium scissor legs (facets(8), d=24) with black plastic foot caps seated at z=0, upright rear backrest posts rising to z=920, taut forest-green fabric seat sling (z=430) and slightly reclined backrest fabric panel, plus twin fabric-strap armrests with a cylindrical recessed cupholder pocket built into the right armrest. Materials: aluminium, plastic, fabric.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      760.0,
+      920.14
+    ],
+    "world_xyz_mm": [
+      760.0,
+      920.14,
+      620.0
+    ],
+    "tris": 548,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_chair_folding_canvas.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

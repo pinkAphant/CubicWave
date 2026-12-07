@@ -1,0 +1,25 @@
+{
+  "id": "wall_concrete_precast_breached_3m",
+  "prompt": "Smashed C12 3000mm precast concrete perimeter wall with a real pass-through demolition breach at z=0 (3000x740x2600mm). Intact end piers at x=+-1330 and jagged broken concrete wall shards framing an open 1600mm-wide gap down to z=220, rimmed with protruding bent rusted steel rebar rods and a chunky pile of faceted concrete rubble blocks resting at the base. Materials: concrete, steel, rock.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      2600.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2600.0,
+      740.0
+    ],
+    "tris": 556,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wall_concrete_precast_breached_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

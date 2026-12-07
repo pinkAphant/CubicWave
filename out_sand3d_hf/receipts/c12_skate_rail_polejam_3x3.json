@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_rail_polejam_3x3",
+  "prompt": "C12 3000x3000x1180 mm DIY gritty street-spot pole-jam module seated at z=0: 200 mm weathered `concrete` (#c8c5bc) slab with a low 140 mm chipped `rock` (#8d8981) curb kicker block leading straight into a 35-degree tilted 110 mm diameter safety-yellow `painted_metal` (#e5ba24) steel bollard pole-jam (`s3d.facets(10)`) anchored in a poured concrete footing collar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1179.38,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1179.38,
+      3000.0
+    ],
+    "tris": 104,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_rail_polejam_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

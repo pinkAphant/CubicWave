@@ -1,0 +1,25 @@
+{
+  "id": "statue_concrete_moai_park",
+  "prompt": "Deadpan humorous blunt-faceted monolithic concrete head statue (Easter-island park spoof) at z=0 (1120x1280x2850mm). Sunk directly into a low grass-and-rock collar pad (1120x1280x220): towering angled trapezoidal concrete head block (z=220..2650) with heavy overhanging rectangular brow shelf, deep recessed eye-socket pockets, long protruding triangular nose wedge, pursed lip ridge, elongated rectangular side ear blocks, and a tilted red-rock cylindrical topknot cap to z=2850. Materials: concrete, rock, moss.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1120.0,
+      1280.0,
+      2850.0
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      2850.0,
+      1280.0
+    ],
+    "tris": 248,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_concrete_moai_park.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

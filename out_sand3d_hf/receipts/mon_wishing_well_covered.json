@@ -1,0 +1,27 @@
+{
+  "id": "mon_wishing_well_covered",
+  "prompt": "Classic rural & park covered wishing well at z=0 (1650x1650x2650mm). Octagonal stacked-rock-look masonry curb cylinder (facets(8), d=1360, z=0..860) hollowed cleanly inside to z=240 with a deep dark water disc at z=240..380 and thick concrete coping rim. Two opposing walnut roof posts (120x120, z=860..2000) carrying a pitched pine A-frame shingle roof (z=1950..2650) and a horizontal oak windlass roller + steel crank handle at z=1450 mounted on a real revolute joint (joint windlass_crank, revolute axis X, range -360..360 deg), with a suspended oak stave bucket hovering cleanly over the well shaft attached to a taut rope rod. Materials: rock, concrete, water, walnut, pine, oak, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1649.95,
+      1650.0,
+      2650.0
+    ],
+    "world_xyz_mm": [
+      1650.0,
+      2650.0,
+      1649.95
+    ],
+    "tris": 676,
+    "nodes": 8,
+    "joints": [
+      "windlass_crank"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_wishing_well_covered.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

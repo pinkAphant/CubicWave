@@ -1,0 +1,27 @@
+{
+  "id": "camp_fire_tripod_pot",
+  "prompt": "Outdoor campfire rock ring with lashed timber cooking tripod and suspended cast-steel stew pot at z=0 (1560x1560x1680mm). Ten faceted grey rock boulders encircling a glowing soil-and-ember campfire bed with crossed logs (z=0..340). Three angled 8-facet bark tripod poles (d=68, l=1820) planted cleanly outside the rock ring and meeting at a lashed rope apex at z=1620, suspending a taut vertical steel chain rod and S-hook holding a hollow matte-black steel round cauldron/Dutch oven (d=360, z=580..820) with simmering amber stew inside and a real hinged domed steel lid (joint pot_lid_hinge, revolute axis -X, range 0..95 deg). Materials: rock, soil, bark, walnut, steel, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1560.0,
+      1560.0,
+      1678.57
+    ],
+    "world_xyz_mm": [
+      1560.0,
+      1678.57,
+      1560.0
+    ],
+    "tris": 708,
+    "nodes": 25,
+    "joints": [
+      "pot_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_fire_tripod_pot.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

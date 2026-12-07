@@ -1,0 +1,25 @@
+{
+  "id": "barrier_jersey_plastic_water",
+  "prompt": "Blow-molded high-visibility orange plastic water-filled roadwork Jersey barrier at z=0 (1800x560x820mm), smashable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 35 kg). Chamfered Jersey silhouette with interlocking vertical end-lug knuckle joints, recessed side stiffening ribs, white reflective stripe band, and a black rubber top fill cap. Materials: plastic, glossy_plastic, rubber.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      820.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      820.0,
+      560.0
+    ],
+    "tris": 297,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_plastic_water.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

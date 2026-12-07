@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_bsmt_split_concrete_3x3",
+  "prompt": "C12 3000x3000x1500 mm poured `concrete` (#888985) split-level basement half-flight seated at z=0: 1200 mm wide flight of 10 individual `concrete` steps (150 mm rise x 240 mm going + 600 mm upper landing) with cast cheek curbs and a dark `steel` (#40464e) tubular side handrail.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      3000.0
+    ],
+    "tris": 236,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_bsmt_split_concrete_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

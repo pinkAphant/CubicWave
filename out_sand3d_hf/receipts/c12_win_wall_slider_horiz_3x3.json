@@ -1,0 +1,27 @@
+{
+  "id": "c12_win_wall_slider_horiz_3x3",
+  "prompt": "C12 3000x240x3000 mm mid-century rambler high-sill horizontal gliding window wall seated at z=0: sage `pine` (#95a193) siding piers/sill/lintel framing a wide 1800x1050 mm opening at z=1200..2250 mm, dark `aluminium` (#353a41) track casing, fixed left glazed panel (`glass` #9ed0ec), and a real horizontally sliding right glazed sash (`s3d.joint('horiz_sash_slide', slider_sash, kind='prismatic', axis='X', range=(-820, 0))`).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      240.0
+    ],
+    "tris": 228,
+    "nodes": 11,
+    "joints": [
+      "horiz_sash_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_slider_horiz_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

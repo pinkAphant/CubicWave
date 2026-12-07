@@ -1,0 +1,25 @@
+{
+  "id": "camp_lantern_propane_table",
+  "prompt": "Classic forest-green dual-mantle camping propane lantern at z=0 (180x180x340mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 1.5 kg). Use facets(10): green painted_metal fuel fount cylinder base (d=170, z=0..110) with brass valve knob and pump cap, cylindrical clear glass chimney cage (d=126, z=110..250) guarded by two vertical chrome wire struts enclosing a bright warm glowing light mantle bulb, stepped green ventilated enamel ventilator cap (z=250..310), and arched chrome wire bail handle rising to z=340. Materials: painted_metal, brass, glass, chrome, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      180.0,
+      338.41
+    ],
+    "world_xyz_mm": [
+      180.0,
+      338.41,
+      180.0
+    ],
+    "tris": 332,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_lantern_propane_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

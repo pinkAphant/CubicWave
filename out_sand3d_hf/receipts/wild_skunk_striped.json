@@ -1,0 +1,25 @@
+{
+  "id": "wild_skunk_striped",
+  "prompt": "Chunky black-and-white double-striped blunt-faceted skunk with high warning tail at z=0 (220x620x390mm). Low jet-black velvet pear-shaped body on four stubby paws at z=0, crisp white ceramic/fabric forehead stripe splitting into twin bold dorsal back stripes, pointed little wedge snout, and a huge upright plumed black-and-white faceted banner tail arching high to z=390. Materials: velvet, fabric, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      390.0,
+      619.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      390.0,
+      619.0
+    ],
+    "tris": 344,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_skunk_striped.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

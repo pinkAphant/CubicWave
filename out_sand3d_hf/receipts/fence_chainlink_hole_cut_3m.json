@@ -1,0 +1,25 @@
+{
+  "id": "fence_chainlink_hole_cut_3m",
+  "prompt": "3000mm chainlink fence featuring a real walk-through bolt-cutter shortcut breach at z=0 (3000x380x2200mm). Standard steel end posts (x=+-1460), intact top rail at z=2140, diamond-mesh lattice filling left/right/top borders, and a clean 1050mm-wide x 1680mm-tall open aperture centered at x=0 (z=0..1680) framed by jagged curled-back steel lattice cut edges folded outward +160mm along +Y. Materials: concrete, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      2200.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2200.0,
+      380.0
+    ],
+    "tris": 828,
+    "nodes": 65,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_hole_cut_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

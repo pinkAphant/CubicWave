@@ -1,79 +1,28 @@
 {
   "id": "linen_cabinet_over_toilet",
   "prompt": "Over-the-toilet etagere space-saver bathroom cabinet 660x260x1740mm, front at -Y, floor z=0. Open lower U-leg portal (clear under-arch 590mm wide x 260mm deep x 880mm tall to straddle any standard residential toilet tank, birch #ECE8E0) with rear stabilizing stretcher at z=160mm; open middle display shelf at z=890..1120mm (clear 610x230x210mm); upper closed double-door cupboard (z=1140..1710mm, clear 610x220x550mm w/ 1 mid-shelf) closed by twin slatted doors via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\linen_cabinet_over_toilet.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      380.0,
+      260.0,
       660.0,
-      1750.0
+      1740.0
     ],
     "world_xyz_mm": [
       660.0,
-      1750.0,
-      380.0
+      1740.0,
+      260.0
     ],
-    "tris": 364,
-    "nodes": 4,
+    "tris": 532,
+    "nodes": 15,
     "joints": [
       "door_l",
       "door_r"
     ],
     "physics_joints": 2,
-    "preview_png": null,
-    "problems": [
-      "disconnected floating mesh(es) not touching main structure (connected AABB x=-330.0..330.0, y=0.0..260.0, z=0.0..1740.0 mm; gap > 0.5mm): door_l(x=-305..305, y=-120..-100, z=1140..1690), door_l.001(x=-305..305, y=-120..-100, z=1140..1690), door_r(x=-305..305, y=-120..-100, z=1140..1690), door_r.001(x=-305..305, y=-120..-100, z=1140..1690), slats(x=-295..295, y=-114..-102, z=1270..1750)",
-      "completely occluded/buried mesh(es) (place outside host volume): ['door_l buried inside door_l.001', 'door_l.001 buried inside door_l', 'door_r buried inside door_l', 'door_r.001 buried inside door_l']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\linen_cabinet_over_toilet.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1160,
-      "elapsed_sec": 21.02,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "completely occluded/buried mesh(es) (place outside host volume): ['door_l buried inside door_r', 'door_r buried inside door_l']"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 2600,
-      "elapsed_sec": 47.3,
-      "tok_per_sec": 55.0,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 27, in <module>\n    s3d.at(obj, z=0)\n    ~~~~~~^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\frames.py\", line 607, in at\n    return _posed(ob, frame, given, anchor)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\frames.py\", line 618, in _posed\n    kept_frame, values, kept_anchor, point = _recalled(ob)\n                                             ~~~~~~~~~^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\frames.py\", line 750, in _recalled\n    kept = ob.get(PLACE)\n           ^^^^^^\nAttributeError: 'NoneType' object has no attribute 'get'"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1449,
-      "elapsed_sec": 26.3,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\linen_cabinet_over_toilet.py\", line 32, in build\n    body = s3d.chamfer(body, 2, \"side\")\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 1159, in chamfer\n    bm, faces = _bevel(ob, edges, base, 1, \"chamfer\", verb=\"chamfer\")\n                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 944, in _bevel\n    chosen = _named_edges(ob, bm, edges) if not callable(edges) else edges(bm)\n             ~~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 885, in _named_edges\n    raise ValueError(f\"{_core.given_name(ob)}: no edge carries {edges!r} any more\")\nValueError: body: no edge carries 'side' any more"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1643,
-      "elapsed_sec": 29.73,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "disconnected floating mesh(es) not touching main structure (connected AABB x=-330.0..330.0, y=0.0..260.0, z=0.0..1740.0 mm; gap > 0.5mm): door_l(x=-305..305, y=-120..-100, z=1140..1690), door_l.001(x=-305..305, y=-120..-100, z=1140..1690), door_r(x=-305..305, y=-120..-100, z=1140..1690), door_r.001(x=-305..305, y=-120..-100, z=1140..1690), slats(x=-295..295, y=-114..-102, z=1270..1750)",
-        "completely occluded/buried mesh(es) (place outside host volume): ['door_l buried inside door_l.001', 'door_l.001 buried inside door_l', 'door_r buried inside door_l', 'door_r.001 buried inside door_l']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

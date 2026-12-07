@@ -1,0 +1,25 @@
+{
+  "id": "towel_stand_freestanding_oak",
+  "prompt": "Freestanding 3-bar stepped oak bathroom towel stand 620x280x940mm, floor z=0. Weighted beveled oak base sleds (oak #A57848, 280x40x36mm at x=+/-270mm) supporting three stepped vertical side pairs rising to z=700, 820, and 940mm, bridged by three 10-facet horizontal oak hanging dowels (d=26mm L=580mm, s3d.facets(10)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      620.0,
+      940.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      940.0,
+      280.0
+    ],
+    "tris": 268,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\towel_stand_freestanding_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

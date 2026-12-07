@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_bsmt_open_pine_3x3",
+  "prompt": "C12 3000x3000x3000 mm unfinished suburban-basement open-riser timber utility staircase seated at z=0: twin heavy 60x280 mm sawtooth `pine` (#c49b66) stringers carrying 15 individual 45 mm raw `pine` plank treads (200 mm rise x 200 mm going, 1000 mm wide, clear open risers underneath) with a utilitarian `pine` 2x4 wall-side handrail on `steel` brackets.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 496,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_bsmt_open_pine_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

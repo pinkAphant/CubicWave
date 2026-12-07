@@ -1,62 +1,25 @@
 {
   "id": "c12_breezeway_pergola_3x3",
   "prompt": "C12 3000x3000x2750 mm open backyard timber pergola breezeway seated at z=0: four 150x150 mm `walnut` (#6d462a) posts on `steel` (#383d44) anchor shoes, twin double carrier beams at z=2450 mm with decorative notched ends, and nine evenly spaced 60x140 mm overhead `pine` (#b88752) shade rafters at z=2610..2750 mm.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "c12_a_frame_cabin_3x3",
-    "c12_sauna_cabin_3x3"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
-    "ok": false,
-    "stage": "sand3d_compile",
-    "problems": [
-      "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.py\", line 32\n    return s3d.assembly(\"c12_breezeway_pergola_3x3\", *posts, *beams, *rafters)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: 'return' outside function"
-    ]
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1289,
-      "elapsed_sec": 23.67,
-      "tok_per_sec": 54.5,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.py\", line 138\n    z=RAFTER_Z + idx * RAFTER_H,\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: keyword argument repeated: z"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 929,
-      "elapsed_sec": 16.84,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.py\", line 31, in build\n    for sx, sy, sh, zh in POST_XS + POST_YZ:\n        ^^^^^^^^^^^^^^\nTypeError: cannot unpack non-iterable int object"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1051,
-      "elapsed_sec": 19.02,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.py\", line 49\n    return s3d.assembly(\"c12_breezeway_pergola_3x3\", *posts, *shoes, *beams, *rafters)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: 'return' outside function"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 656,
-      "elapsed_sec": 11.96,
-      "tok_per_sec": 54.8,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.py\", line 32\n    return s3d.assembly(\"c12_breezeway_pergola_3x3\", *posts, *beams, *rafters)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: 'return' outside function"
-      ]
-    }
-  ]
+    "world_dims_sorted_mm": [
+      2750.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2750.0,
+      3000.0
+    ],
+    "tris": 316,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
 }

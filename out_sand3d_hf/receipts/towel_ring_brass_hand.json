@@ -1,0 +1,25 @@
+{
+  "id": "towel_ring_brass_hand",
+  "prompt": "Wall-mounted brass bathroom hand-towel ring 180x75x220mm, wall back at +Y, front at -Y. Circular stepped brass rosette plate (d=64mm h=18mm, s3d.facets(10), brass #CCA03D), short projecting knuckle arm (55mm), and suspended 12-facet circular brass towel torus ring (d=170mm wire d=16mm, s3d.facets(12)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      77.0,
+      180.0,
+      220.43
+    ],
+    "world_xyz_mm": [
+      180.0,
+      220.43,
+      77.0
+    ],
+    "tris": 268,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\towel_ring_brass_hand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

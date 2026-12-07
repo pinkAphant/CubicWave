@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_pyramid_corner_3x3",
+  "prompt": "C12 3000x3000x1100 mm modular 4-way skate pyramid corner quadrant seated at z=0 (4 rotated instances form a complete 6000x6000 mm street pyramid!): 200 mm `concrete` (#d6d2c6) slab rising via two perpendicular 26-degree hip banks meeting along a crisp 45-degree skateable transfer spine to a 900x900 mm flat tabletop corner at z=1100 mm (`colliderMode: trimesh`).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1100.0,
+      3000.0
+    ],
+    "tris": 40,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_pyramid_corner_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

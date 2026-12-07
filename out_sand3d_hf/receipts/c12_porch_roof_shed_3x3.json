@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_roof_shed_3x3",
+  "prompt": "C12 3000x3000x3600 mm covered Craftsman rambler front porch bay seated at z=0: 750 mm raised `pine` (#b88c5a) porch deck with piers, two front Craftsman columns (`rock` #7c7972 lower pedestals z=750..1550 mm, tapered white `birch` #f3f0e8 upper shafts z=1550..2950 mm), overhead header beam, and a gentle 3:12 charcoal `painted_metal` (#373e45) standing-seam shed roof rising to z=3600 mm at +Y house edge.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3600.0,
+      3000.0
+    ],
+    "tris": 564,
+    "nodes": 41,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_roof_shed_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

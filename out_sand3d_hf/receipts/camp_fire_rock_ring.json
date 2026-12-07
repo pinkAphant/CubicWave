@@ -1,0 +1,25 @@
+{
+  "id": "camp_fire_rock_ring",
+  "prompt": "Campground faceted rock-ring campfire with stacked split burning logs and glowing ember bed at z=0 (1320x1320x560mm). Circular recessed dark soil/ash bed disc (d=1080, z=0..65) ringed tightly by 12 varied blocky 7-facet grey/brown rock boulders (h=190..260, ring d=1320). Inside the ring: a glowing orange-red light ember mound (z=65..170) topped by five crisscrossed bark/walnut split firewood logs pitched into a tipi stack reaching z=560 with charred dark ends and faceted amber flame cones. Materials: soil, rock, bark, walnut, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      558.17,
+      1320.0,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      558.17,
+      1320.0
+    ],
+    "tris": 774,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_fire_rock_ring.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_hubba_kinked_3x6",
+  "prompt": "C12 3000x6000x1920 mm kinked flat-down-flat concrete hubba & 7-step skate stair seated at z=0: 1800 mm wide 7-step `concrete` (#d4d0c5) stair flight (z=200..1500 mm) paired on -X with a multi-kinked flat-down-flat `concrete` hubba ledge (z=1920 down to z=620 mm) armored with red `painted_metal` (#cc382b) steel coping bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1919.02,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1919.02,
+      6000.0
+    ],
+    "tris": 168,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_hubba_kinked_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

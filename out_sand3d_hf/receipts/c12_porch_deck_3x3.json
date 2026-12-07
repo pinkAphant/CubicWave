@@ -1,78 +1,25 @@
 {
   "id": "c12_porch_deck_3x3",
   "prompt": "C12 3000x3000x750 mm raised American rambler front porch deck seated at z=0: four corner `concrete` (#8f8f8a) pier footings, heavy `pine` (#9d7649) rim joists, crisscrossed `birch` (#e8e4da) under-porch lattice skirting on exterior edges, and 15 parallel `pine` (#b88c5a) deck planks finishing flush at z=750 mm.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_deck_3x3.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      900.0,
+      750.0,
       3000.0,
       3000.0
     ],
     "world_xyz_mm": [
       3000.0,
-      900.0,
+      750.0,
       3000.0
     ],
-    "tris": 204,
-    "nodes": 14,
+    "tris": 660,
+    "nodes": 55,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "coplanar overlapping faces causing Z-fighting: concrete_footings & deck_slab share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_0_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_1_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_1_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['lattice_rail_0_0 buried inside deck_slab', 'lattice_rail_0_1 buried inside deck_slab', 'lattice_rail_1_0 buried inside deck_slab', 'lattice_rail_1_1 buried inside deck_slab']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_deck_3x3.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 2600,
-      "elapsed_sec": 47.13,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_porch_deck_3x3.py\", line 221\n    s3d.at(s3d.box(\"rim_joist_33\",\n                  ^\nSyntaxError: '(' was never closed"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 900,
-      "elapsed_sec": 16.28,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "world sorted extents [1800.0, 4800.0, 5050.0] mm != target [750.0, 3000.0, 3000.0] mm (tol 150.0 mm)",
-        "coplanar overlapping faces causing Z-fighting: deck_plank_1 & deck_slab share coplanar outer plane (offset one face by >=4mm or trim cleanly); deck_slab & lattice_rail_-1_-1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); deck_slab & rim_joist_-1_-1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); lattice_rail_-1_-1 & rim_joist_-1_-1 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1275,
-      "elapsed_sec": 23.04,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "world sorted extents [950.0, 3000.0, 3000.0] mm != target [750.0, 3000.0, 3000.0] mm (tol 150.0 mm)",
-        "coplanar overlapping faces causing Z-fighting: concrete_footings & lattice_rail_0_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & deck_plank_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1593,
-      "elapsed_sec": 28.76,
-      "tok_per_sec": 55.4,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: concrete_footings & deck_slab share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_0_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_1_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_1_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['lattice_rail_0_0 buried inside deck_slab', 'lattice_rail_0_1 buried inside deck_slab', 'lattice_rail_1_0 buried inside deck_slab', 'lattice_rail_1_1 buried inside deck_slab']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "wild_koi_fish_calico",
+  "prompt": "Sleek blunt-faceted calico orange-white-black ornamental koi fish (170x460x140mm, base resting at z=0 for pond placement). Built via a 7-section gently S-curved faceted oval loft in white ceramic/glossy_plastic overlaid with chunky orange and charcoal saddle patches (offset 4mm proud or split by section), swept triangular pectoral side fin paddles, upright dorsal fin crest, tiny twin whiskers, and a flared forked caudal tail blade. Materials: glossy_plastic, ceramic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      139.0,
+      169.72,
+      460.86
+    ],
+    "world_xyz_mm": [
+      169.72,
+      139.0,
+      460.86
+    ],
+    "tris": 268,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_koi_fish_calico.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

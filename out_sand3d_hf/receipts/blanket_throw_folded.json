@@ -1,0 +1,25 @@
+{
+  "id": "blanket_throw_folded",
+  "prompt": "Separate neatly folded knit throw blanket stack 520x380x110mm, base z=0 for foot of bed, ottoman, or linen shelf. Three stacked soft-chamfered folded fabric slabs (34mm each with rounded U-fold spine along +Y and open stepped layer edges along -Y, fabric #B86B43) with subtle 12mm ribbed knit texture and chunky tasseled fringe nubs along one edge.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      380.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      110.0,
+      380.0
+    ],
+    "tris": 132,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blanket_throw_folded.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

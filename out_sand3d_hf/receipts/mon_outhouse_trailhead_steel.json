@@ -1,0 +1,27 @@
+{
+  "id": "mon_outhouse_trailhead_steel",
+  "prompt": "Forest-service corrugated steel and concrete vault privy at z=0 (1600x1800x2580mm). Beveled concrete slab base (z=0..160), ribbed olive painted_metal exterior walls with real 860x2000mm front doorway, hinged heavy steel door with push plate and louvered vent slots (joint privy_door_hinge, revolute axis Z, range 0..105 deg), interior concrete-and-steel bench riser with dark plastic seat ring, sloped steel roof peaking at z=2360, and a rear vertical black steel vent stack rising through the roof to z=2580. Materials: concrete, painted_metal, steel, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1600.0,
+      1800.0,
+      2580.0
+    ],
+    "world_xyz_mm": [
+      1600.0,
+      2580.0,
+      1800.0
+    ],
+    "tris": 756,
+    "nodes": 15,
+    "joints": [
+      "privy_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_outhouse_trailhead_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

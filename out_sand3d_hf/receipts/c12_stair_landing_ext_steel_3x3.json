@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_landing_ext_steel_3x3",
+  "prompt": "C12 3000x3000x4050 mm freestanding industrial galvanized `steel` (#7f8790) exterior stair landing tower seated at z=0: four 120x120 mm steel angle corner legs with X-bracing on two sides, diamond-ribbed `steel` (#6c737b) walking deck at z=2860..3000 mm, and 1050 mm tall tubular safety guardrails on three sides (open +Y stair entry).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      4050.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      4050.0,
+      3000.0
+    ],
+    "tris": 636,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_landing_ext_steel_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

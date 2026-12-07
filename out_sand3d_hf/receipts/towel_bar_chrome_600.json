@@ -1,0 +1,25 @@
+{
+  "id": "towel_bar_chrome_600",
+  "prompt": "Wall-mounted 600mm chrome bathroom towel bar fixture 640x85x70mm (empty bar so separate bath towels hang cleanly), wall back at +Y. Twin circular chrome wall flanges (d=60mm h=18mm, s3d.facets(10), chrome #D0D7DE) at x=+/-290mm, twin standoff brackets (d=20mm L=65mm), and horizontal 10-facet chrome rail bar (d=22mm L=600mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      72.0,
+      85.5,
+      640.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      72.0,
+      85.5
+    ],
+    "tris": 224,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\towel_bar_chrome_600.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

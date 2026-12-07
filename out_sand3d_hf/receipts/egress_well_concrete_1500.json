@@ -1,0 +1,25 @@
+{
+  "id": "egress_well_concrete_1500",
+  "prompt": "Metric 1500x1080x1350 mm open-top cast `concrete` (#8d8e8a) terraced rectangular basement egress window well seated at z=0 (explicitly open aperture, no cover): 140 mm thick U-shaped concrete retaining walls (open +Y wall side and open top) with two integral 380 mm tall stepped escape ledges along the outer front wall, recessed `steel` (#4f555c) floor drain grate, and chamfered top coping.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1080.0,
+      1350.0,
+      1500.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1350.0,
+      1080.0
+    ],
+    "tris": 280,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\egress_well_concrete_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

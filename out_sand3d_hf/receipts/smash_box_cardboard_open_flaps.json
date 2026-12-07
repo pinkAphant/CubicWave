@@ -1,0 +1,25 @@
+{
+  "id": "smash_box_cardboard_open_flaps",
+  "prompt": "Open-top smashable empty corrugated cardboard carton with splayed flaps at z=0 (620x520x480mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 2 kg). Hollow 460x360x340 tan cardboard box shell (14mm walls, open top cavity) with four angled top flaps (14mm thick) folded outward at varied 110-to-135 deg angles so players see cleanly inside. Materials: birch, pine.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      479.93,
+      519.96,
+      619.96
+    ],
+    "world_xyz_mm": [
+      619.96,
+      479.93,
+      519.96
+    ],
+    "tris": 76,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_box_cardboard_open_flaps.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

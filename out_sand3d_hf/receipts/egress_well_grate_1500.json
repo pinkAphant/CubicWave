@@ -1,0 +1,27 @@
+{
+  "id": "egress_well_grate_1500",
+  "prompt": "Metric 1500x960x1400 mm galvanized `steel` (#9ea5ad) basement egress window well with operable walk-safe grate cover seated at z=0: curved corrugated `steel` retaining shell with drainage `rock` (#7c7a74) floor bed and escape rungs, topped at z=1350..1400 mm by a welded dark `steel` (#383d44) bar-grate safety cover hinged along the +Y wall lip via `s3d.joint('egress_grate_hinge', grate_lid, kind='revolute', axis='X', range=(0, 95))`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1400.0,
+      1499.64
+    ],
+    "world_xyz_mm": [
+      1499.64,
+      1400.0,
+      960.0
+    ],
+    "tris": 516,
+    "nodes": 10,
+    "joints": [
+      "egress_grate_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\egress_well_grate_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

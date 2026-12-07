@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_sidewalk_drain_3x6",
+  "prompt": "C12 3000x6000x150 mm cobble sidewalk with curbside storm-drain throat inlet seated at z=0 (curb facing +X): `rock` (#7b7770) paved walkway and 500 mm granite `rock` (#928e86) curb featuring a hooded 1100 mm wide dark `steel` (#373c42) cast-iron curb-inlet throat cut cleanly into the curb face with an adjoining round bolted `steel` inspection manhole cover flush at z=150 mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      150.0,
+      6000.0
+    ],
+    "tris": 530,
+    "nodes": 32,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_drain_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

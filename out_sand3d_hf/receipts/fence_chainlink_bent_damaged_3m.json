@@ -1,0 +1,25 @@
+{
+  "id": "fence_chainlink_bent_damaged_3m",
+  "prompt": "Rammed & bent 3000mm chainlink fence section for gritty alleys and highway crash sites at z=0 (3000x820x2120mm). Left post stands straight at x=-1460 while center-right post leans 22 deg backward along -Y from cracked concrete collar; top rail snaps and kinks downward near x=+200, with warped sagging steel diamond-mesh lattice bars bent inward so cars or players visually read a fresh vehicle impact. Materials: concrete, steel, painted_metal.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      2120.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2120.0,
+      820.0
+    ],
+    "tris": 508,
+    "nodes": 37,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_bent_damaged_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

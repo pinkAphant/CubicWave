@@ -1,0 +1,25 @@
+{
+  "id": "trash_bin_park_slatted",
+  "prompt": "Classic timber-slatted municipal park litter bin with hooded open throw-in top at z=0 (620x620x1040mm). Octagonal dark painted_metal steel base ring and three hoop bands wrapping 16 vertical chamfered oak slats around a dark recessed inner steel liner drum (z=60..760), topped by four short struts supporting a 10-facet flared dark-green painted_metal rain hood dome (z=860..1040) leaving wide open 360-deg litter drop gaps. Materials: steel, painted_metal, oak.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      620.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1040.0,
+      620.0
+    ],
+    "tris": 604,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\trash_bin_park_slatted.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -227,8 +227,8 @@ out_sand3d/*.glb
 out_sand3d/*.png
 out_sand3d_hf/*.glb
 out_sand3d_hf/*.png
-out_sand3d_hf/*.py
-!out_sand3d_hf/hf_fae_acorn_lantern_v2.py
+out_sand3d_hf/contact_sheets/
+out_sand3d_hf/shard_logs/
 out/**/*.png
 out/**/*.glb
 riff/**/*.png

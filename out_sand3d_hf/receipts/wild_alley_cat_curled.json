@@ -1,0 +1,25 @@
+{
+  "id": "wild_alley_cat_curled",
+  "prompt": "Napping ginger-tabby alley cat curled into a cozy faceted loaf at z=0 (340x320x175mm). Flattened 10-facet orange-ochre velvet/fabric oval body cushion resting flush on z=0 with alternating darker walnut-orange tabby dorsal stripe ribs, tucked head nestled against curled flank with folded triangular ears, and a thick segmented tail wrapped snugly around the front paws. Materials: velvet, fabric, walnut.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      175.0,
+      320.51,
+      340.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      175.0,
+      320.51
+    ],
+    "tris": 348,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_alley_cat_curled.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

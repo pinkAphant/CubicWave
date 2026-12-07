@@ -1,0 +1,25 @@
+{
+  "id": "mon_art_steel_ribbon_torus",
+  "prompt": "Modern civic abstract public art sculpture at z=0 (3600x2800x4200mm): a bold crimson painted_metal faceted split torus (facets(12), d=3200, d_wire=520) tilted 62 deg and sunk solidly into a low chamfered dark concrete triangular plaza plinth (3600x2800x420), pierced asymmetrically by a tilted brushed_steel square beam needle (240x240x3900). Clean geometric silhouette with zero floating parts. Materials: concrete, painted_metal, brushed_steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      2799.67,
+      3600.0,
+      4199.98
+    ],
+    "world_xyz_mm": [
+      3600.0,
+      4199.98,
+      2799.67
+    ],
+    "tris": 340,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_art_steel_ribbon_torus.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

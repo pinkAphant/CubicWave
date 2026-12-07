@@ -1,0 +1,25 @@
+{
+  "id": "wall_concrete_precast_barbed_3m",
+  "prompt": "Fortified C12 3000mm precast concrete compound wall crowned with coiled razor-wire steel brackets at z=0 (3000x560x3100mm). Concrete H-piers and stacked horizontal wall slabs (z=0..2550), topped by three steel V-arms holding faceted hexagonal brushed_steel concertina wire coils (facets(6), d=480) spanning cleanly from x=-1480 to +1480 at z=2620..3100. Materials: concrete, steel, brushed_steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      3000.0,
+      3100.65
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3100.65,
+      560.0
+    ],
+    "tris": 864,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wall_concrete_precast_barbed_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

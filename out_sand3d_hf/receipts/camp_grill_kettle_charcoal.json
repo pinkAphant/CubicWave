@@ -1,0 +1,27 @@
+{
+  "id": "camp_grill_kettle_charcoal",
+  "prompt": "Classic spherical black kettle charcoal barbecue grill with REAL hinged dome lid at z=0 (640x680x980mm). Three splayed tubular aluminium legs seated at z=0 (two rear legs with black rubber wheels, front leg on rubber foot) joined by a triangular brushed_steel ash-catcher pan at z=240. Hollow 12-facet glossy black painted_metal lower kettle hemisphere (d=580, z=520..760) containing glowing orange charcoal briquette lumps and a recessed circular chrome cooking grate at z=740. Matching domed black lid (z=760..960) with top pine handle & aluminium vent disc hinged at rear rim via joint lid_hinge (revolute axis -X, range 0..105 deg). Materials: aluminium, rubber, brushed_steel, painted_metal, chrome, pine, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      640.0,
+      678.78,
+      980.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      980.0,
+      678.78
+    ],
+    "tris": 766,
+    "nodes": 14,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_grill_kettle_charcoal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

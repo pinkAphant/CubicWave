@@ -1,0 +1,25 @@
+{
+  "id": "pillow_standard_propped",
+  "prompt": "Separate standard sleeping pillow propped upright at 68 degrees against a headboard 660x260x450mm, back lean at +Y, base z=0. Faceted plump pillow body (660x150x480mm tilted smoothly back with flat-trimmed resting base at z=0 so it never floats, fabric #DCE3EA) with pinched seam edges and soft mid-face indentation.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      259.87,
+      450.87,
+      660.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      450.87,
+      259.87
+    ],
+    "tris": 206,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pillow_standard_propped.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

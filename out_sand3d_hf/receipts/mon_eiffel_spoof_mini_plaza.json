@@ -1,0 +1,25 @@
+{
+  "id": "mon_eiffel_spoof_mini_plaza",
+  "prompt": "Roadside miniature Eiffel Tower spoof lawn/plaza monument at z=0 (1800x1800x5200mm) in rusty painted_metal bronze-brown. Four angled 60x60 steel corner legs anchored on a 1800x1800x180 concrete pad with horizontal tie bands at z=1600, z=2900, and z=4100, diagonal X-brace struts in each tier, square mid-platform at z=1600 with low rail, and a glowing warm light bulb beacon capped by a short spire at z=5200. Materials: concrete, painted_metal, steel, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1800.0,
+      1800.0,
+      5200.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      5200.0,
+      1800.0
+    ],
+    "tris": 972,
+    "nodes": 52,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_eiffel_spoof_mini_plaza.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

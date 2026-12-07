@@ -1,0 +1,25 @@
+{
+  "id": "wild_pond_frog_leaping",
+  "prompt": "Mid-leap stretched blunt-faceted pond frog soaring forward (160x290x130mm, mount_surface air). Streamlined moss-green glossy_plastic torso pitched 25 deg upward along +Y, front arms reaching forward, twin long angular hind legs kicked straight back along -Y ending in wide flat triangular webbed flipper paddles, and twin protruding dome eyes. Materials: leaf, moss, glossy_plastic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      160.0,
+      290.0
+    ],
+    "world_xyz_mm": [
+      160.0,
+      130.0,
+      290.0
+    ],
+    "tris": 288,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_pond_frog_leaping.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

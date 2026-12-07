@@ -1,0 +1,25 @@
+{
+  "id": "camp_log_seating_bench",
+  "prompt": "Rustic campfire split-log bench resting on twin notched stump blocks at z=0 (1800x420x460mm). Two short 8-facet bark stump legs (d=340, z=0..280 at x=+-620) supporting a heavy horizontal half-split log seat slab (1800mm long, curved bark underside, flat planed pine top face seated at z=460) notched cleanly onto the stumps. Materials: bark, pine.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      421.88,
+      460.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      460.0,
+      421.88
+    ],
+    "tris": 196,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_log_seating_bench.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

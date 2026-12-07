@@ -1,0 +1,25 @@
+{
+  "id": "litter_soda_can_crushed",
+  "prompt": "Stomped crumpled aluminium soda can lying on sidewalk curb at z=0 (88x68x34mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.1 kg). Three jagged compressed pinched facets(8) blue painted_metal and bright aluminium discs folded accordion-style (>=14mm thick so it passes anti-wafer checks cleanly) with slightly bent top/bottom rim rings. Materials: painted_metal, aluminium.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      33.72,
+      68.0,
+      87.34
+    ],
+    "world_xyz_mm": [
+      87.34,
+      33.72,
+      68.0
+    ],
+    "tris": 84,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_soda_can_crushed.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

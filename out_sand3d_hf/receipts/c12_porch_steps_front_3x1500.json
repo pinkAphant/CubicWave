@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_steps_front_3x1500",
+  "prompt": "C12 3000x1500x1450 mm front porch timber stair apron seated at z=0 (rises 750 mm deck height plus 700 mm rail height): 2200 mm wide centered flight of 5 separate `pine` (#b88c5a) treads (150 mm rise x 280 mm going) with white `birch` (#f3f0e8) risers, flanking closed cheek walls, and classic white `birch` picket handrails ending in square newel posts.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1450.0,
+      1500.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1450.0,
+      1500.0
+    ],
+    "tris": 920,
+    "nodes": 46,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_steps_front_3x1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

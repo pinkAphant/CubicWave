@@ -1,12 +1,7 @@
 {
   "id": "c12_win_wall_casement_double_3x3",
   "prompt": "C12 3000x240x3000 mm residential twin-casement front window wall seated at z=0: sage `pine` (#95a193) wall framing a clear 1400x1400 mm aperture at z=900..2300 mm, white `birch` (#f4f2ec) trim and sill, and twin outward-swinging 4-lite glazed casement leaves (`birch` frame + `glass` #9ed0ec + `brass` crank handles) hinged via `s3d.joint('casement_l_hinge', sash_l, kind='revolute', axis='Z', range=(-95, 0))` and `s3d.joint('casement_r_hinge', sash_r, kind='revolute', axis='Z', range=(0, 95))`.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_casement_double_3x3.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
       240.0,
@@ -18,66 +13,16 @@
       3000.0,
       240.0
     ],
-    "tris": 324,
-    "nodes": 7,
+    "tris": 400,
+    "nodes": 10,
     "joints": [
       "casement_l_hinge",
       "casement_r_hinge"
     ],
     "physics_joints": 2,
-    "preview_png": null,
-    "problems": [
-      "coplanar overlapping faces causing Z-fighting: lintel & trim_t share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_handle & sash_r_handle share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_handle & sash_l_pane_b share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_handle & sash_r_pane_b share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['sash_l_handle buried inside sill', 'sash_l_mull_l buried inside sash_r_mull_l', 'sash_l_mull_r buried inside sash_r_mull_r', 'sash_l_pane_b buried inside sill', 'sash_l_rail_b buried inside sash_r_rail_b', 'sash_l_rail_t buried inside sash_r_rail_t', 'sash_l_stile_l buried inside sash_r_stile_l', 'sash_l_stile_r buried inside sash_r_stile_r', 'sash_r_handle buried inside sill', 'sash_r_mull_l buried inside sash_l_mull_l', 'sash_r_mull_r buried inside sash_l_mull_r', 'sash_r_pane_b buried inside sill', 'sash_r_rail_b buried inside sash_l_rail_b', 'sash_r_rail_t buried inside sash_l_rail_t', 'sash_r_stile_l buried inside sash_l_stile_l', 'sash_r_stile_r buried inside sash_l_stile_r', 'trim_t buried inside lintel']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_casement_double_3x3.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1103,
-      "elapsed_sec": 19.78,
-      "tok_per_sec": 55.8,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: jamb_l & sash_l_frame share coplanar outer plane (offset one face by >=4mm or trim cleanly); jamb_r & sash_r_frame share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_frame & sash_l_handle share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_frame & sash_r_frame share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['jamb_l buried inside wall', 'jamb_r buried inside wall', 'lintel_trim buried inside wall', 'sash_l_frame buried inside wall', 'sash_l_glass buried inside wall', 'sash_l_handle buried inside wall', 'sash_r_frame buried inside wall', 'sash_r_glass buried inside wall', 'sash_r_handle buried inside wall', 'sill_trim buried inside wall']"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 1120,
-      "elapsed_sec": 20.16,
-      "tok_per_sec": 55.6,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: lintel & trim share coplanar outer plane (offset one face by >=4mm or trim cleanly); lintel & wall share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_frame & sash_r_frame share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_frame & sill share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['sash_l_handle buried inside wall', 'sash_r_handle buried inside wall']"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1123,
-      "elapsed_sec": 20.28,
-      "tok_per_sec": 55.4,
-      "ok": false,
-      "problems": [
-        "world sorted extents [200.0, 3000.0, 3700.0] mm != target [240.0, 3000.0, 3000.0] mm (tol 150.0 mm)",
-        "coplanar overlapping faces causing Z-fighting: lintel & trim_t share coplanar outer plane (offset one face by >=4mm or trim cleanly); lintel & wall share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_frame & sash_l_pane share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_frame & sash_r_frame share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['sash_l_frame buried inside wall', 'sash_l_handle buried inside wall', 'sash_l_pane buried inside wall', 'sash_r_frame buried inside wall', 'sash_r_handle buried inside lintel', 'sash_r_pane buried inside wall', 'sill buried inside wall', 'trim_b buried inside sill', 'trim_l buried inside wall', 'trim_r buried inside wall', 'trim_t buried inside lintel']"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1603,
-      "elapsed_sec": 29.06,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: lintel & trim_t share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_handle & sash_r_handle share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_handle & sash_l_pane_b share coplanar outer plane (offset one face by >=4mm or trim cleanly); sash_l_handle & sash_r_pane_b share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['sash_l_handle buried inside sill', 'sash_l_mull_l buried inside sash_r_mull_l', 'sash_l_mull_r buried inside sash_r_mull_r', 'sash_l_pane_b buried inside sill', 'sash_l_rail_b buried inside sash_r_rail_b', 'sash_l_rail_t buried inside sash_r_rail_t', 'sash_l_stile_l buried inside sash_r_stile_l', 'sash_l_stile_r buried inside sash_r_stile_r', 'sash_r_handle buried inside sill', 'sash_r_mull_l buried inside sash_l_mull_l', 'sash_r_mull_r buried inside sash_l_mull_r', 'sash_r_pane_b buried inside sill', 'sash_r_rail_b buried inside sash_l_rail_b', 'sash_r_rail_t buried inside sash_l_rail_t', 'sash_r_stile_l buried inside sash_l_stile_l', 'sash_r_stile_r buried inside sash_l_stile_r', 'trim_t buried inside lintel']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

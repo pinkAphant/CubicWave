@@ -1,0 +1,27 @@
+{
+  "id": "camp_cooler_hard_chest",
+  "prompt": "Classic red-and-white hard-shell camping ice cooler chest with REAL hinged insulated lid at z=0 (660x410x440mm), smashable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 6 kg). Chamfered red glossy_plastic hollow body (640x390x360, 32mm insulated walls, crisp open white interior tub) with molded white side swing carry handles and lower brass drain plug. Thick white glossy_plastic hinged lid (660x410x80 at z=360..440) with 4 molded recessed cupholder rings on top, hinged along rear edge via joint lid_hinge (revolute axis -X, range 0..105 deg). Materials: glossy_plastic, plastic, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      410.0,
+      440.0,
+      660.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      440.0,
+      410.0
+    ],
+    "tris": 302,
+    "nodes": 10,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_cooler_hard_chest.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

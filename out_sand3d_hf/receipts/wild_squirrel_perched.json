@@ -1,0 +1,25 @@
+{
+  "id": "wild_squirrel_perched",
+  "prompt": "Chunky grey park squirrel sitting upright holding a faceted acorn at z=0 (140x290x240mm). Folded hind haunches and long hind feet planted flat at z=0, upright warm-grey fabric/velvet hunched torso with cream belly, tiny forepaws clasping a little walnut acorn nut under its chin, blunt rounded head with dark glossy_plastic eyes & perked ears, and an oversized flamboyant S-curved bushy faceted tail arching right up behind its back to z=240. Materials: fabric, velvet, walnut, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      241.0,
+      291.0
+    ],
+    "world_xyz_mm": [
+      140.0,
+      241.0,
+      291.0
+    ],
+    "tris": 380,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_squirrel_perched.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

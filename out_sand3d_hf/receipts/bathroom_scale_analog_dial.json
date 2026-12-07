@@ -1,0 +1,25 @@
+{
+  "id": "bathroom_scale_analog_dial",
+  "prompt": "Classic retro mechanical analog dial bathroom weight scale 310x310x56mm, dial window at +Y top edge, floor z=0. Beveled painted_metal body casing (310x310x46mm at z=10..56 over four 10mm rubber feet, painted_metal #E7E5DE) with twin ribbed charcoal non-slip rubber foot pads (rubber #363A40) flanking a recessed chrome-bezel magnifying dial lens (d=100mm, chrome #CFD6DD, glass #DCE8EE) over a white dial plate with red needle bar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      56.0,
+      310.0,
+      310.0
+    ],
+    "world_xyz_mm": [
+      310.0,
+      56.0,
+      310.0
+    ],
+    "tris": 280,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bathroom_scale_analog_dial.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

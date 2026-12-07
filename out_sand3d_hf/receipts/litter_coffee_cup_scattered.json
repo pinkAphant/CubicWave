@@ -1,0 +1,25 @@
+{
+  "id": "litter_coffee_cup_scattered",
+  "prompt": "Trio of disposable street coffee cups with snapped plastic travel lids (two standing, one tipped rolling) at z=0 (280x240x148mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.3 kg). Use facets(8): tapered white foam cup cones (d=62..88, h=132) wrapped with tan birch cardboard heat sleeves and capped by stepped black/white plastic sip lids. Materials: foam, birch, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      148.0,
+      239.14,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      148.0,
+      239.14
+    ],
+    "tris": 204,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_coffee_cup_scattered.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

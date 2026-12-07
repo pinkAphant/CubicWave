@@ -1,0 +1,25 @@
+{
+  "id": "wild_koi_fish_gold",
+  "prompt": "Luminous golden-yellow faceted ornamental pond koi fish (180x440x145mm, base at z=0). Plump metallic-gold brass/glossy_plastic torpedo loft curving gently right, translucent-white cream fan-shaped pectoral fins, swept dorsal sail fin, blunt rounded snout with glossy black eyes, and long flowing split ribbon tail fin. Materials: glossy_plastic, brass, ceramic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      145.0,
+      179.59,
+      440.3
+    ],
+    "world_xyz_mm": [
+      179.59,
+      145.0,
+      440.3
+    ],
+    "tris": 188,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_koi_fish_gold.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

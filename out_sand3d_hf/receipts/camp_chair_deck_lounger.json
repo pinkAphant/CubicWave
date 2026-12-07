@@ -1,0 +1,25 @@
+{
+  "id": "camp_chair_deck_lounger",
+  "prompt": "Classic striped-fabric folding timber beach & deck sling chair at z=0 (660x1040x880mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 5 kg). Crossed rectangular pinned birch frame rails (45x24mm) resting squarely at z=0 with notched rear recline prop strut, draped with a taut blue-and-cream alternating striped fabric sling seat & headrest cushion running from front dowel (z=360) up to top rail (z=860). Materials: birch, fabric, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      879.63,
+      1039.84
+    ],
+    "world_xyz_mm": [
+      660.0,
+      879.63,
+      1039.84
+    ],
+    "tris": 432,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_chair_deck_lounger.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

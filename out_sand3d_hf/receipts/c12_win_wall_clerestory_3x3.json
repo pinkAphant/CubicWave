@@ -1,0 +1,27 @@
+{
+  "id": "c12_win_wall_clerestory_3x3",
+  "prompt": "C12 3000x240x3000 mm mid-century modern rambler clerestory ribbon-window wall seated at z=0: dark board-and-batten `pine` (#3b4046) lower wall up to z=2200 mm, top header z=2750..3000 mm, framing a continuous 2400x550 mm high ribbon opening with `aluminium` (#32373d) mullions and a real top-hinged tilting center transom sash (`s3d.joint('clerestory_hinge', transom_sash, kind='revolute', axis='X', range=(-35, 0))`).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      240.0
+    ],
+    "tris": 276,
+    "nodes": 19,
+    "joints": [
+      "clerestory_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_clerestory_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

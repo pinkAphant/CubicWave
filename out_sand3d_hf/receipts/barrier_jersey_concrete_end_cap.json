@@ -1,52 +1,25 @@
 {
   "id": "barrier_jersey_concrete_end_cap",
   "prompt": "Tapered concrete Jersey barrier sloped end-terminal ramp at z=0 (1500x610x820mm). Loft cleanly from a full Jersey barrier cross-section at x=-750 (h=820) down to a low rounded bullnose crash toe at x=+750 (h=220), fitted with a bolted black-and-yellow striped painted_metal reflector marker board at the nose. Materials: concrete, painted_metal, glossy_plastic.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "roof_ridge_3m",
-    "wall_corrugated_steel"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_end_cap.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
-    "ok": false,
-    "stage": "sand3d_compile",
-    "problems": [
-      "ne 41, in build\n    ramp = s3d.material(_barrier_profile(), *CONCRETE)\n                        ~~~~~~~~~~~~~~~~^^\n  File \"D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_end_cap.py\", line 37, in _barrier_profile\n    return s3d.loft(\"concrete_ramp\", *[s3d.at(p, z=0) for p in (p0, p1, p2, p3, p4, p5, p6)])\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\solids.py\", line 1819, in loft\n    placed = [_placed(s) for s in sections]\n              ~~~~~~~^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\solids.py\", line 33, in _placed\n    return poly(profile), Matrix.Identity(4)\n           ~~~~^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 773, in poly\n    return _poly(pts, fillet, chamfer, (\"poly\", \"fillet\"))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 778, in _poly\n    nodes = _outline(pts, \"poly\", POLY_LIFT)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 727, in _outline\n    _flat_point(q, verb, lift)\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 199, in _flat_point\n    raise ValueError(f\"{verb}: the point {point} is off the plane of the profile (z = {float(q[2]):g}), and a \"\n                     f\"profile is flat: {lift}\")\nValueError: poly: the point (-750, -255, 820) is off the plane of the profile (z = 820), and a profile is flat: draw it in x and y and lift it with s3d.at(profile, z=...); a path in space is the list of points itself: s3d.wire(name, points, d)"
-    ]
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 688,
-      "elapsed_sec": 13.06,
-      "tok_per_sec": 52.7,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_end_cap.py\", line 33, in build\n    cap = s3d.material(s3d.at(s3d.extrude(\"cap\", s3d.poly(pts), 1500), ry=-90), *CONCRETE)\n                                                 ~~~~~~~~^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 773, in poly\n    return _poly(pts, fillet, chamfer, (\"poly\", \"fillet\"))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 778, in _poly\n    nodes = _outline(pts, \"poly\", POLY_LIFT)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 727, in _outline\n    _flat_point(q, verb, lift)\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 199, in _flat_point\n    raise ValueError(f\"{verb}: the point {point} is off the plane of the profile (z = {float(q[2]):g}), and a \"\n                     f\"profile is flat: {lift}\")\nValueError: poly: the point (-750, -305, 820) is off the plane of the profile (z = 820), and a profile is flat: draw it in x and y and lift it with s3d.at(profile, z=...); a path in space is the list of points itself: s3d.wire(name, points, d)"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 620,
-      "elapsed_sec": 11.39,
-      "tok_per_sec": 54.5,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_end_cap.py\", line 33, in build\n    ramp = s3d.material(s3d.at(s3d.extrude(\"tapered_ramp\", s3d.poly(pts), 140), ry=-90),\n                                                           ~~~~~~~~^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 773, in poly\n    return _poly(pts, fillet, chamfer, (\"poly\", \"fillet\"))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 778, in _poly\n    nodes = _outline(pts, \"poly\", POLY_LIFT)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 727, in _outline\n    _flat_point(q, verb, lift)\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 199, in _flat_point\n    raise ValueError(f\"{verb}: the point {point} is off the plane of the profile (z = {float(q[2]):g}), and a \"\n                     f\"profile is flat: {lift}\")\nValueError: poly: the point (-750, -305, 820) is off the plane of the profile (z = 820), and a profile is flat: draw it in x and y and lift it with s3d.at(profile, z=...); a path in space is the list of points itself: s3d.wire(name, points, d)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1459,
-      "elapsed_sec": 26.69,
-      "tok_per_sec": 54.7,
-      "ok": false,
-      "problems": [
-        "ne 41, in build\n    ramp = s3d.material(_barrier_profile(), *CONCRETE)\n                        ~~~~~~~~~~~~~~~~^^\n  File \"D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_end_cap.py\", line 37, in _barrier_profile\n    return s3d.loft(\"concrete_ramp\", *[s3d.at(p, z=0) for p in (p0, p1, p2, p3, p4, p5, p6)])\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\solids.py\", line 1819, in loft\n    placed = [_placed(s) for s in sections]\n              ~~~~~~~^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\solids.py\", line 33, in _placed\n    return poly(profile), Matrix.Identity(4)\n           ~~~~^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 773, in poly\n    return _poly(pts, fillet, chamfer, (\"poly\", \"fillet\"))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 778, in _poly\n    nodes = _outline(pts, \"poly\", POLY_LIFT)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 727, in _outline\n    _flat_point(q, verb, lift)\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\profile.py\", line 199, in _flat_point\n    raise ValueError(f\"{verb}: the point {point} is off the plane of the profile (z = {float(q[2]):g}), and a \"\n                     f\"profile is flat: {lift}\")\nValueError: poly: the point (-750, -255, 820) is off the plane of the profile (z = 820), and a profile is flat: draw it in x and y and lift it with s3d.at(profile, z=...); a path in space is the list of points itself: s3d.wire(name, points, d)"
-      ]
-    }
-  ]
+    "world_dims_sorted_mm": [
+      610.0,
+      820.0,
+      1500.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      820.0,
+      610.0
+    ],
+    "tris": 238,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_end_cap.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
 }

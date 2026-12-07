@@ -1,0 +1,25 @@
+{
+  "id": "camp_chair_adirondack_ottoman_set",
+  "prompt": "Painted coastal-teal Adirondack lounge chair paired with a matching sloped slatted footrest ottoman at z=0 (820x1460x960mm). Slatted teal birch/painted_metal reclined Adirondack chair (y=-520..+340, h=960) with wide paddle armrests plus a matching angled 5-slat footrest ottoman seated directly in front (y=+380..+920, h=380). Materials: birch, painted_metal.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      960.04,
+      1461.04
+    ],
+    "world_xyz_mm": [
+      820.0,
+      960.04,
+      1461.04
+    ],
+    "tris": 444,
+    "nodes": 37,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_chair_adirondack_ottoman_set.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_storm_drain_6x6",
+  "prompt": "C12 6000x6000x100 mm cobble street tile with twin curbside storm drains seated at z=0: 100 mm crowned `rock` (#706d67) cobble roadway with sloped `rock` (#89857d) gutter channels along both \u00b1X edges funneling into two recessed 500x900 mm cast-iron (`steel` #373c42) slotted storm-drain catch-basin grates over dark 40 mm recessed sump pockets.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      100.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      100.0,
+      6000.0
+    ],
+    "tris": 1116,
+    "nodes": 93,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_storm_drain_6x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

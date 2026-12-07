@@ -1,0 +1,25 @@
+{
+  "id": "litter_glass_bottle_brown_cluster",
+  "prompt": "Street-corner cluster of three amber-brown glass bottles (one upright, two tipped on their sides) at z=0 (320x280x240mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 1.5 kg). Use facets(8) glass bodies with tapered shoulders, necks, and contrasting paper-look birch band labels; every bottle touches z=0 cleanly. Materials: glass, birch, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      280.77,
+      320.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      240.0,
+      280.77
+    ],
+    "tris": 312,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_glass_bottle_brown_cluster.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

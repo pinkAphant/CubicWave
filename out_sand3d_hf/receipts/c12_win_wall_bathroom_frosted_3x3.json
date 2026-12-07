@@ -1,0 +1,27 @@
+{
+  "id": "c12_win_wall_bathroom_frosted_3x3",
+  "prompt": "C12 3000x240x3000 mm residential bathroom frosted-privacy exterior window wall seated at z=0: sage `pine` (#95a193) exterior siding and pale mint-white `ceramic` (#e6eeea) interior wall framing a clear 720x940 mm opening at z=1380..2320 mm with white `birch` casing, fixed upper frosted `glass` (#cde4ef, opacity 0.72) sash, and real vertically sliding lower frosted sash (`s3d.joint('bath_sash_slide', bath_sash, kind='prismatic', axis='Z', range=(0, 390))`).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      240.0
+    ],
+    "tris": 264,
+    "nodes": 12,
+    "joints": [
+      "bath_sash_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_bathroom_frosted_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

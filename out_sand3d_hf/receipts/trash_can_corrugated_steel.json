@@ -1,0 +1,27 @@
+{
+  "id": "trash_can_corrugated_steel",
+  "prompt": "Classic galvanized corrugated steel alley trash can with real hinged dome lid at z=0 (520x520x790mm), smashable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 7 kg). Tapered 12-facet fluted brushed_steel hollow tub (d=420 base to d=500 rim, z=0..680, 18mm wall thickness, open hollow interior) with 12 proud vertical corrugation ribs and twin side steel bail handles. Stepped domed galvanized lid (d=520, z=680..790) with top U-handle attached at rear rim via joint lid_hinge (revolute axis -X, range 0..115 deg). Materials: brushed_steel, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      520.0,
+      790.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      790.0,
+      520.0
+    ],
+    "tris": 414,
+    "nodes": 20,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\trash_can_corrugated_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

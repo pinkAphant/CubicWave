@@ -1,0 +1,25 @@
+{
+  "id": "fence_timber_privacy_3m",
+  "prompt": "Suburban backyard 3000mm dog-ear pine plank privacy fence panel on C12 span at z=0 (3000x140x1950mm). Two walnut 120x120 fence posts at x=+-1440 (z=0..1950), three horizontal pine backer rails (z=300, 980, 1660), and 19 vertical chamfered-top pine privacy planks (145x24x1900 seated at z=50) spanning front face with 8mm reveal gaps so planks never coplanar-fight. Materials: walnut, pine.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      1950.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1950.0,
+      140.0
+    ],
+    "tris": 440,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_timber_privacy_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

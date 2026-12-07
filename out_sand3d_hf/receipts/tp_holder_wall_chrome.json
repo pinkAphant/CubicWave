@@ -1,0 +1,25 @@
+{
+  "id": "tp_holder_wall_chrome",
+  "prompt": "Wall-mounted chrome toilet paper holder with full paper roll 175x115x130mm, wall back at +Y, front at -Y. Twin chrome wall rosettes and projecting arms (chrome #CFD6DD) holding a spring spindle through a 12-facet white paper roll cylinder (d_out=115mm d_in=44mm L=110mm, s3d.facets(12), fabric #F5F4F0, inner cardboard core pine #B3906A) with a crisp 10mm-thick hanging sheet tail (110x10x80mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      115.0,
+      130.5,
+      176.0
+    ],
+    "world_xyz_mm": [
+      176.0,
+      130.5,
+      115.0
+    ],
+    "tris": 196,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tp_holder_wall_chrome.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

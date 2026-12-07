@@ -1,0 +1,25 @@
+{
+  "id": "camp_deck_umbrella_table",
+  "prompt": "Patio & deck round slatted table with a tall 8-rib octagonal sun umbrella at z=0 (2400x2400x2480mm). Weighted octagonal concrete umbrella stand base (d=520, z=0..120), four splayed steel/birch table legs carrying a round 12-facet slatted birch patio tabletop (d=1260, z=710..750), central brushed aluminium umbrella pole rising cleanly through table center from z=120 to z=2480, and an 8-facet scalloped cream-and-terracotta striped fabric canopy umbrella (d=2400, z=1980..2440) supported by 8 angled steel spreader ribs beneath. Materials: concrete, steel, birch, aluminium, fabric.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      2400.0,
+      2400.0,
+      2480.0
+    ],
+    "world_xyz_mm": [
+      2400.0,
+      2480.0,
+      2400.0
+    ],
+    "tris": 672,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_deck_umbrella_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

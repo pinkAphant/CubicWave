@@ -1,0 +1,27 @@
+{
+  "id": "mirror_full_cheval_tilt",
+  "prompt": "Freestanding full-length cheval dressing mirror with real tilt pivot 580x460x1620mm, reflective face toward -Y, floor z=0. Twin splayed walnut trestle feet (460mm deep, walnut #5B3A21) linked by a low stretcher bar with vertical side standards rising to z=1040mm. Framed full-length walnut mirror assembly (480x40x1420mm, inset glass #D5E3EB) suspended between the posts at z=940mm via s3d.joint('mirror_tilt', mirror_frame, kind='revolute', axis='X', range=(-22, 22)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      580.0,
+      1620.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      1620.0,
+      460.0
+    ],
+    "tris": 120,
+    "nodes": 6,
+    "joints": [
+      "mirror_tilt"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mirror_full_cheval_tilt.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

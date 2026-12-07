@@ -1,0 +1,25 @@
+{
+  "id": "mon_fountain_octagonal_town",
+  "prompt": "Compact octagonal town-square fountain fitting a single 3000x3000mm C12 cell at z=0. Use facets(8) to build an octagonal concrete rim (d=2700, h=520) hollowed with a concentric 8-facet cylinder cut (d=2200, z=140..540), seated on an 8-facet concrete plinth step (d=2960, h=140). Fill the basin with a water cylinder (d=2200, z=140..440). Center an 8-facet marble column (d=460, z=140..1450) carrying one wide marble basin cone (d=1400, h=280 at z=1300) with a brass spout pipe cluster rising to z=2100. Materials: concrete, marble, water, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      2100.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2100.0,
+      3000.0
+    ],
+    "tris": 496,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_fountain_octagonal_town.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

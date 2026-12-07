@@ -1,0 +1,28 @@
+{
+  "id": "wardrobe_double_pine",
+  "prompt": "Classic double-door pine wardrobe 1120x580x2000mm, front at -Y, floor z=0. Solid pine carcass with plinth base and chamfered crown (pine #C59B65); full-width clear interior (1072x530x1840mm) equipped with an upper shelf at z=1610mm (clear 290mm), chrome closet rod at z=1530mm (d=28mm, chrome #C7CFD6), and lower shoe shelf at z=320mm. Two full-height recessed-panel pine doors with brass knobs (brass #C99C3D) hinge via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      1120.0,
+      2000.0
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      2000.0,
+      580.0
+    ],
+    "tris": 600,
+    "nodes": 12,
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wardrobe_double_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

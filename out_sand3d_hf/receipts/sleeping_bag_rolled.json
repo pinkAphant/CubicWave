@@ -1,0 +1,25 @@
+{
+  "id": "sleeping_bag_rolled",
+  "prompt": "Separate rolled camping/sleepover sleeping bag 480x240x240mm, axis along X, resting on floor/shelf at z=0. 12-facet spiral-end cylindrical roll (d=240mm L=480mm, s3d.facets(12), fabric #2F5B4A outer shell with recessed spiral-cut interior fabric #D97E36 lining on +/-X ends) cinched by two raised 22mm black nylon-style webbing straps (rubber #25282C) with chunky plastic buckle blocks (plastic #3E434A).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      240.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      240.0,
+      240.0
+    ],
+    "tris": 196,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sleeping_bag_rolled.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

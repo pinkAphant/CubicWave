@@ -1,70 +1,25 @@
 {
   "id": "awning_metal_window_1500",
   "prompt": "Metric 1500x750x560 mm fixed rigid mid-century striped `painted_metal` exterior shade awning seated at z=0 (fixed non-operable static canopy): sloped canopy built from alternating forest green (`painted_metal` #2f5e44) and cream (`painted_metal` #f0eadc) louvered metal ribs, scalloped front valance drip edge, slatted triangular side cheeks, and two thin `steel` (#3a4046) wall-mount flange strips.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "vice_awning_striped",
-    "wall_fire_escape_3x3"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\awning_metal_window_1500.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      790.0,
-      990.0,
-      3207.11
+      560.0,
+      750.0,
+      1500.0
     ],
     "world_xyz_mm": [
-      3207.11,
-      990.0,
-      790.0
+      1500.0,
+      560.0,
+      750.0
     ],
-    "tris": 584,
-    "nodes": 23,
+    "tris": 332,
+    "nodes": 16,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "coplanar overlapping faces causing Z-fighting: cheek_back & cheek_left share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_back & cheek_right share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_back & cheek_slat_left_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_back & cheek_slat_right_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['cheek_slat_left_1 buried inside cheek_left', 'cheek_slat_left_2 buried inside cheek_left', 'cheek_slat_left_3 buried inside cheek_left', 'cheek_slat_left_4 buried inside cheek_left', 'cheek_slat_left_5 buried inside cheek_left', 'cheek_slat_right_1 buried inside cheek_right', 'cheek_slat_right_2 buried inside cheek_right', 'cheek_slat_right_3 buried inside cheek_right', 'cheek_slat_right_4 buried inside cheek_right', 'cheek_slat_right_5 buried inside cheek_right']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\awning_metal_window_1500.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1159,
-      "elapsed_sec": 22.35,
-      "tok_per_sec": 51.9,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: cheek_left & cheek_rail_left share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_rail_left & cheek_slat_left_5 share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_rail_right & cheek_right share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_rail_right & cheek_slat_right_5 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['cheek_rail_left buried inside cheek_left', 'cheek_rail_right buried inside cheek_right', 'cheek_slat_left_0 buried inside cheek_left', 'cheek_slat_left_1 buried inside cheek_left', 'cheek_slat_left_2 buried inside cheek_left', 'cheek_slat_left_3 buried inside cheek_left', 'cheek_slat_left_4 buried inside cheek_left', 'cheek_slat_left_5 buried inside cheek_left', 'cheek_slat_right_0 buried inside cheek_right', 'cheek_slat_right_1 buried inside cheek_right', 'cheek_slat_right_2 buried inside cheek_right', 'cheek_slat_right_3 buried inside cheek_right', 'cheek_slat_right_4 buried inside cheek_right', 'cheek_slat_right_5 buried inside cheek_rail_right']"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 1901,
-      "elapsed_sec": 36.19,
-      "tok_per_sec": 52.5,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\awning_metal_window_1500.py\", line 35\n    parts.append(s3d.material(rib, *FOREST if i % 2 else *CREAM))\n                                                         ^\nSyntaxError: invalid syntax"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1258,
-      "elapsed_sec": 23.83,
-      "tok_per_sec": 52.8,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: cheek_back & cheek_left share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_back & cheek_right share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_back & cheek_slat_left_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); cheek_back & cheek_slat_right_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['cheek_slat_left_1 buried inside cheek_left', 'cheek_slat_left_2 buried inside cheek_left', 'cheek_slat_left_3 buried inside cheek_left', 'cheek_slat_left_4 buried inside cheek_left', 'cheek_slat_left_5 buried inside cheek_left', 'cheek_slat_right_1 buried inside cheek_right', 'cheek_slat_right_2 buried inside cheek_right', 'cheek_slat_right_3 buried inside cheek_right', 'cheek_slat_right_4 buried inside cheek_right', 'cheek_slat_right_5 buried inside cheek_right']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "id": "bed_daybed_trundle_oak",
+  "prompt": "Twin daybed sofa-bed with real pull-out lower trundle bed 2040x1080x880mm, open long front at -Y, floor z=0. Three-sided slatted oak surround frame (back wall along +Y, side arms along +/-X, z=0..880mm, oak #A67B4C) holding a bare upper twin mattress (1900x990x200mm at z=360..560, fabric #EAE6DE, top z=560mm). Underneath clear cavity (1920x1000x310mm) houses a wheeled oak trundle frame with a bare lower mattress (1840x920x160mm, foam #E5E0D6) and recessed front face panel sliding forward via s3d.joint('trundle_slide', trundle, kind='prismatic', axis='-Y', range=(0, 820)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      880.0,
+      1080.0,
+      2040.0
+    ],
+    "world_xyz_mm": [
+      2040.0,
+      880.0,
+      1080.0
+    ],
+    "tris": 664,
+    "nodes": 12,
+    "joints": [
+      "trundle_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_daybed_trundle_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

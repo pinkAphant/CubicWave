@@ -1,0 +1,25 @@
+{
+  "id": "mon_memorial_obelisk_marble",
+  "prompt": "Tall civic marble memorial obelisk centered on a 3000x3000mm C12 footprint at z=0 (h=9600mm). Three-stepped concrete plaza stairs (3000x3000 -> 2400x2400 -> 1800x1800, z=0..660), chamfered square marble pedestal (1300x1300, z=660..2100) bearing four inset brass inscription plaques and corner bollard posts, tapered 4-sided marble shaft (s3d.loft from 960x960 at z=2100 to 520x520 at z=8700), capped by a sharp gilded brass pyramidion tip (z=8700..9600). Materials: concrete, marble, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      9600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      9600.0,
+      3000.0
+    ],
+    "tris": 268,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_memorial_obelisk_marble.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

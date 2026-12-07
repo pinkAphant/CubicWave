@@ -1,71 +1,25 @@
 {
   "id": "barrier_jersey_concrete_1500",
   "prompt": "Half-length 1500mm portable concrete Jersey roadblock barrier at z=0 (1500x610x820mm), smashable heavy dynamic prop (PIECE_META dynamic_root=True, dynamic mass 420 kg). Stepped-slope Jersey concrete profile extruded 1500mm with base forklift slots, steel end-link loop pins, and weathered yellow painted_metal hazard end chevrons. Materials: concrete, steel, painted_metal.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_1500.py",
-  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_1500.glb",
-  "glb_sha256": "bd66c042029e2e0988bb382ae3371081be7697775638b6f636411e71fde1e8de",
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      625.0,
-      880.0,
+      610.0,
+      820.0,
       1500.0
     ],
     "world_xyz_mm": [
       1500.0,
-      880.0,
-      625.0
+      820.0,
+      610.0
     ],
-    "tris": 320,
-    "nodes": 1,
+    "tris": 204,
+    "nodes": 11,
     "joints": [],
     "physics_joints": 0,
     "preview_png": "D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_1500.png",
     "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
     "ok": true
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 792,
-      "elapsed_sec": 14.34,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "world floor Y=0.0400 m (must be 0.000 m; seat base at z=0)"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 775,
-      "elapsed_sec": 14.05,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "world sorted extents [1430.0, 1480.0, 1500.0] mm != target [610.0, 820.0, 1500.0] mm (tol 120.0 mm)",
-        "disconnected floating mesh(es) not touching main structure (connected AABB x=-740.0..740.0, y=-610.0..820.0, z=0.0..1500.0 mm; gap > 0.5mm): end_pins(x=-700..700, y=-325..-285, z=760..880)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 835,
-      "elapsed_sec": 15.14,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\barrier_jersey_concrete_1500.py\", line 26, in build\n    chevron = s3d.cut(chevron, s3d.at(s3d.box(\"chevron_cut\", 1500, 160, 300), y=245, z=590))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'chevron' away \u2014 nothing would be left"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1080,
-      "elapsed_sec": 19.57,
-      "tok_per_sec": 55.2,
-      "ok": true,
-      "problems": []
-    }
-  ]
+  }
 }

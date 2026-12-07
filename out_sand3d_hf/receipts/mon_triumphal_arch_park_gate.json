@@ -1,0 +1,25 @@
+{
+  "id": "mon_triumphal_arch_park_gate",
+  "prompt": "Pedestrian park triumphal gateway arch on a 6000x1500mm C12 edge footprint at z=0 (h=4800mm). Two square concrete piers (1200x1200x3400 at x=+-2400) with marble base trim and chamfered capitals flanking a 3600mm-wide walk-through opening, spanned by a thick faceted arched concrete lintel beam (z=3000..4100), stepped marble pediment cap (z=4100..4500), and twin brass globe lanterns mounted atop the piers at z=4800. Materials: concrete, marble, brass, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      4800.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      4800.0,
+      1500.0
+    ],
+    "tris": 1040,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_triumphal_arch_park_gate.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

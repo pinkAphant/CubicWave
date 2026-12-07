@@ -1,0 +1,28 @@
+{
+  "id": "mon_outhouse_timber_crescent",
+  "prompt": "Classic rustic timber single-seater outhouse at z=0 (1320x1460x2450mm) with ZERO fake doors. Raised pine plank skid base (z=0..140), three weathered vertical pine plank walls (left, right, back, 50mm thick) and a front wall framing a real 740x1920mm walk-in doorway cut cleanly through the front face. Real hinged plank door (720x45x1900) mounted on the left jamb (joint outhouse_door_hinge, revolute axis Z, range 0..115 deg) with a genuine through-cut crescent-moon ventilation cutout at z=1480 and brass latch handle. Full honest interior: rear pine bench box (1220x480x460 at z=140..600) with a cut circular seat opening (d=280) and real hinged birch toilet lid (joint seat_lid_hinge, revolute axis X, range 0..100 deg), plus a wall toilet-paper peg and sloped corrugated steel shed roof overhanging to z=2450 with rear vent pipe. Materials: pine, birch, walnut, steel, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1320.0,
+      1460.0,
+      2450.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      2450.0,
+      1460.0
+    ],
+    "tris": 1140,
+    "nodes": 13,
+    "joints": [
+      "outhouse_door_hinge",
+      "seat_lid_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_outhouse_timber_crescent.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

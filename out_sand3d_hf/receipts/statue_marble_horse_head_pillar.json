@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_horse_head_pillar",
+  "prompt": "Architectural gatepost marble horse-head pillar finial at z=0 (680x780x1720mm). Square chamfered concrete-and-marble driveway pier (640x640, z=0..1080) with molded cap, crowned by a stylized angular chess-knight faceted white marble horse head & arched crested neck (z=1080..1720) with pointed ears and a brass hitching ring mounted on the pier front face. Materials: concrete, marble, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      779.46,
+      1720.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      1720.0,
+      779.46
+    ],
+    "tris": 500,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_horse_head_pillar.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,28 +1,20 @@
 {
   "id": "medicine_cabinet_double_mirror",
   "prompt": "Wide double-door mirrored bathroom medicine cabinet 840x150x720mm, wall back at +Y, mirror fronts at -Y. Brushed aluminium cabinet box (aluminium #C4CCD2) with clear interior (800x110x680mm) split by a center divider and two shelves per side (six clear 390x105x215mm toiletry bays). Two full-overlay frameless beveled mirror doors (each 416x24x720mm, glass #D6E4EC on aluminium backer) swing open via s3d.joint('mirror_door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('mirror_door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "ss_door_double",
-    "wall_glass_partition_door"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\medicine_cabinet_double_mirror.py",
-  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\medicine_cabinet_double_mirror.glb",
-  "glb_sha256": "a387cbc467ff1538479e560197f4b1e6f02ba93e92081671994c4512dfde4628",
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      230.0,
-      750.0,
-      852.0
+      150.0,
+      720.0,
+      840.0
     ],
     "world_xyz_mm": [
-      852.0,
-      750.0,
-      230.0
+      840.0,
+      720.0,
+      150.0
     ],
-    "tris": 276,
-    "nodes": 10,
+    "tris": 136,
+    "nodes": 8,
     "joints": [
       "mirror_door_l",
       "mirror_door_r"
@@ -32,25 +24,5 @@
     "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
     "ok": true
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1096,
-      "elapsed_sec": 20.74,
-      "tok_per_sec": 52.8,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 43, in <module>\n    summary = export_piece(obj, out_glb, meta=meta)\n  File \"D:\\CubicWave\\sand3d\\export_khr.py\", line 566, in export_piece\n    raise ValueError(f\"export_khr: joint {jname!r} anchors on {getattr(parent, 'name', None)!r}, \"\n                     \"which has no node \u2014 anchor it on a static part\")\nValueError: export_khr: joint 'mirror_door_l' anchors on 'cabinet_grp', which has no node \u2014 anchor it on a static part"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 1639,
-      "elapsed_sec": 30.54,
-      "tok_per_sec": 53.7,
-      "ok": true,
-      "problems": []
-    }
-  ]
+  }
 }

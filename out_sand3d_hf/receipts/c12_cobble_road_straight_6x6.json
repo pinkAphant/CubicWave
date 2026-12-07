@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_road_straight_6x6",
+  "prompt": "C12 6000x6000x100 mm crowned two-lane European/old-town cobble roadway seated at z=0 (matches `road_straight_6x6` 100 mm crown datum, roadway runs along Y): 60 mm `concrete` (#585754) mortar base bed topped by subtle 40 mm crowned courses of staggered grey/warm `rock` (#706d67, #7d7870, #62605b) chamfered sett strips (low-poly grouped courses, clean 100 mm max Z) bordered by flush 300 mm longitudinal `rock` (#89857d) gutter soldier bands along \u00b1X.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      100.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      100.0,
+      6000.0
+    ],
+    "tris": 1008,
+    "nodes": 84,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_road_straight_6x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

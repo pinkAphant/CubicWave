@@ -1,0 +1,25 @@
+{
+  "id": "fence_chainlink_barbed_3m",
+  "prompt": "High-security 3000mm chainlink fence topped with outward-angled barbed-wire extension arms at z=0 (3000x480x2650mm). Galvanized steel posts (d=76, z=0..2200 at x=+-1460), top/mid/bottom rails, 16mm diagonal diamond-mesh bars, plus Y-shaped 45-deg cranked steel extension brackets (z=2200..2650) stringing three horizontal barbed steel wire strands studded with chunky 24mm faceted barb diamond knots every 250mm. Materials: concrete, steel, brushed_steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      2650.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2650.0,
+      480.0
+    ],
+    "tris": 852,
+    "nodes": 65,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_barbed_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_rail_flat_down_3x6",
+  "prompt": "C12 3000x6000x1950 mm flat-to-down kinked round skate rail over concrete bank seated at z=0: 200 mm `concrete` (#d6d2c6) slab rising to a 1500 mm upper platform via a 3200 mm wide concrete bank, crowned down x=0 by a 60 mm diameter bright red `painted_metal` (#d9362b) round steel rail (`s3d.facets(10)`) running flat for 1800 mm at z=1950 mm then kinking cleanly down the bank to z=650 mm on four vertical stanchions.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1948.53,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1948.53,
+      6000.0
+    ],
+    "tris": 232,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_rail_flat_down_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

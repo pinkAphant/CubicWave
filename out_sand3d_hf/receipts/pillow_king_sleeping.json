@@ -1,0 +1,25 @@
+{
+  "id": "pillow_king_sleeping",
+  "prompt": "Separate king-size wide sleeping pillow lying flat 900x500x150mm, base z=0. Lofted plump chamfered pillow silhouette (s3d.facets(10), fabric #F4F1EC) with crisp pinched end hems and gently crowned center (h=150mm), sized to pair two-across on a 1930mm king mattress.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      500.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      150.0,
+      500.0
+    ],
+    "tris": 252,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pillow_king_sleeping.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

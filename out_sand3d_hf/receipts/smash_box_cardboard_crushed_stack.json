@@ -1,0 +1,25 @@
+{
+  "id": "smash_box_cardboard_crushed_stack",
+  "prompt": "Askew alley stack of three taped cardboard boxes at z=0 (760x620x820mm), smashable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 8 kg). Bottom wide box (560x440x320), slightly crooked middle box (480x380x280 rotated 14 deg at z=320), and small sagging top carton (380x320x220 rotated -19 deg at z=600) with crisp tape seams and shipping labels; every box seated flush on the one below. Materials: birch, pine, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      619.87,
+      760.0,
+      820.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      820.0,
+      619.87
+    ],
+    "tris": 96,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_box_cardboard_crushed_stack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_deck_l_turn_3x3",
+  "prompt": "C12 3000x3000x1500 mm exterior L-turn raised deck staircase seated at z=0: 5 individual `pine` (#aa8152) steps (150 mm rise) climbing +X to a 1200x1200 mm timber landing platform at z=750 mm supported on four 120x120 mm posts on `concrete` piers, turning 90 degrees for 5 steps climbing +Y to z=1500 mm with continuous perimeter timber guardrails.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      3000.0
+    ],
+    "tris": 396,
+    "nodes": 33,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_deck_l_turn_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "shower_caddy_hanging_wire",
+  "prompt": "Hanging over-showerhead chrome wire shower caddy 280x130x560mm, back against +Y shower wall, front at -Y. Thickened game-scale chrome wire frame (10mm minimum bar diameter so it passes anti-wafer checks cleanly, s3d.facets(8), chrome #CFD6DD): top curved neck hook collar (d=65mm) descending into two deep basket shelves (280x120x65mm at z=240mm and z=40mm, clear shampoo height 190mm) plus lower soap dish tray and two washcloth hooks.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      280.0,
+      559.97
+    ],
+    "world_xyz_mm": [
+      280.0,
+      559.97,
+      130.0
+    ],
+    "tris": 492,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\shower_caddy_hanging_wire.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "litter_newspaper_stack_tied",
+  "prompt": "Curbside twine-tied recycling stack of folded broadsheet newspapers at z=0 (380x300x290mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 4 kg). Four slightly offset stacked grey-cream ceramic/foam newsprint slabs (z=0..290) with horizontal page-edge score grooves, dark masthead accent header strip on top, and crisp crossed tan hemp-look pine/fabric twine bands cinching all four sides. Materials: ceramic, fabric, pine.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      290.0,
+      300.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      290.0,
+      300.0
+    ],
+    "tris": 180,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_newspaper_stack_tied.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

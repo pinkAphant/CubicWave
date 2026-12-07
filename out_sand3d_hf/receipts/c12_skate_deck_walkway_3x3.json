@@ -1,69 +1,25 @@
 {
   "id": "c12_skate_deck_walkway_3x3",
   "prompt": "C12 3000x3000x2550 mm elevated skatepark upper deck platform with perimeter safety rail seated at z=0 (matches 1500 mm bowl/QP deck height + 1050 mm rail): solid `concrete` (#ccc8bc) structural deck block z=0..1500 mm topped along the outer +Y edge by a three-rail tubular matte-blue `painted_metal` (#2f659c) skatepark guardrail.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "skate_rail_flat_3x3",
-    "skate_bowl_corner_sq_3x3"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_deck_walkway_3x3.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      1560.0,
+      2550.0,
       3000.0,
       3000.0
     ],
     "world_xyz_mm": [
       3000.0,
-      1560.0,
+      2550.0,
       3000.0
     ],
-    "tris": 72,
-    "nodes": 4,
+    "tris": 300,
+    "nodes": 9,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "coplanar overlapping faces causing Z-fighting: guard_side_l & walkway_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly); guard_side_r & walkway_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['guard_side_l buried inside walkway_deck', 'guard_side_r buried inside walkway_deck']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_deck_walkway_3x3.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 981,
-      "elapsed_sec": 18.92,
-      "tok_per_sec": 51.8,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_skate_deck_walkway_3x3.py\", line 51, in build\n    ang = (math.pi / 2.0) * (1.0 - i / 16.0)\n           ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'?"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 767,
-      "elapsed_sec": 14.5,
-      "tok_per_sec": 52.9,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_skate_deck_walkway_3x3.py\", line 44, in build\n    rail_top = _rail_top()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_skate_deck_walkway_3x3.py\", line 35, in _rail_top\n    pts.append((round(RAIL_H * math.cos(ang), 3), round(Y_RAIL + RAIL_H * math.sin(ang), 3), RAIL_H))\n                                                        ^^^^^^\nNameError: name 'Y_RAIL' is not defined"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 608,
-      "elapsed_sec": 11.5,
-      "tok_per_sec": 52.9,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: guard_side_l & walkway_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly); guard_side_r & walkway_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['guard_side_l buried inside walkway_deck', 'guard_side_r buried inside walkway_deck']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

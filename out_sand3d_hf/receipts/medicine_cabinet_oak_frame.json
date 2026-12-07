@@ -1,0 +1,27 @@
+{
+  "id": "medicine_cabinet_oak_frame",
+  "prompt": "Warm oak framed mirrored medicine cabinet with bottom open towel/soap ledge 560x160x760mm, wall back at +Y, front at -Y. Oak carcass (oak #A57848) with lower open display shelf (520x130x130mm clear) and upper hollowed cabinet (520x120x560mm, 2 interior shelves with 175mm clear bays). Oak-framed mirror door (540x28x590mm, glass #D6E4EC) with brass knob (brass #CCA03D) hinges via s3d.joint('mirror_door', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      560.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      760.0,
+      160.0
+    ],
+    "tris": 236,
+    "nodes": 9,
+    "joints": [
+      "mirror_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\medicine_cabinet_oak_frame.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

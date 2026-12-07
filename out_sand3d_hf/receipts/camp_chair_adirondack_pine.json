@@ -1,0 +1,25 @@
+{
+  "id": "camp_chair_adirondack_pine",
+  "prompt": "Iconic wide-arm slatted pine Adirondack porch/camp chair at z=0 (820x920x960mm). Deeply sloped rear-tilting pine side runners reaching floor at rear, sturdy vertical front legs supporting wide paddle-shaped flat armrests (160x720 at z=560), 6 contoured horizontal pine seat slats sloping down toward the rear, and a fan of 7 tall tapered vertical pine backrest slats rising cleanly to a curved crest at z=960. Materials: pine, oak.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      920.25,
+      960.04
+    ],
+    "world_xyz_mm": [
+      820.0,
+      960.04,
+      920.25
+    ],
+    "tris": 288,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_chair_adirondack_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

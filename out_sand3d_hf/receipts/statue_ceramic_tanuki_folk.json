@@ -1,0 +1,25 @@
+{
+  "id": "statue_ceramic_tanuki_folk",
+  "prompt": "Charming storefront ceramic raccoon-dog folk statue at z=0 (620x620x1140mm). Low octagonal concrete pad (d=580, z=0..100), plump round walnut-brown & cream ceramic belly torso standing on stubby legs, wide smiling faceted muzzle with dark eye mask bands, a shallow conical straw-colored pine hat tilted atop the head (z=940..1140), one paw cradling a small ceramic sake jug and the other holding a faceted ledger tablet. Materials: concrete, ceramic, pine, walnut.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      620.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1140.0,
+      620.0
+    ],
+    "tris": 1140,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_ceramic_tanuki_folk.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

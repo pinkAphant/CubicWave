@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_deck_wide_3x3",
+  "prompt": "C12 3000x3000x1500 mm wide exterior backyard timber deck staircase seated at z=0: 2400 mm wide flight of 10 individual double-plank pressure-treated `pine` (#aa8152) treads (150 mm rise x 260 mm going) supported on four notched `pine` stringers with `concrete` footing pads, flanked by 120x120 mm `pine` corner posts and horizontal side rails.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      3000.0
+    ],
+    "tris": 664,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_deck_wide_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

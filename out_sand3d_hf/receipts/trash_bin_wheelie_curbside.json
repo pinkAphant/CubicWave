@@ -1,0 +1,27 @@
+{
+  "id": "trash_bin_wheelie_curbside",
+  "prompt": "Suburban 240L dark-green rolling plastic curbside wheelie bin with real hinged flip lid at z=0 (580x720x1080mm), smashable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 14 kg). Tapered ribbed hollow plastic body (z=90..980, open interior cavity), steel rear axle with two 200mm black rubber wheels seated at z=0, molded rear push-handle bar, and a contoured overhanging plastic flip-top lid (z=980..1080) on rear hinge bar via joint lid_hinge (revolute axis -X, range 0..240 deg). Materials: plastic, steel, rubber.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      720.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      1080.0,
+      720.0
+    ],
+    "tris": 440,
+    "nodes": 12,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\trash_bin_wheelie_curbside.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

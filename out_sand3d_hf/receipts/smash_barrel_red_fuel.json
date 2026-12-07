@@ -1,0 +1,25 @@
+{
+  "id": "smash_barrel_red_fuel",
+  "prompt": "Classic smashable red 200L explosive/fuel steel drum at z=0 (590x590x890mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 24 kg). Use facets(12): red painted_metal cylinder body (d=572, h=890) with rolled top/bottom chime rims (d=590), two proud rolling ribs at z=300 and z=590, white warning center band, recessed top head (cut 22mm deep), and twin brass bung plugs seated on top. Materials: painted_metal, steel, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      590.0,
+      590.0,
+      890.0
+    ],
+    "world_xyz_mm": [
+      590.0,
+      890.0,
+      590.0
+    ],
+    "tris": 372,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_barrel_red_fuel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "litter_garbage_bag_split_spill",
+  "prompt": "Raccoon-torn split black garbage bag spilling chunky low-poly alley rubble at z=0 (960x780x480mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 5 kg). Collapsed slumped glossy_plastic black bag husk on -X leaning beside a spilled mound of crumpled cardboard cartons, two green glass bottles, a crushed beverage can, and soiled foam trays resting cleanly at z=0. Materials: glossy_plastic, birch, glass, aluminium, foam.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      780.0,
+      960.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      480.0,
+      780.0
+    ],
+    "tris": 312,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_garbage_bag_split_spill.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

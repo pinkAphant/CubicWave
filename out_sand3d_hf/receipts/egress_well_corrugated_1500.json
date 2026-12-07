@@ -1,0 +1,25 @@
+{
+  "id": "egress_well_corrugated_1500",
+  "prompt": "Metric 1500x960x1350 mm open-top U-shaped galvanized corrugated `steel` (#9ea5ad) basement egress window well seated at z=0 (explicitly open aperture, no cover): 12-facet curved half-oval sheet-metal retaining shell (open on +Y wall side and open top) with horizontal corrugation ribs, rolled top rim collar, 120 mm deep crushed drainage bed (`rock` #7c7a74) at floor z=0..120 mm, and four bolted `steel` (#555c64) horizontal escape ladder rungs on the outer curve.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1350.0,
+      1499.64
+    ],
+    "world_xyz_mm": [
+      1499.64,
+      1350.0,
+      960.0
+    ],
+    "tris": 464,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\egress_well_corrugated_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "laundry_hamper_slatted_hinged",
+  "prompt": "Slatted pine bedroom laundry hamper with hinged lid 480x360x640mm, front at -Y, floor z=0. Four corner pine posts (32x32x610mm, pine #C49A64) linked by slatted ventilation rails enclosing a hollow interior fabric liner bag cavity (410x290x540mm clear, fabric #ECE6DA). Chamfered pine lid (480x360x30mm at z=610..640) with carved front finger notch hinges up along +Y via s3d.joint('lid_hinge', lid, kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      480.0,
+      640.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      640.0,
+      360.0
+    ],
+    "tris": 396,
+    "nodes": 26,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_hamper_slatted_hinged.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

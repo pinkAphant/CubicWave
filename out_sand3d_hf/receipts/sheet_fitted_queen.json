@@ -1,0 +1,25 @@
+{
+  "id": "sheet_fitted_queen",
+  "prompt": "Separate fitted sheet shell sized to wrap a queen mattress (1520x2030x235mm), outer dims 1550x2060x250mm, skirt rim at z=0. Hollow inverted box shell (15mm thick walls & top layer, fabric #EAE3D5) with soft 20mm top chamfers and crisply tucked corner pleats.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      250.0,
+      1550.0,
+      2060.0
+    ],
+    "world_xyz_mm": [
+      1550.0,
+      250.0,
+      2060.0
+    ],
+    "tris": 172,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sheet_fitted_queen.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

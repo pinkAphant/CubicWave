@@ -1,0 +1,27 @@
+{
+  "id": "statue_brass_armillary_plinth",
+  "prompt": "Freestanding civic brass armillary celestial sphere on a marble column at z=0 (1080x1080x2240mm). Stepped square marble pedestal (1080x1080 base tapering to 520x520 shaft, z=0..1240) topped by a rotating brass cradle (joint ring_azimuth_spin, revolute axis Z, range -180..180 deg) holding three nested 16-facet brass celestial torus rings (d=920, z=1260..2240) and a diagonal brass arrow pointer passing through a central copper sun sphere. Materials: marble, brass, copper.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1080.0,
+      1080.0,
+      2240.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      2240.0,
+      1080.0
+    ],
+    "tris": 964,
+    "nodes": 2,
+    "joints": [
+      "ring_azimuth_spin"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_brass_armillary_plinth.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_sidewalk_3x6",
+  "prompt": "C12 3000x6000x150 mm heritage paved sidewalk run seated at z=0 (matches `sidewalk_3x6` 150 mm height, street along Y, curb facing +X): 500 mm wide chamfered granite `rock` (#928e86) curb band on +X scored into 1000 mm blocks, flanking a 2500 mm wide terracotta `ceramic` (#9e5441) and warm grey `rock` (#7c7870) herringbone paver deck.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      150.0,
+      6000.0
+    ],
+    "tris": 756,
+    "nodes": 47,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

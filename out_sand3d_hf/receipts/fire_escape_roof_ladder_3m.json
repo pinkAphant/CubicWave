@@ -1,0 +1,25 @@
+{
+  "id": "fire_escape_roof_ladder_3m",
+  "prompt": "Metric 720x620x3500 mm vertical dark `steel` (#2f343b) gooseneck roof-access fire-escape ladder seated at z=0: twin 40 mm steel side rails with wall standoff brackets rising to z=3000 mm, 10 cylindrical 32 mm `steel` rungs spaced 300 mm apart (`s3d.facets(8)`), and twin curved gooseneck parapet return rails cresting z=3500 mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      722.0,
+      3500.0
+    ],
+    "world_xyz_mm": [
+      722.0,
+      3500.0,
+      620.0
+    ],
+    "tris": 472,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fire_escape_roof_ladder_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

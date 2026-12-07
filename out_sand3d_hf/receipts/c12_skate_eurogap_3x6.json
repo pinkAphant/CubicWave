@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_eurogap_3x6",
+  "prompt": "C12 3000x6000x1500 mm classic concrete street-plaza Euro-gap module seated at z=0: 200 mm `concrete` (#d6d2c6) base slab, mellow 2400 mm long launch bank rising from z=200 to z=900 mm (with recessed steel toe entry plate), an abrupt 600 mm vertical step-up gap face, and a 2600 mm long flat upper concrete landing deck at z=1500 mm with a flush `brushed_steel` (#aeb5bc) angle-iron coping edge.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      6000.0
+    ],
+    "tris": 68,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_eurogap_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

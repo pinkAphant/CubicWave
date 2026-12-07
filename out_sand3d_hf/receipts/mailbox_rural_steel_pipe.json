@@ -1,0 +1,28 @@
+{
+  "id": "mailbox_rural_steel_pipe",
+  "prompt": "Weathered blue rural mailbox welded onto a galvanized steel pipe post with REAL hinged door & red flag at z=0 (320x580x1260mm). Heavy cast-concrete anchor footing, 8-facet galvanized steel pipe post (d=78, z=0..1020) with welded top saddle plate, hollow arched faded-blue painted_metal tunnel mailbox (210x520x240 at z=1020..1260) plus a lower open plastic yellow newspaper delivery tube slung underneath the saddle. Real pull-down front mailbox door (joint door_hinge, revolute axis X, range 0..105 deg) and pivoting bright-red painted_metal side flag (joint flag_hinge, revolute axis X, range 0..90 deg). Materials: concrete, steel, painted_metal, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      579.0,
+      1260.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      1260.0,
+      579.0
+    ],
+    "tris": 284,
+    "nodes": 8,
+    "joints": [
+      "door_hinge",
+      "flag_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mailbox_rural_steel_pipe.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

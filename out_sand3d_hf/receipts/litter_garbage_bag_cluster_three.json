@@ -1,0 +1,25 @@
+{
+  "id": "litter_garbage_bag_cluster_three",
+  "prompt": "Alley heap of three bulging tied garbage bags slumped together at z=0 (1080x860x740mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 18 kg). Two heavy lumpy black glossy_plastic bags seated side by side at z=0..580 and a third slightly smaller off-white plastic tied bag wedged leaning on top/between them to z=740, each showing distinct faceted internal rubbish lumps, cinched necks, and twisted tie ears. Materials: glossy_plastic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      738.33,
+      860.76,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      738.33,
+      860.76
+    ],
+    "tris": 852,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_garbage_bag_cluster_three.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

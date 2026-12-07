@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_road_tram_track_6x6",
+  "prompt": "C12 6000x6000x100 mm historic streetcar cobble road tile seated at z=0 (roadway along Y): 100 mm crowned `rock` (#6e6b65) cobble sett deck over `concrete` (#565552) bed with two flush embedded `brushed_steel` (#8d959e) grooved tramway rails spaced at exact 1435 mm standard gauge (x=\u00b1717 mm) flanked by parallel `rock` (#868178) rail-guard setts.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      100.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      100.0,
+      6000.0
+    ],
+    "tris": 884,
+    "nodes": 71,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_road_tram_track_6x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

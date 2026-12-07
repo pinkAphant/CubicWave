@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_speed_bump_6x6",
+  "prompt": "C12 6000x6000x190 mm cobble roadway with integrated speed hump seated at z=0 (100 mm crowned `rock` #706d67 cobble base + 90 mm tall transverse trapezoidal speed hump spanning x=-2550..+2550 mm across y=-450..+450 mm): alternating black `rubber` (#222428) and high-visibility yellow `painted_metal` (#e5ba24) chevron segments leaving 450 mm clear drainage channels along both \u00b1X gutters.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      190.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      190.0,
+      6000.0
+    ],
+    "tris": 732,
+    "nodes": 61,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_speed_bump_6x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

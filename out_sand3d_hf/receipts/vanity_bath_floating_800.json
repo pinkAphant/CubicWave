@@ -1,82 +1,28 @@
 {
   "id": "vanity_bath_floating_800",
   "prompt": "Modern floating wall-mount 800mm walnut bathroom vanity 800x480x620mm, wall mount face at +Y, front at -Y. Walnut wall-hung box (800x460x500mm, walnut #5B3A21) cut with two wide stacked drawer cavities (750x420x220mm each, top drawer U-notched around drain); integrated white ceramic top basin slab (800x480x45mm, ceramic #F5F6F7) with recessed rectangular bowl and matte steel faucet (steel #2B2F34). Two flat-front drawers with chamfered finger grooves slide via s3d.joint('drawer_top'|'drawer_bottom', d, kind='prismatic', axis='-Y', range=(0, 300)).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\vanity_bath_floating_800.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      640.0,
-      755.0,
+      480.0,
+      619.91,
       800.0
     ],
     "world_xyz_mm": [
       800.0,
-      755.0,
-      640.0
+      619.91,
+      480.0
     ],
-    "tris": 300,
-    "nodes": 8,
-    "joints": [],
-    "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "world sorted extents [640.0, 755.0, 800.0] mm != target [480.0, 620.0, 800.0] mm (tol 150.0 mm)",
-      "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-400.0..400.0, y=-420.0..220.0, z=0.0..515.0 mm): basin_slab(x=-400..400, y=-340..-80, z=555..600), bowl(x=-210..210, y=-230..70, z=575..755), faucet(x=-15..15, y=-60..-30, z=600..630), finger_grooves_bottom(x=-150..150, y=-72..-60, z=582..598), finger_grooves_top(x=-150..150, y=-72..-60, z=614..630)",
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['faucet buried inside bowl', 'finger_grooves_bottom buried inside bowl', 'finger_grooves_top buried inside bowl']",
-      "joints exported [] != required ['drawer_top', 'drawer_bottom']"
+    "tris": 880,
+    "nodes": 7,
+    "joints": [
+      "drawer_bottom",
+      "drawer_top"
     ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\vanity_bath_floating_800.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1379,
-      "elapsed_sec": 24.83,
-      "tok_per_sec": 55.5,
-      "ok": false,
-      "problems": [
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-60.0..60.0, y=-240.0..-140.0, z=0.0..20.0 mm): bowl(x=-230..230, y=-240..100, z=85..265), drawer_bottom(x=-375..-280, y=-220..200, z=55..275), drawer_bottom#island1(x=280..375, y=-220..200, z=55..275), drawer_top(x=-375..-280, y=-220..200, z=295..515), drawer_top#island1(x=280..375, y=-220..200, z=295..515), faucet(x=-60..60, y=-60..40, z=600..630)",
-        "coplanar overlapping faces causing Z-fighting: drawer_bottom & vanity_wall share coplanar outer plane (offset one face by >=4mm or trim cleanly); drawer_top & vanity_wall share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 1784,
-      "elapsed_sec": 32.37,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\vanity_bath_floating_800.py\", line 93\n    return root\n    ^^^^^^^^^^^\nSyntaxError: 'return' outside function"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1965,
-      "elapsed_sec": 35.63,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-400.0..400.0, y=-220.0..240.0, z=0.0..510.0 mm): bowl(x=-230..230, y=-150..130, z=520..740), faucet(x=-60..60, y=-60..40, z=560..590)",
-        "coplanar overlapping faces causing Z-fighting: drawer_bottom & wall_box share coplanar outer plane (offset one face by >=4mm or trim cleanly); drawer_top & wall_box share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1731,
-      "elapsed_sec": 31.42,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "world sorted extents [640.0, 755.0, 800.0] mm != target [480.0, 620.0, 800.0] mm (tol 150.0 mm)",
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-400.0..400.0, y=-420.0..220.0, z=0.0..515.0 mm): basin_slab(x=-400..400, y=-340..-80, z=555..600), bowl(x=-210..210, y=-230..70, z=575..755), faucet(x=-15..15, y=-60..-30, z=600..630), finger_grooves_bottom(x=-150..150, y=-72..-60, z=582..598), finger_grooves_top(x=-150..150, y=-72..-60, z=614..630)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['faucet buried inside bowl', 'finger_grooves_bottom buried inside bowl', 'finger_grooves_top buried inside bowl']",
-        "joints exported [] != required ['drawer_top', 'drawer_bottom']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

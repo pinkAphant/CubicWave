@@ -1,0 +1,25 @@
+{
+  "id": "camp_tent_dome_modern",
+  "prompt": "Faceted hexagonal bright-orange & slate-grey nylon dome camping tent with real open arched entrance at z=0 (2400x2400x1480mm). Use facets(6): raised dark plastic tub floor (d=2360, z=0..90), faceted hollow 6-sided orange fabric dome shell (wall 20mm) crossed externally by two arched flexible fiberglass-look plastic pole hoops, a separate hooded grey rainfly cap, and a genuine cut open arched entry vestibule on +Y revealing the hollow sleeping floor inside. Materials: plastic, fabric, aluminium.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1480.0,
+      2400.0,
+      2400.0
+    ],
+    "world_xyz_mm": [
+      2400.0,
+      1480.0,
+      2400.0
+    ],
+    "tris": 384,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_tent_dome_modern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

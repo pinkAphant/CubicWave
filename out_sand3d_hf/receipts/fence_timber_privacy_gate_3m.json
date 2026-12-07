@@ -1,0 +1,27 @@
+{
+  "id": "fence_timber_privacy_gate_3m",
+  "prompt": "Suburban 3000mm pine privacy fence containing a real hinged backyard walk gate at z=0 (3000x160x1950mm). Fixed pine plank side panels flanking a real 1040mm-wide walk-through opening framed by stout walnut posts (120x120). Real Z-braced vertical pine plank gate leaf (1000x60x1880) with black steel strap hinges and thumb-latch mounted on the left jamb via joint gate_hinge (revolute axis Z, range 0..115 deg). Materials: walnut, pine, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      1950.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1950.0,
+      160.0
+    ],
+    "tris": 532,
+    "nodes": 21,
+    "joints": [
+      "gate_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_timber_privacy_gate_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

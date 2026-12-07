@@ -1,0 +1,25 @@
+{
+  "id": "fence_chainlink_corner_90",
+  "prompt": "C12 90-degree L-corner chainlink fence module at z=0 (1500x1500x2200mm). Heavy tubular corner steel post (d=90, z=0..2200 at origin) with concrete footing pad, two braced 1460mm fence wings extending along +X and +Y to end line posts (d=76), top/bottom rails, diagonal corner truss struts, and 16mm-thick crisscross diagonal steel diamond-mesh infill bars. Materials: concrete, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      1500.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      2200.0,
+      1500.0
+    ],
+    "tris": 760,
+    "nodes": 54,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_corner_90.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

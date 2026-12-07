@@ -1,0 +1,25 @@
+{
+  "id": "bed_bunk_twin_pine",
+  "prompt": "Twin-over-twin solid pine bunk bed with integrated ladder, upper guardrails, and two bare mattresses 1120x2040x1780mm, ladder on -X near -Y, floor z=0. Four full-height 65x65x1780mm pine corner posts (pine #C69B65); lower frame deck at z=280mm with bare twin mattress (990x1900x190mm, top z=470mm, foam #ECE8DF); upper frame deck at z=1240mm (770mm clear sitting headroom between bunks) with bare twin mattress (990x1900x190mm, top z=1430mm) enclosed by dual safety guardrails (z=1450..1740mm, 420mm entry gap at ladder); angled 5-rung pine ladder (420mm wide) fixed cleanly to rails.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1119.0,
+      1782.0,
+      2039.0
+    ],
+    "world_xyz_mm": [
+      1119.0,
+      1782.0,
+      2039.0
+    ],
+    "tris": 1312,
+    "nodes": 29,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_bunk_twin_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

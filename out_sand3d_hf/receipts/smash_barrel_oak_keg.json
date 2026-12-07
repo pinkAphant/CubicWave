@@ -1,0 +1,25 @@
+{
+  "id": "smash_barrel_oak_keg",
+  "prompt": "Bulged smashable oak stave barrel keg at z=0 (620x620x880mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 28 kg). Use facets(12) s3d.loft across 5 circular rings (d=520 at z=0, d=620 at z=440, d=520 at z=880) in warm oak with recessed sealed top head croze (cut 25mm), wrapped cleanly by four rusted dark steel hoop bands seated tight at z=60, 260, 620, and 820. Materials: oak, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      620.0,
+      880.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      880.0,
+      620.0
+    ],
+    "tris": 342,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_barrel_oak_keg.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

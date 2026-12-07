@@ -1,0 +1,28 @@
+{
+  "id": "nightstand_2drawer_walnut",
+  "prompt": "Mid-century two-drawer walnut nightstand 560x450x620mm, front at -Y, floor z=0, top surface z=620mm. Four tapered walnut legs (d=38mm h=150mm, s3d.facets(8), walnut #5C3B22); chamfered walnut carcass (560x450x470mm at z=150..620) cut with two stacked real drawer cavities (each 510x420x200mm). Two full box drawers with carved bevel finger pulls slide via s3d.joint('drawer_top', dt, kind='prismatic', axis='-Y', range=(0, 300)) and s3d.joint('drawer_bottom', db, kind='prismatic', axis='-Y', range=(0, 300)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      450.0,
+      559.0,
+      620.0
+    ],
+    "world_xyz_mm": [
+      559.0,
+      620.0,
+      450.0
+    ],
+    "tris": 568,
+    "nodes": 12,
+    "joints": [
+      "drawer_bottom",
+      "drawer_top"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\nightstand_2drawer_walnut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

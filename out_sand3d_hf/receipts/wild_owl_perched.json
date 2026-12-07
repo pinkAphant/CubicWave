@@ -1,0 +1,25 @@
+{
+  "id": "wild_owl_perched",
+  "prompt": "Stout horned great owl perched upright at z=0 (240x260x440mm). Two feathered brown-fabric leg stubs with dark curved talon claws planted at z=0, chunky barrel-shaped mottled walnut-and-cream 8-facet torso, folded broad brown wing shields & short downward tail wedge, blocky round owl head featuring twin pale-birch facial discs, oversized bright amber glossy_plastic staring eyes, hooked dark beak, and sharp diagonal ear-tuft horn wedges reaching z=440. Materials: fabric, leather, walnut, birch, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      260.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      440.0,
+      260.0
+    ],
+    "tris": 272,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_owl_perched.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

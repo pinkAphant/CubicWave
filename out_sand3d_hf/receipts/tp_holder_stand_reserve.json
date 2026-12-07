@@ -1,0 +1,25 @@
+{
+  "id": "tp_holder_stand_reserve",
+  "prompt": "Freestanding weighted brushed_steel toilet paper dispenser and reserve stand 200x200x660mm, floor z=0. Heavy circular disc base (d=200mm h=24mm, s3d.facets(12), brushed_steel #A8B0B7), upright pole (d=22mm h=636mm) stacked with three spare white tissue rolls at base (d=115mm h=110mm each, fabric #F5F4F0) and a cantilevered top horizontal dispenser arm (L=145mm at z=620mm) holding an active roll.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      200.0,
+      660.0
+    ],
+    "world_xyz_mm": [
+      200.0,
+      660.0,
+      200.0
+    ],
+    "tris": 320,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tp_holder_stand_reserve.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

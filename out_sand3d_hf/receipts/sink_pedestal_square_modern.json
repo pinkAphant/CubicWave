@@ -1,0 +1,25 @@
+{
+  "id": "sink_pedestal_square_modern",
+  "prompt": "Modern architectural square-column ceramic pedestal sink 560x460x860mm, front at -Y, wall back at +Y, floor z=0. Tapered rectangular chamfered ceramic column (240x220mm at base flaring cleanly into 560x460x140mm rectangular basin at z=700..840, ceramic #F5F6F7) with deep rectangular interior bowl cutout (460x300x115mm), matte steel waterfall mixer faucet and pop-up drain (steel #2F3338).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      560.0,
+      860.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      860.0,
+      460.0
+    ],
+    "tris": 176,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sink_pedestal_square_modern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

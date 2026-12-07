@@ -1,0 +1,25 @@
+{
+  "id": "shower_caddy_corner_pole",
+  "prompt": "Corner floor-to-ceiling 3-tier tension-pole shower caddy 280x280x2100mm, corner backs along +X/+Y, floor z=0. Vertical brushed_steel telescoping pole (d=28mm h=2100mm, s3d.facets(10), brushed_steel #B2BAC0) with rubber top/bottom compression end pads (rubber #2A2E33) supporting three triangular drained-lip corner baskets (240x240x55mm at z=860, 1200, 1540mm, clear bottle height 285mm each, glossy_plastic #ECEFF0).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      280.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      2100.0,
+      280.0
+    ],
+    "tris": 132,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\shower_caddy_corner_pole.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

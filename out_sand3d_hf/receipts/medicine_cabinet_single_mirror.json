@@ -1,0 +1,27 @@
+{
+  "id": "medicine_cabinet_single_mirror",
+  "prompt": "Single-door wall-mount mirrored medicine cabinet 480x150x680mm, wall back at +Y, front mirror at -Y. Painted white aluminium box carcass (480x125x680mm, painted_metal #EFF1F2) hollowed with clear toiletry storage cavity (440x105x640mm) divided by two fixed glass shelves (three clear 440x100x200mm cavities for toothbrushes/bottles). Full-overlay framed mirror door (480x25x680mm, chrome #CFD6DD trim + reflective glass #D6E4EC) hinges open via s3d.joint('mirror_door', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      152.0,
+      480.0,
+      680.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      680.0,
+      152.0
+    ],
+    "tris": 92,
+    "nodes": 4,
+    "joints": [
+      "mirror_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\medicine_cabinet_single_mirror.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,79 +1,27 @@
 {
   "id": "c12_win_bsmt_hopper_wall_3x3",
   "prompt": "C12 3000x250x3000 mm poured `concrete` (#848582) basement wall with high cellar utility window seated at z=0: separate concrete piers/sill/lintel forming a clear 900x480 mm aperture at z=2250..2730 mm, `aluminium` (#9fa6ae) perimeter frame, and a real bottom-hinged inward-tilting glazed hopper sash (`glass` #a4d5f0 + `aluminium` rail) operated via `s3d.joint('bsmt_hopper_hinge', hopper_sash, kind='revolute', axis='X', range=(0, 45))`.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_win_bsmt_hopper_wall_3x3.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      270.0,
+      250.0,
       3000.0,
       3000.0
     ],
     "world_xyz_mm": [
       3000.0,
       3000.0,
-      270.0
+      250.0
     ],
-    "tris": 96,
-    "nodes": 6,
+    "tris": 156,
+    "nodes": 9,
     "joints": [
       "bsmt_hopper_hinge"
     ],
     "physics_joints": 1,
-    "preview_png": null,
-    "problems": [
-      "coplanar overlapping faces causing Z-fighting: bsmt_hopper_frame & bsmt_hopper_rail_top share coplanar outer plane (offset one face by >=4mm or trim cleanly); bsmt_hopper_frame & bsmt_hopper_rail_bot share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['bsmt_hopper_glass buried inside bsmt_hopper_frame', 'bsmt_hopper_rail_bot buried inside bsmt_hopper_frame', 'bsmt_hopper_rail_top buried inside bsmt_hopper_frame']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_bsmt_hopper_wall_3x3.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1631,
-      "elapsed_sec": 29.38,
-      "tok_per_sec": 55.5,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 25, in <module>\n    raise RuntimeError(\"Module does not define `def build():`\")\nRuntimeError: Module does not define `def build():`"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 1514,
-      "elapsed_sec": 27.3,
-      "tok_per_sec": 55.5,
-      "ok": false,
-      "problems": [
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1450.0..1450.0, y=-125.0..125.0, z=0.0..3020.0 mm): bsmt_hopper_frame(x=-470..470, y=-150..-130, z=2230..2770), bsmt_hopper_glass(x=-440..440, y=-146..-134, z=2300..2780)",
-        "coplanar overlapping faces causing Z-fighting: bsmt_lintel & bsmt_pier_l share coplanar outer plane (offset one face by >=4mm or trim cleanly); bsmt_lintel & bsmt_pier_r share coplanar outer plane (offset one face by >=4mm or trim cleanly); bsmt_lintel & bsmt_wall_core share coplanar outer plane (offset one face by >=4mm or trim cleanly); bsmt_pier_l & bsmt_wall_core share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1169,
-      "elapsed_sec": 21.1,
-      "tok_per_sec": 55.4,
-      "ok": false,
-      "problems": [
-        "D:\\CubicWave\\out_sand3d_hf\\c12_win_bsmt_hopper_wall_3x3.py:23: MissedCut: cut: no tool cuts into 'bsmt_pier_l' \u2014 they miss it, or only touch it (its box (-1500, -125, 0) .. (1500, 125, 3000); the tools' (-450, -140, 2250) .. (450, -120, 2730))\n  wall = s3d.cut(wall, frame_cut)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_win_bsmt_hopper_wall_3x3.py\", line 64, in build\n    sash = build_hopper_sash()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_win_bsmt_hopper_wall_3x3.py\", line 57, in build_hopper_sash\n    s3d.joint(\"bsmt_hopper_hinge\", sash, on=s3d.bbox(rail_top, \"+X-Z\"), axis=\"X\", range=(0, 45))\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\joints.py\", line 312, in joint\n    raise ValueError(f\"{verb}: on is read on {where}: read it on the part {_name(ob)!r} moves on\")\nValueError: joint 'bsmt_hopper_hinge': on is read on 'bsmt_hopper_rail_top', which is inside the child: read it on the part 'bsmt_hopper_sash' moves on"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1048,
-      "elapsed_sec": 18.85,
-      "tok_per_sec": 55.6,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: bsmt_hopper_frame & bsmt_hopper_rail_top share coplanar outer plane (offset one face by >=4mm or trim cleanly); bsmt_hopper_frame & bsmt_hopper_rail_bot share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['bsmt_hopper_glass buried inside bsmt_hopper_frame', 'bsmt_hopper_rail_bot buried inside bsmt_hopper_frame', 'bsmt_hopper_rail_top buried inside bsmt_hopper_frame']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

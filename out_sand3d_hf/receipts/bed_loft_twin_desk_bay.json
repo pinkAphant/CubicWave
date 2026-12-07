@@ -1,0 +1,25 @@
+{
+  "id": "bed_loft_twin_desk_bay",
+  "prompt": "Twin high-clearance loft bed with open under-bed desk cavity and bare top mattress 1140x2060x1980mm, ladder at -Y foot, floor z=0. Braced dark steel frame (50x50mm square corner posts, painted_metal #343A42) keeping 1460mm clear vertical headroom underneath (clear under-bay 1000x1920x1460mm for a study desk or beanbag); upper sleeping platform at z=1480mm with bare twin mattress (990x1900x190mm, top z=1670mm, fabric #EAE6DE), 3-sided tubular safety guardrails (z=1660..1960mm), and integrated 5-rung vertical end ladder on the -Y end frame.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1140.0,
+      1980.0,
+      2060.0
+    ],
+    "world_xyz_mm": [
+      1140.0,
+      1980.0,
+      2060.0
+    ],
+    "tris": 576,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_loft_twin_desk_bay.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

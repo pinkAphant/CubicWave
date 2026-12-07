@@ -1,0 +1,25 @@
+{
+  "id": "c12_fire_escape_balcony_3x1500",
+  "prompt": "C12 3000x1500x1450 mm classic urban cast-iron/dark `steel` (#2b3036) wall-mounted fire-escape landing balcony seated at z=0 (brackets occupy z=0..350 mm beneath deck at z=350..410 mm, railing z=410..1450 mm): heavy angle-iron perimeter frame with grated bar walkway leaving a clear 750x1200 mm open stair cutout on the +X side, three diagonal wall support brackets, and perimeter vertical-picket safety railing.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1450.0,
+      1500.49,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1450.0,
+      1500.49
+    ],
+    "tris": 768,
+    "nodes": 64,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_fire_escape_balcony_3x1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

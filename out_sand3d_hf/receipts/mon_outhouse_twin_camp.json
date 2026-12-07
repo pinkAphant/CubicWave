@@ -1,0 +1,28 @@
+{
+  "id": "mon_outhouse_twin_camp",
+  "prompt": "Campground twin-stall timber outhouse on a 3000x1600mm C12 pad at z=0 (h=2550mm). Concrete slab floor (z=0..150), walnut timber-framed plank enclosure split down x=0 by an interior partition wall into two enterable stalls, each containing a built-in pine bench box with recessed seat cutout and twin steel roof vent stacks. Front wall has two real 780x1940mm door openings fitted with two independent hinged pine doors featuring cut star and crescent ventilation cutouts (joints left_door_hinge and right_door_hinge, revolute axis Z, range 0..110 deg). Sloped green painted_metal gable roof overhanging front eaves to z=2550. Materials: concrete, pine, walnut, painted_metal, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1600.0,
+      2550.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2550.0,
+      1600.0
+    ],
+    "tris": 560,
+    "nodes": 17,
+    "joints": [
+      "left_door_hinge",
+      "right_door_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_outhouse_twin_camp.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

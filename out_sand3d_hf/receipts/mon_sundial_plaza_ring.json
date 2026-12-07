@@ -1,0 +1,25 @@
+{
+  "id": "mon_sundial_plaza_ring",
+  "prompt": "Walk-on giant plaza sundial monument centered on a 6000x6000mm C12 tile at z=0 (h=2600mm). Low 12-facet concrete circular paving slab (d=5800, z=0..100) inlaid with 12 radial brass hour strips and 12 chunky low marble bench-marker blocks (450x300x420) around the north arc; at the south focus, a sweeping 42-deg sloped brushed_steel and brass triangular gnomon blade (2400mm long, 160mm thick, rising from z=100 to z=2600) braced by concrete cheek fins. Materials: concrete, marble, brushed_steel, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      2600.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      2600.0,
+      6000.0
+    ],
+    "tris": 752,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_sundial_plaza_ring.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

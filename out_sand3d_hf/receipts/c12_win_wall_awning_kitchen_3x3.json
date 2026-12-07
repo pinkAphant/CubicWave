@@ -1,77 +1,27 @@
 {
   "id": "c12_win_wall_awning_kitchen_3x3",
   "prompt": "C12 3000x240x3000 mm kitchen over-sink exterior window wall seated at z=0: sage `pine` (#95a193) exterior and tiled lower backsplash interior (`ceramic` #eceae2), framing a clear 1400x920 mm opening at z=1260..2180 mm, white `birch` (#f4f2ec) casing, and a real top-hinged outward-tilting glazed awning sash (`s3d.joint('kitchen_awning_hinge', awning_sash, kind='revolute', axis='X', range=(-45, 0))`).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_awning_kitchen_3x3.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      282.0,
+      240.0,
       3000.0,
       3000.0
     ],
     "world_xyz_mm": [
       3000.0,
       3000.0,
-      282.0
+      240.0
     ],
-    "tris": 120,
-    "nodes": 8,
+    "tris": 168,
+    "nodes": 10,
     "joints": [
       "kitchen_awning_hinge"
     ],
     "physics_joints": 1,
-    "preview_png": null,
-    "problems": [
-      "coplanar overlapping faces causing Z-fighting: kitchen_awning_frame & kitchen_wall_exterior.004 share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_wall_exterior.001 & kitchen_wall_interior share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_wall_exterior.003 & kitchen_wall_interior.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_wall_exterior.004 & kitchen_wall_interior.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_awning_kitchen_3x3.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1178,
-      "elapsed_sec": 21.29,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: kitchen_awning_frame & kitchen_awning_glass share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_awning_frame & kitchen_wall_exterior share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_awning_frame & kitchen_wall_interior share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_awning_glass & kitchen_wall_exterior share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['kitchen_awning_frame buried inside kitchen_wall_exterior', 'kitchen_wall_exterior buried inside kitchen_wall_interior', 'kitchen_wall_interior buried inside kitchen_wall_exterior', 'kitchen_window_frame buried inside kitchen_wall_exterior']"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 2600,
-      "elapsed_sec": 47.37,
-      "tok_per_sec": 54.9,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 25, in <module>\n    raise RuntimeError(\"Module does not define `def build():`\")\nRuntimeError: Module does not define `def build():`"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 2600,
-      "elapsed_sec": 47.32,
-      "tok_per_sec": 54.9,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_awning_kitchen_3x3.py\", line 152\n    interior_jamb_r = s3d.material(\n                                  ^\nSyntaxError: '(' was never closed"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1076,
-      "elapsed_sec": 19.52,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: kitchen_awning_frame & kitchen_wall_exterior.004 share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_wall_exterior.001 & kitchen_wall_interior share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_wall_exterior.003 & kitchen_wall_interior.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_wall_exterior.004 & kitchen_wall_interior.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

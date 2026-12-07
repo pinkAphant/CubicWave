@@ -1,0 +1,25 @@
+{
+  "id": "litter_plastic_bottle_jug",
+  "prompt": "Paired roadside translucent blue-tinted 2L ribbed plastic soda bottle and white plastic gallon jug at z=0 (280x180x310mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.6 kg). Tall 8-facet ribbed bottle (d=108, h=310) with red plastic screw cap alongside a chamfered rectangular milk/water jug (145x145x240) with cut corner handle loop and blue cap. Materials: plastic, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      280.0,
+      310.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      310.0,
+      180.0
+    ],
+    "tris": 248,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_plastic_bottle_jug.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

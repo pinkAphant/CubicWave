@@ -1,0 +1,25 @@
+{
+  "id": "fence_wrought_iron_park_3m",
+  "prompt": "Ornamental civic park black-steel spearhead fence on a low concrete curb at z=0 (3000x260x1850mm). Chamfered concrete coping curb (3000x260x320), two square steel end piers (120x120, z=320..1850) topped with brass spheres, upper/lower horizontal steel bars, and 16 vertical square steel pickets (22x22) rising cleanly from the curb and crowned with faceted pyramid spearhead tips at z=1780. Materials: concrete, steel, painted_metal, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      1850.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1850.0,
+      260.0
+    ],
+    "tris": 636,
+    "nodes": 39,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_wrought_iron_park_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

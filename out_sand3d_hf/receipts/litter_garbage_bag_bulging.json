@@ -1,0 +1,25 @@
+{
+  "id": "litter_garbage_bag_bulging",
+  "prompt": "Bulging black tied garbage bag stuffed with lumpy rubbish at z=0 (520x480x620mm), smashable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 6 kg). Compose a chunky faceted glossy_plastic dark charcoal/black slumped sack from a wide squat base sphere (facets(8), d=480 flattened at z=0..380) merged with 5 protruding angular hidden-rubbish lump bulges (tilted boxes & cylinders poking against the skin), a pinched cinch neck at z=460 tied with a red plastic ribbon band, and two floppy flared tied knot ears rising to z=620. Materials: glossy_plastic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      519.98,
+      620.03
+    ],
+    "world_xyz_mm": [
+      480.0,
+      620.03,
+      519.98
+    ],
+    "tris": 364,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_garbage_bag_bulging.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

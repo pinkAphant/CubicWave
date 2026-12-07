@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_hubba_bank_3x3",
+  "prompt": "C12 3000x3000x1400 mm center-hubba launch bank seated at z=0: 200 mm `concrete` (#d6d2c6) slab rising as a 26-degree smooth bank to z=1050 mm, split down x=0 by a projecting 460 mm wide sloped `concrete` (#c4c0b5) hubba ledge climbing to z=1400 mm edged on both corners with `brushed_steel` (#b5bcc4) grind iron.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1400.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1400.0,
+      3000.0
+    ],
+    "tris": 56,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_hubba_bank_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

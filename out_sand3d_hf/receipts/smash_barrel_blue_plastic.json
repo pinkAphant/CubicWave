@@ -1,0 +1,25 @@
+{
+  "id": "smash_barrel_blue_plastic",
+  "prompt": "Smashable blue HDPE 200L plastic chemical/rain barrel at z=0 (580x580x910mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 11 kg). Use facets(12): slightly barreled blue plastic drum (d=560..580, h=860) with twin molded circumferential grip channels, sealed black plastic clamp-ring top rim (z=860..910), and twin top threaded caps. Materials: plastic, glossy_plastic, rubber.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      580.0,
+      910.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      910.0,
+      580.0
+    ],
+    "tris": 296,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_barrel_blue_plastic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

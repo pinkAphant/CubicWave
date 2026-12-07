@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_ledge_planter_3x3",
+  "prompt": "C12 3000x3000x760 mm urban plaza concrete skate-planter ledge seated at z=0: 200 mm `concrete` (#d4d0c5) plaza slab topped by a centered 1600x2200x560 mm thick-rimmed `concrete` (#c3bfb4) planter box (top z=760 mm) edged all around with waxed `brushed_steel` (#b5bcc4) grind strips and filled with recessed dark `soil` (#564334) and low faceted `grass` (#4d783a) tufts.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      760.0,
+      3000.0
+    ],
+    "tris": 260,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_ledge_planter_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

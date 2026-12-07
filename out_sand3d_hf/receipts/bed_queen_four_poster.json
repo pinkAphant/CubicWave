@@ -1,0 +1,25 @@
+{
+  "id": "bed_queen_four_poster",
+  "prompt": "Queen four-poster canopy frame bed with bare mattress 1640x2160x2060mm, headboard at +Y, floor z=0. Four full-height 8-facet dark walnut corner posts (70x70x2060mm, walnut #4E311E) joined at z=1990..2060mm by perimeter canopy rails, side apron rails (z=220..360mm), and carved-panel headboard (1500x55x740mm at z=360..1100). Bare chamfered queen mattress (1520x2030x250mm at z=320..570, fabric #ECE8DF, exact bedding mount top z=570mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1640.0,
+      2060.0,
+      2160.0
+    ],
+    "world_xyz_mm": [
+      1640.0,
+      2060.0,
+      2160.0
+    ],
+    "tris": 296,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_queen_four_poster.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

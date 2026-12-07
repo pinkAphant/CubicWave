@@ -1,0 +1,25 @@
+{
+  "id": "fence_picket_white_3m",
+  "prompt": "Classic front-yard white pointed picket fence segment on C12 3000mm span at z=0 (3000x120x1120mm). Two chamfered white birch posts (110x110, z=0..1120 at x=+-1445) with pyramid cap finials, upper and lower horizontal birch rails (z=260, z=840), and 18 vertical pointed-tip white birch pickets (80x22x980 seated at z=100) cleanly spaced along front. Materials: birch, painted_metal.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      1120.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1120.0,
+      120.0
+    ],
+    "tris": 488,
+    "nodes": 42,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_picket_white_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

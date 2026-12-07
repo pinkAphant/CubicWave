@@ -1,0 +1,28 @@
+{
+  "id": "wardrobe_sliding_modern",
+  "prompt": "Modern wide sliding-door bedroom wardrobe 1600x620x2100mm, front at -Y, floor z=0. Clean walnut carcass (walnut #5C3B22) partitioned vertically at x=0 into a left hanging bay (765x540x1980mm w/ chrome rod at z=1680mm & top shelf) and a right 5-shelf folded-clothes tower (765x540mm, shelf tops at z=100, 480, 860, 1240, 1620mm, each cavity 356mm tall). Twin overlapping offset aluminium-framed doors (aluminium #B8C0C7 frame + walnut #684429 left leaf + mirror glass #C9D8E0 right leaf) ride on dual front tracks via s3d.joint('door_slide_l', dl, kind='prismatic', axis='X', range=(0, 740)) and s3d.joint('door_slide_r', dr, kind='prismatic', axis='-X', range=(0, 740)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      1601.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      1601.0,
+      2100.0,
+      620.0
+    ],
+    "tris": 308,
+    "nodes": 15,
+    "joints": [
+      "door_slide_l",
+      "door_slide_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wardrobe_sliding_modern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wall_concrete_retaining_3m",
+  "prompt": "Sloped battered concrete roadside retaining wall module on C12 3000mm span at z=0 (3000x780x1800mm). Wide concrete footing toe (3000x780x220), sloped front-battered trapezoidal concrete wall body tapering from 620mm thick at z=220 to 340mm at z=1680 with vertical expansion joints and two recessed circular drainage weep-pipe holes (d=110) at z=460, capped by an overhanging chamfered coping ledge to z=1800. Materials: concrete, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      780.0,
+      1800.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1800.0,
+      780.0
+    ],
+    "tris": 218,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wall_concrete_retaining_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

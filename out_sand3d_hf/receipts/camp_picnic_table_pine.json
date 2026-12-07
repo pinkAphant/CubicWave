@@ -1,0 +1,25 @@
+{
+  "id": "camp_picnic_table_pine",
+  "prompt": "Classic American A-frame timber park picnic table with twin integrated benches at z=0 (1820x1520x760mm). Two crossed pine A-frame leg assemblies at x=+-640 linked by horizontal seat cleats (z=410) and diagonal steel-bolted under-braces; tabletop built of 5 chamfered pine planks (1820x140x38 at z=722..760 with 10mm drainage gaps) flanked by two 2-plank pine benches at y=+-620 (z=422..460). Materials: pine, oak, steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      1520.0,
+      1820.0
+    ],
+    "world_xyz_mm": [
+      1820.0,
+      760.0,
+      1520.0
+    ],
+    "tris": 444,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_picnic_table_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

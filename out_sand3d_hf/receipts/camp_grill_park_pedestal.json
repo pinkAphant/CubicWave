@@ -1,0 +1,27 @@
+{
+  "id": "camp_grill_park_pedestal",
+  "prompt": "Fixed municipal park pedestal cast-steel charcoal fire-box grill at z=0 (560x520x960mm). Square steel post (90x90, z=0..680) anchored in a concrete footing collar supporting a heavy 3-sided open-front black steel firebox trough (520x420x240 at z=680..920) filled with ash/ember bed, plus a real hinged parallel-bar steel cooking grate with twin spring handles flipping back via joint grate_hinge (revolute axis -X, range 0..100 deg). Materials: concrete, steel, painted_metal, chrome, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      560.0,
+      960.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      960.0,
+      560.0
+    ],
+    "tris": 376,
+    "nodes": 12,
+    "joints": [
+      "grate_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_grill_park_pedestal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bed_king_low_platform",
+  "prompt": "King-size low architectural platform bed with bare mattress 2060x2180x960mm, headboard at +Y, floor z=0. Recessed floating-look dark oak base plinth (1860x1980x140mm at z=0..140, oak #6B4B2E) supporting a wide overhanging chamfered oak deck (2060x2160x120mm at z=140..260, oak #9C7044) and a broad horizontal upholstered velvet headboard panel (2060x90x700mm at z=260..960, velvet #4A5560). Bare chamfered king mattress (1930x2030x270mm at z=260..530, fabric #EEEAE2, exact bedding mount top z=530mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      2060.0,
+      2180.0
+    ],
+    "world_xyz_mm": [
+      2060.0,
+      960.0,
+      2180.0
+    ],
+    "tris": 176,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_king_low_platform.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

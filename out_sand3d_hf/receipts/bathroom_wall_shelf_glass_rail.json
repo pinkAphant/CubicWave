@@ -1,0 +1,25 @@
+{
+  "id": "bathroom_wall_shelf_glass_rail",
+  "prompt": "Wall-mounted bathroom glass toiletries shelf with chrome guard rail 560x145x75mm, wall back at +Y, front at -Y. Twin chrome mounting brackets (chrome #CFD6DD) clamping a 14mm thick frosted tempered glass shelf slab (540x135x14mm, glass #D6E7EC, opacity 0.6) guarded along the front edge by a 10mm diameter chrome gallery rail (z=+48mm above shelf) so soap and bottles stay put.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      75.0,
+      145.5,
+      560.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      75.0,
+      145.5
+    ],
+    "tris": 192,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bathroom_wall_shelf_glass_rail.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

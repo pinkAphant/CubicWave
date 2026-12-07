@@ -1,0 +1,27 @@
+{
+  "id": "litter_takeout_clamshell_box",
+  "prompt": "White foam fast-food takeout clamshell container with real hinged top lid at z=0 (180x180x88mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.2 kg). Tapered hollow chamfered bottom foam tray (180x180x44, 12mm walls, open interior well) and matching inverted top dome lid (180x180x44 at z=44..88) hinged along rear edge via joint lid_hinge (revolute axis -X, range 0..120 deg). Materials: foam.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      88.0,
+      180.0,
+      180.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      88.0,
+      180.0
+    ],
+    "tris": 132,
+    "nodes": 2,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_takeout_clamshell_box.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

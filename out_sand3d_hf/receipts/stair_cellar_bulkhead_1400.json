@@ -1,0 +1,25 @@
+{
+  "id": "stair_cellar_bulkhead_1400",
+  "prompt": "Metric 1400x2200x1500 mm exterior cast `concrete` (#838582) open cellar stair trench seated at z=0 (explicitly open aperture, no doors \u2014 nests beneath hinged `c12_rambler_bsmt_bulkhead_hood_3x3`): twin 150 mm thick stepped concrete wing walls flanking 8 individual deep `concrete` treads (187/188 mm rise x 250 mm going, 1100 mm clear width) and a bottom sump trench drain slot.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1400.0,
+      1500.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      1400.0,
+      1500.0,
+      2200.0
+    ],
+    "tris": 280,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\stair_cellar_bulkhead_1400.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "camp_firewood_rack_stacked",
+  "prompt": "Steel-framed backyard/camp firewood rack stacked full of split oak logs at z=0 (1320x460x1140mm). Tubular black painted_metal U-frame cradle (1320x380x1140 with raised base rails at z=120) packed cleanly from z=140 to z=980 with 24 chunky 6-facet split logs alternating bark exteriors and warm oak cut end-faces protruding slightly at varied depths. Materials: painted_metal, steel, bark, oak.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      1140.0,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      1140.0,
+      460.0
+    ],
+    "tris": 704,
+    "nodes": 40,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\camp_firewood_rack_stacked.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

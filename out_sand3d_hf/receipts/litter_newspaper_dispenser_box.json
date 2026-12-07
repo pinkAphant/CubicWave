@@ -1,0 +1,27 @@
+{
+  "id": "litter_newspaper_dispenser_box",
+  "prompt": "Classic coin-op sidewalk painted_metal newspaper vending dispenser box with real pull-down door at z=0 (520x460x1260mm). Weighted dark steel pedestal base (460x420x420 at z=0..420), bright-blue painted_metal hollow dispenser cabinet (520x440x680 at z=420..1100) holding an interior stack of cream newspapers, upper coin-slot header turret (z=1100..1260) with chrome coin return, and a real front pull-down metal-and-glass viewing door with chrome bar handle mounted along its bottom edge via joint dispense_door_hinge (revolute axis X, range 0..85 deg). Materials: steel, painted_metal, glass, chrome, ceramic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      520.0,
+      1260.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      1260.0,
+      460.0
+    ],
+    "tris": 772,
+    "nodes": 7,
+    "joints": [
+      "dispense_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_newspaper_dispenser_box.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

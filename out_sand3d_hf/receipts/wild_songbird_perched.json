@@ -1,0 +1,25 @@
+{
+  "id": "wild_songbird_perched",
+  "prompt": "Honest blunt-faceted low-poly perched songbird (robin/sparrow) at z=0 (110x190x150mm). Two short stout orange-tan birch/plastic feet splayed flat at z=0 supporting thin 12mm stick legs rising to a plump 8-facet tilted oval torso (warm rust-orange fabric breast, slate-brown leather back), two folded triangular wing wedges hugging the flanks, a flat angled tail wedge projecting backward along -Y, round 8-facet head with glossy_plastic bead eyes, and a sharp conical yellow brass/plastic beak pointing +Y. Materials: fabric, leather, plastic, glossy_plastic, birch.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      150.0,
+      190.4
+    ],
+    "world_xyz_mm": [
+      110.0,
+      150.0,
+      190.4
+    ],
+    "tris": 208,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_songbird_perched.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

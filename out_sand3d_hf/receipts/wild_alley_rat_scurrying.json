@@ -1,0 +1,25 @@
+{
+  "id": "wild_alley_rat_scurrying",
+  "prompt": "Oversized gritty city alley rat mid-scurry at z=0 (110x340x105mm) \u2014 honest low-poly chunkiness (>=12mm on all parts). Hunched brownish-grey leather/velvet 8-facet oval body crouched low over four splayed pink-tan plastic feet touching z=0, pointed wedge snout with pink nose tip and dark bead eyes, twin chunky round circular ears (14mm thick), and a long tapered S-bent segmented pink-tan plastic tail extending along -Y. Materials: leather, velvet, plastic, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      105.0,
+      110.74,
+      339.47
+    ],
+    "world_xyz_mm": [
+      110.74,
+      105.0,
+      339.47
+    ],
+    "tris": 252,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_alley_rat_scurrying.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

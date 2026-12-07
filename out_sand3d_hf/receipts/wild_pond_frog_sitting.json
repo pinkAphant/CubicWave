@@ -1,0 +1,25 @@
+{
+  "id": "wild_pond_frog_sitting",
+  "prompt": "Plump mossy-green blunt-faceted pond frog seated on haunches at z=0 (150x170x115mm). Squat angled 8-facet bright-moss/leaf green glossy_plastic body with pale cream belly, two folded Z-bent hind leg wedges and splayed flat webbed feet resting on z=0, stubby braced front legs, wide smiling wedge jaw, and twin bulging gold-ringed dome eyes perched proudly atop its brow. Materials: leaf, moss, glossy_plastic, plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      115.0,
+      150.0,
+      170.0
+    ],
+    "world_xyz_mm": [
+      150.0,
+      115.0,
+      170.0
+    ],
+    "tris": 260,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_pond_frog_sitting.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

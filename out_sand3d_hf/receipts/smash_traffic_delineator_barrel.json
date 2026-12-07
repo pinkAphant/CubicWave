@@ -1,0 +1,25 @@
+{
+  "id": "smash_traffic_delineator_barrel",
+  "prompt": "Smashable highway orange-and-white striped roadwork delineator drum at z=0 (620x620x1020mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 12 kg). Weighted hexagonal black rubber tire-ring base (d=620, z=0..90), stepped 10-facet bright-orange plastic barrel drum (d=480..410, z=90..940) alternating with two wide white glossy_plastic reflective stripes, and a molded top carry-handle tab with yellow blinking light lens at z=940..1020. Materials: rubber, plastic, glossy_plastic, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      620.0,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1020.0,
+      620.0
+    ],
+    "tris": 284,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_traffic_delineator_barrel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

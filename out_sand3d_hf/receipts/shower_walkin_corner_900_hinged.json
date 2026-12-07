@@ -1,0 +1,27 @@
+{
+  "id": "shower_walkin_corner_900_hinged",
+  "prompt": "900x900mm corner square walk-in glass shower enclosure with real hinged pivot door 920x920x2140mm, wall backs along +X/+Y, door at -Y, floor z=0. Low-curb white ceramic shower tray pan (920x920x90mm, sloped drain recess + chrome drain cover, ceramic #F4F5F6); two ceramic tile-grooved back walls (z=90..2140mm, ceramic #E6EAEB) with chrome mixer valve, soap niche, and overhead rainfall showerhead at z=2020mm; fixed left glass side panel at -X (glass #D8ECEF, opacity 0.32) in chrome U-channel frame; hinged front clear glass door (800x14x1960mm) with chrome vertical bar pull swinging outward via s3d.joint('shower_door', door, kind='revolute', axis='-Z', range=(0, 100)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      920.0,
+      2140.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      2140.0,
+      920.0
+    ],
+    "tris": 468,
+    "nodes": 11,
+    "joints": [
+      "shower_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\shower_walkin_corner_900_hinged.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

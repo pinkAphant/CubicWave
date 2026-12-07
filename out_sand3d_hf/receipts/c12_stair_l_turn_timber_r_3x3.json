@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_l_turn_timber_r_3x3",
+  "prompt": "C12 3000x3000x3000 mm residential right-turn mirror L-staircase seated at z=0: 5 separate `oak` (#be8f58) treads climbing along -X to a 1000x1000 mm corner landing at z=1000 mm, turning 90 degrees right for 10 `oak` treads climbing along +Y to z=3000 mm, white `birch` (#f3f0e8) closed risers, and inner `walnut` (#5e3c24) balustrade.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 564,
+    "nodes": 47,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_l_turn_timber_r_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

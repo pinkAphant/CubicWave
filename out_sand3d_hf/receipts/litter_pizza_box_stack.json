@@ -1,0 +1,27 @@
+{
+  "id": "litter_pizza_box_stack",
+  "prompt": "Stack of two corrugated delivery pizza boxes where the upper box has a real hinged lid at z=0 (420x420x118mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.6 kg). Closed lower box (420x420x56 at z=0..56) rotated 7 deg underneath an upper hollow box tray (420x420x42 at z=56..98, 12mm walls, containing two chunky faceted cheese-and-pepperoni leftover pizza wedges) closed by a hinged red-and-cream lid slab (z=98..118) on rear edge via joint top_lid_hinge (revolute axis -X, range 0..105 deg). Materials: birch, ceramic, painted_metal, foam.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      118.0,
+      420.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      118.0,
+      420.0
+    ],
+    "tris": 80,
+    "nodes": 5,
+    "joints": [
+      "top_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_pizza_box_stack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

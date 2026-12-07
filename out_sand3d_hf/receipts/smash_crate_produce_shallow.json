@@ -1,0 +1,25 @@
+{
+  "id": "smash_crate_produce_shallow",
+  "prompt": "Smashable open-top slatted birch market produce crate at z=0 (540x380x260mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 4 kg). Four triangular birch corner posts (40x40x260), three bottom deck slats, and two tiers of horizontal side/end slats (18mm thick, 30mm gaps between slats) forming an airy open-top orchard box. Materials: birch, pine.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      380.0,
+      540.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      260.0,
+      380.0
+    ],
+    "tris": 240,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_crate_produce_shallow.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

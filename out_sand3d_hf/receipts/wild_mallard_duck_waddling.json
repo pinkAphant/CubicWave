@@ -1,0 +1,25 @@
+{
+  "id": "wild_mallard_duck_waddling",
+  "prompt": "Standing park-path mallard duck mid-waddle at z=0 (230x480x340mm). Two bright-orange triangular webbed plastic feet set asymmetrically at z=0 on short legs supporting a plump boat-shaped grey-brown fabric body with folded blue-accented wing patches, white collar band, emerald-green faceted head, and flat yellow duck bill. Materials: plastic, fabric, leather, leaf, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      229.25,
+      340.0,
+      479.89
+    ],
+    "world_xyz_mm": [
+      229.25,
+      340.0,
+      479.89
+    ],
+    "tris": 304,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_mallard_duck_waddling.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

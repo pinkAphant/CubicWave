@@ -1,0 +1,25 @@
+{
+  "id": "wild_songbird_hopping",
+  "prompt": "Blunt-faceted low-poly songbird caught mid-hop with half-flicked wings at z=0 (180x210x145mm). Feet braced forward on z=0, forward-pitched 8-facet songbird torso (blue-grey fabric back, cream belly), cocked triangular tail plank angled upward 35 deg, two flat faceted wing blades flared 40 deg outward for balance, alert turned head with dark bead eyes, and sharp conical beak. Materials: fabric, leather, plastic, glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      145.0,
+      179.3,
+      210.01
+    ],
+    "world_xyz_mm": [
+      179.3,
+      145.0,
+      210.01
+    ],
+    "tris": 208,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_songbird_hopping.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

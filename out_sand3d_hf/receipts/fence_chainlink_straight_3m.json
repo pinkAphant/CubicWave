@@ -1,0 +1,25 @@
+{
+  "id": "fence_chainlink_straight_3m",
+  "prompt": "C12 modular 3000mm galvanized steel chainlink perimeter fence segment at z=0 (3000x120x2200mm). Two end tubular steel posts (facets(8), d=76, z=0..2200 at x=+-1460) seated in concrete footing collars (120x120x80), top and bottom horizontal steel pipe rails (d=48 at z=2140 and z=120), mid tension bar at z=1100, and bold readable crisscross diagonal steel diamond-lattice bars (16mm thick >= anti-wafer limit, 300mm pitch) spanning cleanly inside the frame. Materials: concrete, steel, brushed_steel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      2200.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2200.0,
+      120.0
+    ],
+    "tris": 532,
+    "nodes": 39,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_straight_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "shower_walkin_open_screen",
+  "prompt": "Open-aperture doorless curbless walk-in shower with fixed glass splash screen 1500x920x2120mm, open 680mm walk-in entry on right front (-Y/+X), floor z=0. Ultra-low 24mm sloped concrete-look shower floor tray with brushed_steel linear slot drain (concrete #B8BBB8, brushed_steel #A8B0B6), back and left tiled walls (ceramic #E5E8E7) with black steel rainfall riser & twin recessed shampoo shelves, and one fixed 820x16x2040mm clear glass screen (glass #D8ECEF, opacity 0.32) braced by an overhead matte steel stabilizer bar (explicit doorless walk-in opening).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      1500.0,
+      2120.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      2120.0,
+      920.0
+    ],
+    "tris": 612,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\shower_walkin_open_screen.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

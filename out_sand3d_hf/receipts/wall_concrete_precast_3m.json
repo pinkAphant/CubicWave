@@ -1,0 +1,25 @@
+{
+  "id": "wall_concrete_precast_3m",
+  "prompt": "Heavy C12 3000mm industrial precast concrete compound perimeter wall at z=0 (3000x340x2600mm). Two grooved concrete H-column piers (340x340x2600 at x=+-1330), thick base plinth beam (z=0..300), four stacked recessed horizontal ribbed concrete wall slabs (2400x200x540 each) slotted into the piers up to z=2460, and a sloped concrete rain coping cap to z=2600. Materials: concrete.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      2600.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2600.0,
+      340.0
+    ],
+    "tris": 324,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wall_concrete_precast_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

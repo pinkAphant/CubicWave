@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_deck_high_3x3",
+  "prompt": "C12 3000x3000x1500 mm elevated rear split-level backyard deck bay seated at z=0 (matches main rambler floor above walk-out basement): four 150x150 mm `pine` (#9a7347) support posts on `concrete` (#8f8f8a) pier blocks, angled 45-degree corner knee braces, double rim joists, and slatted `pine` (#b68957) deck surface at z=1500 mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      3000.0
+    ],
+    "tris": 432,
+    "nodes": 36,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_deck_high_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

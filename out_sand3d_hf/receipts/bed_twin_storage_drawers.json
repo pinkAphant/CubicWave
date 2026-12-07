@@ -1,0 +1,29 @@
+{
+  "id": "bed_twin_storage_drawers",
+  "prompt": "Twin captain's storage bed with three side sliding drawers and bare mattress 1080x2020x920mm, headboard at +Y, drawers open toward -X, floor z=0. Boxed oak platform base (1060x1980x360mm at z=0..360, oak #A67949) cut along the -X side with three real drawer cavities (each 590x560x260mm), plus solid panelled oak headboard (1080x60x920mm at +Y). Three box drawers with recessed finger pulls slide out via s3d.joint('under_drawer_1'|'under_drawer_2'|'under_drawer_3', d, kind='prismatic', axis='-X', range=(0, 420)). Bare chamfered twin mattress (990x1900x220mm at z=360..580, foam #EDE9E0, exact bedding top z=580mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      1080.0,
+      2020.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      920.0,
+      2020.0
+    ],
+    "tris": 248,
+    "nodes": 8,
+    "joints": [
+      "under_drawer_1",
+      "under_drawer_2",
+      "under_drawer_3"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_twin_storage_drawers.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "smash_crate_milk_plastic",
+  "prompt": "Smashable molded red plastic open-top milk crate at z=0 (340x340x290mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 2 kg). Hollow rigid plastic bin (16mm walls, solid bottom floor z=0..20) with reinforced top rim, recessed corner posts, cut side hand-grip slots, and 3x2 vertical grid-window cutouts punched cleanly through each side wall. Materials: plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      290.0,
+      340.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      290.0,
+      340.0
+    ],
+    "tris": 340,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_crate_milk_plastic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

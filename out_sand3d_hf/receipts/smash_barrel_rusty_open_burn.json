@@ -1,0 +1,25 @@
+{
+  "id": "smash_barrel_rusty_open_burn",
+  "prompt": "Open-top rusted street burn barrel at z=0 (590x590x890mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 18 kg). Use facets(12): lidless hollowed rusted steel drum shell (wall 24mm, open top cavity z=260..890) punched around the lower rim with 8 rectangular draft air holes at z=120, filled at z=260..420 with a bed of dark rock/soil ash, charred pine scrap sticks, and glowing orange light ember wedges. Materials: steel, painted_metal, rock, pine, light.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      590.0,
+      590.0,
+      890.0
+    ],
+    "world_xyz_mm": [
+      590.0,
+      890.0,
+      590.0
+    ],
+    "tris": 492,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_barrel_rusty_open_burn.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

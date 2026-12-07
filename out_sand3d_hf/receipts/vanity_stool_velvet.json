@@ -1,0 +1,25 @@
+{
+  "id": "vanity_stool_velvet",
+  "prompt": "Upholstered bedroom vanity stool 440x340x460mm, floor z=0, sized to tuck neatly under vanity_table_mirror_drawers. Four slim tapered brass-tipped birch legs (36x36x370mm, birch #DECDB4, brass #CFA13E tips) supporting a plush chamfered velvet cushion (440x340x90mm at z=370..460, velvet #C48B96).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      440.0,
+      460.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      460.0,
+      340.0
+    ],
+    "tris": 140,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\vanity_stool_velvet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

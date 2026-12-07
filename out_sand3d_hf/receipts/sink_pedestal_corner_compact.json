@@ -1,0 +1,25 @@
+{
+  "id": "sink_pedestal_corner_compact",
+  "prompt": "Compact corner ceramic pedestal sink for half-bath powder rooms 480x480x850mm, perpendicular wall backs at +X/+Y, curved front facing -X/-Y, floor z=0. Slender faceted ceramic pedestal leg (z=0..690mm, ceramic #F4F5F6) supporting a triangular rounded-front basin (480x480x140mm at z=690..830) with real recessed bowl, overflow hole, and corner-mounted single-lever brushed_steel faucet (brushed_steel #A8B0B7).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      480.0,
+      850.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      850.0,
+      480.0
+    ],
+    "tris": 256,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sink_pedestal_corner_compact.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

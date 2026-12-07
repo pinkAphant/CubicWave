@@ -1,0 +1,25 @@
+{
+  "id": "smash_crate_pine_slatted",
+  "prompt": "Iconic smashable diagonal-braced pine cargo shipping crate at z=0 (800x800x800mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 16 kg). Inner pine plank box core (730x730x730 seated at z=35) wrapped on all six faces by flush outer pine frame battens (70x35mm) and one 45-deg diagonal brace plank per side face, cleanly offset by 12mm with zero coplanar overlap. Materials: pine, oak.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      800.0,
+      800.0,
+      800.0
+    ],
+    "world_xyz_mm": [
+      800.0,
+      800.0,
+      800.0
+    ],
+    "tris": 348,
+    "nodes": 29,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_crate_pine_slatted.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

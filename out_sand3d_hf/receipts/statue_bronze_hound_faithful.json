@@ -1,0 +1,25 @@
+{
+  "id": "statue_bronze_hound_faithful",
+  "prompt": "Beloved train-station / plaza loyal bronze dog memorial statue at z=0 (820x1080x1460mm). Two-tier chamfered concrete-and-marble pedestal (820x1080x580) with front brass plaque, carrying a blunt-faceted seated oxidized copper/brass medium hound (z=580..1460) with perked triangular ears, proud chest, stubby paws planted forward, and curled tail tucked against its haunch. Materials: concrete, marble, copper, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      1080.0,
+      1460.0
+    ],
+    "world_xyz_mm": [
+      820.0,
+      1460.0,
+      1080.0
+    ],
+    "tris": 508,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_hound_faithful.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

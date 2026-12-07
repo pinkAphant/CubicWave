@@ -1,0 +1,25 @@
+{
+  "id": "mon_gazebo_lakeside_hex",
+  "prompt": "Hexagonal timber lakeside pavilion gazebo fitting a 3000x3000mm C12 cell at z=0 (h=3600mm). Use facets(6): raised pine deck (d=2900, z=240..360) on 6 concrete pier blocks (220x220x240 at z=0), single pine entry step on +Y (z=0..240), 6 walnut posts (120x120, z=360..2560) with diagonal knee braces, built-in pine perimeter bench seats along 4 sides (z=360..810), and a 6-facet pitched walnut shingle-look roof cone (d=3100, z=2560..3500) crowned by a brass weather-ball cap to z=3600. Materials: concrete, pine, walnut, brass.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3600.0,
+      3000.0
+    ],
+    "tris": 436,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_gazebo_lakeside_hex.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

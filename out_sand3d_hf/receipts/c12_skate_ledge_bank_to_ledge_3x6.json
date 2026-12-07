@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_ledge_bank_to_ledge_3x6",
+  "prompt": "C12 3000x6000x1380 mm street-plaza bank-to-ledge module seated at z=0: 200 mm `concrete` (#d6d2c6) slab rising via a 24-degree smooth concrete bank (2200 mm run to z=1100 mm) directly into a 750 mm wide, 280 mm raised flat concrete grind ledge (top z=1380 mm) running 2800 mm along the upper deck with `brushed_steel` (#b5bcc4) coping on both sides.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1380.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1380.0,
+      6000.0
+    ],
+    "tris": 68,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_ledge_bank_to_ledge_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

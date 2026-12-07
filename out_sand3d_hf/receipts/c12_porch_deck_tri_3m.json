@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_deck_tri_3m",
+  "prompt": "C12 exact 3000 mm equilateral-triangle wrap-around deck corner bay seated at z=0 (exact height 1500*sqrt(3)=2598.076 mm): three corner `concrete` (#8f8f8a) piers, `pine` (#9d7649) triangular rim frame with recessed lattice skirt, and flush `pine` (#b88c5a) deck surface at z=750 mm for 30/60-degree gazebo and wrap-around deck extensions.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      750.0,
+      2598.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      750.0,
+      2598.0
+    ],
+    "tris": 384,
+    "nodes": 31,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_deck_tri_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

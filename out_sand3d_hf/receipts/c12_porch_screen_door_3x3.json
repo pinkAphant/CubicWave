@@ -1,0 +1,27 @@
+{
+  "id": "c12_porch_screen_door_3x3",
+  "prompt": "C12 3000x160x2400 mm screened-in porch entry wall panel seated at z=0: flanking knee-wall/screen wings built as separate members around a clear 920x2080 mm walkthrough opening, and a real lightweight outward-swinging white `birch` (#f3f0e8) framed screen door (lower kick panel, upper dark mesh `glass` #3b4248, `chrome` latch) hinged via `s3d.joint('screen_door_hinge', screen_leaf, kind='revolute', axis='Z', range=(-105, 0))`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      2400.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2400.0,
+      160.0
+    ],
+    "tris": 312,
+    "nodes": 19,
+    "joints": [
+      "screen_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_screen_door_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

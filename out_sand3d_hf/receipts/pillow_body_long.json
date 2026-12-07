@@ -1,0 +1,25 @@
+{
+  "id": "pillow_body_long",
+  "prompt": "Separate full-length hugging body pillow 1320x440x180mm, resting flat at z=0. Long soft-chamfered capsule-profile pillow (s3d.facets(10), fabric #C9B2C2) with slightly narrowed pinched +/-X ends and gently rounded 180mm high torso loft.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      440.0,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      180.0,
+      440.0
+    ],
+    "tris": 252,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pillow_body_long.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}
