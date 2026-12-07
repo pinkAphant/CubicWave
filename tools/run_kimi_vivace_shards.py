@@ -279,7 +279,7 @@ def cmd_verify_batch(args: argparse.Namespace) -> int:
     return 0
 
 
-def build_shard_prompt(shard_idx: int, items: list[dict[str, Any]], thinking: str, sand3d_py: str) -> str:
+def build_shard_prompt(shard_tag: str, items: list[dict[str, Any]], thinking: str, sand3d_py: str) -> str:
     specs_block = "\n".join(
         json.dumps(
             {
@@ -294,7 +294,7 @@ def build_shard_prompt(shard_idx: int, items: list[dict[str, Any]], thinking: st
         for it in items
     )
     id_args = " ".join(it["id"] for it in items)
-    sheet_tag = f"shard_{shard_idx:03d}"
+    sheet_tag = f"shard_{shard_tag}"
 
     return f"""[Thinking effort target: {thinking}. Native Windows workspace in D:\\CubicWave — invoke Python via .py files or `{sand3d_py}`.]
 Build all {len(items)} game-ready KHR `.glb` assets below into `out_sand3d_hf/<id>.py`.
@@ -309,13 +309,13 @@ Build all {len(items)} game-ready KHR `.glb` assets below into `out_sand3d_hf/<i
 4. Inspect the JSON output AND view the single stitched `out_sand3d_hf/contact_sheets/sheet_{sheet_tag}.png` image to verify every passing piece visually matches its prompt (real open legs, cavities, curves, upright orientation, clean proportions).
 5. Repair any failed or visually weak `<id>.py` (up to 2 repair passes, re-running `verify-batch` only on the edited IDs). For any piece still failing after 2 repairs, remove its `out_sand3d_hf/<id>.py` and append its `<id>` to `out_sand3d_hf/escalate_k31.txt`.
 
-SHARD {shard_idx:03d} WORK ORDERS ({len(items)} ITEMS):
+SHARD {shard_tag} WORK ORDERS ({len(items)} ITEMS):
 {specs_block}
 """
 
 
 def _run_one_shard(
-    shard_idx: int,
+    shard_tag: str,
     items: list[dict[str, Any]],
     kimi_bin: str,
     model: str,
@@ -323,10 +323,25 @@ def _run_one_shard(
     sand3d_py: str,
 ) -> dict[str, Any]:
     t0 = time.monotonic()
-    prompt = build_shard_prompt(shard_idx, items, thinking, sand3d_py)
+    # Dynamic pre-flight filter so forward + reverse pincer pools skip items already built or in-flight
+    live_items = [
+        it for it in items
+        if not is_item_done(it["id"]) and not (OUT_DIR / f"{it['id']}.py").is_file()
+    ]
+    if not live_items:
+        return {
+            "shard": shard_tag,
+            "rc": 0,
+            "built": len(items),
+            "total": len(items),
+            "elapsed_s": 0.0,
+            "log": "skipped_already_completed",
+        }
+
+    prompt = build_shard_prompt(shard_tag, live_items, thinking, sand3d_py)
     log_dir = OUT_DIR / "shard_logs"
     log_dir.mkdir(parents=True, exist_ok=True)
-    log_file = log_dir / f"shard_{shard_idx:03d}.log"
+    log_file = log_dir / f"shard_{shard_tag}.log"
 
     # Print mode (`-p`) runs unattended; omit `--auto` because kimi.exe rejects combining them.
     cmd = [kimi_bin]
@@ -381,6 +396,8 @@ def cmd_run(args: argparse.Namespace) -> int:
     kimi_bin = _detect_kimi_bin(args.kimi_bin)
     q = load_queue(args.queue)
     todo = pending_items(q, tier_filter=args.tier)
+    if getattr(args, "reverse", False):
+        todo = list(reversed(todo))
     if args.limit > 0:
         todo = todo[: args.limit]
 
@@ -389,29 +406,36 @@ def cmd_run(args: argparse.Namespace) -> int:
         return 0
 
     shards = [todo[i : i + args.shard_size] for i in range(0, len(todo), args.shard_size)]
-    existing_logs = list((OUT_DIR / "shard_logs").glob("shard_*.log")) if (OUT_DIR / "shard_logs").exists() else []
+    prefix = "r" if getattr(args, "reverse", False) else ""
+    existing_logs = (
+        list((OUT_DIR / "shard_logs").glob(f"shard_{prefix}[0-9]*.log"))
+        if (OUT_DIR / "shard_logs").exists()
+        else []
+    )
     base_idx = len(existing_logs)
     sand3d_py = _detect_sand3d_py()
+    first_tag = f"{prefix}{base_idx:03d}"
+    last_tag = f"{prefix}{base_idx + len(shards) - 1:03d}"
     print(
         f"[vivace-shards] Dispatching {len(todo)} items across {len(shards)} stateless `kimi -p` shards "
-        f"(shards {base_idx:03d}..{base_idx + len(shards) - 1:03d}, shard_size={args.shard_size}, concurrency={args.concurrency}, model={args.model or 'default'}, thinking={args.thinking}, kimi={kimi_bin})",
+        f"(shards {first_tag}..{last_tag}, shard_size={args.shard_size}, concurrency={args.concurrency}, model={args.model or 'default'}, thinking={args.thinking}, kimi={kimi_bin})",
         flush=True,
     )
 
     if args.dry_run:
-        print(f"\n--- SAMPLE SHARD {base_idx:03d} PROMPT ---\n")
-        print(build_shard_prompt(base_idx, shards[0], args.thinking, sand3d_py))
+        print(f"\n--- SAMPLE SHARD {first_tag} PROMPT ---\n")
+        print(build_shard_prompt(first_tag, shards[0], args.thinking, sand3d_py))
         return 0
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.concurrency) as ex:
         futs = [
-            ex.submit(_run_one_shard, base_idx + idx, sh, kimi_bin, args.model, args.thinking, sand3d_py)
+            ex.submit(_run_one_shard, f"{prefix}{base_idx + idx:03d}", sh, kimi_bin, args.model, args.thinking, sand3d_py)
             for idx, sh in enumerate(shards)
         ]
         for fut in concurrent.futures.as_completed(futs):
             res = fut.result()
             print(
-                f"[vivace-shards] Shard {res['shard']:03d} done: {res['built']}/{res['total']} verified in {res['elapsed_s']}s (rc={res['rc']}, log={res['log']})",
+                f"[vivace-shards] Shard {res['shard']} done: {res['built']}/{res['total']} verified in {res['elapsed_s']}s (rc={res['rc']}, log={res['log']})",
                 flush=True,
             )
 
@@ -441,7 +465,8 @@ def main() -> int:
     rn.add_argument("--shard-size", type=int, default=12)
     rn.add_argument("--concurrency", type=int, default=3)
     rn.add_argument("--limit", type=int, default=0, help="Cap total items (e.g. --limit 12 for 1 smoke shard)")
-    rn.add_argument("--dry-run", action="store_true", help="Print shard 000 prompt without invoking kimi")
+    rn.add_argument("--reverse", action="store_true", help="Process pending queue from back to front (pincer swarm)")
+    rn.add_argument("--dry-run", action="store_true", help="Print first shard prompt without invoking kimi")
 
     args = ap.parse_args()
     if args.cmd == "status":
