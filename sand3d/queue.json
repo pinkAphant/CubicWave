@@ -10016,5 +10016,294 @@
       100
     ],
     "joints": []
+  },
+  {
+    "id": "c12_rambler_bsmt_lally_beam_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_lally_beam_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_bsmt_slab_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_slab_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_bsmt_slab_sump_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_slab_sump_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1200
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_bsmt_wall_bulkhead_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_wall_bulkhead_3x3.glb",
+    "dims_mm": [
+      3000,
+      250,
+      3000
+    ],
+    "joints": [
+      "cellar_inner_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_bsmt_wall_egress_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_wall_egress_3x3.glb",
+    "dims_mm": [
+      3000,
+      250,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_bsmt_wall_half_3x1500",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_wall_half_3x1500.glb",
+    "dims_mm": [
+      3000,
+      250,
+      1500
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_bsmt_wall_solid_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_wall_solid_3x3.glb",
+    "dims_mm": [
+      3000,
+      250,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_bsmt_wall_walkout_door_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_wall_walkout_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      250,
+      3000
+    ],
+    "joints": [
+      "bsmt_walkout_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_ceiling_attic_hatch_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_ceiling_attic_hatch_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [
+      "attic_hatch_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_crawlspace_access_3x1200",
+    "family": "c12_architecture",
+    "out": "c12_rambler_crawlspace_access_3x1200.glb",
+    "dims_mm": [
+      3000,
+      250,
+      1200
+    ],
+    "joints": [
+      "crawlspace_hatch_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_crawlspace_wall_3x1200",
+    "family": "c12_architecture",
+    "out": "c12_rambler_crawlspace_wall_3x1200.glb",
+    "dims_mm": [
+      3000,
+      250,
+      1200
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_floor_main_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_floor_main_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_floor_stairwell_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_floor_stairwell_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_garage_apron_6x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_apron_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      160
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_garage_man_door_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_man_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [
+      "garage_man_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_garage_side_wall_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_side_wall_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_garage_slab_3x6",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_slab_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      200
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_garage_storage_wall_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_storage_wall_3x3.glb",
+    "dims_mm": [
+      3000,
+      420,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_hallway_straight_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_hallway_straight_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_part_cased_arch_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_part_cased_arch_3x3.glb",
+    "dims_mm": [
+      3000,
+      140,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_part_door_center_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_part_door_center_3x3.glb",
+    "dims_mm": [
+      3000,
+      140,
+      3000
+    ],
+    "joints": [
+      "int_door_center_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_part_door_left_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_part_door_left_3x3.glb",
+    "dims_mm": [
+      3000,
+      140,
+      3000
+    ],
+    "joints": [
+      "int_door_left_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_part_kitchen_pass_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_part_kitchen_pass_3x3.glb",
+    "dims_mm": [
+      3000,
+      340,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_part_solid_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_part_solid_3x3.glb",
+    "dims_mm": [
+      3000,
+      140,
+      3000
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_roof_eave_overhang_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_roof_eave_overhang_3x3.glb",
+    "dims_mm": [
+      3000,
+      3500,
+      1500
+    ],
+    "joints": []
   }
 ]
