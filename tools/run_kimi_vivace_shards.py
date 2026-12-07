@@ -77,9 +77,20 @@ def is_item_done(piece_id: str) -> bool:
 def pending_items(
     queue: list[dict[str, Any]],
     tier_filter: str = "all",
+    escalated_only: bool = False,
 ) -> list[dict[str, Any]]:
+    esc_ids: set[str] | None = None
+    if escalated_only:
+        esc_p = OUT_DIR / "escalate_k31.txt"
+        esc_ids = {
+            ln.strip()
+            for ln in (esc_p.read_text(encoding="utf-8").splitlines() if esc_p.is_file() else [])
+            if ln.strip()
+        }
     out = []
     for row in queue:
+        if esc_ids is not None and row["id"] not in esc_ids:
+            continue
         if tier_filter != "all" and row.get("tier") != tier_filter:
             continue
         if not is_item_done(row["id"]):
@@ -395,7 +406,7 @@ def cmd_status(args: argparse.Namespace) -> int:
 def cmd_run(args: argparse.Namespace) -> int:
     kimi_bin = _detect_kimi_bin(args.kimi_bin)
     q = load_queue(args.queue)
-    todo = pending_items(q, tier_filter=args.tier)
+    todo = pending_items(q, tier_filter=args.tier, escalated_only=getattr(args, "escalated_only", False))
     if getattr(args, "reverse", False):
         todo = list(reversed(todo))
     if args.limit > 0:
@@ -457,15 +468,16 @@ def main() -> int:
     rn.add_argument("--kimi-bin", default="kimi")
     rn.add_argument(
         "--model",
-        default="kimi-code/kimi-for-coding",
-        help="Kimi Code model alias (e.g. kimi-code/kimi-for-coding [K2.8 Preview] or kimi-code/k3.1-pro)",
+        default="kimi-code/k3.1-pro-highspeed",
+        help="Kimi Code model alias (default: kimi-code/k3.1-pro-highspeed)",
     )
-    rn.add_argument("--thinking", default="low", choices=("off", "low", "medium", "high", "max"))
+    rn.add_argument("--thinking", default="high", choices=("off", "low", "medium", "high", "max"))
     rn.add_argument("--tier", default="all", choices=("all", "7b-auto", "hero-gemini"))
     rn.add_argument("--shard-size", type=int, default=12)
     rn.add_argument("--concurrency", type=int, default=3)
     rn.add_argument("--limit", type=int, default=0, help="Cap total items (e.g. --limit 12 for 1 smoke shard)")
     rn.add_argument("--reverse", action="store_true", help="Process pending queue from back to front (pincer swarm)")
+    rn.add_argument("--escalated-only", action="store_true", help="Run strictly on items listed in out_sand3d_hf/escalate_k31.txt")
     rn.add_argument("--dry-run", action="store_true", help="Print first shard prompt without invoking kimi")
 
     args = ap.parse_args()
