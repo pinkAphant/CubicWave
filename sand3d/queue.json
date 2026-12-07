@@ -9711,5 +9711,133 @@
     "joints": [],
     "tri_budget": 6000,
     "ok": false
+  },
+  {
+    "id": "c12_rambler_bsmt_bulkhead_hood_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_bulkhead_hood_3x3.glb",
+    "dims_mm": [
+      1700,
+      2200,
+      1300
+    ],
+    "joints": [
+      "bulkhead_leaf_l_hinge",
+      "bulkhead_leaf_r_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_bsmt_utility_alcove_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_bsmt_utility_alcove_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "breaker_panel_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_garage_door_double_6x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_door_double_6x3.glb",
+    "dims_mm": [
+      6000,
+      240,
+      3000
+    ],
+    "joints": [
+      "garage_double_raise"
+    ]
+  },
+  {
+    "id": "c12_rambler_garage_door_single_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_door_single_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "garage_single_raise"
+    ]
+  },
+  {
+    "id": "c12_rambler_garage_mudroom_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_garage_mudroom_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "mudroom_yard_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_hallway_tee_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_hallway_tee_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "linen_closet_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_part_closet_double_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_part_closet_double_3x3.glb",
+    "dims_mm": [
+      3000,
+      160,
+      3000
+    ],
+    "joints": [
+      "closet_door_l_hinge",
+      "closet_door_r_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_part_pocket_door_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_part_pocket_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      160,
+      3000
+    ],
+    "joints": [
+      "pocket_door_slide"
+    ]
+  },
+  {
+    "id": "c12_rambler_roof_hip_outer_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_roof_hip_outer_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_rambler_roof_valley_inner_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_roof_valley_inner_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": []
   }
 ]

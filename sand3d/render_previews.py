@@ -13,6 +13,9 @@ import bpy
 import sand3d as s3d
 
 ROOT = Path(__file__).resolve().parent.parent
+PROGRAMS = ROOT / "sand3d" / "programs"
+if str(PROGRAMS) not in sys.path:
+    sys.path.insert(0, str(PROGRAMS))
 OUT = ROOT / "preview"
 OUT.mkdir(exist_ok=True)
 

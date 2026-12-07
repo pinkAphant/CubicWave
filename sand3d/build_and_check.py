@@ -575,10 +575,16 @@ def validate(root, names=None):
     if names is not None:
         tmp = Path(tempfile.mkdtemp(prefix="gltf_validate_only_"))
         for n in names:
-            (tmp / n).symlink_to(root / n)
+            # Real files work on Windows without symlink privilege and prevent the
+            # validator shell from falling back to its default output directory.
+            shutil.copy2(root / n, tmp / n)
         target = tmp
     print(f"\nKhronos glTF-Validator over {target}/:")
     env = {**os.environ, "GLTF_DIR": str(target)}
+    if os.name == "nt":
+        # Python resolves `bash` to WSL on this workstation; explicitly carry the
+        # directory through WSLENV with path translation instead of scanning out/.
+        env["WSLENV"] = ":GLTF_DIR/p" if env.get("WSLENV") else "GLTF_DIR/p"
     if names is not None:
         env["REPORT_OUT"] = ""
     r = subprocess.run(["bash", "tools/validate_external.sh"], cwd=ROOT,
