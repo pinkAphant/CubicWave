@@ -417,7 +417,12 @@ def cmd_run(args: argparse.Namespace) -> int:
         return 0
 
     shards = [todo[i : i + args.shard_size] for i in range(0, len(todo), args.shard_size)]
-    prefix = "r" if getattr(args, "reverse", False) else ""
+    if getattr(args, "escalated_only", False):
+        prefix = "k31_"
+    elif getattr(args, "reverse", False):
+        prefix = "r"
+    else:
+        prefix = ""
     existing_logs = (
         list((OUT_DIR / "shard_logs").glob(f"shard_{prefix}[0-9]*.log"))
         if (OUT_DIR / "shard_logs").exists()
