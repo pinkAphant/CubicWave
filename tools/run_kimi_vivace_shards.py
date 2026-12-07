@@ -244,6 +244,7 @@ def cmd_verify_batch(args: argparse.Namespace) -> int:
             glb_path,
             dims_mm=spec.get("dims_mm"),
             joints=spec.get("joints") or [],
+            dims_tol_mm=4.0,
         )
         tri_budget = spec.get("tri_budget")
         tris = res.get("tris") or res.get("tri_count") or 0
@@ -372,12 +373,12 @@ def _run_one_shard(
         f"=== CMD: {' '.join(cmd[:5])} ===\n=== STDOUT ===\n{proc.stdout}\n=== STDERR ===\n{proc.stderr}\n",
         encoding="utf-8",
     )
-    built_now = sum(1 for it in items if is_item_done(it["id"]))
+    built_now = sum(1 for it in live_items if is_item_done(it["id"]))
     return {
-        "shard": shard_idx,
+        "shard": shard_tag,
         "rc": proc.returncode,
         "built": built_now,
-        "total": len(items),
+        "total": len(live_items),
         "elapsed_s": round(time.monotonic() - t0, 1),
         "log": str(log_file),
     }

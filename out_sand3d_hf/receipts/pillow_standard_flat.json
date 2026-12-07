@@ -1,0 +1,25 @@
+{
+  "id": "pillow_standard_flat",
+  "prompt": "Separate standard sleeping pillow lying flat on mattress 660x480x140mm, base z=0. Soft plump low-poly chamfered loft cushion (s3d.facets(10), fabric #F3F0EA): flat bottom resting flush at z=0, gently pinched perimeter welt flange (24mm wide, 22mm thick at mid-height), rising smoothly to a crowned 140mm center puff.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      142.45,
+      480.0,
+      660.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      142.45,
+      480.0
+    ],
+    "tris": 236,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pillow_standard_flat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

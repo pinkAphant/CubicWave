@@ -19,9 +19,9 @@ Measured live in `D:\CubicWave` (Windows 11, Ryzen 7 9800X3D, 64 GB DDR5, RTX 40
 | --- | --- | --- | --- |
 | **Context Window** | `256K` | `1M` | `1M` |
 | **Vision (`Read` on `.png` renders)** | Text-only in practice (did not inspect `.png` previews; wrote custom `_tmp_glb_bbox.py` scripts to debug extents) | **Native Vision** — reads stitched 4x3 `.png` contact sheets and self-repairs visual defects before finishing | **Native Vision + Frontier 3D Spatial Reasoning** |
-| **25-Item C12 Benchmark Wall-Clock** | `32m 53s` (`9e66762`, `2f54ac1`, `49798ba`) | **`13m 51s` (2.37x faster)** (`a48a59a`, `d707549`, `272d444`) | Hero / Escalation Surgeon (`d5ca7ad`, `578fee4`, `c62054f` + `escalate_k31.txt` sweep) |
-| **25-Item Transcript / Token Footprint** | `1,498 KB` (heavy blind bbox debugging loops) | **`198 KB` (7.5x leaner)** | Medium-heavy at `thinking = high` (`2x` Highspeed credit multiplier, ~2–3x faster token stream) |
-| **Khronos + 9-Gate Compiler Pass Rate** | `25 / 25` (`100%` numeric gate) | **`295 / 300` (`98.3%` across 25 shards)** | **Surgeon tier** (handles 15-joint compound-lock elevators & tilted/compound assemblies) |
+| **25-Item C12 Benchmark Wall-Clock** | `32m 53s` (`~79s/item`) | **`13m 51s` (`~33s/item` C12, `~120–240s/item` complex props)** | **`~30–34s/item` (`136.5s` for 4 hard escalated items incl. 3 compile+vision passes!)** |
+| **25-Item Transcript / Token Footprint** | `1,498 KB` (heavy blind bbox debugging loops) | **`198 KB` (7.5x leaner)** | **`68–81 KB` per 4–5 item escalated shard** (`2x` Highspeed credit multiplier, `~3–5x` faster complex turnaround) |
+| **Khronos + 9-Gate Compiler Pass Rate** | `25 / 25` (`100%` numeric gate) | **`295 / 300` (`98.3%` across 25 shards)** | **Surgeon tier** (`3 / 5` hard K2.8-failed escalated items rescued in `~4.5m` total + 15-joint elevators) |
 | **True Visual Cleanliness (Human Eye Audit)** | **`22 / 25` (`88%`)** — 3 blind bbox hacks slipped past numeric gates | **`~97.5%`** — self-fixed 7 visual bugs in the 25-item run; deletes failed `.py`s rather than shipping box cheats | **Highest spatial ceiling** on multi-joint mechanisms, compound rotations, and exact C12 radial trig |
 
 ---

@@ -1,0 +1,25 @@
+{
+  "id": "mirror_wall_arched_brass",
+  "prompt": "Arched-top brass-framed wall mirror 600x36x980mm, back at +Y, mirror face at -Y. Extruded arch profile (rectangular bottom 600x680mm capped by a 14-facet semicircular arch r=300mm, s3d.facets(14)) in brushed brass rim (24mm wide, 36mm deep, brass #CEA03D) framing an inset reflective mirror glass slab (552x12x932mm, glass #D6E4EC).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      36.0,
+      600.0,
+      980.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      980.0,
+      36.0
+    ],
+    "tris": 196,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mirror_wall_arched_brass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

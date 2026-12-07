@@ -585,6 +585,15 @@ for i in range(len(coplanar_faces)):
         ov_u = min(u1a, u1b) - max(u0a, u0b)
         ov_v = min(v1a, v1b) - max(v0a, v0b)
         if ov_u > 6.0 and ov_v > 6.0:
+            su_a, sv_a = max(u1a - u0a, 1.0), max(v1a - v0a, 1.0)
+            su_b, sv_b = max(u1b - u0b, 1.0), max(v1b - v0b, 1.0)
+            # Exempt orthogonal crossed stile/rail or drawer-wall rim corners (e.g. 16x400 crossing 380x16 -> 16x16 corner)
+            crossed_strips = (
+                (su_a >= 2.0 * sv_a and sv_b >= 2.0 * su_b and ov_u <= su_b + 2.0 and ov_v <= sv_a + 2.0 and min(ov_u, ov_v) <= 90.0)
+                or (sv_a >= 2.0 * su_a and su_b >= 2.0 * sv_b and ov_u <= su_a + 2.0 and ov_v <= sv_b + 2.0 and min(ov_u, ov_v) <= 90.0)
+            )
+            if crossed_strips:
+                continue
             seen_zf_pairs.add(pair_key)
             zfights.append(f"{na} & {nb} share coplanar outer plane (offset one face by >=4mm or trim cleanly)")
 if zfights:

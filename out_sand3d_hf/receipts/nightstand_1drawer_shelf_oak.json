@@ -1,0 +1,27 @@
+{
+  "id": "nightstand_1drawer_shelf_oak",
+  "prompt": "Oak bedside nightstand with 1 real sliding drawer and open lower book cubby 520x440x600mm, front at -Y, floor z=0, top lamp surface z=600mm. Four splayed oak legs (42x42x130mm, oak #A47646); carcass (520x440x470mm at z=130..600) with open lower shelf cavity (470x400x240mm clear at z=155..395) and upper drawer bay (470x410x160mm at z=415..575). Full box drawer with brass knob (brass #C99B3C) slides via s3d.joint('drawer_top', drawer, kind='prismatic', axis='-Y', range=(0, 290)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      520.0,
+      600.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      600.0,
+      440.0
+    ],
+    "tris": 364,
+    "nodes": 11,
+    "joints": [
+      "drawer_top"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\nightstand_1drawer_shelf_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}
