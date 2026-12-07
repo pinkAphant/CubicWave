@@ -6,10 +6,12 @@
 #   "trl>=1.19.0",
 #   "peft>=0.22.0",
 #   "bitsandbytes>=0.50.0",
+#   "flash-linear-attention>=0.6.0",
 #   "datasets",
 #   "accelerate",
-#   "huggingface_hub[hf_transfer]",
+#   "huggingface_hub",
 #   "tiktoken",
+#   "xgrammar",
 #   "sentencepiece",
 #   "protobuf",
 #   "gguf",
@@ -54,7 +56,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-os.environ.setdefault("HF_HUB_ENABLE_HF_TRANSFER", "1")
+os.environ.setdefault("HF_XET_HIGH_PERFORMANCE", "1")
 os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 
 import torch
@@ -419,6 +421,7 @@ def main() -> int:
     ap.add_argument("--sft-only", action="store_true")
     ap.add_argument("--grpo-only", action="store_true")
     ap.add_argument("--resume-lora", default="")
+    ap.add_argument("--adapt-experts", action="store_true", help="Also adapt 3D MoE expert parameters (mlp.experts.gate_up_proj/down_proj) during SFT, then merge before Dr.GRPO")
     ap.add_argument("--merge-bf16", action="store_true")
     ap.add_argument("--s1-epochs", type=float, default=1.5)
     ap.add_argument("--s2-epochs", type=float, default=2.5)
@@ -463,17 +466,51 @@ def main() -> int:
         },
     )
 
-    def to_pc(row: dict[str, Any]) -> dict[str, Any]:
-        m = row["messages"]
-        return {"prompt": m[:-1], "completion": m[-1:]}
+    def _encode_chat(messages: list[dict[str, str]], add_generation_prompt: bool) -> list[int]:
+        try:
+            ids = tok.apply_chat_template(
+                messages,
+                tokenize=True,
+                add_generation_prompt=add_generation_prompt,
+                enable_thinking=False,
+            )
+        except TypeError:
+            ids = tok.apply_chat_template(
+                messages,
+                tokenize=True,
+                add_generation_prompt=add_generation_prompt,
+            )
+        if hasattr(ids, "input_ids"):
+            ids = ids["input_ids"]
+        elif isinstance(ids, dict) and "input_ids" in ids:
+            ids = ids["input_ids"]
+        if ids and isinstance(ids[0], list):
+            ids = ids[0]
+        return [int(x) for x in ids]
 
-    ds = ds.map(to_pc, remove_columns=["messages"])
+    def _to_pretokenized(max_len: int):
+        def _fn(row: dict[str, Any]) -> dict[str, Any]:
+            m = row["messages"]
+            p_ids = _encode_chat(m[:-1], add_generation_prompt=True)
+            full_ids = _encode_chat(m, add_generation_prompt=False)
+            if len(full_ids) > max_len:
+                full_ids = full_ids[:max_len]
+            plen = min(len(p_ids), len(full_ids))
+            mask = [0] * plen + [1] * (len(full_ids) - plen)
+            return {"input_ids": full_ids, "completion_mask": mask}
+        return _fn
+
+    s1_ds = ds["s1"].map(_to_pretokenized(4096), remove_columns=["messages"])
+    s2_train_ds = ds["s2_train"].map(_to_pretokenized(5120), remove_columns=["messages"])
+    s2_valid_ds = ds["s2_valid"].map(_to_pretokenized(5120), remove_columns=["messages"])
     print(
         json.dumps(
             {
-                "s1_rows": len(ds["s1"]),
-                "s2_train_rows": len(ds["s2_train"]),
-                "s2_valid_rows": len(ds["s2_valid"]),
+                "s1_rows": len(s1_ds),
+                "s2_train_rows": len(s2_train_ds),
+                "s2_valid_rows": len(s2_valid_ds),
+                "sample_s1_len": len(s1_ds[0]["input_ids"]),
+                "sample_s1_comp_tokens": sum(s1_ds[0]["completion_mask"]),
             }
         ),
         flush=True,
@@ -481,16 +518,14 @@ def main() -> int:
 
     model = load_model_and_trim_vram(base_repo, use_qlora=args.qlora)
 
-    if args.resume_lora:
-        model = PeftModel.from_pretrained(model, args.resume_lora, is_trainable=True)
-    else:
-        peft_cfg = LoraConfig(
-            r=preset["lora_r"],
-            lora_alpha=preset["lora_alpha"],
-            lora_dropout=0.05,
-            bias="none",
-            task_type="CAUSAL_LM",
-            target_modules=[
+    def _make_lora_cfg(include_experts: bool) -> LoraConfig:
+        cfg_kwargs: dict[str, Any] = {
+            "r": 16 if include_experts else preset["lora_r"],
+            "lora_alpha": 32 if include_experts else preset["lora_alpha"],
+            "lora_dropout": 0.05,
+            "bias": "none",
+            "task_type": "CAUSAL_LM",
+            "target_modules": [
                 "q_proj",
                 "k_proj",
                 "v_proj",
@@ -502,9 +537,19 @@ def main() -> int:
                 "up_proj",
                 "down_proj",
             ],
-            exclude_modules=r".*(visual|vision_tower|mtp|indexer|hyper_connection|\bgate\b|shared_expert_gate).*",
-        )
-        model = get_peft_model(model, peft_cfg)
+            "exclude_modules": r".*(visual|vision_tower|mtp|indexer|hyper_connection|\bgate\b|shared_expert_gate).*",
+        }
+        if include_experts and args.stage == "b":
+            cfg_kwargs["target_parameters"] = [
+                "mlp.experts.gate_up_proj",
+                "mlp.experts.down_proj",
+            ]
+        return LoraConfig(**cfg_kwargs)
+
+    if args.resume_lora:
+        model = PeftModel.from_pretrained(model, args.resume_lora, is_trainable=True)
+    else:
+        model = get_peft_model(model, _make_lora_cfg(include_experts=args.adapt_experts and not args.grpo_only))
     model.print_trainable_parameters()
 
     api = HfApi()
@@ -531,7 +576,7 @@ def main() -> int:
             report_to="none",
             completion_only_loss=True,
         )
-        s1_trainer = SFTTrainer(model=model, args=s1_cfg, train_dataset=ds["s1"], processing_class=tok)
+        s1_trainer = SFTTrainer(model=model, args=s1_cfg, train_dataset=s1_ds, processing_class=tok)
         s1_trainer.train()
 
         print("[v6] === STAGE 2: Multi-Teacher CubicWave + Metropolis KHR + Repair ===", flush=True)
@@ -563,8 +608,8 @@ def main() -> int:
         s2_trainer = SFTTrainer(
             model=model,
             args=s2_cfg,
-            train_dataset=ds["s2_train"],
-            eval_dataset=ds["s2_valid"].select(range(min(16, len(ds["s2_valid"])))) if args.smoke else ds["s2_valid"],
+            train_dataset=s2_train_ds,
+            eval_dataset=s2_valid_ds.select(range(min(16, len(s2_valid_ds)))) if args.smoke else s2_valid_ds,
             processing_class=tok,
         )
         s2_trainer.train()
@@ -585,6 +630,18 @@ def main() -> int:
             print("[v6] PUSHED SFT LORA CHECKPOINT:", out_repo + "-sft-lora", flush=True)
 
     if not args.sft_only:
+        # Per HF PEFT MoE docs: unmerged 3D `target_parameters` LoRA materializes all 256 experts on
+        # autoregressive decode. Merging the SFT expert adapters into BF16 before attaching a lightweight
+        # RLVR LoRA keeps full 256-expert SFT adaptation with zero decode slowdown during Dr.GRPO!
+        if args.adapt_experts and args.stage == "b" and not args.grpo_only and not args.qlora:
+            print("[v6] Merging 256-expert SFT LoRA into BF16 base before Stage-3 Dr.GRPO rollouts...", flush=True)
+            model = model.merge_and_unload()
+            gc.collect()
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+            model = get_peft_model(model, _make_lora_cfg(include_experts=False))
+            model.print_trainable_parameters()
+
         print("[v6] === STAGE 3: Anti-Reward-Hacking Dr.GRPO RLVR (Headless bpy + sand3d 1.7.0) ===", flush=True)
         bundle_dir, grpo_mod = download_reward_bundle(args.data)
         grpo_raw = load_dataset(args.data, data_files={"grpo": "data/grpo_prompts_v6.jsonl"})["grpo"]
@@ -604,11 +661,18 @@ def main() -> int:
                 lines.append(f"Triangle budget: <= {int(tb)} triangles")
             lines.append(f"Specification: {r['prompt']}")
             u_txt = "\n".join(lines)
+            msgs = [
+                {"role": "system", "content": LORA_SFT_SYSTEM},
+                {"role": "user", "content": u_txt},
+            ]
+            try:
+                p_str = tok.apply_chat_template(
+                    msgs, tokenize=False, add_generation_prompt=True, enable_thinking=False
+                )
+            except TypeError:
+                p_str = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
             return {
-                "prompt": [
-                    {"role": "system", "content": LORA_SFT_SYSTEM},
-                    {"role": "user", "content": u_txt},
-                ],
+                "prompt": p_str,
                 "raw_prompt_text": r["prompt"],
             }
 
@@ -622,11 +686,10 @@ def main() -> int:
             per_device_train_batch_size=1,
             gradient_accumulation_steps=4,
             num_generations=4,
-            max_prompt_length=1024,
             max_completion_length=1536 if args.smoke else 2560,
             learning_rate=preset["grpo_lr"],
             lr_scheduler_type="cosine",
-            warmup_steps=1 if args.smoke else 10,
+            warmup_steps=1 if args.smoke else 8,
             beta=0.02,
             optim="paged_adamw_8bit",
             bf16=True,
