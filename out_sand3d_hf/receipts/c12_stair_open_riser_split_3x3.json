@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_open_riser_split_3x3",
+  "prompt": "C12 3000x3000x1500 mm contemporary mid-century open-riser split-level half-flight seated at z=0: twin dark `steel` (#30353b) laser-cut stepped stringers supporting 10 separate 60 mm thick `oak` (#c4945a) treads rising 1500 mm (150 mm rise x 240 mm going, 1250 mm wide) with translucent `glass` (#a8d6f0) side balustrade panels clamped in `brushed_steel` standoffs.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      3000.0
+    ],
+    "tris": 460,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_open_riser_split_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

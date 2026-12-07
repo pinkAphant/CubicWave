@@ -1,0 +1,28 @@
+{
+  "id": "container_20ft_red",
+  "prompt": "Full 20ft ISO crimson painted_metal corrugated shipping container at z=0 (6058x2438x2591mm) with honest walk-in interior and REAL hinged cargo doors (ZERO fake doors). Corner steel ISO twistlock castings at all 8 corners, steel perimeter frame rails, thick oak/pine interior cargo plank floor (z=110..170), corrugated ribbed left/right/front/roof panels (35mm rib depth) enclosing a full hollow interior cavity (5840x2260x2340). Open +X rear frame fitted with twin ribbed steel double cargo doors (each 1140x70x2320) complete with vertical brushed_steel cam locking rods and rubber gasket edges, mounted on joints door_left_hinge (revolute axis Z, range 0..250 deg) and door_right_hinge (revolute axis Z, range -250..0 deg). Materials: painted_metal, steel, brushed_steel, oak, rubber.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2438.0,
+      2591.0,
+      6058.0
+    ],
+    "world_xyz_mm": [
+      6058.0,
+      2591.0,
+      2438.0
+    ],
+    "tris": 1336,
+    "nodes": 92,
+    "joints": [
+      "door_left_hinge",
+      "door_right_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\container_20ft_red.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wild_forest_deer_buck",
+  "prompt": "Tall angular blunt-faceted whitetail forest buck standing alert at z=0 (680x1760x1680mm). Four long slender tapered fawn-brown leather legs ending in dark rubber hooves planted firmly at z=0, streamlined chamfered chest & hindquarters with pale cream fabric underbelly and short flagged white wedge tail, upright alert neck, wedge-snout head with large oval ears, and a crisp symmetric branching multi-tine birch/bone-colored antler rack crowning z=1320..1680. Materials: leather, fabric, rubber, birch, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.39,
+      1680.12,
+      1759.5
+    ],
+    "world_xyz_mm": [
+      680.39,
+      1680.12,
+      1759.5
+    ],
+    "tris": 1008,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_forest_deer_buck.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "mon_art_marble_twist_arch",
+  "prompt": "Faceted twisted white marble ribbon archway sculpture at z=0 (3000x1800x3600mm). Built with s3d.loft along 9 rectangular cross-sections rotating 180 deg from base foot (-1100, 0, z=260) up over a peak at (0, 0, z=3600) and down to (+1100, 0, z=260), anchored onto a dark rock-and-concrete chamfered plinth (3000x1800x260) leaving a 1600mm-wide walk-through void. Materials: marble, rock, concrete.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1800.0,
+      3000.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3600.0,
+      1800.0
+    ],
+    "tris": 1316,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_art_marble_twist_arch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

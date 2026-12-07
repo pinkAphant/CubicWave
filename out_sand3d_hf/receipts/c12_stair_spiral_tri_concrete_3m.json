@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_spiral_tri_concrete_3m",
+  "prompt": "C12 exact 3000 mm equilateral-triangle monolithic concrete bunker spiral stair seated at z=0 (exact height 1500*sqrt(3)=2598.076 mm): heavy 360 mm 12-sided `concrete` (#888782) center core pillar, 15 individual cantilevered wedge `concrete` (#96958f) treads (200 mm rise each, sweeping 240 degrees clockwise around the core) with chamfered noses, plus dark `steel` (#383d44) pipe grab-rail hugging the outer edge.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2598.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      2598.0
+    ],
+    "tris": 1998,
+    "nodes": 33,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_spiral_tri_concrete_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "c12_awning_fabric_retract_3000",
+  "prompt": "C12 3000x1850x460 mm retractable patio/porch striped `fabric` awning seated at z=0: white `aluminium` (#e6e8ea) wall-mounted cassette housing and roller barrel, twin articulated `aluminium` folding projection arms, and a terracotta-and-cream striped `fabric` (#b8563c / #f1eadb) canopy + front valance bar extending outward along -Y via `s3d.joint('awning_extend_slide', canopy_bar, kind='prismatic', axis='Y', range=(-1400, 0))`.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      1850.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      460.0,
+      1850.0
+    ],
+    "tris": 1368,
+    "nodes": 4,
+    "joints": [
+      "awning_extend_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_awning_fabric_retract_3000.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

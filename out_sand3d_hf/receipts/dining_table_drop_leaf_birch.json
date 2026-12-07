@@ -1,0 +1,28 @@
+{
+  "id": "dining_table_drop_leaf_birch",
+  "prompt": "Space-saving birch drop-leaf dining table with twin real hinged folding leaves 1400x820x750mm (extended span), floor z=0, tabletop z=750mm. Central fixed birch trestle table (600x820x750mm, four sturdy square legs + slim center apron, birch #D4B485) with fixed 32mm top slab (600x820x32mm at z=718..750). Two full-depth drop leaves (each 400x820x32mm at x=-500 and x=+500) hinge downward cleanly along +/-X center edges via s3d.joint('leaf_l', ll, kind='revolute', axis='-Y', range=(0, 90)) and s3d.joint('leaf_r', lr, kind='revolute', axis='Y', range=(0, 90)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      750.0,
+      820.0,
+      1400.0
+    ],
+    "world_xyz_mm": [
+      1400.0,
+      750.0,
+      820.0
+    ],
+    "tris": 836,
+    "nodes": 16,
+    "joints": [
+      "leaf_l",
+      "leaf_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dining_table_drop_leaf_birch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

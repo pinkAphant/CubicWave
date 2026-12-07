@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_bowl_cradle_oververt_6x6",
+  "prompt": "C12 6000x6000x3600 mm hero concrete skatepark over-vert cradle dome seated at z=0: 200 mm `concrete` (#d6d2c6) bowl floor rising through a 12-segment faceted hemispherical half-dome shell arching past vertical to an over-vert z=3600 mm concrete crown, braced externally by cast concrete buttress ribs and ringed at the open front arch lip with heavy `steel` (#757d86) coping (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3600.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      3600.0,
+      6000.0
+    ],
+    "tris": 620,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_bowl_cradle_oververt_6x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

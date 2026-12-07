@@ -1,0 +1,28 @@
+{
+  "id": "kit_trash_bin_step",
+  "prompt": "Tall cylindrical brushed_steel (#C4C9CF) kitchen step trash bin (320 mm body dia x 640 mm tall, 16-gon): black plastic (#24272B) base ring, hollow cylindrical bin wall (>=12 mm thick), protruding front foot pedal on revolute joint `step_pedal_hinge` (axis='X', range=(-18, 0)), and domed brushed_steel top lid with rear knuckle on revolute joint `lid_hinge` (axis='X', range=(0, 88)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      356.0,
+      640.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      640.0,
+      356.0
+    ],
+    "tris": 348,
+    "nodes": 6,
+    "joints": [
+      "lid_hinge",
+      "step_pedal_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_trash_bin_step.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

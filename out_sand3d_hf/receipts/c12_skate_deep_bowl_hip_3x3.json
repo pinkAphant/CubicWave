@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_deep_bowl_hip_3x3",
+  "prompt": "C12 3000x3000x2400 mm outer convex 90-degree deep bowl hip corner seated at z=0: intersecting curved `concrete` (#d6d2c6) deep-bowl transitions (200 -> 2400 mm with 400 mm vert) forming a bold skateable 90-degree transfer hip spine capped with mitered `chrome` (#c8d0d8) 60 mm pipe coping (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2400.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2400.0,
+      3000.0
+    ],
+    "tris": 263,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_deep_bowl_hip_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

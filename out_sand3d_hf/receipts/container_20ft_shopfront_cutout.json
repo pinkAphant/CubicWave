@@ -1,0 +1,28 @@
+{
+  "id": "container_20ft_shopfront_cutout",
+  "prompt": "Converted 20ft shipping-container street-market & diner shopfront booth at z=0 (6058x2780x2680mm). Teal painted_metal corrugated container shell with hollow walk-in interior, birch interior floor & back counter shelf, interior warm overhead light bar, and a massive 3400x1200mm serving cutout sliced into the +Y front wall with a projecting pine customer bar ledge (z=1020) and real upward-swinging corrugated steel awning hatch on top edge (joint awning_hatch_hinge, revolute axis X, range 0..95 deg). Right end of +Y face has a real 920x2060 cut entry doorway with hinged steel-and-glass personnel door (joint side_door_hinge, revolute axis Z, range 0..110 deg). Materials: painted_metal, steel, pine, birch, glass, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2680.0,
+      2780.0,
+      6058.0
+    ],
+    "world_xyz_mm": [
+      6058.0,
+      2680.0,
+      2780.0
+    ],
+    "tris": 1224,
+    "nodes": 89,
+    "joints": [
+      "awning_hatch_hinge",
+      "side_door_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\container_20ft_shopfront_cutout.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

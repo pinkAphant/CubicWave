@@ -1,0 +1,25 @@
+{
+  "id": "statue_bronze_rearing_horse",
+  "prompt": "Dramatic bronze rearing horse monument centered on a 1800x3000mm plinth at z=0 (h=3850mm). Massive stepped concrete-and-marble monument base (1800x3000, z=0..1280) with molded cornice and brass side plaques. Blunt-faceted oxidized copper/brass stallion rearing at a 42-deg angle (z=1280..3850): powerful angled hind legs and sweeping thick faceted tail grounded firmly into the plinth top for structural solidity, broad faceted barrel chest, arched neck with jagged mane ridge, flared angular muzzle, and twin tucked bent forelegs raised dramatically in mid-air. Materials: concrete, marble, copper, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1800.0,
+      3000.0,
+      3846.85
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      3846.85,
+      3000.0
+    ],
+    "tris": 1056,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_rearing_horse.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

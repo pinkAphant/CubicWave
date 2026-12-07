@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_vert_extension_3x3",
+  "prompt": "C12 3000x3000x2100 mm raised vert-extension quarter-pipe seated at z=0 (snaps flush beside 1500 mm `skate_qp_3x3` to create a 600 mm elevated extension lip!): `concrete` (#d6d2c6) 16-segment transition (R=1500 mm + 400 mm vertical face to z=2100 mm deck), angled chamfered side cheek walls stepping down cleanly toward 1500 mm neighbors, and elevated 60 mm `chrome` coping (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2100.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2100.0,
+      3000.0
+    ],
+    "tris": 628,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_vert_extension_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

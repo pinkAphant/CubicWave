@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_deep_bowl_wall_3x3",
+  "prompt": "C12 3000x3000x2400 mm deep competition skate-bowl straight wall seated at z=0 (extends `c12_skatepark` 200 mm slab datum): extruded 16-segment curved `concrete` (#d6d2c6) transition (R=1800 mm from z=200 to z=2000 mm plus 400 mm true vertical wall to z=2400 mm deck), cobalt `ceramic` (#0077e6) pool-tile band beneath lip, and 12-sided bullnose pale `concrete` (#ebe8df) pool coping blocks (`PIECE_META colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2400.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2400.0,
+      3000.0
+    ],
+    "tris": 532,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_deep_bowl_wall_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

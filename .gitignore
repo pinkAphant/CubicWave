@@ -227,6 +227,7 @@ out_sand3d/*.glb
 out_sand3d/*.png
 out_sand3d_hf/*.glb
 out_sand3d_hf/*.png
+out_sand3d_hf/.locks/
 out_sand3d_hf/contact_sheets/
 out_sand3d_hf/shard_logs/
 out/**/*.png

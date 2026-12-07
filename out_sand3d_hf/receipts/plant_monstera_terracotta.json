@@ -1,0 +1,25 @@
+{
+  "id": "plant_monstera_terracotta",
+  "prompt": "Lush floor potted Monstera deliciosa house plant in terracotta pot 680x680x1080mm, floor z=0. Flared 12-facet terracotta clay pot and drip saucer (d_top=300mm h=290mm, s3d.facets(12), ceramic #B85B3C) filled with domed dark soil mound (soil #3E2B1E); 9 thick radiating arched cylindrical stems (d=16mm, leaf #2E6A36) emerging directly from soil and holding large chunky 12mm-thick stylized heart-shaped split-lobe fenestrated leaf blades (leaf #347A3E and #296331, every leaf physically touching its stem tip so nothing floats).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      680.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      1080.0,
+      680.0
+    ],
+    "tris": 1320,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_monstera_terracotta.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

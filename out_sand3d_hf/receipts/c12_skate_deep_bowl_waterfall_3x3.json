@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_deep_bowl_waterfall_3x3",
+  "prompt": "C12 3000x3000x1100 mm bowl-floor waterfall transition ramp seated at z=0: sweeping S-curved `concrete` (#d6d2c6) pool-floor drop smoothly connecting a shallow-end floor datum (z=1100 mm, matching 1500 mm shallow bowl bottom raised 900 mm above deep floor) down to the deep-end slab (z=200 mm) with smooth rolled crest and transition toe (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1100.0,
+      3000.0
+    ],
+    "tris": 104,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_deep_bowl_waterfall_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

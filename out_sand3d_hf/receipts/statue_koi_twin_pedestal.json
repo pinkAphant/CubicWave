@@ -1,0 +1,25 @@
+{
+  "id": "statue_koi_twin_pedestal",
+  "prompt": "Twin spiraling marble & oxidized-copper koi pillar sculpture at z=0 (1100x1100x1920mm). Octagonal stepped marble pedestal (d=1100, z=0..680) supporting a central faceted blue-water wave spire around which two opposing curved faceted koi fish (one cream marble, one patina copper) ascend nose-to-tail to z=1920. Materials: marble, copper, water, concrete.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      1100.0,
+      1920.0
+    ],
+    "world_xyz_mm": [
+      1100.0,
+      1920.0,
+      1100.0
+    ],
+    "tris": 636,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_koi_twin_pedestal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

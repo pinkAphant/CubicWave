@@ -1,0 +1,25 @@
+{
+  "id": "kit_soup_can_single",
+  "prompt": "Chunky pantry tin soup can (76 mm dia x 112 mm, 12-gon facets): brushed_steel (#CFD4DA) top and bottom rolled end chimes with recessed pull-tab boss on top, wrapped around the middle with split crimson plastic (#C9322B) upper label and cream (#F3EEE2) lower label cylinders.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      79.0,
+      79.0,
+      114.0
+    ],
+    "world_xyz_mm": [
+      79.0,
+      114.0,
+      79.0
+    ],
+    "tris": 124,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_soup_can_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

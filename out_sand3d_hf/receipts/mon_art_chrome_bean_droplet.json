@@ -1,0 +1,25 @@
+{
+  "id": "mon_art_chrome_bean_droplet",
+  "prompt": "Reflective chrome faceted civic bean-arch sculpture on a 6000x3000mm C12 plaza pad at z=0 (h=3400mm). Two bulbous 16-facet chrome ovoid lobes planted firmly on a flush dark concrete pad (z=0..120) at x=+-1700 arching together into a thick faceted chrome kidney bridge (z=1800..3400), leaving a clean 2200mm-wide x 1800mm-high walk-under archway through the center. Materials: chrome, concrete.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3400.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      3400.0,
+      3000.0
+    ],
+    "tris": 408,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_art_chrome_bean_droplet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

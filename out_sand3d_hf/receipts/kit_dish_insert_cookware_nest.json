@@ -1,0 +1,25 @@
+{
+  "id": "kit_dish_insert_cookware_nest",
+  "prompt": "Open-air pre-arranged lower-shelf cookware nest (480 x 360 x 180 mm, no enclosure): heavy dark steel (#2D3035) skillet seated at z=0 on the left with a brushed_steel (#C8CDD3) saucepan nested squarely inside it, paired beside an enameled painted_metal (#C9342B) soup pot on the right; all handles angled inward to fit a 500 mm shelf bay.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      177.76,
+      356.67,
+      477.0
+    ],
+    "world_xyz_mm": [
+      477.0,
+      177.76,
+      356.67
+    ],
+    "tris": 484,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_dish_insert_cookware_nest.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

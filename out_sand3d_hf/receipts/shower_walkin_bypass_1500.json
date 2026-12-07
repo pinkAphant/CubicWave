@@ -1,0 +1,28 @@
+{
+  "id": "shower_walkin_bypass_1500",
+  "prompt": "1500x900mm wide tub-replacement walk-in shower with twin bypass sliding glass doors 1520x920x2140mm, front at -Y, floor z=0. White ceramic recessed shower pan (1520x920x90mm, ceramic #F4F5F6) with integrated corner bench seat (360x360x450mm at +X/+Y), three light marble-slab surround walls (marble #E8E5DF) and chrome rainfall showerhead + mixer valve; brushed_steel top and bottom twin bypass tracks (brushed_steel #B2BAC0) carrying two overlapping glass doors (each 750x14x1950mm, glass #D8ECEF, opacity 0.32) via s3d.joint('door_slide_l', dl, kind='prismatic', axis='X', range=(0, 700)) and s3d.joint('door_slide_r', dr, kind='prismatic', axis='-X', range=(0, 700)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      1520.0,
+      2140.0
+    ],
+    "world_xyz_mm": [
+      1520.0,
+      2140.0,
+      920.0
+    ],
+    "tris": 556,
+    "nodes": 13,
+    "joints": [
+      "door_slide_l",
+      "door_slide_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\shower_walkin_bypass_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

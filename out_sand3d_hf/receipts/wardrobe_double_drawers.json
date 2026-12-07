@@ -1,0 +1,30 @@
+{
+  "id": "wardrobe_double_drawers",
+  "prompt": "Double-door wardrobe with two bottom sliding drawers 1160x600x2060mm, front at -Y, floor z=0. Painted light birch carcass (birch #E6E0D5) with oak crown cap (oak #A47647): lower section (z=70..560mm) cut with two full-width drawer cavities (each 1100x540x215mm) housing sliding drawers via s3d.joint('drawer_top'|'drawer_bottom', d, kind='prismatic', axis='-Y', range=(0, 380)); upper hanging section (z=580..1980mm, clear 1110x550x1380mm) fitted with chrome rod at z=1720mm and upper shelf at z=1790mm, closed by twin hinged doors via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.0,
+      1160.0,
+      2060.0
+    ],
+    "world_xyz_mm": [
+      1160.0,
+      2060.0,
+      600.0
+    ],
+    "tris": 508,
+    "nodes": 15,
+    "joints": [
+      "door_l",
+      "door_r",
+      "drawer_bottom",
+      "drawer_top"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wardrobe_double_drawers.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

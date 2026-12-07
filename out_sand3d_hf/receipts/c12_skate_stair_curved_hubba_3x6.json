@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_stair_curved_hubba_3x6",
+  "prompt": "C12 3000x6000x1920 mm wide plaza 8-step stair with sweeping curved outer hubba ledge seated at z=0: 8 individual `concrete` (#d4d0c5) steps climbing from z=200 to z=1500 mm bordered along +X by a faceted 8-segment curved `concrete` (#c5c1b6) hubba ledge sweeping gently outward and capped with segmented `chrome` (#c8d0d8) grind trim (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1920.53,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1920.53,
+      6000.0
+    ],
+    "tris": 492,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_stair_curved_hubba_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

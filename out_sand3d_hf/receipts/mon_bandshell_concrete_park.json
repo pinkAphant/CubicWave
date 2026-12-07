@@ -1,0 +1,27 @@
+{
+  "id": "mon_bandshell_concrete_park",
+  "prompt": "Mid-century brutalist concrete amphitheater bandshell on a 9000x6000mm C12 stage footprint at z=0 (h=5200mm). Raised concrete stage deck (9000x5200x900) with twin front corner concrete step flights (z=0..900) and dark oak stage flooring inset (z=880..920). Four nested tapered concrete acoustic arch ribs stepping forward and wider from back wall (y=-2800, h=3200) to front proscenium arch (y=1200, w=8600, h=5200) creating a genuine hollow acoustic shell. Include a rear concrete equipment alcove with a real 1000x2100 aperture and hinged steel backstage door (joint backstage_door_hinge, revolute axis Z, range 0..100 deg) plus ceiling-hung warm light bars. Materials: concrete, oak, steel, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      5200.0,
+      6000.0,
+      9000.0
+    ],
+    "world_xyz_mm": [
+      9000.0,
+      5200.0,
+      6000.0
+    ],
+    "tris": 1104,
+    "nodes": 34,
+    "joints": [
+      "backstage_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_bandshell_concrete_park.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

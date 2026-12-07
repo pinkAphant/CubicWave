@@ -1,0 +1,25 @@
+{
+  "id": "kit_spice_rack_tiered",
+  "prompt": "Two-tier open birch (#D4AE7C) countertop spice rack (300 x 140 x 220 mm) with side cheeks, retaining rails, and 8 seated 8-gon glass (#D9ECEF) spice jars (4 on lower shelf, 4 on upper shelf) containing distinct turmeric-gold, paprika-red, herb-green, and peppercorn-brown internal spice cores with black plastic caps.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      220.0,
+      300.0
+    ],
+    "world_xyz_mm": [
+      300.0,
+      220.0,
+      140.0
+    ],
+    "tris": 616,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_spice_rack_tiered.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

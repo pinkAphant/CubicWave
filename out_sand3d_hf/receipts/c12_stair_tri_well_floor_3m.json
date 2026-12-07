@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_tri_well_floor_3m",
+  "prompt": "C12 exact 3000 mm equilateral-triangle upper stairwell landing floor seated at z=0 (exact plan 3000 x 1500*sqrt(3)=2598.076 mm): 200 mm `oak` (#be8f58) / `pine` floor slab occupying only the 120-degree upper landing sector (leaving a genuine 240-degree open spiral stairwell void so stacked triangle spiral stairs pass through uncapped!) edged along the drop-off with a 1000 mm tall `walnut` (#5e3c24) protective guardrail.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1198.73,
+      2598.5,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1198.73,
+      2598.5
+    ],
+    "tris": 440,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_tri_well_floor_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

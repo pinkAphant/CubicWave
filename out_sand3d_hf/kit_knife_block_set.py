@@ -20,9 +20,9 @@ def build():
         col = i % 3
         x = -38 + col * 38
         if row == 0:
-            z0, hh = 130, 110
+            z0, hh = 138, 106
         else:
-            z0, hh = 95, 80
+            z0, hh = 104, 78
         rz = (-12 + col * 12) if row == 0 else (-8 + col * 8)
         y0 = -80 if row == 0 else -68
         handle = s3d.material(s3d.box("knife_handle_%d" % i, 24, 20, hh), *WALNUT)

@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_pedalboard",
+  "prompt": "Sloped black painted_metal (#26292E) slatted guitar effects pedalboard seated at z=0 (540 x 300 x 104 mm) loaded with 5 chunky stompbox effects pedals firmly mounted atop the rails in vivid overdrive-yellow (#E8BE34), distortion-orange (#E66A2C), chorus-blue (#3478C4), fuzz-crimson (#C6322E), and reverb-silver (#C4C9CF), each with chrome footswitch, 3 tiny knobs, and glowing status LED.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      104.0,
+      300.0,
+      540.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      104.0,
+      300.0
+    ],
+    "tris": 492,
+    "nodes": 41,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_pedalboard.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "statue_koi_fountain_leap",
+  "prompt": "Ornamental leaping koi fountain sculpture at z=0 (1800x1800x2150mm). Octagonal scalloped marble catch basin (facets(8), d=1800, z=0..580, cut hollow to z=180) filled with a clear blue water disc. From a central faceted rock mound rises a dynamic C-arched leaping marble & gilded-brass koi fish (z=480..2020) built via curved multi-section loft with swept pectoral/dorsal fins, split caudal fan tail anchored into the water mound, and a curved translucent water spout arching from its open mouth back into the basin. Materials: marble, rock, brass, water.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1800.0,
+      1800.0,
+      2147.68
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      2147.68,
+      1800.0
+    ],
+    "tris": 886,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_koi_fountain_leap.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

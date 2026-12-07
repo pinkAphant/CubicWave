@@ -1,0 +1,28 @@
+{
+  "id": "blind_vertical_c12_3000",
+  "prompt": "Exact C12 3000mm picture-window split-draw vertical blinds 3000x120x2200mm, centered on a 3m C12 window bay, wall back at +Y. 3000mm aluminium headrail track and mitered valance (aluminium #E5E8EC, z=2120..2200); left and right louver banks (14 vertical vanes each, 100x12x2100mm, fabric #DFD9CE) gliding sideways outward along the rail via s3d.joint('slats_slide_l', bank_l, kind='prismatic', axis='-X', range=(0, 1100)) and s3d.joint('slats_slide_r', bank_r, kind='prismatic', axis='X', range=(0, 1100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      2200.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2200.0,
+      120.0
+    ],
+    "tris": 416,
+    "nodes": 4,
+    "joints": [
+      "slats_slide_l",
+      "slats_slide_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_vertical_c12_3000.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

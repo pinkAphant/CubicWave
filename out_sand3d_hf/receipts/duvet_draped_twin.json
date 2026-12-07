@@ -1,0 +1,25 @@
+{
+  "id": "duvet_draped_twin",
+  "prompt": "Separate draped quilted comforter/duvet for a twin bed 1160x1560x320mm, folded back at +Y head end to expose pillows/sheets, lower skirt hangs to z=0. Hollow overhanging U-saddle shell (40mm thick lofty top deck at z=240..320mm over mattress, 35mm thick side/foot skirts hanging down +/-X and -Y to z=0 with gentle faceted drape folds, fabric #4F6E8A) with a 180mm folded-back cuff collar along +Y exposing contrasting lining (fabric #EAE5DB).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      1160.0,
+      1560.0
+    ],
+    "world_xyz_mm": [
+      1160.0,
+      320.0,
+      1560.0
+    ],
+    "tris": 492,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\duvet_draped_twin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

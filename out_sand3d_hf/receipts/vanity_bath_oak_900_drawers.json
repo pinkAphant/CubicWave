@@ -1,0 +1,30 @@
+{
+  "id": "vanity_bath_oak_900_drawers",
+  "prompt": "900mm warm oak bathroom vanity with sink, twin hinged doors, and two side drawers 920x500x940mm, front at -Y, floor z=0. Oak cabinet on four 110mm legs (oak #A57848): left 600mm under-sink bay (clear 560x440x650mm) closed by twin hinged doors via s3d.joint('door_l'|'door_r', d, kind='revolute', axis='-Z'/'Z', range=(0, 100)); right 280mm drawer column cut for two real sliding toiletry drawers via s3d.joint('drawer_top'|'drawer_bottom', dr, kind='prismatic', axis='-Y', range=(0, 320)). White marble countertop slab (920x500x40mm at z=810..850, marble #ECE9E2) with offset left recessed ceramic bowl and tall brushed brass faucet (brass #CCA03D to z=940).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      504.0,
+      920.0,
+      940.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      940.0,
+      504.0
+    ],
+    "tris": 1428,
+    "nodes": 14,
+    "joints": [
+      "door_l",
+      "door_r",
+      "drawer_bottom",
+      "drawer_top"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\vanity_bath_oak_900_drawers.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

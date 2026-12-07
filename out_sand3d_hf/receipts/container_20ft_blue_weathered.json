@@ -1,0 +1,28 @@
+{
+  "id": "container_20ft_blue_weathered",
+  "prompt": "Weathered navy-blue 20ft ISO shipping container at z=0 (6058x2438x2591mm) with honest hollow walk-in interior, forklift pockets cut through the lower side sill rails, pine cargo deck floor, corrugated blue painted_metal side/roof walls with rust-brown steel corner patches, and twin real outward-swinging corrugated steel rear cargo doors with dual vertical cam bars mounted via joints door_left_hinge (revolute axis Z, range 0..250 deg) and door_right_hinge (revolute axis Z, range -250..0 deg). Materials: painted_metal, steel, brushed_steel, pine, rubber.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2438.0,
+      2591.0,
+      6058.0
+    ],
+    "world_xyz_mm": [
+      6058.0,
+      2591.0,
+      2438.0
+    ],
+    "tris": 1464,
+    "nodes": 96,
+    "joints": [
+      "door_left_hinge",
+      "door_right_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\container_20ft_blue_weathered.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

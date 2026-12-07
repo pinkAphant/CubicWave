@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_phoenix_spire",
+  "prompt": "Rising stylized marble-and-brass civic phoenix spire at z=0 (1680x1280x3100mm). Stepped dark concrete plinth (1280x1280x560), faceted flame-wedge brass ember nest (z=560..1080) from which an angular white marble bird body ascends vertically with sharply swept-up flame-notched geometric wings spanning x=+-840 and crested beak pointing skyward to z=3100. Materials: concrete, brass, marble.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1280.0,
+      1680.0,
+      3100.0
+    ],
+    "world_xyz_mm": [
+      1680.0,
+      3100.0,
+      1280.0
+    ],
+    "tris": 840,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_phoenix_spire.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

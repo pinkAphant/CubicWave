@@ -1,0 +1,28 @@
+{
+  "id": "kit_toaster_4slice",
+  "prompt": "Wide pastel painted_metal (#88C5BC retro mint) 4-slice family toaster with chrome (#DCE0E6) top plate and four cut parallel bread slots, two rotary browning dials, and two independent front carriage knobs on prismatic joints `lever_left_slide` and `lever_right_slide` (axis='Z', range=(-70, 0)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      204.0,
+      292.0,
+      320.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      204.0,
+      292.0
+    ],
+    "tris": 328,
+    "nodes": 10,
+    "joints": [
+      "lever_left_slide",
+      "lever_right_slide"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_toaster_4slice.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

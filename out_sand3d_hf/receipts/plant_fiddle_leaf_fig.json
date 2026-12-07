@@ -1,0 +1,25 @@
+{
+  "id": "plant_fiddle_leaf_fig",
+  "prompt": "Tall Fiddle-Leaf Fig indoor tree in matte white ceramic pot on short oak legs 660x660x1480mm, floor z=0. Cylindrical matte white ceramic planter (d=320mm h=320mm seated at z=120..440 on a 4-legged oak cradle stand, ceramic #F2EFEA, oak #A57848) with dark soil; slender forked bark trunk (d=38mm, bark #6A4B33) rising to z=1180mm carrying 12 broad violin-shaped faceted glossy green leaves (each 180..240mm long x 12mm thick, leaf #2B6633) anchored directly onto twigs.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      660.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      1480.0,
+      660.0
+    ],
+    "tris": 1300,
+    "nodes": 35,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_fiddle_leaf_fig.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

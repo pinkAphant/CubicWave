@@ -1,0 +1,25 @@
+{
+  "id": "statue_bronze_bear_upright",
+  "prompt": "Roaring upright bronze grizzly bear park monument on a faceted rock cairn at z=0 (1320x1280x2740mm). Stepped polygonal rock mound base (d=1320, z=0..680), bulky blunt-faceted oxidized copper/brass bear standing on heavy hind legs (z=680..2740) with broad hunched shoulders, raised swatting forelimbs, small round ears, and roaring blocky snout. Materials: rock, concrete, copper, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1280.0,
+      1320.0,
+      2740.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      2740.0,
+      1280.0
+    ],
+    "tris": 1520,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_bear_upright.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

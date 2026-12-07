@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_bowl_pool_stairs_3x3",
+  "prompt": "C12 3000x3000x1500 mm backyard drained-pool shallow-end corner with recessed pool steps seated at z=0: 1500 mm curved `concrete` (#d6d2c6) bowl corner featuring four stepped curved concrete pool-entry stairs descending into the corner, cobalt `ceramic` (#0077e6) waterline tile mosaic, bullnose pool coping, and a bent `chrome` (#ccd4dc) pool grab handrail (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      3002.9,
+      3002.9
+    ],
+    "world_xyz_mm": [
+      3002.9,
+      1500.0,
+      3002.9
+    ],
+    "tris": 390,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_bowl_pool_stairs_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "c12_win_bay_corner_wrap_3x3",
+  "prompt": "C12 3000x3000x3000 mm contemporary mid-century corner-wrapping panoramic window wall seated at z=0: L-shaped exterior wall with 500 mm `concrete` plinth, dark `aluminium` (#2d3238) slender corner post at (-1400,-1400), two huge wrap-around fixed `glass` (#a0d2ee) panoramic bays (z=750..2450 mm) meeting flush at the corner, plus one lower horizontal top-hinged awning vent sash along the -Y face (`s3d.joint('corner_awning_hinge', awning_sash, kind='revolute', axis='X', range=(0, 38))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 246,
+    "nodes": 14,
+    "joints": [
+      "corner_awning_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_bay_corner_wrap_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

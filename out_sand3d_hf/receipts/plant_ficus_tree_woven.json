@@ -1,0 +1,25 @@
+{
+  "id": "plant_ficus_tree_woven",
+  "prompt": "Tall indoor braided-trunk Ficus tree in woven-ribbed planter basket 720x720x1620mm, floor z=0. Ribbed cylindrical woven-style pine basket planter with side carry loops (d=360mm h=340mm, s3d.facets(12), pine #B98E59) filled with soil (soil #3E2B1E); twin intertwined faceted bark trunks rising from z=300 to z=960mm (bark #6E4E35) branching into four bark boughs crowned by 9 overlapping faceted leafy canopy clusters (s3d.facets(8), leaf #2F6E38 and #3E8245).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      720.0,
+      720.0,
+      1620.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      1620.0,
+      720.0
+    ],
+    "tris": 1212,
+    "nodes": 31,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_ficus_tree_woven.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "toilet_one_piece_modern",
+  "prompt": "Modern skirted one-piece low-profile ceramic toilet 400x680x690mm, bowl front at -Y, back flush at +Y, floor z=0. Smooth continuous skirted ceramic body (ceramic #F5F6F7) rising cleanly from z=0 to bowl rim z=420mm (hollowed basin w/ water #82C8DF at z=250mm) and integrated low rear tank (390x190x270mm at z=420..690) with dual-flush chrome top push-buttons (chrome #CFD6DD). Separate oval ring seat (glossy_plastic #FAFBFB) via s3d.joint('seat_hinge', seat, kind='revolute', axis='X', range=(0, 95)) and flat slim lid via s3d.joint('lid_hinge', lid, kind='revolute', axis='X', range=(0, 98)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      400.0,
+      680.0,
+      690.0
+    ],
+    "world_xyz_mm": [
+      400.0,
+      690.0,
+      680.0
+    ],
+    "tris": 528,
+    "nodes": 9,
+    "joints": [
+      "lid_hinge",
+      "seat_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\toilet_one_piece_modern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kit_plate_stack_mixed",
+  "prompt": "Two-tier shelf stack of 4 cream ceramic (#F4EFE4) 270 mm dinner plates (z=0..68 mm) directly topped by 3 stacked 210 mm terracotta-rimmed ceramic (#D97C54) salad plates (z=64..110 mm, physically nested with zero air gaps), 12-gon facets and >=10 mm solid rim thickness throughout.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      108.0,
+      270.0,
+      270.0
+    ],
+    "world_xyz_mm": [
+      270.0,
+      108.0,
+      270.0
+    ],
+    "tris": 464,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_plate_stack_mixed.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

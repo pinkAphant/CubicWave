@@ -1,0 +1,25 @@
+{
+  "id": "kit_colander_pasta",
+  "prompt": "Vintage enameled painted_metal (#428B8A teal) pasta colander (230 mm bowl dia x 132 mm, 16-gon): circular pedestal base foot ring at z=0, hollowed hemispherical strainer bowl (>=10 mm wall with recessed drain-dimple ring accents), rolled rim, and twin sturdy loop ear handles spanning 280 mm wide.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      135.0,
+      230.0,
+      278.0
+    ],
+    "world_xyz_mm": [
+      278.0,
+      135.0,
+      230.0
+    ],
+    "tris": 328,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_colander_pasta.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

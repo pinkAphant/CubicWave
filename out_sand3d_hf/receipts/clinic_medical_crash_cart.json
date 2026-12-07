@@ -1,0 +1,30 @@
+{
+  "id": "clinic_medical_crash_cart",
+  "prompt": "Red rolling hospital emergency medical crash cart seated at z=0 (740x540x1080 mm): crimson painted_metal (#C82828) castered cabinet with rubber corner bumpers, chrome side push handle, oxygen tank side cradle, top plastic tray carrying a white-and-blue cardiac defibrillator monitor with glowing green ECG light (#38F078) screen, and 4 real front-sliding supply drawers on s3d.joint('crash_drawer_1', ..., kind='prismatic', axis='-Y', range=(0, 340)), s3d.joint('crash_drawer_2', ..., kind='prismatic', axis='-Y', range=(0, 340)), s3d.joint('crash_drawer_3', ..., kind='prismatic', axis='-Y', range=(0, 340)), and s3d.joint('crash_drawer_4', ..., kind='prismatic', axis='-Y', range=(0, 340)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      540.0,
+      740.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      740.0,
+      1080.0,
+      540.0
+    ],
+    "tris": 980,
+    "nodes": 28,
+    "joints": [
+      "crash_drawer_1",
+      "crash_drawer_2",
+      "crash_drawer_3",
+      "crash_drawer_4"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_medical_crash_cart.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

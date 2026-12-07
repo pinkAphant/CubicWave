@@ -1,0 +1,27 @@
+{
+  "id": "hol_jack_o_lantern",
+  "prompt": "Hollowed carved Halloween jack-o-lantern pumpkin (280 x 280 x 260 mm): ribbed orange gourd shell hollowed cleanly via s3d.cut with deeply cut triangular eyes, nose, and toothy zig-zag grin exposing a warm glowing amber candle core light (#FFA726) seated inside at the floor, topped by a separate carved stem cap with gnarly bark (#5C4126) stalk on prismatic joint `lid_lift` (axis='Z', range=(0, 90)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      280.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      260.0,
+      280.0
+    ],
+    "tris": 668,
+    "nodes": 4,
+    "joints": [
+      "lid_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_jack_o_lantern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

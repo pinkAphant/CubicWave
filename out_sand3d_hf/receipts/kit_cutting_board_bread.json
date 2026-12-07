@@ -1,0 +1,25 @@
+{
+  "id": "kit_cutting_board_bread",
+  "prompt": "Long walnut (#664125) paddle bread cutting board (440 x 200 x 24 mm) with rounded grip handle and hanging hole, topped by a chunky domed crusty artisan bread loaf in warm foam/ceramic-matte sand (#C98F49) with two loose 16 mm bread slices leaning squarely against the loaf at z=24 mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      124.0,
+      200.0,
+      436.0
+    ],
+    "world_xyz_mm": [
+      436.0,
+      124.0,
+      200.0
+    ],
+    "tris": 272,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_cutting_board_bread.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

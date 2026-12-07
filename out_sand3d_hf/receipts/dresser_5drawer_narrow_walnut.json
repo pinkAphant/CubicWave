@@ -1,0 +1,31 @@
+{
+  "id": "dresser_5drawer_narrow_walnut",
+  "prompt": "Narrow five-drawer vertical walnut lingerie/bedroom chest 640x460x1280mm, front at -Y, floor z=0, top z=1280mm. Four tapered walnut legs (44x44x120mm, walnut #5A3A22); tall slim carcass (640x460x1160mm at z=120..1280) cut with five stacked drawer bays (each 580x420x200mm). Five full box drawers with brass tab pulls (brass #CFA13E) slide forward via s3d.joint('drawer_1'..'drawer_5', d, kind='prismatic', axis='-Y', range=(0, 300)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      640.0,
+      1280.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      1280.0,
+      460.0
+    ],
+    "tris": 868,
+    "nodes": 18,
+    "joints": [
+      "drawer_1",
+      "drawer_2",
+      "drawer_3",
+      "drawer_4",
+      "drawer_5"
+    ],
+    "physics_joints": 5,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dresser_5drawer_narrow_walnut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

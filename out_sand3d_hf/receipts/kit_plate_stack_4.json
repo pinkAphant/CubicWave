@@ -1,0 +1,25 @@
+{
+  "id": "kit_plate_stack_4",
+  "prompt": "Neat countertop stack of 4 identical chunky ceramic (#F5F2EB) 270 mm dinner plates built in a loop with 16-gon facets: bottom plate seated at z=0, each upper plate overlapping its seat at +16 mm Z step (total 74 mm tall), with subtle alternating warm-cream and pale-blue (#CFE0EA) ceramic rims; all plates >=10 mm thick.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      74.0,
+      272.0,
+      272.0
+    ],
+    "world_xyz_mm": [
+      272.0,
+      74.0,
+      272.0
+    ],
+    "tris": 320,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_plate_stack_4.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

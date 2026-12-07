@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_deep_bowl_corner_sq_3x3",
+  "prompt": "C12 3000x3000x2400 mm 90-degree deep competition bowl inside corner seated at z=0 (joins perpendicular `c12_skate_deep_bowl_wall_3x3` modules): joined perpendicular 16-segment curved `concrete` (#d6d2c6) bowl transitions (R=1800 mm + 400 mm vertical face to z=2400 mm deck), continuous L-shaped cobalt `ceramic` (#0077e6) tile band, and bullnose pool coping (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2400.0,
+      3001.94,
+      3001.94
+    ],
+    "world_xyz_mm": [
+      3001.94,
+      2400.0,
+      3001.94
+    ],
+    "tris": 618,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_deep_bowl_corner_sq_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

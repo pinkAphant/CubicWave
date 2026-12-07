@@ -1,0 +1,25 @@
+{
+  "id": "inst_audio_mixer_8ch",
+  "prompt": "Tabletop 8-channel analog studio recording mixer console seated at z=0 (460 x 380 x 118 mm): sloped dark painted_metal (#2A2E35) wedge body with rubber end bumpers, 8 parallel vertical channel strips each with color-coded EQ knobs (teal, ochre, crimson) and white sliding fader caps, top XLR input jack bar, and twin warm glowing amber light (#FFD470) VU meter windows.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      119.16,
+      380.0,
+      464.0
+    ],
+    "world_xyz_mm": [
+      464.0,
+      119.16,
+      380.0
+    ],
+    "tris": 564,
+    "nodes": 35,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_audio_mixer_8ch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "plant_fern_boston_pedestal",
+  "prompt": "Lush arching Boston fern in glazed ceramic pot 640x640x740mm, floor z=0. Fluted sage ceramic planter bowl (d=280mm h=280mm, s3d.facets(12), ceramic #7D9285) with dark soil crown (soil #3E2B1E); 16 radiating arching stepped-chevron frond blades (arranged in two tiers of 8, 12mm thick faceted leaf clusters arching cleanly outward and downward from the center soil crown, leaf #468C3F and #5AA34E).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      640.0,
+      640.0,
+      740.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      740.0,
+      640.0
+    ],
+    "tris": 1396,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_fern_boston_pedestal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

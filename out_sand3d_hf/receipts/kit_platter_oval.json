@@ -1,0 +1,25 @@
+{
+  "id": "kit_platter_oval",
+  "prompt": "Large oval ceramic (#F7F4EE) serving platter (360 x 240 x 32 mm): lofted or extruded 16-gon ellipse base (280 x 170 x 12 mm) supporting a flared elliptical dish rim (360 x 240 x 20 mm) with carved shallow center basin (>=12 mm solid floor) and raised navy ceramic (#26456E) pinstripe rim.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      32.0,
+      240.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      32.0,
+      240.0
+    ],
+    "tris": 124,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_platter_oval.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

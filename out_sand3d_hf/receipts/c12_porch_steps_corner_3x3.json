@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_steps_corner_3x3",
+  "prompt": "C12 3000x3000x750 mm L-shaped wrap-around cascading corner porch steps seated at z=0: 5 tiered 90-degree mitered L-shaped `pine` (#b88c5a) tread courses (each 150 mm rise x 280 mm deep, separate solid per step) stepping smoothly down from the (+X,+Y) 750 mm corner porch deck toward both -X and -Y yard approaches.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      750.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      750.0,
+      3000.0
+    ],
+    "tris": 92,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_steps_corner_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

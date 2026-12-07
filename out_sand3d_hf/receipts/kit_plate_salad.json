@@ -1,0 +1,25 @@
+{
+  "id": "kit_plate_salad",
+  "prompt": "Small Kolmo salad and dessert plate (210 mm dia, 22 mm tall, z=0 base): 16-gon ceramic (#EFE6D5) foot ring (126 mm dia x 10 mm) joined below a flared dish profile (210 mm top dia, 12 mm high) with shallow center depression keeping >=10 mm minimum wall thickness and sage ceramic (#7D9B76) outer lip.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      22.0,
+      212.0,
+      212.0
+    ],
+    "world_xyz_mm": [
+      212.0,
+      22.0,
+      212.0
+    ],
+    "tris": 112,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_plate_salad.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

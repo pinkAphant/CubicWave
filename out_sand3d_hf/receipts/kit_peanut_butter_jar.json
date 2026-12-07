@@ -1,0 +1,25 @@
+{
+  "id": "kit_peanut_butter_jar",
+  "prompt": "Stubby cylindrical pantry peanut butter jar (96 mm dia x 144 mm, 12-gon): tan-brown plastic (#AD733D) body with sky-blue (#3B7EC2) wrap label collar, recessed neck groove, and chunky ribbed crimson glossy_plastic (#C9332D) screw cap.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      98.0,
+      98.0,
+      144.0
+    ],
+    "world_xyz_mm": [
+      98.0,
+      144.0,
+      98.0
+    ],
+    "tris": 116,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_peanut_butter_jar.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

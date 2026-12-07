@@ -1,0 +1,25 @@
+{
+  "id": "wild_forest_deer_doe",
+  "prompt": "Graceful antlerless blunt-faceted whitetail forest doe grazing peacefully at z=0 (480x1680x1180mm). Four slender fawn-brown leather legs with dark hooves grounded at z=0, trim body with cream belly & white rump wedge, graceful long neck angled downward 45 deg so the slender wedge muzzle hovers cleanly at z=140 above grass level, and twin large splayed leaf-shaped ears. Materials: leather, fabric, rubber, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      1180.0,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      1180.0,
+      1680.0
+    ],
+    "tris": 812,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_forest_deer_doe.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

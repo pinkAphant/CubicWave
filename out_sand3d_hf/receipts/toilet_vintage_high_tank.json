@@ -1,0 +1,28 @@
+{
+  "id": "toilet_vintage_high_tank",
+  "prompt": "Vintage Victorian high-tank pull-chain toilet 480x680x1980mm, front at -Y, wall back at +Y, floor z=0. Fluted ceramic pedestal and hollowed round bowl (z=0..410mm, s3d.facets(12), ceramic #F2EFE8, water #7CC1D9); tall brass vertical flush pipe (d=36mm, z=410..1620mm, brass #CCA03D) ascending into an oak-clad high wall tank (480x220x360mm at z=1620..1980, oak #8F6038) with hanging brass flush arm and ceramic pull handle at z=1240mm. Separate oak-finish toilet ring seat via s3d.joint('seat_hinge', seat, kind='revolute', axis='X', range=(0, 95)) and solid oak lid via s3d.joint('lid_hinge', lid, kind='revolute', axis='X', range=(0, 98)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      680.0,
+      1980.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      1980.0,
+      680.0
+    ],
+    "tris": 688,
+    "nodes": 10,
+    "joints": [
+      "lid_hinge",
+      "seat_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\toilet_vintage_high_tank.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

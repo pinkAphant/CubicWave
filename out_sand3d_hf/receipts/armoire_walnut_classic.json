@@ -1,0 +1,29 @@
+{
+  "id": "armoire_walnut_classic",
+  "prompt": "Heirloom walnut armoire cabinet with stepped crown, twin doors, and base drawer 1080x560x1960mm, front at -Y, floor z=0. Carved bracket feet (z=0..110mm), lower drawer compartment (z=110..360mm) with sliding blanket drawer via s3d.joint('drawer_bottom', d, kind='prismatic', axis='-Y', range=(0, 360)); upper double-door body (z=360..1860mm, clear interior 1020x500x1460mm with 3 removable-look shelves at z=720, 1080, 1440mm) topped by a stepped cornice crown (z=1860..1960mm). Twin raised-panel walnut doors with ornate brass keyplate pulls (brass #CFA13E) hinge via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      1080.0,
+      1960.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      1960.0,
+      560.0
+    ],
+    "tris": 1324,
+    "nodes": 21,
+    "joints": [
+      "door_l",
+      "door_r",
+      "drawer_bottom"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\armoire_walnut_classic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

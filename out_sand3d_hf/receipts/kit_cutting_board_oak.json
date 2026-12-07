@@ -1,0 +1,25 @@
+{
+  "id": "kit_cutting_board_oak",
+  "prompt": "Thick butcher-block oak (#B3834E) countertop cutting board (380 x 260 x 28 mm) built from alternating warm oak and walnut (#6B4628) end-grain strips, chamfered top edges, carved perimeter juice channel, and oval handle cutout through one end.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      29.0,
+      260.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      29.0,
+      260.0
+    ],
+    "tris": 120,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_cutting_board_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

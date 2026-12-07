@@ -1,0 +1,25 @@
+{
+  "id": "kit_pitcher_water",
+  "prompt": "Countertop faceted 12-gon glass (#CBE7ED) water pitcher (140 mm body dia x 240 mm tall) with thick solid base, hollowed interior holding a cool blue water (#7CC4DF) fill cylinder, wedge pouring spout lip on -X, and thick 18 mm glass loop handle fused onto +X.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      194.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      194.0,
+      240.0,
+      140.0
+    ],
+    "tris": 272,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_pitcher_water.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

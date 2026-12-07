@@ -1,0 +1,28 @@
+{
+  "id": "toilet_wall_hung_compact",
+  "prompt": "Wall-hung compact ceramic toilet bowl with concealed-tank flush plate 380x560x420mm, wall mount face at +Y, front at -Y. Cantilevered smooth faceted ceramic D-bowl (s3d.facets(12), ceramic #F4F5F6) with real deep interior cavity and interior water disc (water #80C6DD). Separate hinged ring seat (glossy_plastic #F8F9FA) via s3d.joint('seat_hinge', seat, kind='revolute', axis='X', range=(0, 95)) and hinged solid cover lid via s3d.joint('lid_hinge', lid, kind='revolute', axis='X', range=(0, 98)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      420.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      420.0,
+      560.0
+    ],
+    "tris": 372,
+    "nodes": 6,
+    "joints": [
+      "lid_hinge",
+      "seat_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\toilet_wall_hung_compact.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

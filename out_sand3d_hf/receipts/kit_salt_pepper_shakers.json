@@ -1,0 +1,25 @@
+{
+  "id": "kit_salt_pepper_shakers",
+  "prompt": "Paired square retro diner glass (#D8EDF0) salt and pepper shakers (each 48 x 48 x 94 mm, filled with snow #F5F5F2 salt core and dark soil #36302B pepper core, topped with domed chrome #DCE0E6 caps) seated snugly in a recessed walnut (#684326) table tray with center chrome ring handle.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      74.0,
+      108.0,
+      132.0
+    ],
+    "world_xyz_mm": [
+      132.0,
+      108.0,
+      74.0
+    ],
+    "tris": 268,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_salt_pepper_shakers.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

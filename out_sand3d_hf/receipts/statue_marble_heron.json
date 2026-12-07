@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_heron",
+  "prompt": "Tall graceful faceted marble heron sculpture at z=0 (820x960x2180mm). Octagonal marble pondside plinth (d=820, z=0..560) with a cluster of vertical faceted marble reed stalks bracing a slender standing heron leg (plus one tucked-up second leg), plump teardrop faceted torso (z=1160..1580), folded wing plates, sweeping S-curved neck loft, sleek crest plume, and long pointed dagger beak reaching z=2180. Materials: marble, concrete.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      960.0,
+      2180.0
+    ],
+    "world_xyz_mm": [
+      820.0,
+      2180.0,
+      960.0
+    ],
+    "tris": 688,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_heron.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

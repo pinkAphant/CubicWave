@@ -1,0 +1,25 @@
+{
+  "id": "duvet_draped_queen",
+  "prompt": "Separate draped puffy duvet comforter for a queen bed 1720x1700x360mm, folded-back cuff at +Y, side drape skirts reach z=0. Hollow overhanging saddle volume (50mm thick quilted loft top at z=265..360mm, sculpted corner folds draping cleanly down +/-X and -Y edges, fabric #5D7060) with a folded 200mm collar cuff at +Y showing crisp white percale lining (fabric #F2EFE9).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      1700.8,
+      1721.6
+    ],
+    "world_xyz_mm": [
+      1721.6,
+      360.0,
+      1700.8
+    ],
+    "tris": 580,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\duvet_draped_queen.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

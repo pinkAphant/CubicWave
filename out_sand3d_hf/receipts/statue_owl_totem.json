@@ -1,0 +1,25 @@
+{
+  "id": "statue_owl_totem",
+  "prompt": "Tall stylized carved owl totem monument at z=0 (960x960x3450mm). Heavy octagonal rock-and-concrete footing pad (d=960, z=0..320), vertical 10-facet dark walnut totem trunk (d=580, z=320..3200) dressed with bold proud geometric relief carvings: layered notched birch/oak stacked wing chevrons wrapping the sides, beaked forest-spirit lower mask face at z=1100, huge wide-eyed faceted horned owl head crowning z=2200..3450 with recessed concentric brass eye rings, projecting hooked beak wedge, and splayed diagonal ear-tuft crests. Materials: concrete, rock, walnut, oak, birch, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      960.0,
+      3450.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      3450.0,
+      960.0
+    ],
+    "tris": 892,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_owl_totem.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

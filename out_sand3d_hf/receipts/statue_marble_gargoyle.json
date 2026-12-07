@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_gargoyle",
+  "prompt": "Crouched horned marble gargoyle sentinel perched on a corbelled ledge plinth at z=0 (960x1180x1320mm). Stepped chamfered concrete-and-marble roof coping plinth (840x980x320), hunched muscular blunt-faceted marble body leaning forward over clenched clawed forepaws, snarling boxy jaw with twin swept back horns, barbed tail wrapping the base, and jagged folded triangular bat-wings rising to z=1320. Mountable on parapet ledges or plaza pillars. Materials: marble, concrete.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      963.25,
+      1180.3,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      963.25,
+      1320.0,
+      1180.3
+    ],
+    "tris": 1248,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_gargoyle.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

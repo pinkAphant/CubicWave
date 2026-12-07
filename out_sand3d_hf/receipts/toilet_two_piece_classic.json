@@ -1,0 +1,28 @@
+{
+  "id": "toilet_two_piece_classic",
+  "prompt": "Classic two-piece white ceramic residential toilet 440x700x780mm, bowl front at -Y, cistern back at +Y, floor z=0. Sculpted 12-facet ceramic pedestal base and real hollowed elongated bowl (z=0..410mm, s3d.facets(12), ceramic #F4F5F6, water #7EC4DC disc inside trap bowl at z=240mm); rear rectangular chamfered cistern tank (440x200x370mm at z=410..780) with beveled tank cap and chrome side flush lever (chrome #CED5DC). Separate oval open-ring toilet seat (360x440x24mm at z=410..434, glossy_plastic #F8F9FA) hinged at rear bowl deck via s3d.joint('seat_hinge', seat, kind='revolute', axis='X', range=(0, 95)); separate solid oval toilet lid (365x445x22mm at z=434..456) hinged coaxially via s3d.joint('lid_hinge', lid, kind='revolute', axis='X', range=(0, 98)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      702.74,
+      780.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      780.0,
+      702.74
+    ],
+    "tris": 656,
+    "nodes": 8,
+    "joints": [
+      "lid_hinge",
+      "seat_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\toilet_two_piece_classic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

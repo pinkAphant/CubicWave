@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_deep_bowl_corner_tri_3m",
+  "prompt": "C12 exact 3000 mm equilateral-triangle 60-degree deep bowl corner seated at z=0 (exact height 1500*sqrt(3)=2598.076 mm): curved `concrete` (#d6d2c6) bowl transition sweeping cleanly up to z=2400 mm vertical rim with cobalt `ceramic` (#0077e6) tile stripe and `chrome` (#c8d0d8) 60 mm tubular grind coping for clover and kidney bowl layouts (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2400.0,
+      2598.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2400.0,
+      2598.0
+    ],
+    "tris": 474,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_deep_bowl_corner_tri_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

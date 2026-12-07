@@ -1,0 +1,27 @@
+{
+  "id": "tech_turntable_hifi",
+  "prompt": "Classic hi-fi belt-drive vinyl record turntable (440 x 360 x 148 mm): chunky walnut (#6C4628) plinth on 4 rubber isolation feet, spun aluminium (#D4D9DF) 16-gon platter topped by a 10 mm black glossy_plastic (#1D1F24) LP disc with red label, chrome S-shaped tonearm + counterweight + headshell resting on the right deck, speed knob, and a clear glass (#DCEFF2) boxed dust cover with >=10 mm frame walls on rear revolute joint `dust_cover_hinge` (axis='X', range=(0, 72)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      148.0,
+      360.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      148.0,
+      360.0
+    ],
+    "tris": 344,
+    "nodes": 16,
+    "joints": [
+      "dust_cover_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_turntable_hifi.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

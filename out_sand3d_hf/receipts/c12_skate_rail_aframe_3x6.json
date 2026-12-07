@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_rail_aframe_3x6",
+  "prompt": "C12 3000x6000x1380 mm symmetrical A-frame street funbox with up-flat-down rail and side ledge seated at z=0: 200 mm `concrete` (#d6d2c6) base slab carrying opposing 22-degree launch/landing ramps meeting a 1600 mm flat tabletop at z=920 mm, crowned centrally by a 3-segment up-flat-down `chrome` (#ccd4dc) 60 mm round grind rail peaking at z=1380 mm and flanked on -X by a matching up-flat-down `concrete` + `brushed_steel` grind ledge.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1380.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1380.0,
+      6000.0
+    ],
+    "tris": 800,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_rail_aframe_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

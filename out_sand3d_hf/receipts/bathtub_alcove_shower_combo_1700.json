@@ -1,0 +1,27 @@
+{
+  "id": "bathtub_alcove_shower_combo_1700",
+  "prompt": "Complete 1700mm alcove tub-and-shower surround enclosure with sliding curtain 1700x780x2120mm, open front at -Y, floor z=0. Glossy white alcove bathtub base (1700x780x540mm, real hollowed interior bowl, ceramic #F5F6F7) with three ceramic tile-grooved surround walls (z=540..2120mm, ceramic #EAECEB) including two carved recessed shampoo niches (320x90x320mm), chrome tub spout, valve handle, and angled showerhead at z=1960mm on -X end wall. Chrome tension rod at z=2000mm carries a pleated fabric shower curtain panel (fabric #DDE5EA) sliding horizontally via s3d.joint('shower_curtain_slide', curtain, kind='prismatic', axis='X', range=(0, 1050)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      780.0,
+      1700.0,
+      2120.0
+    ],
+    "world_xyz_mm": [
+      1700.0,
+      2120.0,
+      780.0
+    ],
+    "tris": 1090,
+    "nodes": 11,
+    "joints": [
+      "shower_curtain_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bathtub_alcove_shower_combo_1700.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

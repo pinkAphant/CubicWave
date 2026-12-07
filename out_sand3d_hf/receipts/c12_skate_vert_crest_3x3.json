@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_vert_crest_3x3",
+  "prompt": "C12 3000x3000x2700 mm arched vertical headwall extension seated at z=0 (extends a 1500 mm quarter-pipe into an iconic skatepark arched vert crest!): 16-segment `concrete` (#d6d2c6) transition rising smoothly to z=1500 mm then continuing vertically into a 1200 mm tall faceted semi-circular concrete crest wall capped with curved `painted_metal` (#cc3a2b) coping (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2699.97,
+      3000.0,
+      3000.5
+    ],
+    "world_xyz_mm": [
+      3000.5,
+      2699.97,
+      3000.0
+    ],
+    "tris": 844,
+    "nodes": 33,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_vert_crest_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

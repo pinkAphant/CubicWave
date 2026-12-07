@@ -34,6 +34,7 @@ import os
 import re
 import shutil
 import subprocess
+import threading
 import sys
 import time
 from pathlib import Path
@@ -327,6 +328,24 @@ SHARD {shard_tag} WORK ORDERS ({len(items)} ITEMS):
 """
 
 
+_LAUNCH_STAGGER_LOCK = threading.Lock()
+_LAST_LAUNCH_TS = 0.0
+
+
+def _try_claim_item(piece_id: str) -> Path | None:
+    """Atomically claim an in-flight item across parallel worker pools via O_CREAT|O_EXCL."""
+    locks_dir = OUT_DIR / ".locks"
+    locks_dir.mkdir(parents=True, exist_ok=True)
+    lock_path = locks_dir / f"{piece_id}.lock"
+    try:
+        fd = os.open(str(lock_path), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        os.write(fd, str(os.getpid()).encode("ascii"))
+        os.close(fd)
+        return lock_path
+    except FileExistsError:
+        return None
+
+
 def _run_one_shard(
     shard_tag: str,
     items: list[dict[str, Any]],
@@ -336,11 +355,18 @@ def _run_one_shard(
     sand3d_py: str,
 ) -> dict[str, Any]:
     t0 = time.monotonic()
-    # Dynamic pre-flight filter so forward + reverse pincer pools skip items already built or in-flight
-    live_items = [
-        it for it in items
-        if not is_item_done(it["id"]) and not (OUT_DIR / f"{it['id']}.py").is_file()
-    ]
+    # Dynamic pre-flight filter with atomic lockfiles so parallel pools never duplicate work
+    # while allowing failed Pass-1 drafts (which have a .py on disk without a .glb) to be retried.
+    live_items: list[dict[str, Any]] = []
+    claimed_locks: list[Path] = []
+    for it in items:
+        if is_item_done(it["id"]):
+            continue
+        lk = _try_claim_item(it["id"])
+        if lk is not None:
+            claimed_locks.append(lk)
+            live_items.append(it)
+
     if not live_items:
         return {
             "shard": shard_tag,
@@ -351,38 +377,56 @@ def _run_one_shard(
             "log": "skipped_already_completed",
         }
 
-    prompt = build_shard_prompt(shard_tag, live_items, thinking, sand3d_py)
-    log_dir = OUT_DIR / "shard_logs"
-    log_dir.mkdir(parents=True, exist_ok=True)
-    log_file = log_dir / f"shard_{shard_tag}.log"
+    try:
+        prompt = build_shard_prompt(shard_tag, live_items, thinking, sand3d_py)
+        log_dir = OUT_DIR / "shard_logs"
+        log_dir.mkdir(parents=True, exist_ok=True)
+        log_file = log_dir / f"shard_{shard_tag}.log"
 
-    # Print mode (`-p`) runs unattended; omit `--auto` because kimi.exe rejects combining them.
-    cmd = [kimi_bin]
-    if model:
-        cmd.extend(["-m", model])
-    cmd.extend(["--output-format", "stream-json", "-p", prompt])
+        # Print mode (`-p`) runs unattended; omit `--auto` because kimi.exe rejects combining them.
+        cmd = [kimi_bin]
+        if model:
+            cmd.extend(["-m", model])
+        cmd.extend(["--output-format", "stream-json", "-p", prompt])
 
-    env = {**os.environ, "KIMI_CODE_PERMISSION_MODE_REMINDER": "0"}
-    proc = subprocess.run(
-        cmd,
-        cwd=ROOT,
-        env=env,
-        capture_output=True,
-        text=True,
-    )
-    log_file.write_text(
-        f"=== CMD: {' '.join(cmd[:5])} ===\n=== STDOUT ===\n{proc.stdout}\n=== STDERR ===\n{proc.stderr}\n",
-        encoding="utf-8",
-    )
-    built_now = sum(1 for it in live_items if is_item_done(it["id"]))
-    return {
-        "shard": shard_tag,
-        "rc": proc.returncode,
-        "built": built_now,
-        "total": len(live_items),
-        "elapsed_s": round(time.monotonic() - t0, 1),
-        "log": str(log_file),
-    }
+        env = {
+            **os.environ,
+            "KIMI_CODE_PERMISSION_MODE_REMINDER": "0",
+            "KIMI_LOOP_MAX_STEPS_PER_TURN": "300",
+        }
+        # Stagger Windows kimi.exe launches by 0.5s so minidb (shardCount=16) and projects.json
+        # never hit NTFS atomic-rename collisions at high concurrency.
+        global _LAST_LAUNCH_TS
+        with _LAUNCH_STAGGER_LOCK:
+            now = time.monotonic()
+            wait_s = 0.5 - (now - _LAST_LAUNCH_TS)
+            if wait_s > 0:
+                time.sleep(wait_s)
+            _LAST_LAUNCH_TS = time.monotonic()
+
+        proc = subprocess.run(
+            cmd,
+            cwd=ROOT,
+            env=env,
+            capture_output=True,
+            text=True,
+        )
+        log_file.write_text(
+            f"=== CMD: {' '.join(cmd[:5])} ===\n=== STDOUT ===\n{proc.stdout}\n=== STDERR ===\n{proc.stderr}\n",
+            encoding="utf-8",
+        )
+        built_now = sum(1 for it in live_items if is_item_done(it["id"]))
+        return {
+            "shard": shard_tag,
+            "rc": proc.returncode,
+            "built": built_now,
+            "total": len(live_items),
+            "elapsed_s": round(time.monotonic() - t0, 1),
+            "log": str(log_file),
+        }
+    finally:
+        for lk in claimed_locks:
+            lk.unlink(missing_ok=True)
 
 
 def cmd_status(args: argparse.Namespace) -> int:
@@ -423,6 +467,8 @@ def cmd_run(args: argparse.Namespace) -> int:
         prefix = "k31_"
     elif args.tier == "hero-gemini":
         prefix = "h"
+    elif args.tier == "7b-auto" and getattr(args, "reverse", False):
+        prefix = "ar"
     elif getattr(args, "reverse", False):
         prefix = "r"
     else:
@@ -485,7 +531,7 @@ def main() -> int:
         default="kimi-code/k3.1-pro-highspeed",
         help="Kimi Code model alias (default: kimi-code/k3.1-pro-highspeed)",
     )
-    rn.add_argument("--thinking", default="high", choices=("off", "low", "medium", "high", "max"))
+    rn.add_argument("--thinking", default="low", choices=("off", "low", "medium", "high", "max"))
     rn.add_argument("--tier", default="all", choices=("all", "7b-auto", "hero-gemini"))
     rn.add_argument("--shard-size", type=int, default=12)
     rn.add_argument("--concurrency", type=int, default=3)

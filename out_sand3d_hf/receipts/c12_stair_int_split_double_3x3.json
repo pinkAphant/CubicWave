@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_int_split_double_3x3",
+  "prompt": "C12 3000x3000x3000 mm iconic American split-level dual half-flight stair core seated at z=0: 1000 mm deep front entry landing deck at z=1500 mm (y=-1500..-500), splitting into two side-by-side 1150 mm flights going +Y \u2014 left flight climbs 10 `oak` (#be8f58) steps UP from z=1500 to z=3000 mm (main floor), right flight descends 10 `oak` steps DOWN from z=1500 to z=0 mm (basement), separated by a shared central `ceramic` (#efece4) & `walnut` (#5e3c24) capped divider wall and handrails.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 840,
+    "nodes": 36,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_int_split_double_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

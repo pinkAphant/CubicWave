@@ -1,0 +1,25 @@
+{
+  "id": "kit_plate_dinner",
+  "prompt": "Chunky Kolmo dinner plate (270 mm dia, 26 mm tall, z=0 base): faceted 16-gon ceramic (#F4F1EA) footed base cylinder (165 mm dia x 10 mm) topped by a flared dish cone (270 mm outer rim, 16 mm high) with a recessed center well cut via s3d.cut leaving >=10 mm solid bottom and chunky >=10 mm rim wall, accented by a narrow cobalt ceramic (#2E5A88) rim band.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      26.0,
+      272.0,
+      272.0
+    ],
+    "world_xyz_mm": [
+      272.0,
+      26.0,
+      272.0
+    ],
+    "tris": 160,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_plate_dinner.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

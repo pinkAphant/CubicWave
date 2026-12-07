@@ -1,0 +1,25 @@
+{
+  "id": "kit_soup_can_stack_3",
+  "prompt": "Pantry pyramid cluster of 3 chunky 76 x 112 mm tin soup cans (12-gon): two cans seated side by side at z=0 in tomato-red and emerald-green labels, with a third mustard-gold label can seated cleanly centered across their tops at z=112..224 mm; brushed_steel (#CFD4DA) rims.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      83.0,
+      167.0,
+      224.0
+    ],
+    "world_xyz_mm": [
+      167.0,
+      224.0,
+      83.0
+    ],
+    "tris": 264,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_soup_can_stack_3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

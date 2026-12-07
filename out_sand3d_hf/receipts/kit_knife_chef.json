@@ -1,0 +1,25 @@
+{
+  "id": "kit_knife_chef",
+  "prompt": "Heavy low-poly chef knife lying flat on its side at z=0 (54 x 310 x 24 mm): contoured walnut (#58361E) handle (32 x 122 x 24 mm) with 3 flush brass (#D9AB4E) rivets, steel (#B9C0C8) bolster heel, and sweeping triangular profile brushed_steel (#DCE1E6) blade (54 x 188 x 10 mm) tapered toward the spine tip.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      24.0,
+      54.0,
+      309.0
+    ],
+    "world_xyz_mm": [
+      54.0,
+      24.0,
+      309.0
+    ],
+    "tris": 124,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_knife_chef.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}
