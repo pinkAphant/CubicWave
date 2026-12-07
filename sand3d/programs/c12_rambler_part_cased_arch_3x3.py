@@ -35,13 +35,13 @@ def build():
     parts = [box("left_pier", pw, d, oh, CERAMIC, x=-(ow+pw)//2),
              box("right_pier", pw, d, oh, CERAMIC, x=(ow+pw)//2),
              box("header", ow, d, h-oh, CERAMIC, x=0, z=oh)]
-    # birch casing around opening (in cavity, offset to front)
+    # birch casing around opening (flush with the front face, still inside 140 mm depth)
     cas = 40
-    parts += [box("casing_left", cas, cas, oh, BIRCH, x=-(ow//2+cas//2), y=-60),
-              box("casing_right", cas, cas, oh, BIRCH, x=(ow//2+cas//2), y=-60),
-              box("casing_head", ow, cas, cas, BIRCH, x=0, y=-60, z=oh),
-              box("base_left", cas, cas, 120, BIRCH, x=-(ow//2+cas//2), y=-60, z=60),
-              box("base_right", cas, cas, 120, BIRCH, x=(ow//2+cas//2), y=-60, z=60)]
+    parts += [box("casing_left", cas, cas, oh, BIRCH, x=-(ow//2+cas//2), y=-50),
+              box("casing_right", cas, cas, oh, BIRCH, x=(ow//2+cas//2), y=-50),
+              box("casing_head", ow, cas, cas, BIRCH, x=0, y=-50, z=oh),
+              box("base_left", cas, cas, 120, BIRCH, x=-(ow//2+cas//2), y=-50, z=60),
+              box("base_right", cas, cas, 120, BIRCH, x=(ow//2+cas//2), y=-50, z=60)]
     return s3d.assembly("c12_rambler_part_cased_arch_3x3", *parts)
 
 

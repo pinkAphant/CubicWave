@@ -29,12 +29,12 @@ def cyl(name, d, h, material, x=0, y=0, z=0, facets=None, **kwargs):
     return s3d.material(ob, *material, **kwargs)
 
 def build():
-    slab = box("garage_slab", 3000, 6000, 200, CONCRETE, z=100)
+    slab = box("garage_slab", 3000, 6000, 200, CONCRETE, z=0)
     # recessed trench drain across y=-2400
-    s3d.pocket(slab, s3d.rect(3000, 140), depth=40, on=s3d.bbox(slab, "+Z", y=-2400))
+    s3d.pocket(slab, s3d.rect(3000, 140), depth=40, on=s3d.local(slab, y=-2400))
     parts = [slab,
-             box("trench_grate", 3000, 130, 10, STEEL, y=-2400, z=195),
-             box("rear_curb", 3000, 200, 150, CONCRETE, y=2900, z=50)]
+             box("trench_grate", 3000, 130, 6, STEEL, y=-2400, z=190),
+             box("rear_curb", 3000, 200, 146, CONCRETE, y=2900, z=50)]
     return s3d.assembly("c12_rambler_garage_slab_3x6", *parts)
 
 

@@ -30,7 +30,6 @@ def cyl(name, d, h, material, x=0, y=0, z=0, facets=None, **kwargs):
 
 def build():
     apron = profile("apron", [(-1500,0),(1500,0),(1500,160),(-1500,100)], 6000, CONCRETE)
-    s3d.chamfer(apron, 16, edges="side")
     return s3d.assembly("c12_rambler_garage_apron_6x3", apron)
 
 

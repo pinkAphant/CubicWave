@@ -31,13 +31,13 @@ def cyl(name, d, h, material, x=0, y=0, z=0, facets=None, **kwargs):
 def build():
     parts = [box("concrete_curb", 3000, 420, 200, CONCRETE),
              box("stud_wall", 3000, 420, 2800, PINE, z=200),
-             box("tool_panel", 3000, 40, 900, BIRCH, y=-230, z=1100)]
-    # overhead shelf
-    shelf = box("storage_shelf", 3000, 400, 40, PINE, y=-412, z=2200)
+             box("tool_panel", 3000, 40, 900, BIRCH, y=-190, z=1100)]
+    # overhead shelf stays within the 420 mm wall depth
+    shelf = box("storage_shelf", 3000, 400, 40, PINE, y=0, z=2200)
     parts.append(shelf)
     # steel brackets under shelf
     for x in (-1000, 0, 1000):
-        brace = box(f"bracket_{x}", 40, 200, 120, STEEL, x=x, y=-210, z=2160, rx=-45)
+        brace = box(f"bracket_{x}", 40, 100, 120, STEEL, x=x, y=0, z=2160, rx=-45)
         parts.append(brace)
     return s3d.assembly("c12_rambler_garage_storage_wall_3x3", *parts)
 

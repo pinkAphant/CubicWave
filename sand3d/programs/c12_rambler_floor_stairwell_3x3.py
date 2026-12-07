@@ -29,7 +29,7 @@ def cyl(name, d, h, material, x=0, y=0, z=0, facets=None, **kwargs):
     return s3d.material(ob, *material, **kwargs)
 
 def build():
-    deck = box("deck", 3000, 3000, 200, OAK, z=100)
+    deck = box("deck", 3000, 3000, 200, OAK, z=0)
     void = box("void_tool", 1150, 2650, 210, ("plastic", "#cccccc"), x=-925, y=0, z=100)
     s3d.cut(deck, void)
     # walnut bullnose trim around void edges, top flush with deck (z=200), bottom at 180
