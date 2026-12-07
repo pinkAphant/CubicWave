@@ -1,0 +1,25 @@
+{
+  "id": "pom_obsidian_chalice_stand",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      380.0,
+      1130.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      1130.0,
+      380.0
+    ],
+    "tris": 268,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/pom_obsidian_chalice_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

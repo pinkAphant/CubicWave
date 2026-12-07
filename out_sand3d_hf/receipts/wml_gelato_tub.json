@@ -1,0 +1,25 @@
+{
+  "id": "wml_gelato_tub",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      456.0,
+      571.56,
+      656.0
+    ],
+    "world_xyz_mm": [
+      656.0,
+      571.56,
+      456.0
+    ],
+    "tris": 532,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/wml_gelato_tub.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

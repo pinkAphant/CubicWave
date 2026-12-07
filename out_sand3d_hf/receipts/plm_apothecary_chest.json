@@ -1,0 +1,28 @@
+{
+  "id": "plm_apothecary_chest",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      378.0,
+      568.0,
+      814.0
+    ],
+    "world_xyz_mm": [
+      568.0,
+      814.0,
+      378.0
+    ],
+    "tris": 744,
+    "nodes": 20,
+    "joints": [
+      "door_hinge",
+      "drawer_slide"
+    ],
+    "physics_joints": 2,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/plm_apothecary_chest.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

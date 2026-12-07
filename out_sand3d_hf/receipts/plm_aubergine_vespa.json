@@ -1,0 +1,25 @@
+{
+  "id": "plm_aubergine_vespa",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      1173.0,
+      1420.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      1173.0,
+      1420.0
+    ],
+    "tris": 660,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/plm_aubergine_vespa.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

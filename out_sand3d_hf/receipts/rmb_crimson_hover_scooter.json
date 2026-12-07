@@ -1,0 +1,25 @@
+{
+  "id": "rmb_crimson_hover_scooter",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      550.0,
+      654.0,
+      1045.0
+    ],
+    "world_xyz_mm": [
+      550.0,
+      654.0,
+      1045.0
+    ],
+    "tris": 480,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/rmb_crimson_hover_scooter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

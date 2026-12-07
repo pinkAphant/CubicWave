@@ -1,0 +1,27 @@
+{
+  "id": "plm_espresso_barista",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      490.0,
+      573.08
+    ],
+    "world_xyz_mm": [
+      340.0,
+      573.08,
+      490.0
+    ],
+    "tris": 720,
+    "nodes": 14,
+    "joints": [
+      "lever_pull"
+    ],
+    "physics_joints": 1,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/plm_espresso_barista.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

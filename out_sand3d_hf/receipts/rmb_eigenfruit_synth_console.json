@@ -1,0 +1,25 @@
+{
+  "id": "rmb_eigenfruit_synth_console",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      152.0,
+      360.0,
+      712.0
+    ],
+    "world_xyz_mm": [
+      712.0,
+      152.0,
+      360.0
+    ],
+    "tris": 564,
+    "nodes": 31,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/rmb_eigenfruit_synth_console.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

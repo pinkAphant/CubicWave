@@ -1,0 +1,25 @@
+{
+  "id": "mng_mango_tree_planter_bench",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      1385.64,
+      1600.0,
+      2180.0
+    ],
+    "world_xyz_mm": [
+      1600.0,
+      2180.0,
+      1385.64
+    ],
+    "tris": 988,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/mng_mango_tree_planter_bench.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

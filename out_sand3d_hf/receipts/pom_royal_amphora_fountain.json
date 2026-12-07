@@ -1,0 +1,25 @@
+{
+  "id": "pom_royal_amphora_fountain",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      1000.0,
+      1200.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1000.0,
+      1200.0
+    ],
+    "tris": 344,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/pom_royal_amphora_fountain.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

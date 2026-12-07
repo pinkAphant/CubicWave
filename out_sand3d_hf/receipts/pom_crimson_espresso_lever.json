@@ -1,0 +1,27 @@
+{
+  "id": "pom_crimson_espresso_lever",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      490.0,
+      650.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      650.0,
+      490.0
+    ],
+    "tris": 376,
+    "nodes": 17,
+    "joints": [
+      "brew_lever_pull"
+    ],
+    "physics_joints": 1,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/pom_crimson_espresso_lever.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

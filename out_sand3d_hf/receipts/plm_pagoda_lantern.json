@@ -1,0 +1,25 @@
+{
+  "id": "plm_pagoda_lantern",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      480.0,
+      936.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      936.0,
+      480.0
+    ],
+    "tris": 328,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/plm_pagoda_lantern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

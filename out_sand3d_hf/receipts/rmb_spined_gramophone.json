@@ -1,0 +1,25 @@
+{
+  "id": "rmb_spined_gramophone",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      460.0,
+      652.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      652.0,
+      460.0
+    ],
+    "tris": 500,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/rmb_spined_gramophone.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

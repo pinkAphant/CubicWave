@@ -1,0 +1,25 @@
+{
+  "id": "plm_orchid_terrarium",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      420.0,
+      504.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      504.0,
+      320.0
+    ],
+    "tris": 496,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/plm_orchid_terrarium.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

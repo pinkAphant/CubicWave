@@ -1,0 +1,25 @@
+{
+  "id": "wml_scooter_vespa",
+  "prompt": "",
+  "tier": "",
+  "check": {
+    "world_dims_sorted_mm": [
+      610.0,
+      899.0,
+      1261.35
+    ],
+    "world_xyz_mm": [
+      610.0,
+      899.0,
+      1261.35
+    ],
+    "tris": 488,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/wml_scooter_vespa.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}
