@@ -1,0 +1,25 @@
+{
+  "id": "decor_snow_globe_cabin",
+  "prompt": "Charming collectible snow globe (130 mm dia x 174 mm, 16-gon): turned dark walnut (#5E3B20) stepped circular pedestal base with a small brass (#D8AB4E) nameplate plaque, topped by a clear glass (#DCEFF5) globe sphere enclosing a chunky snow (#F5F7FA) hill mound seated directly on the base with a miniature red painted_metal cabin, tiny glowing yellow window, and two tiny green leaf (#2F6B41) pine cones.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      126.0,
+      126.0,
+      174.0
+    ],
+    "world_xyz_mm": [
+      126.0,
+      174.0,
+      126.0
+    ],
+    "tris": 576,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_snow_globe_cabin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

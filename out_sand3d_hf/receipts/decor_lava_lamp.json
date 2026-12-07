@@ -1,0 +1,25 @@
+{
+  "id": "decor_lava_lamp",
+  "prompt": "Retro 1970s groovy lava lamp (120 mm dia x 420 mm, 16-gon): tapered spun aluminium (#D0D5DC) flared base cone (z=0..115 mm), tall tapered clear glass (#D5B8EC purple-tinted) vessel enclosing a glowing neon-magenta wax column of fused undulating spheres (#FF42A8 light) anchored directly to the heated bottom base and touching upper blob so zero blobs float disconnected, capped by a matching brushed aluminium cone cap (z=360..420 mm).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      117.93,
+      124.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      124.0,
+      420.0,
+      117.93
+    ],
+    "tris": 552,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_lava_lamp.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

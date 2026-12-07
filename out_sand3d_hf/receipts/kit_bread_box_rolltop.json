@@ -1,28 +1,20 @@
 {
   "id": "kit_bread_box_rolltop",
   "prompt": "Retro countertop oak (#AD7F4A) roll-top bread box (380 x 260 x 190 mm): flat floor slab, vertical rear panel, quarter-arch side cheeks, top flat ledge, hollow interior bay, and curved slatted birch (#D7B482) front lid with brass (#D8AB4C) pull knob pivoting upward on revolute joint `lid_hinge` (axis='X', range=(0, 85)).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "door_hinged_single",
-    "prop_wooden_loot_crate"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_bread_box_rolltop.py",
-  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\kit_bread_box_rolltop.glb",
-  "glb_sha256": "709c813a8c269dd7709951786e9faa402a90213586399578e031fef3f44e8071",
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      213.0,
-      342.0,
+      190.0,
+      260.0,
       380.0
     ],
     "world_xyz_mm": [
       380.0,
-      213.0,
-      342.0
+      190.0,
+      260.0
     ],
-    "tris": 208,
-    "nodes": 2,
+    "tris": 348,
+    "nodes": 6,
     "joints": [
       "lid_hinge"
     ],
@@ -31,35 +23,5 @@
     "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
     "ok": true
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1312,
-      "elapsed_sec": 24.16,
-      "tok_per_sec": 54.3,
-      "ok": false,
-      "problems": [
-        "world sorted extents [380.0, 400.0, 428.0] mm != target [190.0, 260.0, 380.0] mm (tol 120.0 mm)"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 956,
-      "elapsed_sec": 17.52,
-      "tok_per_sec": 54.6,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\kit_bread_box_rolltop.py\", line 33, in build\n    body = s3d.cut(body, bay)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 531, in cut\n    _solids(\"cut\", ob, *tools)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 669, in _solids\n    raise TypeError(f\"{verb}: {_core.given_name(ob)!r} is a group, not a solid: give its parts, or join them \"\n                    f\"into one first\")\nTypeError: cut: 'body_group' is a group, not a solid: give its parts, or join them into one first"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1089,
-      "elapsed_sec": 19.93,
-      "tok_per_sec": 54.6,
-      "ok": true,
-      "problems": []
-    }
-  ]
+  }
 }

@@ -1,12 +1,7 @@
 {
   "id": "rug_living_medium_geometric",
   "prompt": "Medium mid-century geometric living-room rug 1800x1200x14mm, floor z=0. Chamfered 14mm woven base slab in oatmeal fabric (fabric #D7CEBF) with inset mustard (fabric #C99A3B) and slate-teal (fabric #3B606B) color-block bands modeled as non-overlapping edge-to-edge tiles seated on a 10mm rubber non-slip backing (rubber #2A2C2E).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\rug_living_medium_geometric.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
       18.0,
@@ -18,61 +13,13 @@
       18.0,
       1200.0
     ],
-    "tris": 160,
-    "nodes": 4,
+    "tris": 60,
+    "nodes": 5,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "thin sub-8mm part(s) require >=10mm thickness: mustard_bands(4.0mm), woven_base(4.0mm)"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\rug_living_medium_geometric.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 745,
-      "elapsed_sec": 13.46,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\rug_living_medium_geometric.py\", line 66, in build\n    backing = s3d.material(\n        s3d.at(s3d.box(\"rug_backing\", W, D, BACKING_T), z=0),\n        *RUBBER,\n    )\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\materials.py\", line 141, in material\n    given = {\"color\": None if color is None or function is not None else _hex(color, \"color\")}\n                                                                         ~~~~^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\materials.py\", line 192, in _hex\n    raise ValueError(f\"material: {name}={color!r} is not a colour \u2014 write '#rrggbb' or (r, g, b) in 0..1\")\nValueError: material: color='non_slip_backing' is not a colour \u2014 write '#rrggbb' or (r, g, b) in 0..1"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 697,
-      "elapsed_sec": 12.6,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "world sorted extents [24.0, 1500.0, 1800.0] mm != target [14.0, 1200.0, 1800.0] mm (tol 150.0 mm)",
-        "coplanar overlapping faces causing Z-fighting: mustard_bands & slate_bands share coplanar outer plane (offset one face by >=4mm or trim cleanly); non_slip_backing & woven_base share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['mustard_bands buried inside slate_bands', 'non_slip_backing buried inside woven_base']"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 553,
-      "elapsed_sec": 10.07,
-      "tok_per_sec": 54.9,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: mustard_bands(4.0mm), woven_base(4.0mm)",
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-900.0..900.0, y=-600.0..600.0, z=0.0..14.0 mm): mustard_bands(x=-900..900, y=-500..500, z=20..24), slate_bands(x=-900..900, y=-600..-400, z=20..24)",
-        "coplanar overlapping faces causing Z-fighting: mustard_bands & slate_bands share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 693,
-      "elapsed_sec": 12.64,
-      "tok_per_sec": 54.8,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: mustard_bands(4.0mm), woven_base(4.0mm)"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

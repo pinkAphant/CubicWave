@@ -1,0 +1,25 @@
+{
+  "id": "bookshelf_corner_5tier_walnut",
+  "prompt": "Tall 5-tier open triangular corner bookshelf 620x620x1840mm, back perpendicular walls at +X/+Y, open diagonal face toward -X/-Y, floor z=0. Open-aperture walnut frame (walnut #5C3B22) with twin back panels (22mm thick) and five right-triangle chamfered shelves (shelf top surfaces at z=90, 430, 770, 1110, 1450mm; each clear cavity height 316mm; top cap z=1840mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      620.0,
+      1840.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1840.0,
+      620.0
+    ],
+    "tris": 144,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bookshelf_corner_5tier_walnut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

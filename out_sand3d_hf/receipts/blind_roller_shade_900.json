@@ -1,0 +1,27 @@
+{
+  "id": "blind_roller_shade_900",
+  "prompt": "900mm pull-down fabric roller window shade 900x68x1260mm, window back at +Y, front at -Y. Twin painted_metal end brackets supporting a horizontal 12-facet fabric-wrapped roller tube (d=56mm L=880mm at z=1204..1260, s3d.facets(12), fabric #EAE4D7) with right beaded pull loop; smooth taut hanging shade panel (880x12x1190mm, fabric #EDE8DC) weighted with a beveled aluminium hem bar and center pull ring sliding up-and-down via s3d.joint('shade_raise', shade_panel, kind='prismatic', axis='Z', range=(0, 1080)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      68.0,
+      900.0,
+      1260.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      1260.0,
+      68.0
+    ],
+    "tris": 388,
+    "nodes": 5,
+    "joints": [
+      "shade_raise"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_roller_shade_900.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kcab_base_end_open_shelf",
+  "prompt": "Modular 300mm open-aperture kitchen base end-cap cookbook shelf unit 300x600x900mm, open display shelves facing -X end and -Y front, floor z=0, counter top z=900mm. Oak end-cap unit (oak #A67948) with 100mm recessed toe kick, matching 40mm oak countertop (z=860..900), and three open curved-corner shelf decks (clear cavity heights 240mm each at shelf tops z=120, 380, 640mm; explicit doorless open shelving).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      298.0,
+      600.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      298.0,
+      900.0,
+      600.0
+    ],
+    "tris": 236,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_base_end_open_shelf.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

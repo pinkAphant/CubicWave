@@ -1,0 +1,25 @@
+{
+  "id": "crt_tv_20in_classic",
+  "prompt": "Classic 20-inch black-bezel living-room CRT television 540x480x470mm, screen facing -Y, base z=0. Stepped matte charcoal plastic front housing (540x240x470mm, plastic #292C31) lofted smoothly to a narrower rear electron-gun shroud (340x240x320mm at +Y) with carved ventilation slots; thick recessed curved CRT glass tube (430x320mm, glass #1C232A), bottom control bar with channel/volume buttons and recessed front AV jack bay, plus molded rubber feet (rubber #181A1C).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      470.0,
+      480.0,
+      540.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      470.0,
+      480.0
+    ],
+    "tris": 272,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\crt_tv_20in_classic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

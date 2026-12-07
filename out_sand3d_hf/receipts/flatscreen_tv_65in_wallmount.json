@@ -1,0 +1,25 @@
+{
+  "id": "flatscreen_tv_65in_wallmount",
+  "prompt": "65-inch wall-mounted flatscreen television with steel VESA wall bracket 1450x90x840mm, back mount face at +Y, screen facing -Y. Steel wall plate and twin horizontal bracket arms (520x45x320mm at +Y, steel #2C3035); razor-clean dark housing (1450x45x840mm, glossy_plastic #1B1E23) with 12mm inset bezel border framing the flat dark screen (1420x12x810mm, glass #12171D) and tiny bottom power LED dot (light #4FD18B).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      93.5,
+      840.0,
+      1450.0
+    ],
+    "world_xyz_mm": [
+      1450.0,
+      840.0,
+      93.5
+    ],
+    "tris": 196,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\flatscreen_tv_65in_wallmount.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

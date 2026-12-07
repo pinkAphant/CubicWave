@@ -1,0 +1,27 @@
+{
+  "id": "blind_vertical_1200_sliding",
+  "prompt": "1200mm sideways-sliding vertical louver window blinds 1220x110x1520mm, window wall back at +Y, room face at -Y. Extruded white aluminium top headrail track box (1220x70x60mm at z=1460..1520, aluminium #EAECEF) with wall brackets and right-side wand rod; moving blind curtain assembly of 12 vertical overlapping plastic louver slats (each 96x12x1450mm rotated 20 deg along Z, plastic #F2EFE9) linked along a top carrier bar sliding sideways cleanly along the track via s3d.joint('slats_slide', slats_group, kind='prismatic', axis='X', range=(0, 880)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      1220.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      1220.0,
+      1520.0,
+      110.0
+    ],
+    "tris": 308,
+    "nodes": 6,
+    "joints": [
+      "slats_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_vertical_1200_sliding.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

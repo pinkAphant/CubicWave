@@ -1,0 +1,28 @@
+{
+  "id": "curtain_drape_velvet_1900",
+  "prompt": "Floor-length 1900mm emerald velvet living-room draped curtains on dark steel rod 1960x155x2320mm, wall back at +Y, front at -Y. Matte steel pole rod with drum finials at z=2260mm (steel #2B2F34); left and right rich pleated velvet drape curtains (8 deep folded pleats per side, 18mm thick walls, velvet #265448, total height 2250mm) sliding sideways via s3d.joint('curtain_l', pl, kind='prismatic', axis='-X', range=(0, 680)) and s3d.joint('curtain_r', pr, kind='prismatic', axis='X', range=(0, 680)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      156.0,
+      1960.0,
+      2320.0
+    ],
+    "world_xyz_mm": [
+      1960.0,
+      2320.0,
+      156.0
+    ],
+    "tris": 636,
+    "nodes": 13,
+    "joints": [
+      "curtain_l",
+      "curtain_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\curtain_drape_velvet_1900.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

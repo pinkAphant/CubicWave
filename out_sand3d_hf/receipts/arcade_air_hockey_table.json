@@ -1,0 +1,25 @@
+{
+  "id": "arcade_air_hockey_table",
+  "prompt": "Commercial illuminated arcade air hockey table seated at z=0 (1240x2240x1520 mm): four thick beveled dark painted_metal (#282D34) pedestal legs supporting a glossy white plastic (#F2F6F8) playfield deck marked with red center line and goal circles, surrounded by chamfered aluminium (#C6CED4) rebound rails with real cut goal slots at both ends, spanned at center by an arched brushed_steel overhead LED scoreboard bridge with glowing red light (#FF3B30) digits, plus two red plastic mallets and puck.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1240.0,
+      1520.0,
+      2240.0
+    ],
+    "world_xyz_mm": [
+      1240.0,
+      1520.0,
+      2240.0
+    ],
+    "tris": 1168,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\arcade_air_hockey_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

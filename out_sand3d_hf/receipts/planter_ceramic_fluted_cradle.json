@@ -1,0 +1,25 @@
+{
+  "id": "planter_ceramic_fluted_cradle",
+  "prompt": "Empty fluted matte-white ceramic planter seated in a mid-century oak X-cradle stand 340x340x440mm, floor z=0. Crossed oak stand legs (32x32x420mm, oak #A57848) holding a 12-facet fluted hollow ceramic cylinder pot (d=300mm h=280mm at z=160..440, ceramic #F2EFE9, real hollow cavity d=260mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      340.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      440.0,
+      340.0
+    ],
+    "tris": 260,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\planter_ceramic_fluted_cradle.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

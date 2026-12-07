@@ -1,0 +1,25 @@
+{
+  "id": "armchair_club_leather",
+  "prompt": "Chunky saddle-leather club armchair 860x860x820mm, front at -Y, z=0. Four short square oak feet (65x65x70mm, oak #734E2E); thick leather base box (840x840x230mm at z=70, leather #7B4527); broad rounded-chamfer arms (160x840x380mm at z=240), deep curved-back bolster frame (540x180x520mm at z=300), and thick chamfered seat cushion (540x620x150mm at z=300, seat top z=450mm, leather #8C5130).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      860.0,
+      860.0
+    ],
+    "world_xyz_mm": [
+      860.0,
+      820.0,
+      860.0
+    ],
+    "tris": 268,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\armchair_club_leather.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

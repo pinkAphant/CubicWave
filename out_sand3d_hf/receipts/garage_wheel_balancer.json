@@ -1,0 +1,27 @@
+{
+  "id": "garage_wheel_balancer",
+  "prompt": "Commercial spin-type garage wheel balancer machine seated at z=0 (1080x920x1440 mm): cobalt painted_metal (#225496) angled steel base cabinet with top partitioned lead-weight tray, raised control tower with glowing red LED light (#FF3B30) balance readout and keypad, horizontal brushed_steel threaded mounting spindle shaft protruding from the right flank, and a real curved red painted_metal (#C82C26) protective wheel-spin safety hood hinged over the shaft via s3d.joint('balancer_hood_hinge', ..., kind='revolute', axis='X', range=(0, 85)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      1080.0,
+      1440.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      1440.0,
+      920.0
+    ],
+    "tris": 960,
+    "nodes": 12,
+    "joints": [
+      "balancer_hood_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_wheel_balancer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

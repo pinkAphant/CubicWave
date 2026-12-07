@@ -1,0 +1,25 @@
+{
+  "id": "plant_aloe_vera_ceramic",
+  "prompt": "Spiky Aloe Vera potted house plant in speckled white ceramic planter 280x280x360mm, base z=0 for windowsill or shelf. 12-facet tapered ceramic pot (d=170mm h=150mm, s3d.facets(12), ceramic #EDEAE3) with soil bed; 12 chunky triangular-section tapered aloe spears (14..24mm thick at base, heights 140..210mm radiating outward at 20..55 deg from center, leaf #528C5C).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      278.4,
+      280.32,
+      360.7
+    ],
+    "world_xyz_mm": [
+      280.32,
+      360.7,
+      278.4
+    ],
+    "tris": 492,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_aloe_vera_ceramic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

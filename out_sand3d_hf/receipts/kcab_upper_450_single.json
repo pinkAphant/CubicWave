@@ -1,0 +1,27 @@
+{
+  "id": "kcab_upper_450_single",
+  "prompt": "Modular 450mm single-door upper wall kitchen cabinet 450x350x760mm, wall back at +Y, front at -Y (mount base at z=1350mm above 900mm counter for 450mm backsplash clearance). Painted cream birch box (birch #EAE4D8) hollowed cleanly with two interior shelves forming three clear dish cavities (each 410x305x230mm, shelf tops at z=20, 265, 510mm local) sized for mugs, glasses, and bowls. Shaker door with brushed_steel pull hinges via s3d.joint('door_main', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      350.0,
+      450.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      450.0,
+      760.0,
+      350.0
+    ],
+    "tris": 180,
+    "nodes": 8,
+    "joints": [
+      "door_main"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_upper_450_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

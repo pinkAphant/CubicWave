@@ -1,0 +1,25 @@
+{
+  "id": "curtain_rod_brass_1400",
+  "prompt": "Standalone 1400mm brass curtain rod with faceted ball finials and wall brackets 1460x115x76mm, wall back at +Y, front at -Y. Two projecting brass wall brackets (x=+/-620mm, depth 95mm, brass #CCA03D) cradling a 10-facet horizontal pole (d=28mm L=1340mm, s3d.facets(10)) capped on +/-X ends by two 10-facet spherical finials (d=68mm) and 12 spaced curtain rings.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      76.0,
+      115.0,
+      1460.89
+    ],
+    "world_xyz_mm": [
+      1460.89,
+      76.0,
+      115.0
+    ],
+    "tris": 276,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\curtain_rod_brass_1400.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

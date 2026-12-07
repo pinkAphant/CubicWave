@@ -1,0 +1,29 @@
+{
+  "id": "kcab_base_600_3drawer",
+  "prompt": "Modular 600mm 3-drawer kitchen pot-and-utensil base cabinet 600x600x900mm, front at -Y, floor z=0, counter top z=900mm. Oak-veneered carcass (oak #A47647) with 100mm recessed toe kick and marble countertop (600x600x40mm at z=860..900, marble #EAE7E0), cut with one shallow top cutlery drawer cavity (560x540x150mm) and two deep pot drawer cavities (each 560x540x270mm). Three full box drawers with brushed_steel bar handles (brushed_steel #AEB5BC) slide forward via s3d.joint('drawer_1'|'drawer_2'|'drawer_3', d, kind='prismatic', axis='-Y', range=(0, 400)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.0,
+      600.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      900.0,
+      600.0
+    ],
+    "tris": 308,
+    "nodes": 11,
+    "joints": [
+      "drawer_1",
+      "drawer_2",
+      "drawer_3"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_base_600_3drawer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

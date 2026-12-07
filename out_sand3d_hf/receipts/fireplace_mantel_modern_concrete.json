@@ -1,0 +1,25 @@
+{
+  "id": "fireplace_mantel_modern_concrete",
+  "prompt": "Modern architectural poured-concrete fireplace hearth and floating walnut mantel 1800x480x1220mm, front at -Y, floor z=0. Low monolithic concrete hearth bench (1800x480x240mm at z=0..240, concrete #8D9094) with a recessed right-side log storage niche (480x400x180mm); concrete surround volume (1800x360x880mm at z=240..1120) carved with a wide horizontal recessed firebox opening (1080x280x420mm at z=380..800, steel #24272B liner + glowing amber flame bar light #FF7A26); thick floating walnut mantel beam (1800x340x100mm at z=1120..1220, walnut #5B3A21, top z=1220mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      1220.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1220.0,
+      480.0
+    ],
+    "tris": 96,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fireplace_mantel_modern_concrete.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

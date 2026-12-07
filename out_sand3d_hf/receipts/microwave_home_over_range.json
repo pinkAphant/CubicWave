@@ -1,0 +1,27 @@
+{
+  "id": "microwave_home_over_range",
+  "prompt": "760mm over-the-range wall-mount residential microwave and exhaust combo 760x400x430mm, wall back at +Y, front at -Y. Brushed_steel housing (brushed_steel #B4BCC2) with underside recessed exhaust vent grilles and warm stove task lamp (light #FFE8BA); real hollowed interior heating cavity (520x330x270mm clear + glass turntable platter) and right keypad strip with digital clock; wide dark-glass door with stainless tubular pull handle hinges via s3d.joint('microwave_door', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      402.0,
+      430.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      430.0,
+      402.0
+    ],
+    "tris": 416,
+    "nodes": 9,
+    "joints": [
+      "microwave_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\microwave_home_over_range.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

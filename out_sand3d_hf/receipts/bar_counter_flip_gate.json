@@ -1,0 +1,28 @@
+{
+  "id": "bar_counter_flip_gate",
+  "prompt": "Bartender pass-through bar lift-top bridge and saloon swing-gate section seated at z=0 (900x780x1100 mm): twin sturdy walnut (#5B3822) side jamb posts flanking a 720 mm clear walk-through gap, a real hinged lower walnut half-gate panel via s3d.joint('bar_swing_gate', ..., kind='revolute', axis='Z', range=(-95, 95)), and a hinged walnut & leather-edged lift-up countertop bridge leaf via s3d.joint('bar_flap_lift', ..., kind='revolute', axis='Y', range=(0, 95)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      780.0,
+      900.0,
+      1100.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      1100.0,
+      780.0
+    ],
+    "tris": 120,
+    "nodes": 7,
+    "joints": [
+      "bar_flap_lift",
+      "bar_swing_gate"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_counter_flip_gate.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

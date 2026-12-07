@@ -1,0 +1,25 @@
+{
+  "id": "floor_lamp_torchiere_steel",
+  "prompt": "Classic standing torchiere uplight floor lamp 320x320x1820mm, floor z=0. Weighted stepped disc base (d=320mm h=35mm, s3d.facets(14), brushed_steel #464B52), straight slender pole (d=26mm h=1625mm, s3d.facets(10)) with mid-pole rotary dimmer collar at z=1150, crowned by an inverted frosted glass cone bowl shade (d1=90mm d2=320mm h=160mm at z=1660..1820, glass #F2EFE6, opacity 0.72) enclosing a warm bulb sphere (d=80mm, light #FFE4B0).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      320.0,
+      1820.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      1820.0,
+      320.0
+    ],
+    "tris": 408,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\floor_lamp_torchiere_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

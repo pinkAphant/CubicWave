@@ -1,0 +1,25 @@
+{
+  "id": "plant_cactus_trio_counter",
+  "prompt": "Trio of miniature potted desk cacti on a shallow walnut tray 340x140x210mm, base z=0 for windowsill, shelf, or desk. Chamfered rectangular walnut tray (340x140x18mm, walnut #5D3C23) holding three 10-facet mini terracotta pots (d=90mm h=80mm, ceramic #BC6140, sand #D6C39E soil): left ribbed barrel cactus ball with tiny yellow top flower nub (light #F5D547), center twin-paddle prickly pear cactus (leaf #4A8046), and right slender ribbed column cactus.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      210.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      210.0,
+      140.0
+    ],
+    "tris": 640,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_cactus_trio_counter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

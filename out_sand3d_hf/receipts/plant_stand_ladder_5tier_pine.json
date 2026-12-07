@@ -1,0 +1,25 @@
+{
+  "id": "plant_stand_ladder_5tier_pine",
+  "prompt": "5-tier A-frame slatted pine plant display ladder shelf 760x380x1480mm, front stepped toward -Y, floor z=0. Slanted A-frame side rails in warm pine (pine #C59B65) holding five graduating slatted pot shelves (depths 360mm down to 200mm, widths 700mm, shelf tops at z=140, 450, 760, 1070, 1380mm; clear 290mm vertical plant height between tiers).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      760.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      1480.0,
+      380.0
+    ],
+    "tris": 252,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_stand_ladder_5tier_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

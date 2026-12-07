@@ -1,0 +1,25 @@
+{
+  "id": "sofa_2seat_fabric",
+  "prompt": "Compact 2-seat fabric loveseat-scale sofa 1560x840x840mm, front at -Y, floor z=0. Four tapered oak feet (45x45x120mm, oak #8B5E3C), chamfered base deck (1520x800x140mm at z=120, fabric #4F6373), twin square track arms (150x840x480mm at z=120), sloped backrest (1260x160x620mm at z=220), two removable-look chamfered seat cushions (620x640x160mm at z=260, seat top z=420mm for throw pillows/sitters) and two plush back cushions (620x150x420mm at z=420, fabric #5A7082). Wrap rounded edges with s3d.facets(8).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      840.0,
+      840.0,
+      1560.0
+    ],
+    "world_xyz_mm": [
+      1560.0,
+      840.0,
+      840.0
+    ],
+    "tris": 304,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sofa_2seat_fabric.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

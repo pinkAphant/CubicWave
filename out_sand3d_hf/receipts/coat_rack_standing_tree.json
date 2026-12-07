@@ -1,0 +1,25 @@
+{
+  "id": "coat_rack_standing_tree",
+  "prompt": "Freestanding turned oak coat rack tree 480x480x1780mm, floor z=0. Four splayed curved-profile oak tripod/quad base legs (d=480mm span, z=0..220mm, oak #8F623B) meeting a vertical 10-facet turned post (d=58mm h=1620mm at z=160..1780, s3d.facets(10)); lower umbrella ring hoop (d=260mm at z=560mm, brass #C89B3B) and eight angled upward-pointing coat pegs arranged in two 4-way tiers at z=1460mm and z=1680mm with spherical peg caps.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.81,
+      480.81,
+      1780.37
+    ],
+    "world_xyz_mm": [
+      480.81,
+      1780.37,
+      480.81
+    ],
+    "tris": 508,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\coat_rack_standing_tree.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "diner_commercial_dishwasher",
+  "prompt": "Commercial upright pass-through hood dishmachine seated at z=0 (740x760x1520 mm): brushed_steel (#C2C8CE) lower wash-tank base on 4 tubular legs (z=0..860) with green/red control switches and temperature gauge, interior stainless dish-rack slide rails and plastic (#3478B8) peg dish rack inside the wash chamber, covered by a real heavy stainless 3-sided lifting wash hood with wrap-around U-bar handle mounted on s3d.joint('dish_hood_lift', ..., kind='prismatic', axis='Z', range=(0, 420)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      762.29,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      740.0,
+      1520.0,
+      762.29
+    ],
+    "tris": 720,
+    "nodes": 19,
+    "joints": [
+      "dish_hood_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_commercial_dishwasher.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

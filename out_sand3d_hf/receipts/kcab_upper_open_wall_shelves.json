@@ -1,0 +1,25 @@
+{
+  "id": "kcab_upper_open_wall_shelves",
+  "prompt": "Two-tier open floating oak kitchen wall shelves on black steel brackets 900x260x620mm, wall back at +Y, open front at -Y. Two solid 36mm thick chamfered oak shelves (900x260x36mm, oak #A67948) mounted at local z=200mm and z=584mm (clear vertical dish/jar height 348mm) supported cleanly underneath by four L-shaped flat-bar steel brackets (steel #2B2F34; explicit doorless open shelving).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      620.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      620.0,
+      260.0
+    ],
+    "tris": 160,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_upper_open_wall_shelves.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

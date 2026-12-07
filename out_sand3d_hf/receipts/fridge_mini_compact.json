@@ -1,0 +1,27 @@
+{
+  "id": "fridge_mini_compact",
+  "prompt": "Compact under-counter / dorm mini-fridge 500x520x840mm, front at -Y, floor z=0, flat top z=840mm rated for a microwave. Matte black painted_metal cabinet (painted_metal #2A2E33) with hollowed interior (420x400x720mm, 2 shelves at z=260 and z=490mm + top chiller box); flush chamfered door with top recessed pocket handle hinges via s3d.joint('fridge_door', door, kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      500.0,
+      520.0,
+      840.0
+    ],
+    "world_xyz_mm": [
+      500.0,
+      840.0,
+      520.0
+    ],
+    "tris": 176,
+    "nodes": 6,
+    "joints": [
+      "fridge_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fridge_mini_compact.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

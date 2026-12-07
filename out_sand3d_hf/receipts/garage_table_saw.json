@@ -1,0 +1,28 @@
+{
+  "id": "garage_table_saw",
+  "prompt": "Heavy cabinet contractor table saw seated at z=0 (1120x860x940 mm): dark-green painted_metal (#365C4B) pedestal steel cabinet with front bevel handwheel, dust exhaust port, and a hollowed motor bay closed by a hinged side access door via s3d.joint('saw_motor_door', ..., kind='revolute', axis='-Z', range=(0, 105)); wide ground brushed_steel (#B8C0C8) tabletop at z=840..880 with twin miter slots, protruding circular steel saw blade (d=250, t=10 mm, facets(16)) beneath a clear plastic riving-knife blade guard, and a full-depth black-and-aluminium T-square rip fence gliding on front steel rails via s3d.joint('rip_fence_slide', ..., kind='prismatic', axis='X', range=(-320, 320)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      940.0,
+      1120.0
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      940.0,
+      860.0
+    ],
+    "tris": 1800,
+    "nodes": 16,
+    "joints": [
+      "rip_fence_slide",
+      "saw_motor_door"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_table_saw.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

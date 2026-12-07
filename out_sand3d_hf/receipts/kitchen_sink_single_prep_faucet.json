@@ -1,0 +1,25 @@
+{
+  "id": "kitchen_sink_single_prep_faucet",
+  "prompt": "Single-bowl brushed_steel prep/bar kitchen sink with pull-down coil-neck faucet 560x500x400mm, front at -Y, rim datum at z=180mm. Deep single rectangular brushed_steel wash bowl (480x380x175mm deep, brushed_steel #B8C0C6) with recessed basket drain and tall matte steel spring-coil spray faucet (steel #2D3136) rising 220mm above rim.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      400.0,
+      500.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      400.0,
+      500.0
+    ],
+    "tris": 448,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_sink_single_prep_faucet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

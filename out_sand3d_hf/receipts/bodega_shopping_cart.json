@@ -1,0 +1,27 @@
+{
+  "id": "bodega_shopping_cart",
+  "prompt": "Retail tubular-steel shopping cart seated at z=0 (580x1020x980 mm, dynamic lootable prop ~18 kg): bent chrome (#D0D6DC) lower L-chassis on 4 black rubber (#1D1F22) caster wheels (d=110 mm, facets(10)) with lower steel tray bar, tapered open-ribbed chrome basket cage (built from 12 mm perimeter frames and spaced horizontal/vertical ribs, never thin wafers) with red glossy_plastic (#D6342C) corner guards and tubular push handle bar, plus a real folding child-seat rear flap hinged via s3d.joint('child_seat_flap', ..., kind='revolute', axis='X', range=(0, 85)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      980.0,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      1020.0,
+      980.0
+    ],
+    "tris": 1108,
+    "nodes": 39,
+    "joints": [
+      "child_seat_flap"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_shopping_cart.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

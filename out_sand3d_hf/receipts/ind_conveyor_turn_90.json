@@ -1,0 +1,25 @@
+{
+  "id": "ind_conveyor_turn_90",
+  "prompt": "90-degree curved warehouse gravity roller conveyor turn segment seated at z=0 (1400x1400x820 mm): faceted 90-degree arc yellow painted_metal (#E4B020) inner and outer steel rail guards on 3 bolted grey steel tripod legs, spanned radially by 11 tapered brushed_steel (#C4CCD2) conical rollers (facets(8)) that mate cleanly with 780 mm-wide straight conveyor bays.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      822.0,
+      1400.0,
+      1400.0
+    ],
+    "world_xyz_mm": [
+      1400.0,
+      822.0,
+      1400.0
+    ],
+    "tris": 688,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_conveyor_turn_90.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

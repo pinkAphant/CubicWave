@@ -1,0 +1,27 @@
+{
+  "id": "dishwasher_home_450_slim",
+  "prompt": "450mm slimline apartment under-counter residential dishwasher 450x600x860mm, front at -Y, floor z=0. White painted_metal casing (painted_metal #EFF1F2) with hollowed stainless wash interior (380x500x640mm) containing fixed dish-tine baskets and spray spinner; front drop-down door with integrated chrome handle and wash-cycle dial swings via s3d.joint('dishwasher_door', door, kind='revolute', axis='-X', range=(0, 90)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      450.0,
+      600.0,
+      860.0
+    ],
+    "world_xyz_mm": [
+      450.0,
+      860.0,
+      600.0
+    ],
+    "tris": 540,
+    "nodes": 12,
+    "joints": [
+      "dishwasher_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dishwasher_home_450_slim.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

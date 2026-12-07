@@ -1,0 +1,25 @@
+{
+  "id": "ind_dust_collector_cyclone",
+  "prompt": "Floor-standing industrial cyclone dust collector seated at z=0 (960x960x2580 mm): dark steel (#343A42) 4-post tubular support frame holding a lower rolling 55-gallon brushed_steel dust collection drum (z=0..860), middle inverted tapered blue painted_metal (#2664A8) cyclone separator cone (d=680..180, h=1040 mm, facets(14)) with tangential intake duct collar, top spiral blower housing and electric motor, and a side pleated white fabric (#EAEAE4) canister exhaust filter drum.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.5,
+      960.5,
+      2580.0
+    ],
+    "world_xyz_mm": [
+      960.5,
+      2580.0,
+      960.5
+    ],
+    "tris": 1240,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_dust_collector_cyclone.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

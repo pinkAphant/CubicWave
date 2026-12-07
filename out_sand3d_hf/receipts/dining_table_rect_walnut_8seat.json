@@ -1,0 +1,25 @@
+{
+  "id": "dining_table_rect_walnut_8seat",
+  "prompt": "Formal 8-seat rectangular mid-century walnut dining table 2240x1020x760mm, floor z=0, tabletop z=760mm. Four gently splayed tapered walnut legs (d=62mm, s3d.facets(10), walnut #5A3A21) joined to sculpted underside chamfered trestle stretchers (clear knee height 650mm) supporting a sleek knife-edge chamfered walnut tabletop (2240x1020x38mm at z=722..760).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      1020.0,
+      2240.0
+    ],
+    "world_xyz_mm": [
+      2240.0,
+      760.0,
+      1020.0
+    ],
+    "tris": 304,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dining_table_rect_walnut_8seat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

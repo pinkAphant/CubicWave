@@ -1,0 +1,27 @@
+{
+  "id": "blind_vertical_patio_2400",
+  "prompt": "Full-height 2400mm patio sliding-door vertical blinds 2420x120x2140mm, wall back at +Y, room face at -Y, hem clears floor by 20mm. White aluminium headrail track with decorative snap valance (2420x95x80mm at z=2060..2140, aluminium #EFF1F2) and pull-wand baton; 22 overlapping angled vertical slats (each 100x12x2040mm, plastic #EDEAE2) linked as one moving bank gliding sideways to clear the glass door via s3d.joint('slats_slide', slats_group, kind='prismatic', axis='X', range=(0, 1680)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      118.99,
+      2140.0,
+      2420.0
+    ],
+    "world_xyz_mm": [
+      2420.0,
+      2140.0,
+      118.99
+    ],
+    "tris": 668,
+    "nodes": 9,
+    "joints": [
+      "slats_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_vertical_patio_2400.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

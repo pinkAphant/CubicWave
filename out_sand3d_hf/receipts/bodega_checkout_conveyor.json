@@ -1,0 +1,27 @@
+{
+  "id": "bodega_checkout_conveyor",
+  "prompt": "Supermarket checkout conveyor lane seated at z=0 (2400x1100x920 mm): matte slate painted_metal (#36404A) base carcass with recessed 100 mm rubber (#1C1E21) toe-kick, top brushed_steel (#B8C0C8) counter surround at z=840..900, matte rubber (#202225) conveyor belt channel (1220x460x20 mm) with raised brushed_steel guide rails, recessed glass (#C8E4EC) scanner platen (340x300x14 mm), angled brushed_steel bagging chute at the exit end with central divider fin, and a real cut cavity on the clerk side closed by a hinged painted_metal access door via s3d.joint('clerk_cabinet_door', ..., kind='revolute', axis='Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      1100.0,
+      2400.0
+    ],
+    "world_xyz_mm": [
+      2400.0,
+      920.0,
+      1100.0
+    ],
+    "tris": 180,
+    "nodes": 10,
+    "joints": [
+      "clerk_cabinet_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_checkout_conveyor.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

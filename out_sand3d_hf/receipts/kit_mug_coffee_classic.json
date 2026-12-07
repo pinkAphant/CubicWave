@@ -1,0 +1,25 @@
+{
+  "id": "kit_mug_coffee_classic",
+  "prompt": "Chunky ceramic (#D44D36 glazed tomato red) coffee mug (92 mm outer dia x 104 mm, 12-gon facets) hollowed with a deep cylindrical s3d.cut leaving >=10 mm solid wall and base, plus a stout D-shaped ceramic loop handle (16 mm thick square/tube bars extending +34 mm on +X) cleanly embedded into the mug side wall.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      92.0,
+      104.0,
+      125.21
+    ],
+    "world_xyz_mm": [
+      125.21,
+      104.0,
+      92.0
+    ],
+    "tris": 216,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_mug_coffee_classic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

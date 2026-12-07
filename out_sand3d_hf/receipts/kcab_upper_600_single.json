@@ -1,0 +1,27 @@
+{
+  "id": "kcab_upper_600_single",
+  "prompt": "Standard modular 600mm single-door upper wall kitchen cabinet 600x350x760mm, wall back at +Y, front at -Y (designed for wall mount at z=1350mm). Painted cream birch carcass (birch #EAE4D8) with two fixed interior shelves forming three clear dish cavities (each 560x305x230mm, shelf tops at z=20, 265, 510mm local \u2014 fits 270mm dinner plates, bowls, and pre-arranged dish-set inserts cleanly!). Shaker door with brass pull (brass #CCA03D) hinges via s3d.joint('door_main', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      350.0,
+      600.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      760.0,
+      350.0
+    ],
+    "tris": 180,
+    "nodes": 8,
+    "joints": [
+      "door_main"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_upper_600_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

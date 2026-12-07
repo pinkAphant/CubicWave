@@ -1,0 +1,27 @@
+{
+  "id": "decor_figurine_lucky_cat",
+  "prompt": "Glazed white ceramic (#F5F3EE) seated beckoning lucky-cat shelf figurine (132 x 120 x 214 mm, 12-gon): plump seated cat body on a crimson velvet (#C6302B) cushion plinth at z=0, red collar with hanging brass (#E2B544) bell and gold oval coin held in the right paw, smiling cat face with pointed ears, and raised left beckoning paw oscillating smoothly on revolute joint `paw_wave_hinge` (axis='X', range=(-22, 22)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      123.0,
+      128.0,
+      214.0
+    ],
+    "world_xyz_mm": [
+      123.0,
+      214.0,
+      128.0
+    ],
+    "tris": 660,
+    "nodes": 14,
+    "joints": [
+      "paw_wave_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_figurine_lucky_cat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

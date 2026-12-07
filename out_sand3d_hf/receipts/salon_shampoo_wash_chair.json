@@ -1,0 +1,25 @@
+{
+  "id": "salon_shampoo_wash_chair",
+  "prompt": "Salon backwash reclining shampoo chair and ceramic basin unit seated at z=0 (660x1280x960 mm): matte black painted_metal (#22252A) plumbing pedestal supporting a hollowed tilted black ceramic (#1F2226) shampoo wash basin with contoured neck rest and chrome sprayer faucet, joined to a reclined black leather (#2A2D32) padded client chair with chrome tube armrests and sloped calf rest.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      959.71,
+      1280.12
+    ],
+    "world_xyz_mm": [
+      660.0,
+      959.71,
+      1280.12
+    ],
+    "tris": 1612,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\salon_shampoo_wash_chair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

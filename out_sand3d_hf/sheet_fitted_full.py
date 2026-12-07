@@ -6,10 +6,9 @@ FABRIC = ("fabric", "#E4DDD0")
 
 
 def build():
-    hb = H + CH - 15
+    hb = H
     shell = s3d.box("fitted_shell", W, D, hb)
-    shell = s3d.chamfer(shell, CH)
-    cavity = s3d.at(s3d.box("cavity_tool", W - 2 * T, D - 2 * T, hb - T), z=T)
+    cavity = s3d.at(s3d.box("cavity_tool", W - 2 * T, D - 2 * T, H - 2 * T), z=T)
     shell = s3d.cut(shell, cavity)
     pleats = []
     for sx in (-1, 1):
@@ -20,5 +19,6 @@ def build():
             )
             pleats.append(p)
     shell = s3d.cut(shell, *pleats)
+    shell = s3d.chamfer(shell, CH)
     shell = s3d.material(shell, *FABRIC)
     return s3d.assembly("sheet_fitted_full", shell)

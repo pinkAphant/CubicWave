@@ -1,0 +1,27 @@
+{
+  "id": "garage_tire_changer",
+  "prompt": "Heavy pneumatic tire mounting and demounting shop machine seated at z=0 (980x1060x1820 mm): red painted_metal (#C42B24) heavy steel base cabinet with 3 front brushed_steel foot pedals, top square turntable deck with 4 sliding steel rim-clamping jaws, tall tilting rear vertical tower arm carrying a duckhead mount bar, side tire-inflator pressure gauge post, and a real side pneumatic bead-breaker shovel arm hinged via s3d.joint('bead_breaker_hinge', ..., kind='revolute', axis='Z', range=(0, 45)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      980.0,
+      1060.0,
+      1820.0
+    ],
+    "world_xyz_mm": [
+      980.0,
+      1820.0,
+      1060.0
+    ],
+    "tris": 900,
+    "nodes": 17,
+    "joints": [
+      "bead_breaker_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_tire_changer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

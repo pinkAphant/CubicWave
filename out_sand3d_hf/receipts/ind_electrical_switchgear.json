@@ -1,0 +1,29 @@
+{
+  "id": "ind_electrical_switchgear",
+  "prompt": "Heavy floor-standing industrial 480V NEMA electrical switchgear cabinet seated at z=0 (1200x620x2120 mm): industrial ANSI-grey painted_metal (#7A828A) bolted steel enclosure on channel plinth with 3 top steel conduit hub pipes, yellow-and-black high-voltage warning stripe, deeply hollowed electrical bay housing 3 vertical copper (#C4723C) busbars and heavy dark breaker blocks, closed by twin real hinged gasketed steel doors with analog volt/amp meter bezels via s3d.joint('switch_door_l', ..., kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('switch_door_r', ..., kind='revolute', axis='Z', range=(0, 110)), plus a red side rotary disconnect lever via s3d.joint('disconnect_handle', ..., kind='revolute', axis='X', range=(0, 90)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      1200.0,
+      2120.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      2120.0,
+      620.0
+    ],
+    "tris": 2088,
+    "nodes": 31,
+    "joints": [
+      "disconnect_handle",
+      "switch_door_l",
+      "switch_door_r"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_electrical_switchgear.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

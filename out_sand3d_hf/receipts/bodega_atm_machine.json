@@ -1,0 +1,27 @@
+{
+  "id": "bodega_atm_machine",
+  "prompt": "Freestanding corner-store ATM machine seated at z=0 (540x660x1520 mm): armored dark-charcoal painted_metal (#292E35) lower cash-vault cabinet (540x620x860 mm) hollowed inside with a real heavy hinged vault service door via s3d.joint('atm_vault_door', ..., kind='revolute', axis='Z', range=(0, 105)); upper angled silver painted_metal (#BAC2CA) user console at z=860..1360 featuring a recessed glowing blue light (#3A9BFF) screen cavity with 8 side function buttons, sloped brushed_steel PIN keypad pad, green-lit card reader bezel, receipt slot, and bill dispenser pocket, topped by a glowing green light (#2ECC71) ATM marquee box at z=1360..1520.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      540.0,
+      662.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      1520.0,
+      662.0
+    ],
+    "tris": 740,
+    "nodes": 30,
+    "joints": [
+      "atm_vault_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_atm_machine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

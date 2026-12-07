@@ -1,0 +1,25 @@
+{
+  "id": "coat_rack_wall_5hook_shelf",
+  "prompt": "Wall-mounted 5-hook entryway coat rail with upper display ledge 840x180x240mm, back mount face at +Y, front at -Y. Chamfered oak backboard (840x24x190mm, oak #A47647) topped by a cantilevered top display ledge (840x180x26mm at z=214..240, flat shelf for keys/mail/small plants) supported by two chamfered triangular corbels; five evenly spaced double-prong dark steel coat hooks (steel #2C3035) mounted cleanly across the backboard front.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      240.0,
+      840.0
+    ],
+    "world_xyz_mm": [
+      840.0,
+      240.0,
+      180.0
+    ],
+    "tris": 252,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\coat_rack_wall_5hook_shelf.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

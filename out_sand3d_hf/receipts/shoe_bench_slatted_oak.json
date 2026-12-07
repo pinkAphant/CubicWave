@@ -1,0 +1,25 @@
+{
+  "id": "shoe_bench_slatted_oak",
+  "prompt": "Slatted oak entryway shoe bench with two open shoe racks 1040x360x480mm, front at -Y, floor z=0. Four sturdy oak end posts (46x46x448mm, oak #A67948) supporting a solid chamfered oak seat plank (1040x360x32mm at z=448..480, top seat z=480mm) and two lower slatted shoe tiers (each 6 longitudinal 38x18mm slats at z=110mm and z=275mm; clear shoe heights 155mm and 155mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      480.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      1040.0,
+      480.0,
+      360.0
+    ],
+    "tris": 284,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\shoe_bench_slatted_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

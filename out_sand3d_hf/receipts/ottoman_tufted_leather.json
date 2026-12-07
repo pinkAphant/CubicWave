@@ -1,0 +1,25 @@
+{
+  "id": "ottoman_tufted_leather",
+  "prompt": "Square tufted leather cocktail ottoman 840x840x430mm, floor z=0. Four turned oak legs (55x55x140mm, oak #6E492B) connected by a recessed oak lower display shelf (740x740x25mm at z=120, clear height under cushion 145mm); thick chamfered saddle-leather cushion block (840x840x160mm at z=270..430, leather #7D4626) with 9 carved button-tuft dimples (12mm deep) on the top face.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      432.0,
+      840.0,
+      840.0
+    ],
+    "world_xyz_mm": [
+      840.0,
+      432.0,
+      840.0
+    ],
+    "tris": 738,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ottoman_tufted_leather.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

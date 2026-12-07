@@ -1,0 +1,31 @@
+{
+  "id": "garage_tool_chest_rolling",
+  "prompt": "Iconic glossy red mechanic rolling tool chest and top box seated at z=0 (860x520x1340 mm): bright crimson painted_metal (#CC2420) heavy steel roll-cabinet on 4 thick black rubber swivel casters (d=120 mm, facets(10)) with tubular chrome side push bar, deeply hollowed front drawer bay containing 4 real sliding steel tool drawers with brushed aluminium (#D0D6DC) lip pulls via s3d.joint('tool_drawer_1', ..., kind='prismatic', axis='-Y', range=(0, 360)), s3d.joint('tool_drawer_2', ..., kind='prismatic', axis='-Y', range=(0, 360)), s3d.joint('tool_drawer_3', ..., kind='prismatic', axis='-Y', range=(0, 360)), and s3d.joint('tool_drawer_4', ..., kind='prismatic', axis='-Y', range=(0, 360)), topped by a matching red top tool box with recessed socket compartment closed by a hinged lid with chrome lift handle via s3d.joint('chest_top_lid', ..., kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      860.0,
+      1339.95
+    ],
+    "world_xyz_mm": [
+      860.0,
+      1339.95,
+      520.0
+    ],
+    "tris": 1125,
+    "nodes": 14,
+    "joints": [
+      "chest_top_lid",
+      "tool_drawer_1",
+      "tool_drawer_2",
+      "tool_drawer_3",
+      "tool_drawer_4"
+    ],
+    "physics_joints": 5,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_tool_chest_rolling.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tv_stand_corner_glass_doors",
+  "prompt": "Angled corner TV stand with twin framed glass doors 1100x620x620mm, front at -Y, clipped 45-deg rear corners for room corner fit, floor z=0, top surface z=620mm. Painted dark walnut-finish pine body (walnut #4C311E) with recessed toe kick (z=0..60), interior divided into one top open media slot (960x500x140mm clear at z=450..590) and a lower dual-shelf bay (960x500x360mm clear at z=75..435, mid-shelf z=255mm). Two walnut-framed smoked-glass doors (glass #2B333A, opacity 0.48) hinge outward via s3d.joint('glass_door_l', gl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('glass_door_r', gr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      620.0,
+      1100.0
+    ],
+    "world_xyz_mm": [
+      1100.0,
+      620.0,
+      620.0
+    ],
+    "tris": 608,
+    "nodes": 12,
+    "joints": [
+      "glass_door_l",
+      "glass_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tv_stand_corner_glass_doors.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

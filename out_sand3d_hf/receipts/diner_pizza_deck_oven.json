@@ -1,0 +1,28 @@
+{
+  "id": "diner_pizza_deck_oven",
+  "prompt": "Twin-deck stacked commercial stainless pizza oven seated at z=0 (1420x1020x1480 mm): dark steel (#34383E) 4-leg heavy stand (z=0..580) supporting two stacked brushed_steel (#C0C8CE) insulated hearth ovens (z=580..1020 and z=1020..1460) each hollowed with a warm ceramic (#C6A47E) baking hearth deck inside and closed by a heavy drop-down steel door with tubular oak (#B6844E) cool-touch handle via s3d.joint('pizza_door_top', ..., kind='revolute', axis='X', range=(0, 90)) and s3d.joint('pizza_door_bot', ..., kind='revolute', axis='X', range=(0, 90)), plus side thermostat dial panel.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1020.0,
+      1420.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      1420.0,
+      1480.0,
+      1020.0
+    ],
+    "tris": 1096,
+    "nodes": 19,
+    "joints": [
+      "pizza_door_bot",
+      "pizza_door_top"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_pizza_deck_oven.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

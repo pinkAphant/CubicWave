@@ -1,0 +1,25 @@
+{
+  "id": "bookshelf_cube_3x3_birch",
+  "prompt": "Modular 3x3 open cube organizer bookshelf 1140x380x1140mm, open front at -Y with 14mm backer board, floor z=0. Thick 36mm outer perimeter frame and 20mm grid dividers in light birch (birch #D4B485) creating nine uniform open cubbies, each clear 342x360x342mm (shelf top surfaces at z=36, 398, 760mm; top deck z=1140mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      1140.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      1140.0,
+      1140.0,
+      380.0
+    ],
+    "tris": 108,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bookshelf_cube_3x3_birch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sectional_l_right_chaise",
+  "prompt": "L-shaped sofa sectional with right-side (+X) chaise lounge 2600x1650x840mm, front at -Y, back at +Y, floor z=0. Oak tapered block legs (60x60x90mm, oak #9C7248); main sofa deck (2560x880x180mm along +Y back at z=90, fabric #C7BEB0) joined to right chaise extension (880x770x180mm projecting toward -Y on +X side at z=90); left and right square arms (150mm wide, z=90..620), full back frame (2300x180x750mm at z=90); two seat cushions (720x680x160mm) plus long right chaise cushion (780x1450x160mm, seat top z=430mm, fabric #D4CBBF) and three plush back cushions.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      840.0,
+      1650.0,
+      2600.0
+    ],
+    "world_xyz_mm": [
+      2600.0,
+      840.0,
+      1650.0
+    ],
+    "tris": 384,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sectional_l_right_chaise.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

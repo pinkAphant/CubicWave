@@ -1,0 +1,25 @@
+{
+  "id": "garage_air_compressor_60gal",
+  "prompt": "Vertical 60-gallon shop air compressor seated at z=0 (640x640x1680 mm): three welded red steel foot brackets supporting a tall vertical cylindrical red painted_metal (#C42B24) pressure tank with domed ends (d=520, h=1240 mm, facets(16)), side brass drain petcock and pressure-regulator manifold with twin dial gauges, topped by a heavy steel mounting plate carrying a black cast-steel twin-cylinder finned pump head, cylindrical electric drive motor, and a caged steel belt-flywheel guard.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      640.0,
+      640.0,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      1680.0,
+      640.0
+    ],
+    "tris": 1512,
+    "nodes": 36,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_air_compressor_60gal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

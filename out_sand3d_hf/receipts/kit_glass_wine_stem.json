@@ -1,0 +1,25 @@
+{
+  "id": "kit_glass_wine_stem",
+  "prompt": "Chunky Kolmo stemmed wine glass (88 mm dia x 216 mm, 12-gon glass #DDEFF2): circular 80 mm x 12 mm base foot at z=0, sturdy 16 mm dia x 96 mm cylindrical stem (passes >=10 mm thickness), and faceted goblet bowl (88 mm widest dia x 108 mm tall) hollowed cleanly with >=10 mm rim wall.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      88.0,
+      88.0,
+      216.0
+    ],
+    "world_xyz_mm": [
+      88.0,
+      216.0,
+      88.0
+    ],
+    "tris": 184,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_glass_wine_stem.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,15 +1,7 @@
 {
   "id": "kit_bowl_cereal",
   "prompt": "Chunky breakfast ceramic (#E8C15A mustard exterior, #F7F4EC cream interior) cereal bowl (160 mm dia x 76 mm): 16-gon foot cylinder (92 mm dia x 12 mm at z=0), tapered outer cone (104 to 160 mm dia, 64 mm high) hollowed with a conical s3d.cut leaving >=12 mm thick wall and floor.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "wall_brutalist_ribbed",
-    "wall_shopfront_open"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_bowl_cereal.py",
-  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\kit_bowl_cereal.glb",
-  "glb_sha256": "4b402392b0c8d37a3113aa96420b4e293f10002797f0a863ebba5d65d5cfd332",
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
       76.0,
@@ -21,23 +13,13 @@
       76.0,
       160.0
     ],
-    "tris": 384,
-    "nodes": 1,
+    "tris": 188,
+    "nodes": 3,
     "joints": [],
     "physics_joints": 0,
     "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_bowl_cereal.png",
     "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
     "ok": true
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 584,
-      "elapsed_sec": 10.95,
-      "tok_per_sec": 53.3,
-      "ok": true,
-      "problems": []
-    }
-  ]
+  }
 }

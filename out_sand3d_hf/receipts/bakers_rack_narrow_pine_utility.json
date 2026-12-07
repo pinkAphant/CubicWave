@@ -1,0 +1,25 @@
+{
+  "id": "bakers_rack_narrow_pine_utility",
+  "prompt": "Compact narrow 4-tier kitchen utility baker's rack 620x400x1620mm, open front at -Y, floor z=0. Matte painted_metal frame (24x24mm square uprights, painted_metal #3A4048) supporting four solid pine shelves (pine #C59B65): bottom shelf z=140mm (clear 320mm), mid-lower shelf z=480mm (clear 340mm), work deck z=850mm (clear 430mm for toaster/blender), and upper shelf z=1300mm (clear 300mm; explicit doorless open rack).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      400.0,
+      620.0,
+      1620.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1620.0,
+      400.0
+    ],
+    "tris": 196,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bakers_rack_narrow_pine_utility.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "floor_lamp_tripod_oak",
+  "prompt": "Scandinavian oak tripod floor lamp 560x560x1580mm, floor z=0. Three angled tapered oak legs (d=34mm, s3d.facets(8), oak #B18453) meeting at a brass collar hub at z=1220mm (brass #C99D3E); short central socket stem holding a glowing warm bulb (d=80mm, light #FFE2A8) wrapped in a wide cylindrical linen fabric drum shade (16-facet hollow shell, d_out=460mm d_in=440mm h=320mm at z=1260..1580, fabric #EFE9DC).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      560.0,
+      1580.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      1580.0,
+      560.0
+    ],
+    "tris": 428,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\floor_lamp_tripod_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

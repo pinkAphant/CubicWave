@@ -1,0 +1,25 @@
+{
+  "id": "diner_espresso_machine_2group",
+  "prompt": "Commercial 2-group cafe espresso machine seated at z=0 (740x540x520 mm): polished chrome (#D8E0E6) and deep-red painted_metal (#A62626) stepped boiler body with recessed front cup-tray deck and slotted brushed_steel drip grate (z=0..80), two cylindrical chrome groupheads (d=90, facets(12)) with angled black plastic (#1E2024) portafilter handles, twin bent brass (#D6A84A) steam wands with rubber sleeves, twin pressure dial bezels, and a raised chrome cup-warmer gallery rail at z=460..520.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      540.0,
+      740.0
+    ],
+    "world_xyz_mm": [
+      740.0,
+      520.0,
+      540.0
+    ],
+    "tris": 932,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_espresso_machine_2group.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

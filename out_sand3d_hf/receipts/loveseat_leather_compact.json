@@ -1,0 +1,25 @@
+{
+  "id": "loveseat_leather_compact",
+  "prompt": "Compact cognac leather apartment loveseat 1440x800x800mm, front at -Y, z=0. Black steel tubular frame sled legs (30x30mm bar, z=0..160mm, steel #2E3236) wrapping under a slim leather seat box (1400x760x120mm at z=160, leather #9B562B); angled thin leather armrests (110x780x400mm at z=160), two firm seat cushions (590x600x140mm at z=280, seat top z=420mm, leather #AD6233) and two channel-grooved back cushions (590x140x380mm at z=420).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      800.0,
+      800.0,
+      1440.0
+    ],
+    "world_xyz_mm": [
+      1440.0,
+      800.0,
+      800.0
+    ],
+    "tris": 448,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\loveseat_leather_compact.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

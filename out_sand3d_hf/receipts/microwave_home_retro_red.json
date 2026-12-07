@@ -1,0 +1,27 @@
+{
+  "id": "microwave_home_retro_red",
+  "prompt": "Retro glossy crimson countertop residential microwave with chrome handle and rotary dial 480x380x290mm, front at -Y, base z=0. Softly chamfered crimson glossy_plastic body (glossy_plastic #B8352E) with hollowed interior cavity (310x310x210mm clear + glass turntable disc), right-side chrome rotary timer dial and chunky start button (chrome #CFD6DD); left-hinged rounded-bezel dark glass door with vertical chrome pull handle swinging via s3d.joint('microwave_door', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      290.0,
+      382.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      290.0,
+      382.0
+    ],
+    "tris": 256,
+    "nodes": 5,
+    "joints": [
+      "microwave_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\microwave_home_retro_red.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

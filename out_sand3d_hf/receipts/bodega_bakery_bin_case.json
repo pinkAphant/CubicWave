@@ -1,0 +1,29 @@
+{
+  "id": "bodega_bakery_bin_case",
+  "prompt": "Self-serve supermarket bakery roll and bagel display case seated at z=0 (900x560x1650 mm): warm oak (#B88952) base pedestal (z=0..560) with tongs holder pocket, 3 stacked open-front clear glass (#E6F4F6, opacity=0.32) bakery chambers stocked with tan foam (#D49B54) donut/roll clusters on brushed_steel trays, each chamber closed by its own top-hinged clear glass lift flap with chrome pull bar via s3d.joint('flap_top', ..., kind='revolute', axis='X', range=(0, 80)), s3d.joint('flap_mid', ..., kind='revolute', axis='X', range=(0, 80)), and s3d.joint('flap_bot', ..., kind='revolute', axis='X', range=(0, 80)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      900.0,
+      1650.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      1650.0,
+      560.0
+    ],
+    "tris": 1592,
+    "nodes": 32,
+    "joints": [
+      "flap_bot",
+      "flap_mid",
+      "flap_top"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_bakery_bin_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "kcab_base_900_double",
+  "prompt": "Wide modular 900mm double-door kitchen base cabinet with twin top drawers 900x600x900mm, front at -Y, floor z=0, counter top z=900mm. Painted sage-green birch carcass (birch #6B7D6E) with 100mm toe kick and chamfered oak countertop (900x600x40mm at z=860..900, oak #A67948); two upper drawer bays (each 410x540x150mm) sliding via s3d.joint('drawer_l'|'drawer_r', d, kind='prismatic', axis='-Y', range=(0, 380)); wide lower interior cavity (860x540x560mm clear, mid-shelf at z=395mm creating two clear 860x520x265mm shelves for large mixing bowls/pans) closed by twin doors via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      602.0,
+      900.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      900.0,
+      602.0
+    ],
+    "tris": 392,
+    "nodes": 12,
+    "joints": [
+      "door_l",
+      "door_r",
+      "drawer_l",
+      "drawer_r"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_base_900_double.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

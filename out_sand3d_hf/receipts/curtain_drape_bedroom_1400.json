@@ -1,0 +1,28 @@
+{
+  "id": "curtain_drape_bedroom_1400",
+  "prompt": "1400mm bedroom pleated draped curtains on brass rod with real sliding panels 1460x145x2120mm, wall back at +Y, room face at -Y. Brass wall-bracketed rod with spherical finials at z=2060mm (brass #CCA03D); left and right pleated fabric drape panels (each 6 staggered sinusoidal 16mm-thick vertical fold prisms spanning 660mm wide x 2050mm tall, fabric #4F687D, grommet ring headers) parting cleanly along the rod via s3d.joint('curtain_l', panel_l, kind='prismatic', axis='-X', range=(0, 480)) and s3d.joint('curtain_r', panel_r, kind='prismatic', axis='X', range=(0, 480)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      146.0,
+      1460.0,
+      2120.0
+    ],
+    "world_xyz_mm": [
+      1460.0,
+      2120.0,
+      146.0
+    ],
+    "tris": 476,
+    "nodes": 9,
+    "joints": [
+      "curtain_l",
+      "curtain_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\curtain_drape_bedroom_1400.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "kcab_upper_600_bridge_short",
+  "prompt": "Short over-fridge / over-range 760mm bridge upper wall cabinet 760x350x420mm, wall back at +Y, front at -Y. Painted cream birch box (birch #EAE4D8) with single deep clear interior cavity (720x305x380mm) for bulky appliances or serving platters; twin short shaker doors hinge outward via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      350.0,
+      420.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      420.0,
+      350.0
+    ],
+    "tris": 180,
+    "nodes": 7,
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_upper_600_bridge_short.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

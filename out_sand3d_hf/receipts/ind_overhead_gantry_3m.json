@@ -1,0 +1,27 @@
+{
+  "id": "ind_overhead_gantry_3m",
+  "prompt": "C12 3 m indoor workshop and warehouse steel A-frame overhead gantry crane seated at z=0 (3000x1260x3100 mm): twin bolted safety-yellow painted_metal (#E6B01E) steel A-frame end towers on wide lockable caster bases spanning 2700 mm clear inside, bridged overhead at z=2800..3100 by a heavy bolted I-beam steel girder carrying a real rolling dark-steel chain-hoist trolley with hanging hoist drum and forged lifting hook translating along the beam via s3d.joint('hoist_trolley_slide', ..., kind='prismatic', axis='X', range=(-1100, 1100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1260.0,
+      3000.0,
+      3100.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3100.0,
+      1260.0
+    ],
+    "tris": 1128,
+    "nodes": 20,
+    "joints": [
+      "hoist_trolley_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_overhead_gantry_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

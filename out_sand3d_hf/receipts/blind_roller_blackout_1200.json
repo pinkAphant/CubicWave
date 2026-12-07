@@ -1,0 +1,27 @@
+{
+  "id": "blind_roller_blackout_1200",
+  "prompt": "1200mm charcoal blackout roller shade blind with cassette housing 1200x72x1480mm, wall back at +Y, front at -Y. Rounded aluminium top cassette box (1200x72x72mm at z=1408..1480, aluminium #3D4249); taut matte charcoal blackout fabric drop sheet (1180x12x1400mm, fabric #343A42) with weighted bottom hem rail and chrome pull tab gliding vertically via s3d.joint('shade_raise', shade_panel, kind='prismatic', axis='Z', range=(0, 1280)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      72.0,
+      1200.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1480.0,
+      72.0
+    ],
+    "tris": 80,
+    "nodes": 2,
+    "joints": [
+      "shade_raise"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_roller_blackout_1200.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kit_knife_block_set",
+  "prompt": "Angled countertop oak (#A97945) knife block (120 x 210 x 200 mm sloped rectangular wedge block at z=0) populated with 6 protruding chunky walnut (#4F311B) knife handles with chrome (#D5DAE0) bolsters seated tightly into the angled upper face (3 large chef/bread handles on top row, 3 paring handles below).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      226.11,
+      246.0
+    ],
+    "world_xyz_mm": [
+      120.0,
+      246.0,
+      226.11
+    ],
+    "tris": 380,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_knife_block_set.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

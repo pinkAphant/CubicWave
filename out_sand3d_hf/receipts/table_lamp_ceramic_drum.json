@@ -1,0 +1,25 @@
+{
+  "id": "table_lamp_ceramic_drum",
+  "prompt": "Glazed ceramic table lamp with fabric drum shade 320x320x560mm, base z=0 for end table or bedside surface. Faceted amphora/gourd ceramic base (d_max=200mm h=310mm, s3d.facets(12), ceramic #3A6B78) on a 16mm brass foot ring (brass #CFA03C); brass harp neck (z=310..350), warm glowing bulb (d=65mm, light #FFE2A6), and tapered fabric lampshade (d_bot=320mm d_top=240mm h=220mm at z=340..560, fabric #F2ECE0).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      320.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      560.0,
+      320.0
+    ],
+    "tris": 452,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\table_lamp_ceramic_drum.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

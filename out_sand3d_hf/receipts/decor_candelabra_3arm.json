@@ -1,0 +1,25 @@
+{
+  "id": "decor_candelabra_3arm",
+  "prompt": "Ornate 3-branch tabletop candelabra (310 x 120 x 360 mm, 12-gon): stepped circular aged brass (#CCA046) pedestal foot, baluster central column, sweeping symmetrical left and right curved branch arms (>=12 mm thick) with drip bobeches holding 3 cream taper candles topped by glowing teardrop flame lights (#FFCE4F).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      116.05,
+      314.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      314.0,
+      360.0,
+      116.05
+    ],
+    "tris": 492,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_candelabra_3arm.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

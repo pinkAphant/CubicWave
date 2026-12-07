@@ -1,0 +1,25 @@
+{
+  "id": "planter_window_box_herbs",
+  "prompt": "Rectangular pine windowsill herb box planter with basil, rosemary, and thyme tufts 820x220x300mm, window back at +Y, base z=0. Tapered trapezoidal slatted pine trough box (820x220x170mm, pine #BA8E58) with matte steel corner brackets (steel #30343A) and dark soil bed (soil #3E2B1E); three distinct lush faceted culinary herb clumps seated directly in soil: left broad-leaf basil mound (leaf #3D8A3C), center spiky upright rosemary sprigs (leaf #4A7A58), and right cascading thyme bush (leaf #528C4A).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      300.0,
+      820.0
+    ],
+    "world_xyz_mm": [
+      820.0,
+      300.0,
+      220.0
+    ],
+    "tris": 632,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\planter_window_box_herbs.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

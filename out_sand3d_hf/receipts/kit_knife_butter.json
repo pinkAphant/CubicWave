@@ -1,0 +1,25 @@
+{
+  "id": "kit_knife_butter",
+  "prompt": "Chunky Kolmo table butter knife lying flat at z=0 (28 x 210 x 16 mm): rounded oak (#9C6B3B) handle (24 x 96 x 16 mm), brass (#D4A647) bolster collar (26 x 14 x 16 mm), and blunt rounded-tip brushed_steel (#D3D8DE) blade block (28 x 102 x 10 mm, named 'blade' or >=10 mm thick).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      16.0,
+      28.0,
+      208.0
+    ],
+    "world_xyz_mm": [
+      28.0,
+      16.0,
+      208.0
+    ],
+    "tris": 36,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_knife_butter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

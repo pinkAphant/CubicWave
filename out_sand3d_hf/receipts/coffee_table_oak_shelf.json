@@ -1,0 +1,25 @@
+{
+  "id": "coffee_table_oak_shelf",
+  "prompt": "Solid oak coffee table with open lower magazine shelf 1200x620x440mm, floor z=0. Four square chamfered oak legs (55x55x400mm, oak #A67948) stopping cleanly under a 40mm thick chamfered oak tabletop (1200x620x40mm at z=400..440, top surface z=440mm); lower slatted oak shelf slab (1080x500x24mm at z=140..164, clear cavity height 236mm below apron for books and board games).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      620.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      440.0,
+      620.0
+    ],
+    "tris": 256,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\coffee_table_oak_shelf.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

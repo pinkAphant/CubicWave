@@ -1,0 +1,28 @@
+{
+  "id": "kcab_upper_900_double",
+  "prompt": "Wide modular 900mm double-door upper wall kitchen cabinet 900x350x760mm, wall back at +Y, front at -Y. Painted sage-green birch carcass (birch #6B7D6E) with two full-width interior shelves creating three wide clear dish cavities (each 860x305x230mm, shelf tops at z=20, 265, 510mm local) sized for full dinner plate stacks, bowls, and mug sets. Twin shaker doors with brass pulls swing via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      350.0,
+      760.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      760.0,
+      350.0
+    ],
+    "tris": 240,
+    "nodes": 10,
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_upper_900_double.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

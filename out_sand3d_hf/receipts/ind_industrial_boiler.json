@@ -1,0 +1,27 @@
+{
+  "id": "ind_industrial_boiler",
+  "prompt": "Heavy horizontal cylindrical industrial steam boiler seated at z=0 (1360x2400x2240 mm): twin cast concrete (#888C90) cradle saddles supporting a massive forest-green painted_metal (#2E5A44) riveted pressure vessel cylinder (d=1180, l=2100 mm, facets(16)) with domed bolted end heads, front cast-iron blower burner unit with ignition control box, tall rear brushed_steel flue exhaust stack rising to z=2240, side brass pressure gauges and glass water sight-tube, plus an interactive red cast-steel steam valve handwheel spinning via s3d.joint('valve_wheel_spin', ..., kind='revolute', axis='X', range=(-360, 360)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1360.0,
+      2240.0,
+      2400.0
+    ],
+    "world_xyz_mm": [
+      1360.0,
+      2240.0,
+      2400.0
+    ],
+    "tris": 2172,
+    "nodes": 20,
+    "joints": [
+      "valve_wheel_spin"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_industrial_boiler.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "decor_wall_clock_cuckoo",
+  "prompt": "Charming Alpine chalet walnut (#633D22) cuckoo wall clock (260 x 140 x 480 mm): pitched gable chalet roof overhang in oak (#A67746), round Roman-pip dial face with cream hands, small upper bird balcony with hinged door on revolute joint `cuckoo_door_hinge` (axis='Z', range=(0, 95)) hiding a tiny yellow cuckoo bird inside, two hanging brass (#C9993E) pinecone weights on rigid rods, and a maple-leaf pendulum on revolute joint `pendulum_pivot` (axis='Y', range=(-20, 20)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      143.0,
+      260.0,
+      476.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      476.0,
+      143.0
+    ],
+    "tris": 756,
+    "nodes": 30,
+    "joints": [
+      "cuckoo_door_hinge",
+      "pendulum_pivot"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_wall_clock_cuckoo.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

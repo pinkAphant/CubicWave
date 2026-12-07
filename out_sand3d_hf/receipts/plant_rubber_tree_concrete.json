@@ -1,0 +1,25 @@
+{
+  "id": "plant_rubber_tree_concrete",
+  "prompt": "Indoor Burgundy Rubber Tree (Ficus elastica) in modern cast-concrete planter 560x560x1240mm, floor z=0. Chamfered cylindrical matte concrete pot (d=300mm h=320mm, s3d.facets(12), concrete #929699) with dark soil; two sturdy upright reddish-bark stems (d=24mm, bark #5A3B2E) bearing 14 broad thick oval glossy dark-burgundy/forest leaves (160x95x12mm angled outward cleanly from stems, leaf #2D4A34).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      559.0,
+      561.0,
+      1240.0
+    ],
+    "world_xyz_mm": [
+      559.0,
+      1240.0,
+      561.0
+    ],
+    "tris": 596,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_rubber_tree_concrete.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

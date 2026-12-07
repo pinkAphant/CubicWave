@@ -1,0 +1,25 @@
+{
+  "id": "plant_snake_tall_ceramic",
+  "prompt": "Tall upright Snake Plant (Sansevieria) in ribbed white ceramic cylinder planter 340x340x920mm, floor z=0. 12-facet fluted cylindrical ceramic planter (d=280mm h=300mm, s3d.facets(12), ceramic #EFECE6) with dark soil bed (soil #3E2B1E); 11 tall upright slightly-twisted tapered sword leaf blades (width 55..75mm, thickness 12mm, heights 420..620mm rooted cleanly into soil, alternating leaf #33663B and leaf #8EA85A edge accents).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      340.0,
+      920.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      920.0,
+      340.0
+    ],
+    "tris": 364,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_snake_tall_ceramic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

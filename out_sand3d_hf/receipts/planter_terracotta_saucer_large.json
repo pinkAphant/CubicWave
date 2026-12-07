@@ -1,0 +1,25 @@
+{
+  "id": "planter_terracotta_saucer_large",
+  "prompt": "Standalone empty classic flared terracotta clay planter pot with matching drip saucer 360x360x340mm, floor z=0. 14-facet flanged drip saucer (d=340mm h=45mm, s3d.facets(14), ceramic #B55A3B) cradling a tapered thick-walled hollow terracotta pot (d_bot=240mm d_top=360mm h=320mm with rolled 40mm upper lip collar, real hollow planting cavity d=300mm x 260mm deep filled halfway with soil #3E2B1E for auto-furnisher pairing).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      360.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      340.0,
+      360.0
+    ],
+    "tris": 328,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\planter_terracotta_saucer_large.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

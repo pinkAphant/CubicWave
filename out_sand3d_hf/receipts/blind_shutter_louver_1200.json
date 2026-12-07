@@ -1,0 +1,28 @@
+{
+  "id": "blind_shutter_louver_1200",
+  "prompt": "1200mm interior plantation louvered window shutters with twin real hinged panels 1220x75x1440mm, window back at +Y, room face at -Y. Mitered white-painted birch perimeter casement frame (birch #EFECE6, 42mm border); left and right framed shutter doors (each 565x36x1356mm) fitted with 16 tilted horizontal louvered birch slats (10mm thick, pitched 20 deg) and vertical center tilt-bar strips, swinging cleanly inward into the room via s3d.joint('shutter_l', sh_l, kind='revolute', axis='-Z', range=(0, 120)) and s3d.joint('shutter_r', sh_r, kind='revolute', axis='Z', range=(0, 120)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      75.0,
+      1220.0,
+      1440.0
+    ],
+    "world_xyz_mm": [
+      1220.0,
+      1440.0,
+      75.0
+    ],
+    "tris": 552,
+    "nodes": 6,
+    "joints": [
+      "shutter_l",
+      "shutter_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_shutter_louver_1200.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

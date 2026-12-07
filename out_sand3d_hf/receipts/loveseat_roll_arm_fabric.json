@@ -1,0 +1,25 @@
+{
+  "id": "loveseat_roll_arm_fabric",
+  "prompt": "Traditional rolled-arm 2-seat loveseat 1520x860x860mm, front at -Y, z=0. Four tapered walnut feet (d=55mm h=110mm, s3d.facets(8), walnut #52341F); upholstered box deck (1440x820x170mm at z=110, fabric #879484); twin cylindrical-topped rolled arms (170x840x520mm at z=110, s3d.facets(10)), sloped back (1180x170x580mm at z=280), two chamfered seat cushions (580x650x150mm at z=280, seat top z=430mm, fabric #96A393) and two loose back cushions.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      860.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      1520.0,
+      860.0,
+      860.0
+    ],
+    "tris": 736,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\loveseat_roll_arm_fabric.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "decor_snow_globe_city",
+  "prompt": "Souvenir metropolis skyline snow globe (136 mm dia x 178 mm, 16-gon): polished charcoal marble (#34383F) stepped pedestal base supporting a clear glass (#DCEEF4) globe sphere enclosing a white snow (#F3F5F8) ground disc topped with 6 miniature faceted concrete (#B4BAC2) and brushed_steel skyline spires rising cleanly from the floor.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      132.0,
+      132.0,
+      174.0
+    ],
+    "world_xyz_mm": [
+      132.0,
+      174.0,
+      132.0
+    ],
+    "tris": 584,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_snow_globe_city.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

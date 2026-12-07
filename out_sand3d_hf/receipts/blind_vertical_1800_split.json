@@ -1,0 +1,28 @@
+{
+  "id": "blind_vertical_1800_split",
+  "prompt": "1800mm center-parting sideways-sliding vertical blinds 1820x110x1620mm, window back at +Y, front at -Y. Brushed aluminium headrail track (1820x70x60mm at z=1560..1620, aluminium #D8DDE2); left and right carrier banks of 9 angled vertical louver vanes each (each 96x12x1550mm, fabric #E6E0D5) parting symmetrically outward via s3d.joint('slats_slide_l', bank_l, kind='prismatic', axis='-X', range=(0, 680)) and s3d.joint('slats_slide_r', bank_r, kind='prismatic', axis='X', range=(0, 680)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      1620.0,
+      1820.0
+    ],
+    "world_xyz_mm": [
+      1820.0,
+      1620.0,
+      110.0
+    ],
+    "tris": 276,
+    "nodes": 5,
+    "joints": [
+      "slats_slide_l",
+      "slats_slide_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_vertical_1800_split.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

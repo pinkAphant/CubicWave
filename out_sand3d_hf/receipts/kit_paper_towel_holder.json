@@ -1,0 +1,25 @@
+{
+  "id": "kit_paper_towel_holder",
+  "prompt": "Weighted countertop paper towel stand (150 mm dia x 330 mm): circular oak (#A67846) base disc (150 mm dia x 24 mm at z=0) with vertical center dowel post rising to 330 mm and brushed_steel (#CFD4DA) finial knob, loaded with a chunky off-white foam (#F4F2EC) cylindrical paper towel roll (132 mm dia x 280 mm) and a 10 mm thick curled loose sheet tab wrapping cleanly off one side.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      150.0,
+      330.0
+    ],
+    "world_xyz_mm": [
+      150.0,
+      330.0,
+      150.0
+    ],
+    "tris": 208,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_paper_towel_holder.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

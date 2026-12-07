@@ -1,0 +1,25 @@
+{
+  "id": "planter_woven_basket_belly",
+  "prompt": "Empty woven-ribbed bulbous belly basket cachepot planter with twin top loop handles 380x380x340mm, floor z=0. 12-facet lofted double-taper hollow basket (d_bot=260mm d_mid=380mm d_top=310mm, h=300mm, s3d.facets(12), pine #C49B65 upper half, painted_metal #EFECE6 dip-painted lower half) with real hollow interior and twin arched woven handles rising to z=340mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      380.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      340.0,
+      380.0
+    ],
+    "tris": 408,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\planter_woven_basket_belly.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "kcab_upper_600_glass_front",
+  "prompt": "Modular 600mm glass-front display upper wall kitchen cabinet 600x350x760mm, wall back at +Y, front at -Y. Oak carcass (oak #A67948) with two interior glass-ready shelves giving three clear 560x305x230mm display cavities (shelf tops at z=20, 265, 510mm local) so stacked plates and glassware remain visible through the front. Mullioned oak-frame door with inset clear glass pane (glass #D8EAF0, opacity 0.32) hinges via s3d.joint('door_glass', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      350.0,
+      600.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      760.0,
+      350.0
+    ],
+    "tris": 180,
+    "nodes": 8,
+    "joints": [
+      "door_glass"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_upper_600_glass_front.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

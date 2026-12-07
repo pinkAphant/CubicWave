@@ -1,0 +1,25 @@
+{
+  "id": "ottoman_pouf_round",
+  "prompt": "Chunky round knit-style floor pouf ottoman 540x540x380mm, floor z=0. 12-facet chamfered squat drum cylinder (d=540mm h=380mm at z=0, s3d.facets(12), fabric #D4C5AE) with 3 horizontal decorative belt-rib bands (12mm proud, 40mm tall, fabric #C4B39A) and gently domed top face for resting feet or a serving tray.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      382.0,
+      540.0,
+      540.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      382.0,
+      540.0
+    ],
+    "tris": 448,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ottoman_pouf_round.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

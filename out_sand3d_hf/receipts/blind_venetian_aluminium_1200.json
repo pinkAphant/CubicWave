@@ -1,0 +1,27 @@
+{
+  "id": "blind_venetian_aluminium_1200",
+  "prompt": "1200mm white aluminium horizontal mini-blind Venetian shade with vertical lift joint 1200x65x1440mm, wall back at +Y, front at -Y. Painted white aluminium headrail (1200x60x55mm at z=1385..1440, painted_metal #F1F3F4) with twin tilt/lift pull cords and tassel knobs; moving bank of 20 horizontal slats (each 1184x38x10mm pitched 18 deg, spaced 66mm apart with twin vertical lift cords and weighted bottom bar) raising cleanly upward along Z via s3d.joint('blind_raise', slat_stack, kind='prismatic', axis='Z', range=(0, 1140)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      64.99,
+      1200.0,
+      1440.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1440.0,
+      64.99
+    ],
+    "tris": 568,
+    "nodes": 6,
+    "joints": [
+      "blind_raise"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_venetian_aluminium_1200.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

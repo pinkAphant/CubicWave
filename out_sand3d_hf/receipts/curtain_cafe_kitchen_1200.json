@@ -1,0 +1,28 @@
+{
+  "id": "curtain_cafe_kitchen_1200",
+  "prompt": "1200mm half-height kitchen cafe curtains on brass tension rod 1220x95x760mm, window back at +Y, front at -Y. Slim brass rod with clip rings at z=720mm (brass #CCA03D) carrying left and right pleated gingham-tone cream-and-terracotta cotton half-curtains (6 folds per side, h=700mm, fabric #EFE8DA with bottom border stripe fabric #B85A42) sliding via s3d.joint('curtain_l', pl, kind='prismatic', axis='-X', range=(0, 380)) and s3d.joint('curtain_r', pr, kind='prismatic', axis='X', range=(0, 380)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      95.0,
+      760.0,
+      1220.0
+    ],
+    "world_xyz_mm": [
+      1220.0,
+      760.0,
+      95.0
+    ],
+    "tris": 628,
+    "nodes": 13,
+    "joints": [
+      "curtain_l",
+      "curtain_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\curtain_cafe_kitchen_1200.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

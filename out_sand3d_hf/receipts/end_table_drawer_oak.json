@@ -1,0 +1,27 @@
+{
+  "id": "end_table_drawer_oak",
+  "prompt": "Square oak sofa end table with real sliding drawer and lower shelf 520x520x580mm, front at -Y, floor z=0. Four square oak legs (44x44x550mm, oak #A47647), lower shelf (430x430x22mm at z=140, clear height 240mm), upper apron box (z=380..550) cut with drawer cavity (420x460x130mm), chamfered oak tabletop (520x520x30mm at z=550..580, lamp surface z=580mm). Full box drawer with brass knob (brass #C99C3E) slides via s3d.joint('drawer_top', drawer, kind='prismatic', axis='-Y', range=(0, 280)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      520.0,
+      580.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      580.0,
+      520.0
+    ],
+    "tris": 208,
+    "nodes": 8,
+    "joints": [
+      "drawer_top"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\end_table_drawer_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

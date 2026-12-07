@@ -1,0 +1,25 @@
+{
+  "id": "bar_counter_straight_3m",
+  "prompt": "C12 3 m straight tavern bar counter seated at z=0 (3000x950x1100 mm): explicitly open-back bartender work cavity (no closed cabinet doors), front apron clad in recessed walnut (#5B3822) wainscoting panels with thick dark-red leather (#6E2226) padded elbow bolster along the customer top edge (z=1040..1100), polished walnut bartop slab, full-length cylindrical brass (#D4A446) tubular footrail (d=48 mm, facets(10)) on 4 floor brackets at z=190, and a recessed brushed_steel ice-well and open lower bottle speed shelf on the bartender side.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      950.0,
+      1100.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1100.0,
+      950.0
+    ],
+    "tris": 980,
+    "nodes": 58,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_counter_straight_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

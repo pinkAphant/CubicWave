@@ -1,0 +1,25 @@
+{
+  "id": "curtain_rod_steel_double_2000",
+  "prompt": "Standalone 2000mm matte black steel double curtain rod for sheer + blackout layering 2060x155x80mm, wall back at +Y, front at -Y. Three heavy wall brackets (x=-900, 0, +900, steel #2A2E33) holding a rear slender sheer rod (d=18mm) and a front primary rod (d=28mm L=1940mm, s3d.facets(10)) finished with beveled drum end caps (d=52mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      80.0,
+      154.63,
+      2060.0
+    ],
+    "world_xyz_mm": [
+      2060.0,
+      80.0,
+      154.63
+    ],
+    "tris": 216,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\curtain_rod_steel_double_2000.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

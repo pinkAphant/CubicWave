@@ -1,0 +1,25 @@
+{
+  "id": "plush_bear_classic_teddy",
+  "prompt": "Seated chunky Kolmo classic teddy bear plushie (240 x 210 x 310 mm, z=0 seated): faceted 12-gon caramel velvet (#A86E3E) plump pear-shaped torso, round head with twin semicircular ears, cream velvet (#EBD8BA) oval snout muzzle + glossy black plastic (#1E2024) button nose and eyes, outstretched chubby arms, forward-extended legs with stitched tan paw pads, and a crimson fabric (#C9342C) neck ribbon bow; all limbs deeply fused into torso.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      213.04,
+      242.25,
+      306.71
+    ],
+    "world_xyz_mm": [
+      213.04,
+      306.71,
+      242.25
+    ],
+    "tris": 384,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_bear_classic_teddy.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

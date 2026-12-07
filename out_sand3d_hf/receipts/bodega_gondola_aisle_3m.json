@@ -1,0 +1,25 @@
+{
+  "id": "bodega_gondola_aisle_3m",
+  "prompt": "C12 3 m double-sided stocked grocery aisle gondola seated at z=0 (3000x1100x1800 mm): cream painted_metal (#EAE4D3) central spine upright wall (3000x60x1800 mm) on wide kick-base plinths (3000x1100x160 mm) with dark rubber (#24262A) scuff rails, 4 stepped shelf tiers per side (8 shelves total) with yellow plastic (#E6B830) price-tag channels, populated with dense varied box and cylinder grocery clusters in matte plastic (#D94E3B, #2E86AB, #F2C14E, #4E9A51, #F5F1E6) so every shelf reads fully stocked.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      1800.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1800.0,
+      1100.0
+    ],
+    "tris": 1296,
+    "nodes": 108,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_gondola_aisle_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

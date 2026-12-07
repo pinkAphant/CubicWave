@@ -1,0 +1,27 @@
+{
+  "id": "ind_forklift_electric",
+  "prompt": "Compact yellow counterbalance warehouse electric forklift seated at z=0 (1160x2480x2160 mm): chunky safety-yellow painted_metal (#E4AE1E) counterweight body on 4 thick solid black rubber (#1D1F22) wheels (facets(14)), open operator compartment with dark leather seat, steering column, hydraulic levers, and 4-post dark steel overhead ROPS safety cage topped by an amber beacon light (#FFAE22), fronted by twin vertical dark steel C-channel mast rails carrying a real vertically sliding backrest carriage and twin forged steel pallet fork tines via s3d.joint('mast_fork_lift', ..., kind='prismatic', axis='Z', range=(0, 1650)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1160.0,
+      2160.0,
+      2480.0
+    ],
+    "world_xyz_mm": [
+      1160.0,
+      2160.0,
+      2480.0
+    ],
+    "tris": 1180,
+    "nodes": 22,
+    "joints": [
+      "mast_fork_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_forklift_electric.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

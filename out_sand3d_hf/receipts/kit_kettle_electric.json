@@ -1,0 +1,27 @@
+{
+  "id": "kit_kettle_electric",
+  "prompt": "Cordless countertop electric kettle (220 x 160 x 250 mm): round matte-black plastic (#25282C) power dock puck (160 mm dia x 26 mm at z=0), tapered brushed_steel (#C7CCD2) pitcher body (152 to 124 mm dia) with vertical glass (#BEE0E8) water-level gauge bar, curved black plastic rear D-handle with glowing amber light (#FFA630) power switch, front pouring beak, and hinged circular top lid on revolute joint `lid_hinge` (axis='Y', range=(0, 80)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      221.57,
+      250.0
+    ],
+    "world_xyz_mm": [
+      160.0,
+      250.0,
+      221.57
+    ],
+    "tris": 384,
+    "nodes": 7,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_kettle_electric.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

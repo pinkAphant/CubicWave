@@ -1,0 +1,25 @@
+{
+  "id": "plant_pothos_wall_pocket",
+  "prompt": "Wall-mounted half-cone ceramic planter pocket with cascading trailing pothos vines 260x170x520mm, wall back at +Y, front at -Y. Flat-backed faceted half-cone terracotta wall vessel (200x130x190mm at z=320..510, ceramic #BD6040) filled with soil (soil #3E2B1E) holding a bushy crown of faceted heart-shaped leaves and 4 connected trailing leafy stems cascading cleanly down to z=0 (leaf #3E803B).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      170.0,
+      260.64,
+      520.0
+    ],
+    "world_xyz_mm": [
+      260.64,
+      520.0,
+      170.0
+    ],
+    "tris": 760,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_pothos_wall_pocket.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

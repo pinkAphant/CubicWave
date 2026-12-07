@@ -1,0 +1,25 @@
+{
+  "id": "dining_table_rect_farmhouse_6seat",
+  "prompt": "Rectangular 6-seat farmhouse pine dining table 1800x920x760mm, floor z=0, tabletop surface z=760mm. Four chunky turned pine corner legs (80x80x715mm, pine #C59B65) linked by recessed 90mm apron rails (clear under-apron knee height 625mm for dining chairs) under a thick chamfered plank-grooved pine tabletop (1800x920x45mm at z=715..760, 10mm breadboard end joints).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      920.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      760.0,
+      920.0
+    ],
+    "tris": 532,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dining_table_rect_farmhouse_6seat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

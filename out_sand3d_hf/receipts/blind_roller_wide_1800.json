@@ -1,0 +1,27 @@
+{
+  "id": "blind_roller_wide_1800",
+  "prompt": "1800mm wide linen-weave living-room roller shade blind 1800x76x1620mm, window back at +Y, front at -Y. White aluminium cassette valance (1800x76x76mm at z=1544..1620, aluminium #EFF1F2) with side chain loop; warm oatmeal fabric drop screen (1780x12x1535mm, fabric #D7CEBE) with weighted oak hem dowel raising cleanly via s3d.joint('shade_raise', shade_panel, kind='prismatic', axis='Z', range=(0, 1400)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      77.0,
+      1620.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1620.0,
+      77.0
+    ],
+    "tris": 80,
+    "nodes": 3,
+    "joints": [
+      "shade_raise"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_roller_wide_1800.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

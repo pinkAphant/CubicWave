@@ -1,0 +1,25 @@
+{
+  "id": "flatscreen_tv_43in_stand",
+  "prompt": "43-inch modern flatscreen television on twin V-feet stand 970x220x620mm, screen facing -Y, base z=0. Twin splayed brushed_steel V-legs (width 220mm deep, z=0..65mm, brushed_steel #363B40); slim chamfered glossy_plastic display housing (970x58x555mm at z=65..620, glossy_plastic #1E2126) with stepped lower electronics hump on back (+Y) and a cleanly inset dark screen glass panel (940x12x525mm, glass #14191F).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      620.0,
+      970.0
+    ],
+    "world_xyz_mm": [
+      970.0,
+      620.0,
+      220.0
+    ],
+    "tris": 188,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\flatscreen_tv_43in_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

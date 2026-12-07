@@ -1,0 +1,27 @@
+{
+  "id": "bodega_propane_tank_cage",
+  "prompt": "Storefront steel-mesh propane cylinder exchange cage seated at z=0 (1120x840x1780 mm): blue painted_metal (#264B7A) angle-iron frame and roof hood with spaced 14 mm vertical security bars on three sides, central steel shelf at z=820 holding 6 chunky white painted_metal (#EDEFE8) 20-lb LPG cylinders (d=310, h=460 mm, facets(12)) with brass top valves, closed in front by a barred steel door with padlock hasp hinged via s3d.joint('cage_door', ..., kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      840.0,
+      1120.0,
+      1780.0
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      1780.0,
+      840.0
+    ],
+    "tris": 1276,
+    "nodes": 38,
+    "joints": [
+      "cage_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_propane_tank_cage.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

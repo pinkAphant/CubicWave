@@ -1,0 +1,25 @@
+{
+  "id": "rug_hallway_runner",
+  "prompt": "Long hallway woven runner rug 2200x760x14mm, floor z=0. 14mm thick chamfered runner built from edge-to-edge non-coplanar textile bands: deep burgundy border (fabric #6D2932) framing a cream diamond-motif center strip (fabric #E0D5C1) and chunky end fringe tabs along +/-X.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      14.0,
+      760.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      2200.0,
+      14.0,
+      760.0
+    ],
+    "tris": 160,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\rug_hallway_runner.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

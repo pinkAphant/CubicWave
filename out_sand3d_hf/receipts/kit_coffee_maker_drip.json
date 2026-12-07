@@ -1,0 +1,27 @@
+{
+  "id": "kit_coffee_maker_drip",
+  "prompt": "Countertop 12-cup drip coffee maker (220 x 270 x 340 mm): C-shaped black plastic (#23262A) rear water tower and brushed_steel (#C4C9CF) front accents, circular hotplate deck at z=36 mm with glowing green light (#35E06B) brew switch, faceted glass (#D2E7EC) carafe half-filled with dark coffee water (#3A2214) and black handle seated cleanly on the hotplate, and hinged top reservoir lid on revolute joint `brew_lid_hinge` (axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      270.0,
+      342.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      342.0,
+      270.0
+    ],
+    "tris": 384,
+    "nodes": 11,
+    "joints": [
+      "brew_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_coffee_maker_drip.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

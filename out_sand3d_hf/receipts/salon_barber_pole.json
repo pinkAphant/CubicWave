@@ -1,0 +1,27 @@
+{
+  "id": "salon_barber_pole",
+  "prompt": "Classic illuminated wall-mounted spinning barber pole (260x320x920 mm): cast chrome (#DCE2E8) wall mounting bracket with top and bottom fluted hemispherical end caps and glowing warm light (#FFF6DC) top finial globe, outer clear glass (#E4F2F6, opacity=0.25) protective cylinder (d=200, h=580 mm, facets(14)), and an inner rotating cylinder (d=140, h=560 mm, facets(12)) wrapped in angled red, white, and blue glossy_plastic (#D42F28, #F4F4EE, #2255A4) stepped stripe bands spinning via s3d.joint('pole_spin', ..., kind='revolute', axis='Z', range=(-360, 360)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      317.49,
+      920.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      920.0,
+      317.49
+    ],
+    "tris": 1168,
+    "nodes": 12,
+    "joints": [
+      "pole_spin"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\salon_barber_pole.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

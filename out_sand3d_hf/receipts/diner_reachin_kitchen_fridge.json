@@ -1,0 +1,28 @@
+{
+  "id": "diner_reachin_kitchen_fridge",
+  "prompt": "Heavy-duty commercial 2-door stainless kitchen reach-in refrigerator seated at z=0 (1380x820x2080 mm): brushed_steel (#C2C8CE) insulated carcass on 4 lockable casters (z=0..140) with top louvred compressor shroud (z=1820..2080) and glowing red digital temperature readout, hollowed interior with 4 chrome wire shelves holding stainless food pans, closed by two thick solid brushed_steel doors with recessed vertical black handles hinged via s3d.joint('fridge_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('fridge_door_r', ..., kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      1380.0,
+      2080.0
+    ],
+    "world_xyz_mm": [
+      1380.0,
+      2080.0,
+      820.0
+    ],
+    "tris": 698,
+    "nodes": 26,
+    "joints": [
+      "fridge_door_l",
+      "fridge_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_reachin_kitchen_fridge.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bookshelf_low_3tier_pine",
+  "prompt": "Low horizontal 3-tier open pine bookcase 1100x340x1080mm, front open at -Y, floor z=0. Open-aperture pine carcass (pine #C59B65) with 60mm plinth base and overhanging chamfered top slab (top z=1080mm usable for lamps/plants); three full-width clear shelf cavities each 1052mm wide x 305mm deep x 305mm tall (shelf top surfaces at z=84, 413, 742mm) for books and record sleeves.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      1080.0,
+      1100.0
+    ],
+    "world_xyz_mm": [
+      1100.0,
+      1080.0,
+      340.0
+    ],
+    "tris": 144,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bookshelf_low_3tier_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

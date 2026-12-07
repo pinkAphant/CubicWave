@@ -1,0 +1,25 @@
+{
+  "id": "beanbag_pear_fabric",
+  "prompt": "Classic pear-shaped low-poly beanbag chair 860x860x880mm, floor z=0. Lofted 12-facet multi-ring body (s3d.facets(12), fabric #B8423A): flat circular base resting on z=0 (d=740mm), wide slumped belly at z=240 (d=860mm), slightly scooped front seating dimple at z=340, tapering cleanly to a soft back-leaning apex peak at y=+160, z=880 with a 35x80x25mm stitched fabric carry tab.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      860.0,
+      880.0
+    ],
+    "world_xyz_mm": [
+      860.0,
+      880.0,
+      860.0
+    ],
+    "tris": 208,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\beanbag_pear_fabric.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

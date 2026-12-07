@@ -31,6 +31,7 @@ import concurrent.futures
 import json
 import math
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -420,16 +421,23 @@ def cmd_run(args: argparse.Namespace) -> int:
     shards = [todo[i : i + args.shard_size] for i in range(0, len(todo), args.shard_size)]
     if getattr(args, "escalated_only", False):
         prefix = "k31_"
+    elif args.tier == "hero-gemini":
+        prefix = "h"
     elif getattr(args, "reverse", False):
         prefix = "r"
     else:
         prefix = ""
-    existing_logs = (
-        list((OUT_DIR / "shard_logs").glob(f"shard_{prefix}[0-9]*.log"))
-        if (OUT_DIR / "shard_logs").exists()
-        else []
-    )
-    base_idx = len(existing_logs)
+    existing_idxs: list[int] = []
+    if (OUT_DIR / "shard_logs").exists():
+        for p in (OUT_DIR / "shard_logs").glob(f"shard_{prefix}*.log"):
+            m = re.match(rf"^shard_{re.escape(prefix)}(\d+)\.log$", p.name)
+            if m:
+                existing_idxs.append(int(m.group(1)))
+        for p in SHEETS_DIR.glob(f"sheet_shard_{prefix}*.png"):
+            m = re.match(rf"^sheet_shard_{re.escape(prefix)}(\d+)\.png$", p.name)
+            if m:
+                existing_idxs.append(int(m.group(1)))
+    base_idx = (max(existing_idxs) + 1) if existing_idxs else 0
     sand3d_py = _detect_sand3d_py()
     first_tag = f"{prefix}{base_idx:03d}"
     last_tag = f"{prefix}{base_idx + len(shards) - 1:03d}"

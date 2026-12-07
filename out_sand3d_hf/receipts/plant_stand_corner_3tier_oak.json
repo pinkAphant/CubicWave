@@ -1,0 +1,25 @@
+{
+  "id": "plant_stand_corner_3tier_oak",
+  "prompt": "3-tier staggered corner oak-and-steel plant stand 620x620x880mm, corner back at +X/+Y, floor z=0. Black square-tube steel vertical frame (24x24mm, steel #2B2F34) supporting three staggered chamfered oak pot pads (each 260x260x24mm, oak #A67948) at z=320mm (front-left), z=600mm (front-right), and z=880mm (rear corner apex) so three medium potted plants cascade with full light clearance.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      620.0,
+      880.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      880.0,
+      620.0
+    ],
+    "tris": 192,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_stand_corner_3tier_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "console_table_hall_drawers",
+  "prompt": "Narrow sofa-back / hallway console table with three drawers 1320x380x780mm, front at -Y, floor z=0. Four slim tapered walnut legs (46x46x748mm, walnut #563620), open lower display stretcher shelf (1220x300x24mm at z=160, clear height 420mm), upper apron box (z=580..748) with three cut drawer bays (each 380x320x130mm) beneath a chamfered walnut top slab (1320x380x32mm at z=748..780). Three box drawers with brass pulls (brass #CFA13E) slide forward via s3d.joint('drawer_l'|'drawer_c'|'drawer_r', d, kind='prismatic', axis='-Y', range=(0, 220)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      780.0,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      780.0,
+      380.0
+    ],
+    "tris": 712,
+    "nodes": 10,
+    "joints": [
+      "drawer_c",
+      "drawer_l",
+      "drawer_r"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\console_table_hall_drawers.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

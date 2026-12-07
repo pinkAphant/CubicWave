@@ -1,0 +1,28 @@
+{
+  "id": "kcab_base_450_door_drawer",
+  "prompt": "Modular 450mm lower kitchen base cabinet with top sliding drawer and lower hinged door 450x600x900mm, front at -Y, floor z=0, counter top z=900mm. Painted cream birch carcass (birch #EAE4D8) with 100mm toe kick and oak countertop (450x600x40mm at z=860..900, oak #A87C4C); upper cutlery drawer bay (410x540x150mm at z=690..840) + lower dish/pot cabinet bay (410x540x560mm clear, mid-shelf top z=400mm giving two clear 410x520x265mm cavities for bowls/pots). Drawer slides via s3d.joint('drawer_top', dr, kind='prismatic', axis='-Y', range=(0, 380)); door hinges via s3d.joint('door_main', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      450.0,
+      600.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      450.0,
+      900.0,
+      600.0
+    ],
+    "tris": 284,
+    "nodes": 10,
+    "joints": [
+      "door_main",
+      "drawer_top"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_base_450_door_drawer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

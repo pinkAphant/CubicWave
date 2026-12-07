@@ -1,0 +1,25 @@
+{
+  "id": "bookshelf_cube_2x2_birch",
+  "prompt": "Modular 2x2 open cube organizer bookshelf 780x380x780mm, open front-and-back at -Y/+Y, floor z=0. Thick 36mm outer birch box frame with 20mm inner cross dividers (birch #D4B485) forming four exact square open cubbies, each clear 344x380x344mm (lower shelf top z=36mm, upper shelf top z=400mm, top deck z=780mm) sized for vinyl records, baskets, and books.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      780.0,
+      780.0
+    ],
+    "world_xyz_mm": [
+      780.0,
+      780.0,
+      380.0
+    ],
+    "tris": 72,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bookshelf_cube_2x2_birch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

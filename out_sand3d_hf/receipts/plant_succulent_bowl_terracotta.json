@@ -1,0 +1,25 @@
+{
+  "id": "plant_succulent_bowl_terracotta",
+  "prompt": "Potted Echeveria rosette and jade succulent arrangement in shallow terracotta bowl 240x240x160mm, base z=0 for coffee table or countertop. Low wide 12-facet terracotta dish pot (d=220mm h=85mm, s3d.facets(12), ceramic #B85E3E) with sandy pebble top-dressing (sand #D4C2A0); three nested faceted lotus-like succulent petal rosettes (10mm thick pointed wedges arranged radially, leaf #5E8E72 and #74A383) plus a chunky branching jade stem.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      240.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      160.0,
+      240.0
+    ],
+    "tris": 744,
+    "nodes": 32,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_succulent_bowl_terracotta.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

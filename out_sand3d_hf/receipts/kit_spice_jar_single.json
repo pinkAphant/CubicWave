@@ -1,0 +1,25 @@
+{
+  "id": "kit_spice_jar_single",
+  "prompt": "Small 8-gon glass (#DCEEF0) countertop spice jar (56 mm dia x 112 mm) filled inside with paprika-red sand (#B83A26) core cylinder, wrapped with a cream plastic (#F4EFE2) middle label collar, and topped with a chunky screw-on crimson glossy_plastic (#C9342C) shaker cap.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      57.0,
+      57.0,
+      112.0
+    ],
+    "world_xyz_mm": [
+      57.0,
+      112.0,
+      57.0
+    ],
+    "tris": 112,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_spice_jar_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

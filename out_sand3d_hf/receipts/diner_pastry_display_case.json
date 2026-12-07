@@ -1,0 +1,28 @@
+{
+  "id": "diner_pastry_display_case",
+  "prompt": "Countertop cafe glass pastry showcase seated at z=0 (920x560x660 mm): brushed_steel (#C4CCD2) refrigerated plinth base (z=0..140), sloped front and twin side clear glass (#E2F2F6, opacity=0.28) panels framed by 14 mm chrome mullions, 3 tiered brushed_steel bakery trays holding chunky faceted pie wedges, croissants, and frosted cake cylinders in warm foam (#D89E54, #F5E6CC, #6B3E26), interior warm light (#FFF2D0) strip, and twin real rear glass service doors hinged via s3d.joint('pastry_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('pastry_door_r', ..., kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      660.0,
+      920.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      660.0,
+      560.0
+    ],
+    "tris": 792,
+    "nodes": 37,
+    "joints": [
+      "pastry_door_l",
+      "pastry_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_pastry_display_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

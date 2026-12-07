@@ -1,0 +1,25 @@
+{
+  "id": "kit_oil_vinegar_cruets",
+  "prompt": "Pair of tall tapered square glass (#D3EAE6) olive-oil and balsamic-vinegar cruet bottles (holding golden water #C9A638 and dark walnut-brown liquid cores) fitted with angled brass (#D8AA4B) pour spouts, seated side by side inside a compact brushed_steel (#BEC4CA) caddy frame.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      86.0,
+      156.0,
+      260.69
+    ],
+    "world_xyz_mm": [
+      156.0,
+      260.69,
+      86.0
+    ],
+    "tris": 304,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_oil_vinegar_cruets.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

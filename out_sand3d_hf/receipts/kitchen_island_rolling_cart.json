@@ -1,0 +1,27 @@
+{
+  "id": "kitchen_island_rolling_cart",
+  "prompt": "Rolling pine kitchen prep island cart with top drawer and two open slatted racks 960x560x880mm, front at -Y, floor z=0, top deck z=880mm. Four rubber swivel casters (d=64mm, s3d.facets(8), rubber #26292D, steel #4A5058 forks), sturdy pine frame (pine #C69B66) topped with thick oak cutting slab (960x560x40mm at z=840..880, oak #A87A4A) and chrome side push handle; upper sliding cutlery drawer (780x460x120mm) via s3d.joint('drawer_top', dr, kind='prismatic', axis='-Y', range=(0, 320)) above two open slatted lower pot/produce shelves at z=160mm and z=430mm (clear heights 245mm each).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      880.0,
+      960.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      880.0,
+      560.0
+    ],
+    "tris": 540,
+    "nodes": 35,
+    "joints": [
+      "drawer_top"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_island_rolling_cart.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

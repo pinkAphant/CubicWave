@@ -1,0 +1,27 @@
+{
+  "id": "blind_venetian_walnut_1500",
+  "prompt": "1500mm wide dark walnut horizontal Venetian slat blinds 1500x75x1540mm, window back at +Y, front at -Y. Beveled walnut valance box (1500x75x75mm at z=1465..1540, walnut #5B3B22); moving blind assembly of 21 broad horizontal walnut louvers (each 1480x50x10mm, pitched 15 deg, three dark cloth ladder tapes fabric #332720, heavy walnut bottom bar) sliding up-and-down via s3d.joint('blind_raise', slat_stack, kind='prismatic', axis='Z', range=(0, 1220)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      75.0,
+      1500.0,
+      1540.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1540.0,
+      75.0
+    ],
+    "tris": 368,
+    "nodes": 4,
+    "joints": [
+      "blind_raise"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_venetian_walnut_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pharma_counter_bay",
+  "prompt": "Pharmacy prescription drop-off and pickup service counter seated at z=0 (2400x820x1360 mm): crisp white painted_metal (#EEF2F0) and light birch (#D8BE94) raised counter with dark rubber kick base, frosted glass (#DCECEB, opacity=0.45) patient-privacy divider wings framing two transaction bays, glowing teal light (#2AC4B4) Rx header signboard overhead, a clerk-side sliding prescription drawer via s3d.joint('rx_drawer_slide', ..., kind='prismatic', axis='Y', range=(0, 340)), and an integrated side half-height staff access door hinged via s3d.joint('staff_swing_gate', ..., kind='revolute', axis='Z', range=(-95, 95)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      1360.0,
+      2400.0
+    ],
+    "world_xyz_mm": [
+      2400.0,
+      1360.0,
+      820.0
+    ],
+    "tris": 600,
+    "nodes": 12,
+    "joints": [
+      "rx_drawer_slide",
+      "staff_swing_gate"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pharma_counter_bay.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

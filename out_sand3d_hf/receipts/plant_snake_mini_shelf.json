@@ -1,0 +1,25 @@
+{
+  "id": "plant_snake_mini_shelf",
+  "prompt": "Tabletop mini Snake Plant rosette in matte mustard ceramic pot 180x180x340mm, base z=0 for shelf or side table. 12-facet squat rounded ceramic pot (d=140mm h=130mm, s3d.facets(12), ceramic #CFA044) filled with soil (soil #3D2A1D) sprouting 7 crisp upright tapered sword blades (h=140..210mm, 10mm thick, leaf #3A7341).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      180.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      340.0,
+      180.0
+    ],
+    "tris": 220,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_snake_mini_shelf.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

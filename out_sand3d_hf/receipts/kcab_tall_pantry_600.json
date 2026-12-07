@@ -1,0 +1,28 @@
+{
+  "id": "kcab_tall_pantry_600",
+  "prompt": "Full-height modular 600mm tall kitchen pantry cupboard 600x600x2100mm, front at -Y, floor z=0. Painted cream birch carcass (birch #EAE4D8) with 100mm toe kick; divided horizontally at z=900mm into lower and upper storage zones containing five fixed shelves (six clear pantry shelf cavities each 560x530x305mm at shelf tops z=120, 445, 770, 1095, 1420, 1745mm sized for cereal boxes, cans, and dish stacks). Upper and lower shaker doors with brushed_steel pulls hinge via s3d.joint('door_upper', du, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_lower', dl, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.0,
+      600.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      2100.0,
+      600.0
+    ],
+    "tris": 348,
+    "nodes": 15,
+    "joints": [
+      "door_lower",
+      "door_upper"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_tall_pantry_600.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

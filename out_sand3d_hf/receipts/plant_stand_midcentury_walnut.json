@@ -1,0 +1,25 @@
+{
+  "id": "plant_stand_midcentury_walnut",
+  "prompt": "Elevated mid-century walnut plant stand pedestal 340x340x540mm, floor z=0, flat circular pot platform at z=540mm (supports pots up to d=300mm). Four slim tapered walnut legs (32x32x514mm, walnut #5B3B22) joined by an X-cross stretcher at z=180mm beneath a 14-facet chamfered round top tray (d=340mm h=26mm at z=514..540).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      340.0,
+      540.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      540.0,
+      340.0
+    ],
+    "tris": 196,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_stand_midcentury_walnut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

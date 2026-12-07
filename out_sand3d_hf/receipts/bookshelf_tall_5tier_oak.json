@@ -1,0 +1,25 @@
+{
+  "id": "bookshelf_tall_5tier_oak",
+  "prompt": "Tall 5-tier open oak bookshelf 900x340x1960mm, front open at -Y, floor z=0. Open-aperture bookcase (no doors) in warm oak (oak #A57848): 24mm outer side panels, 20mm back board, 80mm recessed toe kick, crown cap top slab; five clear interior shelf cavities each 852mm wide x 300mm deep x 345mm tall (shelf top surfaces at z=104, 473, 842, 1211, 1580mm; top deck z=1960mm) sized for vertical hardcover book rows and shelf decor.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      900.0,
+      1960.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      1960.0,
+      340.0
+    ],
+    "tris": 152,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bookshelf_tall_5tier_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "coffee_table_drawer_farmhouse",
+  "prompt": "Farmhouse two-drawer pine coffee table 1240x660x460mm, front at -Y, floor z=0. Chunky turned pine legs (70x70x420mm, pine #C49A64) framing a lower open shelf (1100x540x24mm at z=120, clear height 130mm) and an upper apron box (z=250..420) with two real cut front drawer cavities (each 510x580x140mm) under a thick overhanging walnut plank top (1240x660x40mm at z=420..460, walnut #644127). Two full box drawers (front + bin + steel cup pulls, steel #35393E) slide forward via s3d.joint('drawer_l', dl, kind='prismatic', axis='-Y', range=(0, 320)) and s3d.joint('drawer_r', dr, kind='prismatic', axis='-Y', range=(0, 320)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      660.0,
+      1240.0
+    ],
+    "world_xyz_mm": [
+      1240.0,
+      460.0,
+      660.0
+    ],
+    "tris": 412,
+    "nodes": 9,
+    "joints": [
+      "drawer_l",
+      "drawer_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\coffee_table_drawer_farmhouse.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

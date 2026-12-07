@@ -1,0 +1,25 @@
+{
+  "id": "plush_octopus_plump",
+  "prompt": "Plump coral-pink velvet (#E67572) octopus plushie seated flat at z=0 (280 x 280 x 210 mm, 12-gon facets): oversized bulbous dome head with big glossy black plastic (#1E2024) eyes and tiny rosy blush cheeks, ringed around the bottom perimeter by 8 stubby outward-curling tentacle stubs resting flat on the bed surface.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      276.0,
+      276.0
+    ],
+    "world_xyz_mm": [
+      276.0,
+      210.0,
+      276.0
+    ],
+    "tris": 600,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_octopus_plump.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

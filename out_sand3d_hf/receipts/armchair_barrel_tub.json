@@ -1,0 +1,25 @@
+{
+  "id": "armchair_barrel_tub",
+  "prompt": "Faceted semicircular barrel tub accent chair 760x740x780mm, front at -Y, z=0. Four slim splayed birch legs (d=42mm h=180mm, s3d.facets(8), birch #CCA87A); U-shaped faceted horseshoe backrest/arm shell built from a 12-facet outer-minus-inner cylinder cut open across the front -Y arc (d_out=760mm, d_in=560mm, h=560mm at z=220..780, fabric #D98E54); chamfered D-shaped seat deck & cushion (560x560x220mm at z=180..440, seat top z=440mm, fabric #E39B62).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      760.0,
+      780.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      780.0,
+      740.0
+    ],
+    "tris": 332,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\armchair_barrel_tub.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

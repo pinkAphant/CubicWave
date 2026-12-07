@@ -1,0 +1,28 @@
+{
+  "id": "fridge_top_freezer_white",
+  "prompt": "Classic 760mm white enamel top-freezer residential refrigerator 760x740x1780mm, front at -Y, floor z=0. Glossy white painted_metal body (painted_metal #F1F2F3) with bottom vent grille; hollowed real freezer compartment (680x580x430mm at z=1290..1720, 1 wire shelf) and main fridge compartment (680x580x1140mm at z=110..1250, 3 glass shelves glass #D8ECEF at z=400, 690, 980mm giving 270mm clear heights + lower crisper box). Upper freezer door and lower fridge door with curved chrome pull handles (chrome #CFD6DD) hinge on -X via s3d.joint('freezer_door', fz, kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('fridge_door', fr, kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      760.0,
+      1780.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      1780.0,
+      740.0
+    ],
+    "tris": 336,
+    "nodes": 14,
+    "joints": [
+      "freezer_door",
+      "fridge_door"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fridge_top_freezer_white.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

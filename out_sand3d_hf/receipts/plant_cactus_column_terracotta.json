@@ -1,0 +1,25 @@
+{
+  "id": "plant_cactus_column_terracotta",
+  "prompt": "Tall stylized branching desert cactus in terracotta pot 380x340x1180mm, floor z=0. Flared 12-facet terracotta planter + rim collar (d=300mm h=300mm, s3d.facets(12), ceramic #B95E3E) topped with pale desert pebbles/sand bed (sand #D6C29C); chunky 8-ribbed fluted vertical cactus column (d=130mm h=880mm, domed top, leaf #4A7D49) sprouting two classic upturned L-bent side arms (d=95mm at z=580mm and z=720mm) all seamlessly joined.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      379.0,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      379.0,
+      1180.0,
+      340.0
+    ],
+    "tris": 728,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_cactus_column_terracotta.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

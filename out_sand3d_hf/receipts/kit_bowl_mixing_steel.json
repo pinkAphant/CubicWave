@@ -1,0 +1,25 @@
+{
+  "id": "kit_bowl_mixing_steel",
+  "prompt": "Countertop brushed_steel (#C4C9CE) kitchen mixing bowl (260 mm dia x 120 mm): rubber (#2B2D30) non-slip foot ring (140 mm dia x 12 mm at z=0), flared 16-gon steel frustum body (144 to 252 mm dia) hollowed cleanly via s3d.cut with >=10 mm solid wall, and a thick rolled torus lip ring (260 mm outer dia, 12 mm tube).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      256.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      120.0,
+      256.0
+    ],
+    "tris": 200,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_bowl_mixing_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

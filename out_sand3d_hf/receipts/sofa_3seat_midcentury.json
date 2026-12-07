@@ -1,0 +1,25 @@
+{
+  "id": "sofa_3seat_midcentury",
+  "prompt": "Mid-century 3-seat sofa 2160x880x820mm, front at -Y, z=0. Exposed walnut perimeter plinth rail (2100x820x70mm at z=150, walnut #5C3A21) supported on four angled splay walnut legs (d=48mm h=160mm, s3d.facets(8)); slim sloped armrests (120x860x440mm at z=220, velvet #2E6B5E), single long chamfered bench cushion (1900x680x160mm at z=260, seat top z=420mm), and three angled button-tuft-grooved back cushions (620x140x390mm at z=420, velvet #357A6B) with 12mm carved recess dimples.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      817.48,
+      880.0,
+      2160.0
+    ],
+    "world_xyz_mm": [
+      2160.0,
+      817.48,
+      880.0
+    ],
+    "tris": 840,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sofa_3seat_midcentury.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

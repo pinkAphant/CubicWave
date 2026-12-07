@@ -1,0 +1,25 @@
+{
+  "id": "diner_triple_scullery_sink",
+  "prompt": "Commercial 3-compartment stainless scullery dishwashing sink seated at z=0 (2200x760x1320 mm): six tubular brushed_steel legs with cross-braces supporting a continuous brushed_steel (#C4CCD2) top with left and right ribbed drainboards, three real deeply cut wash/rinse/sanitize basin cavities (440x520x320 mm each) with drain strainers, high 200 mm backsplash, and a tall arched chrome (#DCE2E8) gooseneck pre-rinse spring sprayer rising to z=1320.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      1318.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      2200.0,
+      1318.0,
+      760.0
+    ],
+    "tris": 1012,
+    "nodes": 34,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_triple_scullery_sink.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

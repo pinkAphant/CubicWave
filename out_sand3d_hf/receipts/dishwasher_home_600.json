@@ -1,0 +1,28 @@
+{
+  "id": "dishwasher_home_600",
+  "prompt": "600mm under-counter residential dishwasher (fits cleanly beneath 900mm kitchen counter) 600x600x860mm, front at -Y, floor z=0. Brushed_steel tub chassis (brushed_steel #B2BAC0) with 100mm black toe kick, real hollowed stainless wash interior (520x500x640mm) with bottom spray arm and upper rack rails; sliding slatted lower dish rack tray (500x460x140mm, plastic #DCE0E3) pulling forward via s3d.joint('rack_lower', rack, kind='prismatic', axis='-Y', range=(0, 420)). Full front stainless door with recessed top handle pocket and cycle indicator LEDs drops flat via s3d.joint('dishwasher_door', door, kind='revolute', axis='-X', range=(0, 90)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.0,
+      600.0,
+      860.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      860.0,
+      600.0
+    ],
+    "tris": 686,
+    "nodes": 9,
+    "joints": [
+      "dishwasher_door",
+      "rack_lower"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dishwasher_home_600.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

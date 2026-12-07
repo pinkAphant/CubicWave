@@ -1,0 +1,27 @@
+{
+  "id": "table_lamp_banker_brass",
+  "prompt": "Classic green-glass banker's table lamp 270x210x390mm, front at -Y, base z=0. Stepped heavy octagonal brass base (170x140x36mm, brass #CCA03D), curved brass neck arm rising to z=340mm with brass pull-chain nub; faceted emerald-green glass cowl shade (260x130x90mm, glass #1E6E43, opacity 0.8) enclosing a warm tubular bulb (light #FFE6AA) pivoting via s3d.joint('shade_tilt', shade_group, kind='revolute', axis='X', range=(-35, 35)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      270.0,
+      390.0
+    ],
+    "world_xyz_mm": [
+      270.0,
+      390.0,
+      210.0
+    ],
+    "tris": 396,
+    "nodes": 7,
+    "joints": [
+      "shade_tilt"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\table_lamp_banker_brass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

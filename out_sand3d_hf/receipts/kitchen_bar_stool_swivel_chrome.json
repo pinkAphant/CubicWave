@@ -1,0 +1,27 @@
+{
+  "id": "kitchen_bar_stool_swivel_chrome",
+  "prompt": "Swivel chrome-and-leather counter kitchen bar stool with backrest 440x460x920mm, front at -Y, floor z=0. Weighted circular chrome trumpet base (d=410mm h=35mm, s3d.facets(14), chrome #D0D7DE), central chrome column (d=56mm, z=35..560mm) with cantilevered semi-ring footrest at z=240mm. Upper curved leather seat & low wrap backrest assembly (seat top z=650mm, back top z=920mm, leather #8E3A32) rotating cleanly via s3d.joint('seat_swivel', seat_group, kind='revolute', axis='Z', range=(-180, 180)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      460.0,
+      920.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      920.0,
+      460.0
+    ],
+    "tris": 596,
+    "nodes": 5,
+    "joints": [
+      "seat_swivel"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_bar_stool_swivel_chrome.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

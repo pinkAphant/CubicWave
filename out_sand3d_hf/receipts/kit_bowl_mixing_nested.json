@@ -1,0 +1,25 @@
+{
+  "id": "kit_bowl_mixing_nested",
+  "prompt": "Set of 3 nested retro pastel ceramic mixing bowls (large mint #8CC5B0 260 mm outer at z=0, medium butter-yellow #F0D175 212 mm nested at z=16, small coral #E58471 164 mm nested at z=32, total height 136 mm), 12-gon facets, each bowl hollowed with >=10 mm solid walls and visibly overlapping its lower seat.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      136.0,
+      260.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      136.0,
+      260.0
+    ],
+    "tris": 432,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_bowl_mixing_nested.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

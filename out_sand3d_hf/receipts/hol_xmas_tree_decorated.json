@@ -1,0 +1,25 @@
+{
+  "id": "hol_xmas_tree_decorated",
+  "prompt": "Full 1.95 m festive Kolmo Christmas tree (1100 x 1100 x 1950 mm, z=0 base): 4-leg red painted_metal (#B82E29) floor stand gripping a chunky brown bark (#5B3D26) trunk, 5 overlapping faceted 10-gon deep pine-green leaf (#245938) scalloped bough cones rising cleanly to the apex, decorated with 24 chunky glossy_plastic spherical ornaments (crimson, gold, cobalt, silver), wrapped glowing warm-white light (#FFE28A) garland rings fused onto the tiers, and a bold glowing gold 5-point star topper at z=1790..1950 mm.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      1100.0,
+      1952.0
+    ],
+    "world_xyz_mm": [
+      1100.0,
+      1952.0,
+      1100.0
+    ],
+    "tris": 1360,
+    "nodes": 43,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_xmas_tree_decorated.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

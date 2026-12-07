@@ -1,0 +1,25 @@
+{
+  "id": "kitchen_bar_stool_round_oak",
+  "prompt": "Backless round counter-height oak kitchen bar stool 380x380x650mm, floor z=0, sized for 900mm kitchen islands. Four splayed round oak legs (d=34mm, s3d.facets(8), oak #A57848) linked by four round perimeter footrest stretchers at z=220mm supporting a thick 16-facet circular chamfered oak seat (d=360mm h=38mm at z=612..650, s3d.facets(16)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      379.78,
+      379.78,
+      649.82
+    ],
+    "world_xyz_mm": [
+      379.78,
+      649.82,
+      379.78
+    ],
+    "tris": 348,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_bar_stool_round_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

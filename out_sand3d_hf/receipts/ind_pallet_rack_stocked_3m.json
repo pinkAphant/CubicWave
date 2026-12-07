@@ -1,0 +1,25 @@
+{
+  "id": "ind_pallet_rack_stocked_3m",
+  "prompt": "C12 3 m fully stocked 3-tier industrial warehouse pallet rack bay seated at z=0 (3000x1120x3600 mm): blue painted_metal (#1F5E78) upright end truss frames and 3 tiers of orange painted_metal (#E65A1C) cross beams carrying 6 pine (#C69B64) slatted shipping pallets (2 per tier at z=0, z=1160, z=2310) loaded with varied strapped shipping carton stacks, shrink-wrapped glossy freight cubes, and ribbed steel drums.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1120.0,
+      3000.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3600.0,
+      1120.0
+    ],
+    "tris": 2432,
+    "nodes": 84,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_pallet_rack_stocked_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

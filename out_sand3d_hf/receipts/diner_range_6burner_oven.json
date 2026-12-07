@@ -1,0 +1,27 @@
+{
+  "id": "diner_range_6burner_oven",
+  "prompt": "Commercial 6-burner heavy gas restaurant range seated at z=0 (920x840x1460 mm): brushed_steel (#C4CCD2) chassis on 4 stainless legs (z=0..150), hollowed oven chamber (z=180..720) with two chrome wire oven racks inside and a heavy drop-down insulated stainless oven door with tubular pull bar hinged at the bottom via s3d.joint('oven_door_hinge', ..., kind='revolute', axis='X', range=(0, 90)); 6 cast-steel (#2A2E33) spider burner grates on the top deck (z=860..910) with 6 red-and-black control knobs, plus a tall stainless riser backguard and salamander overshelf rising to z=1460.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      840.0,
+      920.0,
+      1460.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      1460.0,
+      840.0
+    ],
+    "tris": 1124,
+    "nodes": 44,
+    "joints": [
+      "oven_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_range_6burner_oven.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

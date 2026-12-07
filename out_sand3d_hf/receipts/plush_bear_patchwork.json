@@ -1,0 +1,25 @@
+{
+  "id": "plush_bear_patchwork",
+  "prompt": "Seated quirky patchwork teddy bear plushie (240 x 210 x 310 mm, 12-gon facets): mismatched heirloom fabric panels \u2014 teal (#458C8E) torso, warm mustard (#E0AC3F) head, terracotta (#CE6A4B) left arm and right leg, oatmeal cream (#EAE2D0) right arm and left leg \u2014 with oversized stitched button eyes in black plastic (#23262A) and a chunky coral heart patch embedded flush on the belly.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      237.16,
+      310.43
+    ],
+    "world_xyz_mm": [
+      210.0,
+      310.43,
+      237.16
+    ],
+    "tris": 776,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_bear_patchwork.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

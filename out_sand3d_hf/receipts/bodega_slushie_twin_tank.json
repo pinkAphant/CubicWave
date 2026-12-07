@@ -1,0 +1,28 @@
+{
+  "id": "bodega_slushie_twin_tank",
+  "prompt": "Countertop twin-tank frozen slushie dispenser seated at z=0 (440x520x780 mm): brushed_steel (#C2C8CE) and black plastic (#24282C) compressor base (440x480x280 mm) with louvred side vents and front plastic drip tray with stainless grate; two side-by-side translucent glass (#E6F4F8, opacity=0.35) rectangular chilled bowls at z=280..720 filled with bright red foam (#E63946) and electric-blue foam (#1D8CF8) slush volumes plus internal white plastic (#F0F2F4) helical auger cylinders (facets(10)); matte-black insulated top caps at z=720..780 and twin front pull-down pour levers on s3d.joint('tap_lever_l', ..., kind='revolute', axis='X', range=(0, 45)) and s3d.joint('tap_lever_r', ..., kind='revolute', axis='X', range=(0, 45)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      520.0,
+      780.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      780.0,
+      520.0
+    ],
+    "tris": 428,
+    "nodes": 15,
+    "joints": [
+      "tap_lever_l",
+      "tap_lever_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_slushie_twin_tank.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

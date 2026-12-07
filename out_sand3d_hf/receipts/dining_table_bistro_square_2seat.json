@@ -1,0 +1,25 @@
+{
+  "id": "dining_table_bistro_square_2seat",
+  "prompt": "Compact 2-seat square breakfast-nook bistro dining table 800x800x750mm, floor z=0, tabletop z=750mm. Cast-steel cruciform pedestal base (steel #2B2F34, central 10-facet steel column d=72mm) supporting a chamfered square marble-look tabletop (800x800x32mm at z=718..750, marble #ECE9E2) wrapped in a crisp 12mm brass edge trim band (brass #CCA03D).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      750.0,
+      800.0,
+      800.0
+    ],
+    "world_xyz_mm": [
+      800.0,
+      750.0,
+      800.0
+    ],
+    "tris": 206,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dining_table_bistro_square_2seat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

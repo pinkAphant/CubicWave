@@ -1,0 +1,25 @@
+{
+  "id": "kitchen_bar_stool_industrial_steel",
+  "prompt": "Industrial steel-and-walnut counter stool 420x420x660mm, floor z=0, fits under 900mm kitchen islands. Four splayed dark matte painted_metal tapered angle legs (painted_metal #30353B) reinforced by a square welded footrest ring at z=230mm topped by a rounded-square chamfered walnut seat (360x360x36mm at z=624..660, walnut #5D3C23) with central hand-carry slot cut cleanly through.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      419.76,
+      420.54,
+      660.19
+    ],
+    "world_xyz_mm": [
+      419.76,
+      660.19,
+      420.54
+    ],
+    "tris": 424,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_bar_stool_industrial_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

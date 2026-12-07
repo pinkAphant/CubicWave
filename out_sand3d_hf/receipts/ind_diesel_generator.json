@@ -1,0 +1,28 @@
+{
+  "id": "ind_diesel_generator",
+  "prompt": "Heavy skid-mounted industrial diesel backup generator seated at z=0 (1240x2680x1780 mm): dark steel (#262A30) forklift-pocket fuel-tank skid base (z=0..260) carrying a chamfered caterpillar-yellow painted_metal (#E2AE1E) acoustic canopy enclosure with dark slatted front radiator grille, roof-mounted brushed_steel cylindrical exhaust silencer & rain-cap stack (z=1460..1780), rear control panel window with glowing green light (#3BE876) telemetry screen and red emergency-stop mushroom button, hollowed side engine bay revealing dark cast diesel block & turbocharger, closed by TWO real hinged louvered side maintenance doors via s3d.joint('gen_door_l', ..., kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('gen_door_r', ..., kind='revolute', axis='Z', range=(0, 110)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1240.0,
+      1780.0,
+      2680.0
+    ],
+    "world_xyz_mm": [
+      1240.0,
+      1780.0,
+      2680.0
+    ],
+    "tris": 1784,
+    "nodes": 35,
+    "joints": [
+      "gen_door_l",
+      "gen_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_diesel_generator.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

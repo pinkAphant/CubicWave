@@ -1,0 +1,25 @@
+{
+  "id": "floor_lamp_arc_brass",
+  "prompt": "Mid-century arching floor lamp 420x1020x1940mm, overhanging shade toward -Y, floor z=0. Heavy cylindrical marble drum base (d=340mm h=120mm, s3d.facets(14), marble #EAE6DF) at +Y rear; segmented curved brass stem (d=24mm, s3d.facets(8), brass #CFA13E) rising to z=1940 and arching smoothly forward to y=-560, ending in a faceted brass hemisphere dome shade (d=320mm h=180mm at z=1600..1780) housing a glowing warm bulb sphere (d=90mm, light #FFE0A3).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      1020.0,
+      1940.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      1940.0,
+      1020.0
+    ],
+    "tris": 660,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\floor_lamp_arc_brass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

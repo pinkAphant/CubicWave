@@ -1,0 +1,27 @@
+{
+  "id": "diner_commercial_deep_fryer",
+  "prompt": "Commercial stainless-steel twin-basket deep fryer seated at z=0 (420x780x1180 mm): brushed_steel (#C2C8CE) upright cabinet on 4 tubular steel legs (z=0..150), top recessed oil vat cavity filled with amber water (#C88424, opacity=0.80), twin chrome wire fry baskets with blue rubber (#2664B8) dipped handles hanging from the tall rear stainless flue chimney (z=880..1180), and a real lower gas-valve cavity closed by a hinged brushed_steel front door via s3d.joint('fryer_control_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      780.0,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      1180.0,
+      780.0
+    ],
+    "tris": 508,
+    "nodes": 23,
+    "joints": [
+      "fryer_control_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_commercial_deep_fryer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

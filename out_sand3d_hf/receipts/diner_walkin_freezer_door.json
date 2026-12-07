@@ -1,0 +1,27 @@
+{
+  "id": "diner_walkin_freezer_door",
+  "prompt": "C12 3 m commercial walk-in cooler and freezer insulated front wall panel seated at z=0 (3000x280x3000 mm): embossed brushed_steel (#C8D0D6) insulated panel wall with a clean walk-through door aperture cut via s3d.cut() (960x280x2080 mm), exterior digital glowing red light (#FF3B30) thermometer dial and vapor-proof amber indicator lamp, and a thick 110 mm-insulated brushed_steel freezer door leaf with chrome cam-action latch handle, rubber perimeter gasket, lower ribbed aluminium kickplate, and interior glow-green safety push-release plunger hinged on heavy chrome strap hinges via s3d.joint('freezer_door_hinge', ..., kind='revolute', axis='-Z', range=(0, 115)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      280.0
+    ],
+    "tris": 942,
+    "nodes": 14,
+    "joints": [
+      "freezer_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_walkin_freezer_door.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

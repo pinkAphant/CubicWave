@@ -1,0 +1,28 @@
+{
+  "id": "bodega_deli_counter",
+  "prompt": "Refrigerated deli service display counter seated at z=0 (2000x960x1280 mm): dark-green painted_metal (#264A3B) lower refrigerated pedestal with stainless kick strip and front shopping-cart bumper rail; upper showcase enclosed on the front and sides by tilted clear glass (#E0F2F6, opacity=0.30) panes framed in chrome (#CDD4DA), lit interior deck at z=760 displaying brushed_steel hotel pans filled with stepped cheese wheels, cured meats, and salad mounds, plus an upper white marble (#EAE6DF) customer transaction ledge; clerk rear side closed by twin sliding framed glass service doors on s3d.joint('deli_rear_door_l', ..., kind='prismatic', axis='X', range=(0, 820)) and s3d.joint('deli_rear_door_r', ..., kind='prismatic', axis='-X', range=(0, 820)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1280.0,
+      2000.0
+    ],
+    "world_xyz_mm": [
+      2000.0,
+      1280.0,
+      960.0
+    ],
+    "tris": 916,
+    "nodes": 38,
+    "joints": [
+      "deli_rear_door_l",
+      "deli_rear_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_deli_counter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

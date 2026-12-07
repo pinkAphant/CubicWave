@@ -1,0 +1,28 @@
+{
+  "id": "tv_stand_low_oak_doors",
+  "prompt": "Low oak media console TV stand 1500x460x520mm, front at -Y, floor z=0, flat top z=520mm rated for CRT or flatscreen TVs. Four splayed oak feet (45x45x110mm, oak #A67B4C); carcass box (1500x460x410mm at z=110..520) partitioned into three bays: center open console bay (540x420x350mm clear) split by a fixed shelf at z=295mm (two 540x400x165mm clear game-console cavities w/ rear cable cutout), and left/right closed storage bays (each 430x420x350mm clear). Two inset slatted oak doors with brass knobs (brass #C99B3C) hinge outward via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 100)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 100)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      522.35,
+      1500.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      522.35,
+      460.0
+    ],
+    "tris": 656,
+    "nodes": 14,
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tv_stand_low_oak_doors.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

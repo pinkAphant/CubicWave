@@ -1,0 +1,25 @@
+{
+  "id": "coffee_table_glass_steel",
+  "prompt": "Modern glass-and-steel coffee table 1160x600x420mm, floor z=0. Minimalist rectangular perimeter frame in matte steel (30x30mm square legs and top/bottom rails, steel #2A2E33); inset tempered clear glass top slab (1100x540x16mm at z=404..420, glass #DCEAF0, opacity 0.45) seated flush on corner steel tabs, and a walnut lower display deck (1100x540x22mm at z=120..142, walnut #5A3A22, clear height 240mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      600.0,
+      1160.0
+    ],
+    "world_xyz_mm": [
+      1160.0,
+      420.0,
+      600.0
+    ],
+    "tris": 144,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\coffee_table_glass_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

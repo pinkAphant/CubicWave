@@ -1,0 +1,25 @@
+{
+  "id": "dining_chair_upholstered_walnut",
+  "prompt": "Mid-century walnut dining chair with upholstered fabric seat and backrest 480x520x860mm, front at -Y, floor z=0. Tapered walnut frame legs (walnut #5B3B22) angled cleanly into raked rear stiles (z=0..860mm); chamfered padded oatmeal fabric seat cushion (460x440x65mm, seat top z=460mm, fabric #DDD5C7) and curved padded back panel (440x65x230mm at z=610..840).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      519.5,
+      860.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      860.0,
+      519.5
+    ],
+    "tris": 316,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dining_chair_upholstered_walnut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

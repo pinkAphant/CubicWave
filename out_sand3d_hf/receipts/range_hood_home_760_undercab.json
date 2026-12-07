@@ -1,0 +1,25 @@
+{
+  "id": "range_hood_home_760_undercab",
+  "prompt": "760mm residential low-profile wall-mount stainless range exhaust hood 760x500x160mm, wall back at +Y, beveled front canopy at -Y. Sloped trapezoidal brushed_steel housing (brushed_steel #B8C0C6) with recessed underside aluminum grease-filter grille bays (aluminium #9AA3AA), front fan/light rocker switches, and twin warm under-hood task lamps (light #FFE8BA).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      502.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      160.0,
+      502.0
+    ],
+    "tris": 296,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\range_hood_home_760_undercab.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

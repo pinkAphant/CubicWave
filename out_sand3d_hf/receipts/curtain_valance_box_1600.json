@@ -1,0 +1,25 @@
+{
+  "id": "curtain_valance_box_1600",
+  "prompt": "1600mm tailored fabric-upholstered window cornice valance header 1620x150x280mm, wall back at +Y, open underside to conceal blinds/curtains, front at -Y. Inverted U-box pine frame wrapped in pleated sage fabric (fabric #6E8072) with stepped horizontal welt piping trim along top and scalloped bottom edge.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      280.0,
+      1620.0
+    ],
+    "world_xyz_mm": [
+      1620.0,
+      280.0,
+      150.0
+    ],
+    "tris": 292,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\curtain_valance_box_1600.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bar_back_cabinet_full",
+  "prompt": "Tall tavern back-bar walnut and mirror display hutch seated at z=0 (1800x560x2240 mm): lower walnut (#54341E) service credenza (z=0..900) hollowed for storage and closed by twin panelled doors on s3d.joint('backbar_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('backbar_door_r', ..., kind='revolute', axis='Z', range=(0, 105)); upper pilaster-framed mirror-glass (#C6DCE4) arch panel at z=900..2240 with 3 brass-railed bottle shelves stocked with colored glass liquor bottles and a crown cornice.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      1800.0,
+      2240.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      2240.0,
+      560.0
+    ],
+    "tris": 1272,
+    "nodes": 53,
+    "joints": [
+      "backbar_door_l",
+      "backbar_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_back_cabinet_full.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

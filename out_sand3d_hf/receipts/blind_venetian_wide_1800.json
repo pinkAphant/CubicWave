@@ -1,0 +1,27 @@
+{
+  "id": "blind_venetian_wide_1800",
+  "prompt": "1800mm wide bedroom/living-room white birch-style Venetian horizontal blinds 1800x75x1600mm, window back at +Y, front at -Y. Clean white painted birch valance and headrail (1800x75x70mm at z=1530..1600, birch #EFECE6); moving assembly of 22 horizontal slats (each 1780x50x10mm, three vertical ladder tapes, weighted chamfered bottom rail) raising along Z via s3d.joint('blind_raise', slat_stack, kind='prismatic', axis='Z', range=(0, 1280)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      75.0,
+      1600.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1600.0,
+      75.0
+    ],
+    "tris": 392,
+    "nodes": 5,
+    "joints": [
+      "blind_raise"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\blind_venetian_wide_1800.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

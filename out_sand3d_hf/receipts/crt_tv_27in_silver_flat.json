@@ -1,0 +1,25 @@
+{
+  "id": "crt_tv_27in_silver_flat",
+  "prompt": "Heavy 27-inch late-90s/early-2000s silver-bezel flat-face CRT television 720x560x590mm, screen facing -Y, base z=0. Silver painted_metal-look plastic front bezel (plastic #B8BFC6) with bold side speaker columns (60mm wide carved grille strips) flanking a deep-recessed flat dark glass tube (560x420mm, glass #1B2229); dark grey tapered rear plastic shell (plastic #3E434A) with molded carry handholds and rear input alcove.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      590.0,
+      720.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      590.0,
+      560.0
+    ],
+    "tris": 151,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\crt_tv_27in_silver_flat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

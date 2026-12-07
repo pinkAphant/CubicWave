@@ -1,0 +1,29 @@
+{
+  "id": "bodega_reachin_cooler_3door",
+  "prompt": "Supermarket triple-door commercial beverage merchandiser cooler seated at z=0 (2100x800x2100 mm): white painted_metal (#ECEFE8) cabinet with lower ventilation kickbox (z=0..260), cut front cavity divided by two slim aluminium (#BDC4CA) center mullions, glowing light (#EEF8FF) back wall and top header sign, 5 tiers of brushed_steel shelves stocked with colorful beverage carton blocks, and three real framed glass (#DCF0F4, opacity=0.28) doors with vertical chrome handles hinged via s3d.joint('cooler_door_l', ..., kind='revolute', axis='-Z', range=(0, 100)), s3d.joint('cooler_door_c', ..., kind='revolute', axis='-Z', range=(0, 100)), and s3d.joint('cooler_door_r', ..., kind='revolute', axis='Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      800.0,
+      2100.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      2100.0,
+      2100.0,
+      800.0
+    ],
+    "tris": 1444,
+    "nodes": 63,
+    "joints": [
+      "cooler_door_c",
+      "cooler_door_l",
+      "cooler_door_r"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_reachin_cooler_3door.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

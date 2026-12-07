@@ -1,0 +1,25 @@
+{
+  "id": "kitchen_sink_double_steel_dropin",
+  "prompt": "Double-bowl brushed_steel drop-in kitchen sink with high-arc gooseneck faucet 840x540x420mm, front at -Y, countertop rim datum at z=190mm (bowls drop 190mm down, faucet rises 230mm above rim). Rolled-lip brushed_steel deck flange (840x540x16mm, brushed_steel #B8C0C6) carved with two real deep rectangular wash basins (each 360x410x185mm deep) with strainer drains; high-arc 10-facet gooseneck chrome faucet spout (s3d.facets(10), chrome #D0D7DE) with side single-lever mixer handle and soap dispenser pump.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.66,
+      540.0,
+      840.0
+    ],
+    "world_xyz_mm": [
+      840.0,
+      420.66,
+      540.0
+    ],
+    "tris": 576,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_sink_double_steel_dropin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

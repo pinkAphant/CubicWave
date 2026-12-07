@@ -1,0 +1,27 @@
+{
+  "id": "salon_barber_chair",
+  "prompt": "Classic heavy chrome and oxblood-leather hydraulic barber chair seated at z=0 (700x1020x1140 mm): wide stepped circular chrome (#DCE2E8) base disc (d=620, h=70 mm, facets(16)), central hydraulic pump column (d=140, h=420 mm) with rear U-bar foot pump pedal, rotating upper chair assembly on s3d.joint('chair_swivel', ..., kind='revolute', axis='Z', range=(-180, 180)) featuring tufted burgundy leather (#7A1E24) seat, reclining backrest, raised adjustable headrest pad, curved chrome armrests with leather pads, and a projecting ribbed chrome flip footrest assembly.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      700.0,
+      1020.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      700.0,
+      1140.0,
+      1020.0
+    ],
+    "tris": 960,
+    "nodes": 6,
+    "joints": [
+      "chair_swivel"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\salon_barber_chair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

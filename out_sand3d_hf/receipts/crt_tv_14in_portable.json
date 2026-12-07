@@ -1,0 +1,25 @@
+{
+  "id": "crt_tv_14in_portable",
+  "prompt": "Chunky 14-inch portable retro CRT television 380x380x360mm, screen facing -Y, base z=0 for tabletop or TV-stand placement. Chamfered charcoal plastic housing (plastic #32353B) tapering cleanly toward the rear cathode-ray neck housing (+Y); recessed gently-domed dark glass screen bezel (290x220mm, glass #1E252B) surrounded by sculpted speaker grille slots, power button, 3-color RCA front-input nubs (plastic #D4B63B/#ECECEC/#C93A3A), and twin angled telescopic chrome rabbit-ear V-antennas (d=10mm, chrome #C8D0D8) anchored on top.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      361.65,
+      380.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      361.65,
+      380.0
+    ],
+    "tris": 374,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\crt_tv_14in_portable.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

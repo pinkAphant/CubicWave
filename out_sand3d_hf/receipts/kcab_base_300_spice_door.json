@@ -1,0 +1,27 @@
+{
+  "id": "kcab_base_300_spice_door",
+  "prompt": "Modular 300mm narrow lower kitchen base cabinet with hinged door 300x600x900mm, front at -Y, floor z=0, standard countertop datum z=900mm. Recessed 100mm toe kick (z=0..100mm), painted cream birch carcass (birch #EAE4D8) topped by overhanging chamfered oak butcher-block counter (300x600x40mm at z=860..900, oak #A87C4C); real interior cavity (260x540x730mm clear) with two interior shelf boards at z=340mm and z=580mm (clear cavities 260x520x220mm each for cutting boards/spice bottles). Single shaker door with brushed_steel pull (brushed_steel #AEB5BC) hinges via s3d.joint('door_main', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      300.0,
+      600.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      300.0,
+      900.0,
+      600.0
+    ],
+    "tris": 236,
+    "nodes": 10,
+    "joints": [
+      "door_main"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_base_300_spice_door.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

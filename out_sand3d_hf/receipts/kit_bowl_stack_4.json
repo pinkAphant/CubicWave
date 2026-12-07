@@ -1,0 +1,25 @@
+{
+  "id": "kit_bowl_stack_4",
+  "prompt": "Vertical shelf stack of 4 chunky ceramic (#F2EFE8) 160 mm cereal bowls: bottom bowl seated at z=0 (76 mm tall), 3 identical bowls nested directly inside at +30 mm Z increments (total 168 mm tall), 12-gon facets and >=10 mm wall thickness.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      160.0,
+      164.0
+    ],
+    "world_xyz_mm": [
+      160.0,
+      164.0,
+      160.0
+    ],
+    "tris": 320,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_bowl_stack_4.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

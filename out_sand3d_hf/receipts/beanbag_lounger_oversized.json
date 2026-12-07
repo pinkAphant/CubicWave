@@ -1,0 +1,25 @@
+{
+  "id": "beanbag_lounger_oversized",
+  "prompt": "Oversized round crash-pad beanbag lounger 1180x1180x620mm, floor z=0. Chunky 14-facet flattened puck-dome loft (s3d.facets(14), velvet #39556E): flat base d=1040mm at z=0, bulging rounded rim d=1180mm at z=280, gently sunken center seat bowl at z=460..540mm framed by a raised plush perimeter collar at z=620mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      1180.87,
+      1180.87
+    ],
+    "world_xyz_mm": [
+      1180.87,
+      620.0,
+      1180.87
+    ],
+    "tris": 222,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\beanbag_lounger_oversized.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

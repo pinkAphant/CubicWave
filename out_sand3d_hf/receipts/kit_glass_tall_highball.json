@@ -1,0 +1,25 @@
+{
+  "id": "kit_glass_tall_highball",
+  "prompt": "Tall faceted highball iced-drink glass (78 mm dia x 168 mm, 12-gon glass #D8EFF2) with thick 20 mm base, >=10 mm walls, filled three-quarters with amber water (#D88934) liquid cylinder and a chunky 10 mm dia striped glossy_plastic (#E64A3E) drinking straw leaning out the top.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      78.0,
+      78.0,
+      168.0
+    ],
+    "world_xyz_mm": [
+      78.0,
+      168.0,
+      78.0
+    ],
+    "tris": 180,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_glass_tall_highball.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

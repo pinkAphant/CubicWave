@@ -1,0 +1,25 @@
+{
+  "id": "dining_chair_crossback_pine",
+  "prompt": "Farmhouse X-crossback pine dining chair 460x480x890mm, front at -Y, floor z=0. Four tapered square pine legs with box stretchers (pine #C69B66), solid chamfered pine seat (460x440x34mm, seat top z=455mm), and high rear stiles framing a clean diagonal X-cross pine brace below a curved top rail at z=890mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      479.0,
+      890.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      890.0,
+      479.0
+    ],
+    "tris": 340,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dining_chair_crossback_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

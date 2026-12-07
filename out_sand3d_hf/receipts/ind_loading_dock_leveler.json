@@ -1,0 +1,28 @@
+{
+  "id": "ind_loading_dock_leveler",
+  "prompt": "C12 3 m heavy steel warehouse loading-dock hydraulic pit leveler seated at z=0 (3000x2400x480 mm): concrete-framed dark steel pit curb with twin heavy black rubber dock bumpers at the front face and hydraulic under-deck lift cylinder, safety-yellow painted_metal (#E8B420) vertical scissor toe-guards, a thick dark brushed_steel (#5C646C) treadplate deck ramp hinged at the rear curb via s3d.joint('dock_ramp_hinge', ..., kind='revolute', axis='X', range=(-8, 12)), and a folding hinged front bridge lip plate at the nose via s3d.joint('dock_lip_hinge', ..., kind='revolute', axis='X', range=(-85, 0)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      2400.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      480.0,
+      2400.0
+    ],
+    "tris": 456,
+    "nodes": 10,
+    "joints": [
+      "dock_lip_hinge",
+      "dock_ramp_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_loading_dock_leveler.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

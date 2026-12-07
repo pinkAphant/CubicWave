@@ -1,0 +1,27 @@
+{
+  "id": "ottoman_storage_hinged",
+  "prompt": "Rectangular upholstered storage ottoman 960x480x440mm, front at -Y, z=0. Four short walnut bun feet (d=60mm h=50mm, s3d.facets(8), walnut #4F3320); hollowed fabric storage chest body (940x460x290mm at z=50..340, fabric #5A6B78) with real interior blanket cavity cut (860x380x250mm, clear depth 250mm). Separate chamfered padded lid (960x480x100mm at z=340..440, fabric #687A88) hinged along rear +Y edge via s3d.joint('lid_hinge', lid, kind='revolute', axis='X', range=(0, 88)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      480.0,
+      960.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      440.0,
+      480.0
+    ],
+    "tris": 228,
+    "nodes": 7,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ottoman_storage_hinged.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

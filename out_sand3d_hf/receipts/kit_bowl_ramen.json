@@ -1,0 +1,25 @@
+{
+  "id": "kit_bowl_ramen",
+  "prompt": "Deep flared ceramic (#22262D matte indigo outside, #C9382B red inside) ramen bowl (200 mm dia x 92 mm) filled with a chunky warm amber water (#D4923A) broth disc, topped by two parallel 10 mm thick birch (#D8B584) chopsticks (220 mm long) resting directly across the bowl rim at z=92..104 mm with zero air gap.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      104.0,
+      200.0,
+      220.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      104.0,
+      200.0
+    ],
+    "tris": 276,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_bowl_ramen.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

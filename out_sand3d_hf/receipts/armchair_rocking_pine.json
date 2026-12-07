@@ -1,0 +1,25 @@
+{
+  "id": "armchair_rocking_pine",
+  "prompt": "Classic slatted pine rocking chair 660x860x1040mm, front at -Y, z=0. Two curved-profile faceted rocker runners along Y (40x860x65mm at x=+/-270, z=0..65, pine #B58754); four turned upright posts (d=38mm, s3d.facets(8)) rising from runners to contoured slab seat (560x520x35mm at z=410, seat top z=445mm) and curved paddle arms at z=640; high 5-spindle vertical slat backrest crowned with arched headrest rail at z=940..1040, plus tie-on fabric seat pad (500x460x45mm, fabric #A84A3B).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      860.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      1040.0,
+      860.0
+    ],
+    "tris": 876,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\armchair_rocking_pine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

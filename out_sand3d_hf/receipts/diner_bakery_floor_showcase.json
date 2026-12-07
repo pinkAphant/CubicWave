@@ -1,0 +1,28 @@
+{
+  "id": "diner_bakery_floor_showcase",
+  "prompt": "Freestanding refrigerated diner pie and cake display showcase seated at z=0 (1500x820x1340 mm): dark walnut (#5B3C26) and brass-trimmed base compressor cabinet (z=0..560), angled clear glass (#E2F2F6, opacity=0.28) upper showcase with 3 illuminated glass shelves carrying layered cake cylinders and pastry platters, warm interior light (#FFF4D8) bar, and two real sliding/hinged rear glass service doors via s3d.joint('case_rear_door_l', ..., kind='revolute', axis='-Z', range=(0, 100)) and s3d.joint('case_rear_door_r', ..., kind='revolute', axis='Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      1340.0,
+      1500.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1340.0,
+      820.0
+    ],
+    "tris": 600,
+    "nodes": 31,
+    "joints": [
+      "case_rear_door_l",
+      "case_rear_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_bakery_floor_showcase.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}
