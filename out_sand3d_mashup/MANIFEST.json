@@ -1,0 +1,64 @@
+{
+  "root": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_mashup",
+  "total_directories": 9,
+  "total_verified": 1197,
+  "total_failed": 0,
+  "unique_filenames": 1197,
+  "batch_06_catalog_collisions": 0,
+  "directories": {
+    "melee": {
+      "expected": 20,
+      "verified": 20,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "armory": {
+      "expected": 15,
+      "verified": 15,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "garage": {
+      "expected": 12,
+      "verified": 12,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "batch_01_runescape": {
+      "expected": 200,
+      "verified": 200,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "batch_02_rust": {
+      "expected": 200,
+      "verified": 200,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "batch_03_fallout": {
+      "expected": 200,
+      "verified": 200,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "batch_04_vice_driver": {
+      "expected": 200,
+      "verified": 200,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "batch_05_long_drive": {
+      "expected": 200,
+      "verified": 200,
+      "failed": 0,
+      "z_off_count": 0
+    },
+    "batch_06_unmade_wishlist": {
+      "expected": 150,
+      "verified": 150,
+      "failed": 0,
+      "z_off_count": 0
+    }
+  }
+}

@@ -1,0 +1,45 @@
+"""Open-air tiered magazine and tabloid street display stall (1860x880x2180mm)."""
+import sand3d as s3d
+
+BODY = ("painted_metal", "#2B2D42")
+ACCENT = ("painted_metal", "#EF233C")
+TRIM = ("painted_metal", "#EDF2F4")
+GLASS = ("glass", "#DFF0F5")
+STEEL = ("steel", "#262A30")
+PAPER = ("plastic", "#F2EFE9")
+LIGHT = ("light", "#FFE45E")
+
+
+def build():
+    parts = []
+    # Open-air tiered magazine & tabloid street display stall
+    parts.append(s3d.material(s3d.box("plinth_1", 1860, 880, 120), *STEEL))
+    parts.append(s3d.at(s3d.material(s3d.box("back_wall_2", 1820, 60, 1980), *BODY), y=380, z=120))
+    parts.append(s3d.at(s3d.material(s3d.box("side_panel_3", 60, 840, 1980), *BODY), x=-880, z=120))
+    parts.append(s3d.at(s3d.material(s3d.box("side_panel_4", 60, 840, 1980), *BODY), x=880, z=120))
+    parts.append(s3d.at(s3d.material(s3d.box("shelf_5", 1700, 180, 36), *TRIM), y=240, z=420))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_6", 260, 24, 300), *PAPER), x=-640, y=220, z=460, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_7", 260, 24, 300), *PAPER), x=-320, y=220, z=460, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_8", 260, 24, 300), *PAPER), y=220, z=460, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_9", 260, 24, 300), *PAPER), x=320, y=220, z=460, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_10", 260, 24, 300), *PAPER), x=640, y=220, z=460, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("shelf_11", 1700, 180, 36), *TRIM), y=130, z=780))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_12", 260, 24, 300), *PAPER), x=-640, y=110, z=820, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_13", 260, 24, 300), *PAPER), x=-320, y=110, z=820, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_14", 260, 24, 300), *PAPER), y=110, z=820, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_15", 260, 24, 300), *PAPER), x=320, y=110, z=820, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_16", 260, 24, 300), *PAPER), x=640, y=110, z=820, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("shelf_17", 1700, 180, 36), *TRIM), y=20, z=1140))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_18", 260, 24, 300), *PAPER), x=-640, z=1180, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_19", 260, 24, 300), *PAPER), x=-320, z=1180, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_20", 260, 24, 300), *PAPER), z=1180, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_21", 260, 24, 300), *PAPER), x=320, z=1180, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_22", 260, 24, 300), *PAPER), x=640, z=1180, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("shelf_23", 1700, 180, 36), *TRIM), y=-90, z=1500))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_24", 260, 24, 300), *PAPER), x=-640, y=-110, z=1540, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_25", 260, 24, 300), *PAPER), x=-320, y=-110, z=1540, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_26", 260, 24, 300), *PAPER), y=-110, z=1540, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_27", 260, 24, 300), *PAPER), x=320, y=-110, z=1540, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("mag_28", 260, 24, 300), *PAPER), x=640, y=-110, z=1540, rx=14))
+    parts.append(s3d.at(s3d.material(s3d.box("canopy_29", 1920, 960, 120), *ACCENT), y=-20, z=2060, rx=-8))
+    return s3d.assembly("newsstand_magazine_stall", *parts)
