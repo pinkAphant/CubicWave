@@ -9839,5 +9839,127 @@
       1500
     ],
     "joints": []
+  },
+  {
+    "id": "c12_rambler_split_vestibule_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_split_vestibule_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "front_entry_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_split_vestibule_coat_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_split_vestibule_coat_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "coat_closet_l_hinge",
+      "coat_closet_r_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_wall_back_patio_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_back_patio_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "patio_slider_door_slide"
+    ]
+  },
+  {
+    "id": "c12_rambler_wall_french_patio_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_french_patio_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "french_patio_l_hinge",
+      "french_patio_r_hinge"
+    ]
+  },
+  {
+    "id": "c12_rambler_wall_front_door_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_front_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "rambler_front_door_hinge"
+    ]
+  },
+  {
+    "id": "c12_cobble_alley_arch_entry_3x3",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_alley_arch_entry_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3200
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_culdesac_wedge_30_6m",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_culdesac_wedge_30_6m.glb",
+    "dims_mm": [
+      3120,
+      6000,
+      150
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_hill_crest_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_hill_crest_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      1600
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_hill_slope_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_hill_slope_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      1600
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_hill_toe_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_hill_toe_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      1600
+    ],
+    "joints": []
   }
 ]
