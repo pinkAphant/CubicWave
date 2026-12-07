@@ -1,0 +1,25 @@
+{
+  "id": "desk_calculator_retro",
+  "prompt": "Chunky angled retro beige plastic (#DCD5C4) desktop calculator (136 x 188 x 38 mm): sloped wedge chassis, dark sage glass (#566B58) top display strip with tiny solar-cell bar beside it, and tidy rows of raised charcoal rubber (#34383E) digit keys plus bright orange (#DF642A) clear/equals keys.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      40.0,
+      136.0,
+      188.0
+    ],
+    "world_xyz_mm": [
+      136.0,
+      40.0,
+      188.0
+    ],
+    "tris": 180,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_calculator_retro.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

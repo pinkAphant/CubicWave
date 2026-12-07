@@ -1,0 +1,27 @@
+{
+  "id": "tech_laptop_clamshell",
+  "prompt": "Modern 15-inch brushed aluminium (#CDD2D8) clamshell laptop (356 x 244 x 32 mm closed): 16 mm thick lower base with recessed black plastic (#24272C) keyboard well, raised keycap rows, and recessed trackpad, plus a 14 mm thick upper lid housing an inset glossy dark glass (#1A222D) display attached via rear revolute joint `lid_hinge` (axis='X', range=(0, 130)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      32.0,
+      244.0,
+      356.0
+    ],
+    "world_xyz_mm": [
+      356.0,
+      32.0,
+      244.0
+    ],
+    "tris": 60,
+    "nodes": 4,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_laptop_clamshell.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

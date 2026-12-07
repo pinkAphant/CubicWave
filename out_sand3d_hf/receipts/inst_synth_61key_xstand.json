@@ -1,0 +1,25 @@
+{
+  "id": "inst_synth_61key_xstand",
+  "prompt": "Classic 61-key analog synthesizer seated solidly atop a tubular black steel (#24272B) X-frame keyboard floor stand at z=0 (1020 x 460 x 880 mm): dark charcoal painted_metal (#2C3038) synth body flanked by chunky walnut (#6B4426) end cheeks, stepped rows of white glossy_plastic (#F3F2EC) and raised black plastic (#1D2024) key blocks, left-side pitch and mod wheels, glowing green light (#35E06B) patch display, and angled top knob/slider bank.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      878.04,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      1020.0,
+      878.04,
+      460.0
+    ],
+    "tris": 676,
+    "nodes": 39,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_synth_61key_xstand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

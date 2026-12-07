@@ -1,0 +1,25 @@
+{
+  "id": "garage_oil_drain_caddy",
+  "prompt": "Upright rolling 18-gallon waste-oil drain caddy seated at z=0 (520x520x1420 mm): cylindrical red painted_metal (#C42E28) pressurized reservoir drum (d=440, h=660 mm, facets(14)) mounted on 2 rear wheels and 2 front caster wheels with tubular push handle and clear fluid level sight-tube, topped by a telescoping chrome vertical standpipe rising to a wide black plastic (#24282C) conical oil catch funnel (d=420, h=140 mm, facets(14)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      520.0,
+      1420.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      1420.0,
+      520.0
+    ],
+    "tris": 428,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_oil_drain_caddy.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

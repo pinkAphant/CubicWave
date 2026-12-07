@@ -1,0 +1,28 @@
+{
+  "id": "kcab_base_corner_900_l",
+  "prompt": "Modular 900x900mm L-corner kitchen base cabinet with lazy-susan carousel shelf and hinged doors 900x900x900mm, perpendicular wall backs at +X/+Y, recessed inner corner at -X/-Y, floor z=0, counter top z=900mm. L-shaped cream birch cabinet box (600mm deep legs, birch #EAE4D8) with 100mm toe kick and L-shaped oak countertop (z=860..900, oak #A67948); real hollow corner interior fitted with two 12-facet circular lazy-susan trays (d=700mm at z=160mm and z=490mm, clear height 300mm each). Two 280mm inner corner doors hinge open via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 110)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      900.0,
+      900.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      900.0,
+      900.0
+    ],
+    "tris": 288,
+    "nodes": 12,
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_base_corner_900_l.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

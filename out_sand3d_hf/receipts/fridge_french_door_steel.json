@@ -1,0 +1,29 @@
+{
+  "id": "fridge_french_door_steel",
+  "prompt": "Modern 900mm brushed_steel French-door refrigerator with pull-out bottom freezer drawer 900x780x1820mm, front at -Y, floor z=0. Brushed_steel cabinet (brushed_steel #B8C0C6): upper wide fridge cavity (820x620x1120mm at z=640..1760, 3 glass shelves + LED strip light #E6F4FF) closed by twin French doors (left door includes carved ice/water dispenser alcove at z=1120..1360) hinging via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 110)); lower freezer bin cavity (z=80..620mm) fitted with full-width sliding freezer basket drawer via s3d.joint('freezer_drawer', fz, kind='prismatic', axis='-Y', range=(0, 480)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      780.0,
+      900.0,
+      1820.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      1820.0,
+      780.0
+    ],
+    "tris": 216,
+    "nodes": 13,
+    "joints": [
+      "door_l",
+      "door_r",
+      "freezer_drawer"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fridge_french_door_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

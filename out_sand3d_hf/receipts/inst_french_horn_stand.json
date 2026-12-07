@@ -1,0 +1,25 @@
+{
+  "id": "inst_french_horn_stand",
+  "prompt": "Coiled orchestral brass (#DFB246) double French horn resting in a walnut (#664125) felt-lined tabletop cradle at z=0 (360 x 280 x 580 mm, 12-gon): twin concentric 16-gon circular brass torus coils (24 mm tube dia), sweeping wide flared bell throat, central cluster of 3 rotary valve drums + chrome finger spatulas, and leadpipe.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      360.0,
+      580.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      580.0,
+      280.0
+    ],
+    "tris": 880,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_french_horn_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

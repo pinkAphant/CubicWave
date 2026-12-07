@@ -1,0 +1,28 @@
+{
+  "id": "coffee_table_lift_top",
+  "prompt": "Lift-top storage coffee table 1140x600x460mm, front at -Y, floor z=0. Sturdy walnut carcass box on four 110mm legs (walnut #5B3B24, box z=110..420) split internally into a large hidden blanket/laptop compartment (700x520x250mm clear cavity) and a right-side (+X) sliding drawer cavity (340x540x250mm). Right-side drawer (bin + chamfered front + brass pull, brass #C89B3C) slides out via s3d.joint('drawer_side', drawer, kind='prismatic', axis='-Y', range=(0, 320)). Left-and-center lift-top walnut slab (740x600x40mm at z=420..460) hinges up along +Y via s3d.joint('lift_top_hinge', lift_top, kind='revolute', axis='X', range=(0, 55)); fixed right top slab (400x600x40mm at z=420..460).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      600.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      1140.0,
+      460.0,
+      600.0
+    ],
+    "tris": 180,
+    "nodes": 13,
+    "joints": [
+      "drawer_side",
+      "lift_top_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\coffee_table_lift_top.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

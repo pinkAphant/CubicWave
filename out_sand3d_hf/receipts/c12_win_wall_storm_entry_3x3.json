@@ -1,0 +1,28 @@
+{
+  "id": "c12_win_wall_storm_entry_3x3",
+  "prompt": "C12 3000x280x3000 mm dual-door American suburban front entry wall seated at z=0: sage `pine` (#95a193) wall framing a clear 1000x2150 mm entrance doorway with `birch` casing and `aluminium` threshold, fitted with BOTH an inward-swinging solid `oak` (#8a5d38) 6-panel main entry door (`s3d.joint('main_entry_door_hinge', main_door, kind='revolute', axis='Z', range=(0, 100))`) AND a matching outward-swinging full-view `aluminium` (#e8eaec) & `glass` (#a6d5ee) exterior storm door (`s3d.joint('storm_door_hinge', storm_door, kind='revolute', axis='Z', range=(-105, 0))`) on opposite faces of the jamb.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      280.0
+    ],
+    "tris": 168,
+    "nodes": 9,
+    "joints": [
+      "main_entry_door_hinge",
+      "storm_door_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_storm_entry_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

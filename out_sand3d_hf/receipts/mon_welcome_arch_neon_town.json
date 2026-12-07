@@ -1,0 +1,25 @@
+{
+  "id": "mon_welcome_arch_neon_town",
+  "prompt": "Retro mid-century open-world steel truss town welcome arch spanning a 6000mm street on a 9000x1200mm C12 footprint at z=0 (h=6200mm). Twin tapered triangular steel lattice pylons at x=+-3900 seated on concrete crash-curb pedestals (z=0..800), bridged by an arched steel lattice truss spanning z=4500..5900 with full 4500mm vehicle clearance. Mount bold curved painted_metal marquee backing panels ringed with faceted glowing cyan & warm-pink light tubing bars and a starburst chrome finial crest at z=6200. Materials: concrete, steel, painted_metal, chrome, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1200.0,
+      6200.0,
+      9000.0
+    ],
+    "world_xyz_mm": [
+      9000.0,
+      6200.0,
+      1200.0
+    ],
+    "tris": 456,
+    "nodes": 38,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_welcome_arch_neon_town.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

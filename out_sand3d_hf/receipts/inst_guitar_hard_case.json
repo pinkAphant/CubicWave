@@ -1,0 +1,27 @@
+{
+  "id": "inst_guitar_hard_case",
+  "prompt": "Contoured hard-shell guitar flight case lying flat at z=0 (1080 x 420 x 144 mm): rugged black leather (#24262A) shaped lower shell hollowed and lined in lush crimson velvet (#8E232B) with internal neck support cradle, side carry handle, 3 brass (#D8AB4E) front draw latches, and matching contoured upper lid pivoting open on rear revolute joint `case_lid_hinge` (axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      144.0,
+      423.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      144.0,
+      423.0
+    ],
+    "tris": 288,
+    "nodes": 8,
+    "joints": [
+      "case_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_hard_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

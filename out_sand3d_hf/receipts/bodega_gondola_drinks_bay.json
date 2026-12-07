@@ -1,0 +1,25 @@
+{
+  "id": "bodega_gondola_drinks_bay",
+  "prompt": "Single-sided wall-back beverage aisle shelf bay seated at z=0 (1500x620x1850 mm): heavy grey painted_metal (#4B525A) steel uprights and reinforced base deck supporting stacked 12-pack soda carton boxes at z=160..660 plus 3 upper shelves stocked with chunky 2-liter glossy_plastic bottle cylinders (facets(8), #C62828, #1565C0, #2E7D32, #EF6C00) and red plastic price strips.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      1500.0,
+      1850.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1850.0,
+      620.0
+    ],
+    "tris": 696,
+    "nodes": 34,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_gondola_drinks_bay.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

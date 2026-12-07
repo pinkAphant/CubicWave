@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_miniramp_6x3",
+  "prompt": "C12 6000x3000x1200 mm backyard timber mini half-pipe bay seated at z=0 (spans 6000 mm along X): `birch` (#d8bd94) skatelite riding surface with 1800 mm flat bottom (z=140 mm), twin opposing 14-segment 1060 mm radius transitions rising to 1200 mm high decks (600 mm deep platforms on each end), exposed `pine` (#b88b58) framing ribs on open sides, and twin 60 mm `steel` (#9ea6ae) pipe copings (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1200.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      1200.0,
+      3000.0
+    ],
+    "tris": 888,
+    "nodes": 70,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_miniramp_6x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

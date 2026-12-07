@@ -1,0 +1,25 @@
+{
+  "id": "ind_ibc_tote_1000l",
+  "prompt": "Industrial 1000L caged IBC bulk liquid tote seated at z=0 (1200x1000x1160 mm): stamped galvanized steel (#9AA2AA) forklift pallet base supporting a translucent milky-white plastic (#E6ECEE, opacity=0.80) chamfered liquid tank with large red top screw fill cap and recessed bottom butterfly drain valve, enclosed tightly by a welded grid of 16 mm galvanized steel tubular cage bars and front stencil nameplate.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1000.0,
+      1160.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1160.0,
+      1000.0
+    ],
+    "tris": 656,
+    "nodes": 52,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_ibc_tote_1000l.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

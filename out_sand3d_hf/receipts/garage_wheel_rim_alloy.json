@@ -1,0 +1,25 @@
+{
+  "id": "garage_wheel_rim_alloy",
+  "prompt": "Lootable 5-spoke aftermarket alloy sport wheel rim seated at z=0 (460x210x460 mm, dynamic loot prop ~8.5 kg): hollow brushed aluminium (#CFD6DC) barrel tube (d=460, inner d=410, depth=210 mm, facets(16)) with stepped outer chrome lip, central hub bore cylinder with 5 recessed lug pockets, and 5 bold tapered spoke struts radiating from hub to outer barrel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      460.0,
+      460.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      460.0,
+      210.0
+    ],
+    "tris": 504,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_wheel_rim_alloy.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

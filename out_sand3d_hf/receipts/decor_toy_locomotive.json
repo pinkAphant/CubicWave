@@ -1,0 +1,25 @@
+{
+  "id": "decor_toy_locomotive",
+  "prompt": "Nostalgic chunky toy steam locomotive engine (98 x 240 x 134 mm): bright birch (#D9B582) chassis block rolling on 4 thick crimson glossy_plastic (#C9342C) cylindrical wheels seated at z=0, royal-blue (#2A5DA8) horizontal boiler cylinder, yellow flared smokestack (#F0BE32), wedge cowcatcher nose, and open-windowed emerald (#2E7C4E) cab.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      98.0,
+      134.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      98.0,
+      134.0,
+      240.0
+    ],
+    "tris": 364,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_toy_locomotive.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

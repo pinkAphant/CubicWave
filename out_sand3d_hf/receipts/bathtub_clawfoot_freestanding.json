@@ -1,0 +1,25 @@
+{
+  "id": "bathtub_clawfoot_freestanding",
+  "prompt": "Freestanding vintage cast-steel clawfoot roll-top bathtub 1680x760x680mm, long front at -Y, floor z=0. Four sculpted curved brass ball-and-claw feet (z=0..150mm, brass #CCA03D) cradling an oval lofted deep soaking tub shell (1680x760x530mm at z=150..680, s3d.facets(16), outer painted_metal #3C525C, real hollowed white glossy ceramic #F6F7F8 interior 440mm deep with sloped backrest end and rolled top rim collar); brass drain + overflow cap and freestanding floor-mounted brass swan-neck tub filler faucet with handheld wand at +X end.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      760.0,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      1680.0,
+      680.0,
+      760.0
+    ],
+    "tris": 448,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bathtub_clawfoot_freestanding.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

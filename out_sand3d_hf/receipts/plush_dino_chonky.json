@@ -1,0 +1,25 @@
+{
+  "id": "plush_dino_chonky",
+  "prompt": "Adorable chonky standing plush dinosaur (220 x 310 x 280 mm, 12-gon facets): sage-green velvet (#6C9E72) egg-shaped body balanced on two wide flat feet and a stubby rear tail at z=0, cream fabric (#EFE8D6) belly patch, big rounded snout head with bead eyes, tiny stubby front arms, and a row of 5 chunky mustard velvet (#E3B23C) triangular dorsal back plates.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      219.58,
+      280.0,
+      309.0
+    ],
+    "world_xyz_mm": [
+      219.58,
+      280.0,
+      309.0
+    ],
+    "tris": 436,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_dino_chonky.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

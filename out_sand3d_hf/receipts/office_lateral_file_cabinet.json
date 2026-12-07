@@ -1,0 +1,29 @@
+{
+  "id": "office_lateral_file_cabinet",
+  "prompt": "Wide 3-drawer putty-grey steel lateral office file cabinet seated at z=0 (920x480x1040 mm): sturdy painted_metal (#B4B8B0) outer steel carcass hollowed from the front with s3d.cut() for three wide hanging-folder steel drawers with full-width recessed dark plastic pulls and brass label frames riding on s3d.joint('lat_drawer_top', ..., kind='prismatic', axis='-Y', range=(0, 340)), s3d.joint('lat_drawer_mid', ..., kind='prismatic', axis='-Y', range=(0, 340)), and s3d.joint('lat_drawer_bot', ..., kind='prismatic', axis='-Y', range=(0, 340)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      920.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      1040.0,
+      480.0
+    ],
+    "tris": 172,
+    "nodes": 4,
+    "joints": [
+      "lat_drawer_bot",
+      "lat_drawer_mid",
+      "lat_drawer_top"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_lateral_file_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

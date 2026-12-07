@@ -1,0 +1,25 @@
+{
+  "id": "wild_seagull_gliding",
+  "prompt": "Wide-winged soaring harbor seagull in a clean low-poly coastal glide (1120x460x210mm, mount_surface air). White streamlined 8-facet torpedo torso, tucked orange feet, square fanned white tail blade, long narrow M-bent gull wings (1120mm span, grey top mantles transitioning to sharp black velvet outer primary tips), outstretched white neck, and bright yellow hooked beak. Materials: fabric, ceramic, velvet, plastic, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      460.0,
+      1120.0
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      210.0,
+      460.0
+    ],
+    "tris": 128,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_seagull_gliding.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

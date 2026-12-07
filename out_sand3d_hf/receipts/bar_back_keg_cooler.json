@@ -1,0 +1,28 @@
+{
+  "id": "bar_back_keg_cooler",
+  "prompt": "Under-bar black 2-door glass-front beer bottle and keg cooler seated at z=0 (1520x640x920 mm): matte black painted_metal (#22252A) chassis with brushed_steel worktop slab (z=880..920) and side compressor vent grille, hollowed interior lit by cool blue-white light (#D8F0FF) with two chrome shelves stocked with green and brown glass beer bottles, closed by twin framed glass (#DDF0F4, opacity=0.28) doors hinged via s3d.joint('keg_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('keg_door_r', ..., kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      643.0,
+      920.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      1520.0,
+      920.0,
+      643.0
+    ],
+    "tris": 452,
+    "nodes": 21,
+    "joints": [
+      "keg_door_l",
+      "keg_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_back_keg_cooler.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

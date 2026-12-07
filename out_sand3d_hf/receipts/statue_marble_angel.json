@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_angel",
+  "prompt": "Standing marble civic angel statue on a fluted plinth at z=0 (1480x1120x2860mm). Square stepped marble pedestal (980x980, z=0..980) carrying a solemn blunt-faceted robed marble angel figure (z=980..2720): pleated flared column skirt loft, torso and folded praying forearms, faceted head tilted slightly down, thin gilded brass halo torus tilted behind the crown (z=2680..2860), and two sweeping layered triangular feather-slab wings arching out to x=+-740 and z=2780. Materials: marble, concrete, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1123.2,
+      1478.18,
+      2858.06
+    ],
+    "world_xyz_mm": [
+      1478.18,
+      2858.06,
+      1123.2
+    ],
+    "tris": 476,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_angel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

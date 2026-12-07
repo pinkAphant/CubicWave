@@ -1,0 +1,25 @@
+{
+  "id": "garage_steering_wheel_truck",
+  "prompt": "Lootable chunky 4-spoke heavy utility truck steering wheel seated at z=0 (440x130x440 mm, dynamic loot prop ~3.4 kg): wide matte-black rubber (#22252A) wheel rim torus (d=440, d_wire=38 mm, facets(16)) joined by 4 stout dark plastic spokes to a padded rectangular central horn pad.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      440.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      440.0,
+      130.0
+    ],
+    "tris": 584,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_steering_wheel_truck.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ind_security_tool_cage_3m",
+  "prompt": "C12 3 m industrial warehouse woven-bar tool-crib security partition wall with gate seated at z=0 (3000x160x2600 mm): heavy charcoal painted_metal (#32363C) angle-iron frame bays spanning 3000 mm with spaced 14 mm vertical and horizontal security mesh bars on the left and right wings, framing a clean 1000x2150 mm walk-through doorway closed by a matching barred steel personnel door with padlock hasp hinged via s3d.joint('cage_gate_hinge', ..., kind='revolute', axis='-Z', range=(0, 115)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      2600.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2600.0,
+      160.0
+    ],
+    "tris": 504,
+    "nodes": 31,
+    "joints": [
+      "cage_gate_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_security_tool_cage_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

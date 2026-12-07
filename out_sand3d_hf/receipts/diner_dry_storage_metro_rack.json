@@ -1,0 +1,25 @@
+{
+  "id": "diner_dry_storage_metro_rack",
+  "prompt": "4-tier chrome commercial kitchen metro dry-storage shelf seated at z=0 (1220x480x1840 mm): four cylindrical chrome (#CCD4DC) corner posts (d=28 mm, facets(8)) supporting 4 slatted wire-rib shelves at z=200, z=680, z=1160, and z=1640 stocked with #10 brushed_steel catering cans, white plastic bulk flour tubs, and stacked ceramic plate cylinders.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      1220.0,
+      1840.0
+    ],
+    "world_xyz_mm": [
+      1220.0,
+      1840.0,
+      480.0
+    ],
+    "tris": 900,
+    "nodes": 59,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_dry_storage_metro_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

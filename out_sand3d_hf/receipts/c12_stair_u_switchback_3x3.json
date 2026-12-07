@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_u_switchback_3x3",
+  "prompt": "C12 3000x3000x3000 mm compact U-switchback residential/apartment staircase seated at z=0: lower flight (1050 mm wide, 7 separate `oak` #bc8d56 treads, 200 mm rise x 240 mm going) climbs +Y on -X side to a 2300x960 mm mid-landing at z=1400 mm, reverses 180 degrees via 8 separate `oak` treads climbing -Y on +X side to z=3000 mm, divided by a 200 mm center well with matte-black `steel` (#32373d) switchback handrails.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 540,
+    "nodes": 45,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_u_switchback_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

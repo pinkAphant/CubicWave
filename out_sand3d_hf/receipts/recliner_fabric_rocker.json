@@ -1,0 +1,28 @@
+{
+  "id": "recliner_fabric_rocker",
+  "prompt": "Cozy heather-grey fabric rocker recliner 880x920x1000mm, front at -Y, z=0. Twin curved birch rocker skids on steel crossbars (z=0..100mm, birch #C8A97E, steel #464B52); upholstered seat base & sloped rounded arms (880x840x560mm at z=100, fabric #8A8E91, seat top z=450mm). Separate winged lumbar backrest (640x200x580mm at z=420..1000, fabric #969A9D) hinged via s3d.joint('recline_back', backrest, kind='revolute', axis='X', range=(0, 35)). Separate front folding footrest board (580x70x300mm at y=0..70, z=100..400) hinged via s3d.joint('footrest_hinge', footrest, kind='revolute', axis='-X', range=(0, 80)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      880.0,
+      920.0,
+      1000.0
+    ],
+    "world_xyz_mm": [
+      880.0,
+      1000.0,
+      920.0
+    ],
+    "tris": 180,
+    "nodes": 13,
+    "joints": [
+      "footrest_hinge",
+      "recline_back"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\recliner_fabric_rocker.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "kcab_upper_corner_600",
+  "prompt": "Diagonal corner 600x600mm upper wall kitchen cabinet 600x600x760mm, wall backs along +X/+Y, 45-deg front facing -X/-Y. Pentagonal painted birch cabinet (birch #EAE4D8) with two pentagonal interior shelves forming three clear 230mm-tall corner dish tiers (local z=20, 265, 510mm). Single beveled shaker door (360x730mm) with brass knob hinges via s3d.joint('door_corner', door, kind='revolute', axis='-Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.51,
+      600.51,
+      760.0
+    ],
+    "world_xyz_mm": [
+      600.51,
+      760.0,
+      600.51
+    ],
+    "tris": 136,
+    "nodes": 9,
+    "joints": [
+      "door_corner"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_upper_corner_600.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

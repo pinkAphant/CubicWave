@@ -1,0 +1,28 @@
+{
+  "id": "ind_hazmat_chemical_cabinet",
+  "prompt": "OSHA safety-yellow flammable and hazardous chemical storage steel cabinet seated at z=0 (1100x480x1660 mm): double-walled safety-yellow painted_metal (#E8BA1E) cabinet body with dual side circular flame-arrester vent bungs, deeply hollowed interior fitted with 3 galvanized spill-lip steel shelves stocked with solvent tins and red safety cans, closed by twin real hinged self-latching steel doors featuring a bold crimson painted_metal (#C42824) FLAMMABLE warning band and recessed paddle latch via s3d.joint('hazmat_door_l', ..., kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('hazmat_door_r', ..., kind='revolute', axis='Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      1104.0,
+      1660.0
+    ],
+    "world_xyz_mm": [
+      1104.0,
+      1660.0,
+      480.0
+    ],
+    "tris": 300,
+    "nodes": 18,
+    "joints": [
+      "hazmat_door_l",
+      "hazmat_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_hazmat_chemical_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

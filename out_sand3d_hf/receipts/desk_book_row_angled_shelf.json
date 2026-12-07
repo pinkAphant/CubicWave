@@ -1,0 +1,25 @@
+{
+  "id": "desk_book_row_angled_shelf",
+  "prompt": "Lived-in bookcase shelf-filler book row (380 x 180 x 264 mm): 6 varied hardcover books standing vertically on the left flush at z=0, plus 2 chunky hardcover volumes leaning diagonally at 22 deg and 34 deg against the rightmost upright book with bottom corners resting firmly at z=0; rich jewel-tone fabric spines and cream page blocks.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      264.0,
+      379.72
+    ],
+    "world_xyz_mm": [
+      379.72,
+      264.0,
+      180.0
+    ],
+    "tris": 192,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_book_row_angled_shelf.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

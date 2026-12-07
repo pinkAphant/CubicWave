@@ -1,0 +1,25 @@
+{
+  "id": "bodega_gondola_endcap_chips",
+  "prompt": "Supermarket aisle end-cap snack display unit seated at z=0 (1100x520x1780 mm): dark-red painted_metal (#9E2A2B) base plinth and back panel, 4 tilted wire-lip brushed_steel shelves loaded with puffy beveled glossy_plastic chip-bag pillows (#F4B942, #D93829, #2E86C1, #27AE60), topped by a bold yellow plastic (#F2C94C) promotional sale header board.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      1100.0,
+      1780.0
+    ],
+    "world_xyz_mm": [
+      1100.0,
+      1780.0,
+      520.0
+    ],
+    "tris": 324,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_gondola_endcap_chips.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

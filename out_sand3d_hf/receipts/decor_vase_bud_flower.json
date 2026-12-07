@@ -1,0 +1,25 @@
+{
+  "id": "decor_vase_bud_flower",
+  "prompt": "Small cream ceramic (#F4EFE5) fluted bud vase (96 mm dia x 154 mm, hollowed) holding 3 chunky low-poly tulip stems (>=10 mm dia green leaf #3D8049 stalks resting cleanly on the vase interior floor) topped with faceted cupped coral (#E85E54), yellow (#F2C944), and lavender (#A87CD9) tulip blossom buds.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      123.18,
+      128.67,
+      274.11
+    ],
+    "world_xyz_mm": [
+      123.18,
+      274.11,
+      128.67
+    ],
+    "tris": 372,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_vase_bud_flower.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

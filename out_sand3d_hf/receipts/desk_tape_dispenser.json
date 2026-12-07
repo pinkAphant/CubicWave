@@ -1,0 +1,25 @@
+{
+  "id": "desk_tape_dispenser",
+  "prompt": "Weighted desktop scotch-tape dispenser (68 x 164 x 84 mm): sloped black glossy_plastic (#22252A) curved saddle body with side cutout bay holding a removable-look plastic hub wheel and translucent amber glass/plastic (#E6C87A) cylindrical tape roll, ending at a brushed_steel (#CFD4DA) serrated tear bridge at the front nose.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      68.0,
+      84.0,
+      164.0
+    ],
+    "world_xyz_mm": [
+      68.0,
+      84.0,
+      164.0
+    ],
+    "tris": 132,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_tape_dispenser.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

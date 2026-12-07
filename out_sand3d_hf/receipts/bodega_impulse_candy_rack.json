@@ -1,0 +1,25 @@
+{
+  "id": "bodega_impulse_candy_rack",
+  "prompt": "Countertop 3-tier checkout impulse candy and gum rack seated at z=0 (420x320x380 mm): dark-steel (#2A2D32) stepped wire-lip frame with 3 inclined display trays stocked with bright glossy_plastic candy bar and gum pack blocks (#E63946, #457B9D, #2A9D8F, #F4A261, #8E44AD) plus top red header lip.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      380.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      380.0,
+      320.0
+    ],
+    "tris": 300,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_impulse_candy_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

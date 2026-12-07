@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_cat",
+  "prompt": "Chunky faceted marshmallow-egg oval calico cat squishy plushie (240 x 220 x 260 mm, 12-gon dome/sphere loft with flat seated bottom at z=0): soft cream velvet (#F4EFE6) plump oval body with bold peach (#E89A64) and espresso (#4F3A2C) side cheek/ear patches, twin triangular top cat ears, tiny pink triangle nose, glossy black plastic bead eyes, and a curled stubby rear tail.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      223.09,
+      240.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      260.0,
+      223.09
+    ],
+    "tris": 396,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_cat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

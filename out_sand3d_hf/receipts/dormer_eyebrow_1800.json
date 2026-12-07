@@ -1,0 +1,27 @@
+{
+  "id": "dormer_eyebrow_1800",
+  "prompt": "Metric 1800x1800x1150 mm faceted curved eyebrow attic dormer seated at z=0: 8-segment arched charcoal `painted_metal` (#373e45) barrel roof shell flowing smoothly into roof plane, recessed white `birch` (#f3f0e8) arched lunette casing framing a clear 1050x560 mm vent aperture, and a real inward-tilting glazed hopper sash (`s3d.joint('eyebrow_hopper_hinge', hopper_sash, kind='revolute', axis='X', range=(0, 40))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1150.0,
+      1800.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1150.0,
+      1800.0
+    ],
+    "tris": 164,
+    "nodes": 7,
+    "joints": [
+      "eyebrow_hopper_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dormer_eyebrow_1800.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

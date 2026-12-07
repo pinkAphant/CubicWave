@@ -1,0 +1,27 @@
+{
+  "id": "bodega_ice_chest_merchandiser",
+  "prompt": "Bagged-ice insulated storefront chest merchandiser seated at z=0 (1450x780x1060 mm): white painted_metal (#EFF2EC) insulated body with blue painted_metal (#2368B8) ICE side stripe and lower compressor vent recess, hollowed interior ice bin (1310x640x680 mm) stocked with chunky frosted white snow (#E8F4F8) ice-bag pillows, closed by a sloped insulated top lid with chrome latch handle hinged along the back edge via s3d.joint('ice_chest_lid', ..., kind='revolute', axis='X', range=(0, 85)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      784.0,
+      1060.0,
+      1450.0
+    ],
+    "world_xyz_mm": [
+      1450.0,
+      1060.0,
+      784.0
+    ],
+    "tris": 148,
+    "nodes": 10,
+    "joints": [
+      "ice_chest_lid"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_ice_chest_merchandiser.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

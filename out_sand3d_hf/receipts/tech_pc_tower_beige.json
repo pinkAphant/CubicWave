@@ -1,0 +1,27 @@
+{
+  "id": "tech_pc_tower_beige",
+  "prompt": "Classic late-90s beige painted_metal (#DDD7C5) ATX mid-tower desktop PC case on 4 rubber feet (210 x 460 x 440 mm): sculpted plastic (#D3CCB8) front bezel with recessed lower intake slots, 3.5-inch floppy bay slot, chunky power and turbo buttons with glowing green light (#3BE06A) and amber light (#F5A623) LEDs, and sliding 5.25-inch optical CD drive tray on prismatic joint `optical_tray_slide` (axis='Y', range=(-120, 0)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      440.0,
+      460.0
+    ],
+    "world_xyz_mm": [
+      210.0,
+      440.0,
+      460.0
+    ],
+    "tris": 156,
+    "nodes": 13,
+    "joints": [
+      "optical_tray_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_pc_tower_beige.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

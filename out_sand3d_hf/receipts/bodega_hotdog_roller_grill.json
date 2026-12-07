@@ -1,0 +1,25 @@
+{
+  "id": "bodega_hotdog_roller_grill",
+  "prompt": "Countertop convenience-store hotdog roller grill seated at z=0 (580x480x420 mm): sloped brushed_steel (#C4CACF) control housing (580x440x160 mm) with dual red temperature dial knobs and amber power light (#FF9F1C), 7 horizontal chrome (#D8DFE4) roller cylinders (d=28, l=460 mm, facets(8)) spanning the sloped deck with 5 chunky warm-brown leather (#A8482B) hotdog cylinders seated between rollers, enclosed on the customer front and top by an angled open-back clear glass (#E4F2F6, opacity=0.30) sneeze guard shield.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      480.0,
+      580.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      420.0,
+      480.0
+    ],
+    "tris": 464,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_hotdog_roller_grill.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "arcade_racing_sitdown",
+  "prompt": "Sit-down deluxe arcade racing driver cabinet seated at z=0 (880x1680x1740 mm): bolted dark steel (#262A30) deck base linking a contoured red glossy_plastic (#D62E28) racing bucket seat pod with side speaker wings to a hooded front arcade CRT monitor tower with glowing cyan-sky light (#48C6FF) curved screen face, backlit marquee header, floor gas/brake pedals, sequential shifter stick, and a rotating 3-spoke black rubber steering wheel mounted on s3d.joint('wheel_steer', ..., kind='revolute', axis='Y', range=(-135, 135)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      880.0,
+      1680.0,
+      1740.0
+    ],
+    "world_xyz_mm": [
+      880.0,
+      1740.0,
+      1680.0
+    ],
+    "tris": 536,
+    "nodes": 16,
+    "joints": [
+      "wheel_steer"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\arcade_racing_sitdown.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "desk_binder_row_4",
+  "prompt": "Shelf-filling row of 4 thick office ring binders standing snugly side by side at z=0 (260 x 268 x 314 mm combined) in navy (#264A7A), crimson (#B8342E), forest green (#2E6B4B), and charcoal (#34383F) plastic spines, each with white label stripe, chrome finger ring, and cream internal page block.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      256.0,
+      268.0,
+      314.0
+    ],
+    "world_xyz_mm": [
+      256.0,
+      314.0,
+      268.0
+    ],
+    "tris": 320,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_binder_row_4.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

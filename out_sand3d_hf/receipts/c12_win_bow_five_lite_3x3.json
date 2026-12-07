@@ -1,0 +1,28 @@
+{
+  "id": "c12_win_bow_five_lite_3x3",
+  "prompt": "C12 3000x740x3000 mm 5-facet residential bow window wall seated at z=0: sage `pine` (#95a193) wall housing a 2400 mm wide gently curved 5-panel projecting bay (five equal 15-degree faceted `birch` #f3f0e8 frames resting on a curved knee skirt and topped by a faceted `painted_metal` #373e45 awning cap), three center fixed `glass` (#9ed0ec) lites, and outer left/right real outward-swinging casement sashes (`s3d.joint('bow_casement_l_hinge', bow_l, kind='revolute', axis='Z', range=(-85, 0))` and `s3d.joint('bow_casement_r_hinge', bow_r, kind='revolute', axis='Z', range=(0, 85))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      740.0
+    ],
+    "tris": 272,
+    "nodes": 15,
+    "joints": [
+      "bow_casement_l_hinge",
+      "bow_casement_r_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_bow_five_lite_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tech_power_strip_6outlet",
+  "prompt": "Heavy-duty 6-outlet surge-protector power strip lying flat at z=0 (310 x 68 x 36 mm): chamfered warm-beige plastic (#DCD6C6) rectangular housing with glowing red light (#FF3B30) rocker power switch at one end, 6 distinct recessed socket blocks along the top face, and a stubby black rubber (#23262A) strain-relief cord collar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      36.0,
+      68.0,
+      310.0
+    ],
+    "world_xyz_mm": [
+      310.0,
+      36.0,
+      68.0
+    ],
+    "tris": 132,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_power_strip_6outlet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

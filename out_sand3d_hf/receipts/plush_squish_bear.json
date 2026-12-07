@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_bear",
+  "prompt": "Chunky faceted marshmallow oval honey-brown bear squishy plushie (240 x 220 x 260 mm, 12-gon): warm honey-brown velvet (#B57C47) plump egg body seated flat at z=0, twin semicircular ears atop the head, cream velvet (#F2E6D0) belly and snout muzzle oval, espresso nose button, and tiny stubby side paw bumps.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      216.5,
+      240.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      260.0,
+      216.5
+    ],
+    "tris": 476,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_bear.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

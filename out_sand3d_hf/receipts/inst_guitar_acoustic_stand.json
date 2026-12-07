@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_acoustic_stand",
+  "prompt": "Dreadnought acoustic guitar resting securely in an oak (#A87A46) folding X-cradle floor stand at z=0 (430 x 380 x 1060 mm): figure-8 lofted birch (#E3C28A) soundboard top and walnut (#6B4426) sides/back (108 mm deep body), deeply recessed dark sound hole with concentric rosette trim, walnut bridge, tortoiseshell pickguard, walnut neck, and 3x3 brass headstock tuners.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      430.0,
+      1060.0
+    ],
+    "world_xyz_mm": [
+      430.0,
+      1060.0,
+      380.0
+    ],
+    "tris": 560,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_acoustic_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

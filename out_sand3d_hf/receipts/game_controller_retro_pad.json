@@ -1,0 +1,25 @@
+{
+  "id": "game_controller_retro_pad",
+  "prompt": "Chunky retro dogbone 6-button game controller (146 x 64 x 28 mm) in light grey plastic (#C6C9C4) with rounded circular end lobes, black rubber (#23262A) cross D-pad, slanted start/select pills, and 4 jewel-colored glossy_plastic (#D93B34, #E8B838, #386FC9, #3AA65C) face buttons.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      28.0,
+      64.0,
+      146.0
+    ],
+    "world_xyz_mm": [
+      146.0,
+      28.0,
+      64.0
+    ],
+    "tris": 240,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_controller_retro_pad.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

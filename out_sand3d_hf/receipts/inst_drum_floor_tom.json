@@ -1,0 +1,25 @@
+{
+  "id": "inst_drum_floor_tom",
+  "prompt": "Standalone 16-inch acoustic floor tom drum (480 x 480 x 620 mm, 16-gon): ruby glossy_plastic (#B8292F) cylindrical shell (410 mm dia x 410 mm tall) capped top and bottom with cream plastic (#F2EFE6) drumheads and chrome (#D5DAE0) tension hoops + lugs, supported cleanly on 3 vertical 14 mm chrome legs with rubber tips at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      484.0,
+      484.0,
+      620.0
+    ],
+    "world_xyz_mm": [
+      484.0,
+      620.0,
+      484.0
+    ],
+    "tris": 408,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_floor_tom.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

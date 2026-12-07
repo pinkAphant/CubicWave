@@ -1,0 +1,30 @@
+{
+  "id": "kitchen_island_butcher_1500",
+  "prompt": "1500mm butcher-block kitchen island with doors, drawers, towel bar, and bar-stool overhang 1500x860x900mm, cabinet front at -Y, 260mm knee-overhang dining side at +Y, floor z=0, counter top z=900mm. Thick chamfered oak butcher-block slab (1500x860x50mm at z=850..900, oak #AF814E) over a 600mm-deep navy-painted birch base cabinet (birch #364B5E, 100mm toe kick) with chrome side towel rail on -X end (chrome #CFD6DD). Two upper sliding drawers via s3d.joint('drawer_l'|'drawer_r', d, kind='prismatic', axis='-Y', range=(0, 380)) and wide lower cabinet (1340x540x550mm clear, mid-shelf z=390mm) with twin hinged doors via s3d.joint('door_l'|'door_r', dr, kind='revolute', axis='-Z'/'Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      900.0,
+      1500.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      900.0,
+      860.0
+    ],
+    "tris": 228,
+    "nodes": 15,
+    "joints": [
+      "door_l",
+      "door_r",
+      "drawer_l",
+      "drawer_r"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_island_butcher_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

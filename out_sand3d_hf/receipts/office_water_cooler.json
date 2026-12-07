@@ -1,0 +1,27 @@
+{
+  "id": "office_water_cooler",
+  "prompt": "Office bottled water cooler dispenser seated at z=0 (340x360x1360 mm): crisp white painted_metal (#EFF2EE) upright dispenser tower (z=0..920) with recessed dark-grey cup fill bay, red hot and blue cold push-lever spigots, slotted drip grate, lower cup-storage compartment closed by a hinged door via s3d.joint('cooler_base_door', ..., kind='revolute', axis='-Z', range=(0, 105)), side cylindrical paper-cup dispenser tube, and an inverted translucent cyan glass (#7AD4EE, opacity=0.45) 5-gallon water jug (d=270, h=440 mm, facets(12)) filled halfway with clear water (#52BCE0).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      356.0,
+      1360.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      1360.0,
+      356.0
+    ],
+    "tris": 320,
+    "nodes": 15,
+    "joints": [
+      "cooler_base_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_water_cooler.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

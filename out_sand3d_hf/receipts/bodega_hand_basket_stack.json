@@ -1,0 +1,25 @@
+{
+  "id": "bodega_hand_basket_stack",
+  "prompt": "Rolling wire caddy stacked with 8 nested plastic bodega hand baskets seated at z=0 (480x360x820 mm): tubular chrome (#CDD4DA) rectangular base frame on 4 small black rubber casters with twin side guide rods rising to z=780, holding 8 nested flared red plastic (#D43830) basket rims staggered every 65 mm vertically with folded dark plastic handle loops.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      480.0,
+      820.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      820.0,
+      360.0
+    ],
+    "tris": 304,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_hand_basket_stack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

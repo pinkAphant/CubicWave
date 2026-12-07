@@ -1,0 +1,27 @@
+{
+  "id": "bodega_lottery_play_slip_stand",
+  "prompt": "Freestanding corner-store lottery play-slip writing kiosk seated at z=0 (650x500x1120 mm): cobalt painted_metal (#22559C) pedestal cabinet (580x440x860 mm) with hollowed interior and hinged rear supply door on s3d.joint('supply_door', ..., kind='revolute', axis='Z', range=(0, 100)), sloped birch (#D8BE92) writing deck at z=860..940 with 4 slotted plastic (#F4F4EE) slip holders, twin red pencil cups, and yellow painted_metal (#E8B923) header backboard rising to z=1120.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      500.0,
+      650.0,
+      1120.0
+    ],
+    "world_xyz_mm": [
+      650.0,
+      1120.0,
+      500.0
+    ],
+    "tris": 188,
+    "nodes": 11,
+    "joints": [
+      "supply_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_lottery_play_slip_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

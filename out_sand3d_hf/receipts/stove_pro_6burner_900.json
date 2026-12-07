@@ -1,0 +1,27 @@
+{
+  "id": "stove_pro_6burner_900",
+  "prompt": "900mm heavy-duty residential 6-burner brushed_steel gas range 900x680x960mm, front at -Y, floor z=0, cooktop z=900mm. Industrial-grade brushed_steel body (brushed_steel #B2BAC0) on four chunky adjustable steel legs (z=0..100mm); six heavy cast-steel burner grates on top (steel #23262A), front-bevel control apron with 7 oversized crimson-accented knobs (glossy_plastic #B8352D); wide hollowed baking chamber (760x540x520mm, 2 racks) closed by a heavy tubular-handled windowed door hinging downward via s3d.joint('oven_door', door, kind='revolute', axis='-X', range=(0, 90)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      900.0,
+      960.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      960.0,
+      680.0
+    ],
+    "tris": 800,
+    "nodes": 39,
+    "joints": [
+      "oven_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\stove_pro_6burner_900.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ind_rolling_warehouse_ladder",
+  "prompt": "Tall rolling steel warehouse stock-picking safety stair ladder seated at z=0 (760x1680x2320 mm): dark grey painted_metal (#4A525A) welded inclined steel stair stringers on 4 spring casters with front floor-lock step pedal, 6 grooved brushed_steel treads leading to an elevated 660x620 mm top standing deck at z=1440, enclosed by continuous safety-yellow painted_metal (#E8B820) tubular handrails and 3-sided platform guardrails.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      758.0,
+      1680.0,
+      2317.0
+    ],
+    "world_xyz_mm": [
+      758.0,
+      2317.0,
+      1680.0
+    ],
+    "tris": 544,
+    "nodes": 32,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_rolling_warehouse_ladder.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

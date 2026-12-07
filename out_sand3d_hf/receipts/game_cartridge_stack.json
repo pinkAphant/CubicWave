@@ -1,0 +1,25 @@
+{
+  "id": "game_cartridge_stack",
+  "prompt": "Stack of 4 chunky retro game cartridges (each 132 x 114 x 20 mm with stepped lower edge connector notch and top grip ridges) stacked neatly at z=0..84 mm: three matte grey plastic (#B9BCB7) shells and one prized metallic brass (#D8AC42) gold-edition cartridge on top.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      84.0,
+      117.0,
+      133.0
+    ],
+    "world_xyz_mm": [
+      133.0,
+      84.0,
+      117.0
+    ],
+    "tris": 108,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_cartridge_stack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

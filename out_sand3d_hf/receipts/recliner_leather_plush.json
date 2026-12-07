@@ -1,0 +1,28 @@
+{
+  "id": "recliner_leather_plush",
+  "prompt": "Plush dark-brown leather living-room recliner 940x960x1020mm, front at -Y, z=0. Low steel rocker-recliner base frame (640x720x90mm at z=0, steel #2C3034); thick padded leather seat box & pillow-top arms (940x860x580mm at z=90, leather #533120, seat top z=460mm) with right-side painted_metal release lever (painted_metal #3A3D42). Separate plush split-pillow backrest (680x220x600mm, z=420..1020, leather #5F3926) hinged at seat rear via s3d.joint('recline_back', backrest, kind='revolute', axis='X', range=(0, 38)). Separate front padded footrest panel (620x80x310mm at y=0..80, z=90..400, leather #533120) hinged at front seat edge via s3d.joint('footrest_hinge', footrest, kind='revolute', axis='-X', range=(0, 82)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      940.5,
+      960.0,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      940.5,
+      1020.0,
+      960.0
+    ],
+    "tris": 96,
+    "nodes": 8,
+    "joints": [
+      "footrest_hinge",
+      "recline_back"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\recliner_leather_plush.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

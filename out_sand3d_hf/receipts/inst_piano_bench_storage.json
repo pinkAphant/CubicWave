@@ -1,0 +1,27 @@
+{
+  "id": "inst_piano_bench_storage",
+  "prompt": "Matching duet piano bench with hinged sheet-music storage bay (760 x 360 x 490 mm): four tapered walnut (#5C391E) legs seated at z=0 supporting a hollowed 96 mm deep walnut apron music box, topped by a tufted black leather (#24262A) cushioned seat lid pivoting open on rear revolute joint `bench_lid_hinge` (axis='X', range=(0, 82)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      492.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      492.0,
+      360.0
+    ],
+    "tris": 228,
+    "nodes": 12,
+    "joints": [
+      "bench_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_piano_bench_storage.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

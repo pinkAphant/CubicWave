@@ -1,27 +1,19 @@
 {
   "id": "kit_dutch_oven_enamel",
   "prompt": "Chunky heirloom enameled painted_metal (#C9342B cherry red outside, #F4EFE3 cream inside) Dutch oven pot (240 mm dia x 135 mm body, 16-gon, >=12 mm thick wall) with twin thick side ear handles (300 mm total width) and stepped matching enameled lid with brass (#D9AE50) knob on prismatic joint `lid_lift` (axis='Z', range=(0, 120)).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "prop_vending_cooler",
-    "wall_shoji_sliding_door"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_dutch_oven_enamel.py",
-  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\kit_dutch_oven_enamel.glb",
-  "glb_sha256": "4b267064ac5acd9e2aa4e5d39ba49d927652e608cf14608550ebabfc269aee25",
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      218.0,
-      267.0,
+      185.0,
+      242.0,
       300.0
     ],
     "world_xyz_mm": [
       300.0,
-      218.0,
-      267.0
+      185.0,
+      242.0
     ],
-    "tris": 316,
+    "tris": 420,
     "nodes": 5,
     "joints": [
       "lid_lift"
@@ -31,15 +23,5 @@
     "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
     "ok": true
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 890,
-      "elapsed_sec": 17.64,
-      "tok_per_sec": 50.5,
-      "ok": true,
-      "problems": []
-    }
-  ]
+  }
 }

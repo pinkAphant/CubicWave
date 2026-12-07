@@ -1,0 +1,25 @@
+{
+  "id": "clinic_iv_drip_stand",
+  "prompt": "Rolling 5-caster chrome hospital IV drip stand seated at z=0 (540x540x1980 mm): weighted 5-star brushed_steel (#BCC4CC) base with 5 black rubber casters, telescoping chrome (#DCE2E8) central vertical mast (d=32..22, h=1860 mm, facets(10)) with black plastic height-lock collar, top twin curved ram-horn hooks, and a translucent glass (#D8F2F6, opacity=0.45) saline IV fluid pillow bag hanging from one hook.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      538.0,
+      540.0,
+      1980.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      1980.0,
+      538.0
+    ],
+    "tris": 404,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_iv_drip_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

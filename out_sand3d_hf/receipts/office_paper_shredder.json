@@ -1,0 +1,27 @@
+{
+  "id": "office_paper_shredder",
+  "prompt": "Heavy-duty office cross-cut floor paper shredder seated at z=0 (420x320x680 mm): dark charcoal plastic (#2A2E34) castered cabinet with beveled top paper-feed throat slit, green glowing light (#36E870) ready indicator, and a real pull-out front waste-shred bin with clear level-view slot riding on s3d.joint('shred_bin_slide', ..., kind='prismatic', axis='-Y', range=(0, 260)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      321.0,
+      420.0,
+      684.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      684.0,
+      321.0
+    ],
+    "tris": 244,
+    "nodes": 12,
+    "joints": [
+      "shred_bin_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_paper_shredder.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

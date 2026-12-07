@@ -1,0 +1,27 @@
+{
+  "id": "salon_towel_warmer_cabinet",
+  "prompt": "Countertop barbershop hot-towel warmer steamer cabinet seated at z=0 (450x340x360 mm): white painted_metal (#F0F2EC) box hollowed inside with two chrome wire shelves stacked with rolled white fabric (#F6F6F2) hot towel cylinders (facets(8)), power indicator LED, and a framed front door with tinted glass window hinged at the bottom/side via s3d.joint('warmer_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      360.0,
+      450.0
+    ],
+    "world_xyz_mm": [
+      450.0,
+      360.0,
+      340.0
+    ],
+    "tris": 336,
+    "nodes": 14,
+    "joints": [
+      "warmer_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\salon_towel_warmer_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "inst_trumpet_stand",
+  "prompt": "Gleaming brass (#E2B84A) Bb trumpet mounted vertically bell-down on a compact black painted_metal (#24272B) tripod peg stand at z=0 (180 x 180 x 520 mm, 12-gon): flared conical brass bell resting over the felt peg, chunky 16 mm dia looped main tubing and tuning slide, three upright cylindrical piston valve casings with white pearl-like glossy_plastic (#F3F2EE) valve buttons, and flared mouthpiece cup at top.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      179.0,
+      179.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      179.0,
+      520.0,
+      179.0
+    ],
+    "tris": 496,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_trumpet_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

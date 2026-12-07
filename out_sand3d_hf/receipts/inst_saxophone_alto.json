@@ -1,0 +1,25 @@
+{
+  "id": "inst_saxophone_alto",
+  "prompt": "Iconic gleaming brass (#E3B748) alto saxophone cradled upright in a folding black steel (#24272B) sax floor stand at z=0 (340 x 320 x 740 mm, 12-gon): signature J-curved conical brass body curving into an upturned flared bell, rows of proud brass key cups and pearl-white plastic finger buttons along the spine, arched neck crook, and matte-black plastic (#22252A) mouthpiece.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      321.0,
+      340.0,
+      740.29
+    ],
+    "world_xyz_mm": [
+      340.0,
+      740.29,
+      321.0
+    ],
+    "tris": 632,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_saxophone_alto.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

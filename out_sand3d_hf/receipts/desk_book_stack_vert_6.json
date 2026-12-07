@@ -1,0 +1,25 @@
+{
+  "id": "desk_book_stack_vert_6",
+  "prompt": "Shelf-filling vertical standing block of 6 varied-height, varied-thickness hardcover books packed shoulder to shoulder at z=0 (240 x 176 x 260 mm overall) in burgundy, navy, mustard, sage, charcoal, and cream fabric covers with recessed page blocks and brass spine stripes.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      240.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      260.0,
+      180.0
+    ],
+    "tris": 216,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_book_stack_vert_6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

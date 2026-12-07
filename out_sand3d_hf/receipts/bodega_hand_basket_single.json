@@ -1,0 +1,28 @@
+{
+  "id": "bodega_hand_basket_single",
+  "prompt": "Single grabbable retail shopping hand basket seated at z=0 (440x310x230 mm, dynamic prop ~1.2 kg): tapered red plastic (#D43830) flared tub hollowed inside with s3d.cut() (12 mm wall thickness) and thick reinforced top rim, fitted with twin pivoting black plastic (#23262A) U-handles hinged on top rim lugs via s3d.joint('handle_l', ..., kind='revolute', axis='Y', range=(-85, 85)) and s3d.joint('handle_r', ..., kind='revolute', axis='Y', range=(-85, 85)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      230.0,
+      310.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      230.0,
+      310.0
+    ],
+    "tris": 100,
+    "nodes": 3,
+    "joints": [
+      "handle_l",
+      "handle_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_hand_basket_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

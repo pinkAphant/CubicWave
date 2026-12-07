@@ -1,0 +1,28 @@
+{
+  "id": "stove_electric_smooth_home",
+  "prompt": "760mm residential glass-top electric range stove with hinged oven door and storage drawer 760x650x1140mm, front at -Y, floor z=0, cooktop z=900mm. Brushed_steel housing (brushed_steel #B4BCC2) with smooth black ceramic-glass cooktop (glass #181B1F) marked by four subtle red-tinted burner rings (ceramic #5A2828), sloped rear control panel (z=900..1140) with 5 dial knobs; hollowed oven cavity (620x500x460mm, 2 racks) behind a windowed drop-down oven door via s3d.joint('oven_door', door, kind='revolute', axis='-X', range=(0, 90)) and lower pan storage drawer via s3d.joint('storage_drawer', dr, kind='prismatic', axis='-Y', range=(0, 380)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      650.0,
+      760.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      1140.0,
+      650.0
+    ],
+    "tris": 480,
+    "nodes": 17,
+    "joints": [
+      "oven_door",
+      "storage_drawer"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\stove_electric_smooth_home.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "kcab_base_900_sink_tilt",
+  "prompt": "Modular 900mm kitchen sink-base cabinet with real tilt-out sponge tray and countertop cutout 900x600x900mm, front at -Y, floor z=0, counter top z=900mm. Painted cream birch carcass (birch #EAE4D8) with 100mm toe kick and marble countertop (900x600x40mm, marble #E8E5DF) precut with a 760x450mm drop-in sink aperture; open under-sink plumbing cavity (860x540x560mm clear). Upper front panel is a real hinged tip-out sponge tray (840x70x140mm) via s3d.joint('sponge_tray_tilt', tray, kind='revolute', axis='-X', range=(0, 45)); twin shaker lower doors swing via s3d.joint('door_l'|'door_r', d, kind='revolute', axis='-Z'/'Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      599.5,
+      900.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      900.0,
+      599.5
+    ],
+    "tris": 204,
+    "nodes": 13,
+    "joints": [
+      "door_l",
+      "door_r",
+      "sponge_tray_tilt"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kcab_base_900_sink_tilt.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bodega_checkout_express_lane",
+  "prompt": "Compact corner-store express checkout counter seated at z=0 (1400x750x920 mm): warm cream painted_metal (#E6DFCF) base carcass with dark rubber (#1D1F22) 80 mm kick strip, chamfered birch (#D8B888) countertop at z=860..920, raised plastic (#D94E3B) front bumper trim rail, open customer-side impulse shelf niche, and a clerk-side storage cavity cut with s3d.cut() closed by twin hinged painted_metal cabinet doors using s3d.joint('under_door_l', ..., kind='revolute', axis='Z', range=(0, 100)) and s3d.joint('under_door_r', ..., kind='revolute', axis='-Z', range=(0, 100)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      747.0,
+      920.0,
+      1400.0
+    ],
+    "world_xyz_mm": [
+      1400.0,
+      920.0,
+      747.0
+    ],
+    "tris": 160,
+    "nodes": 6,
+    "joints": [
+      "under_door_l",
+      "under_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_checkout_express_lane.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

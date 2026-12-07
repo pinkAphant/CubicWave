@@ -1,0 +1,27 @@
+{
+  "id": "ind_control_console_desk",
+  "prompt": "Industrial factory-floor sloped PLC operator control console desk seated at z=0 (1240x780x1160 mm): putty-grey painted_metal (#889098) angled steel cabinet with hollowed front wiring bay closed by a hinged service access door via s3d.joint('console_service_door', ..., kind='revolute', axis='-Z', range=(0, 105)); sloped upper control faceplate fitted with a glowing amber-and-green light (#38E874) telemetry screen, twin chunky joystick levers, illuminated start/stop pushbuttons, and an oversized red mushroom emergency stop switch on a yellow collar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      780.0,
+      1160.0,
+      1240.0
+    ],
+    "world_xyz_mm": [
+      1240.0,
+      1160.0,
+      780.0
+    ],
+    "tris": 492,
+    "nodes": 22,
+    "joints": [
+      "console_service_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_control_console_desk.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

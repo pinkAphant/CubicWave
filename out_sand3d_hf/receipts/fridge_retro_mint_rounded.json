@@ -1,0 +1,27 @@
+{
+  "id": "fridge_retro_mint_rounded",
+  "prompt": "1950s retro rounded-corner pastel-mint refrigerator 720x720x1740mm, front at -Y, floor z=0. Heavily chamfered/filleted glossy mint casing (glossy_plastic #A8D2C4) on short chrome feet; hollowed interior cavity (620x560x1540mm, 3 chrome wire shelves + upper freezer shelf box). Thick pillow-domed single full-height door with iconic curved horizontal chrome latch handle (chrome #D5DCE2) hinges via s3d.joint('fridge_door', door, kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      720.0,
+      720.0,
+      1740.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      1740.0,
+      720.0
+    ],
+    "tris": 180,
+    "nodes": 14,
+    "joints": [
+      "fridge_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fridge_retro_mint_rounded.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

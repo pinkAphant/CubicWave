@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_sidewalk_corner_30_3x3",
+  "prompt": "C12 3000x3000x150 mm exact 30-degree mitered cobble sidewalk corner seated at z=0: 150 mm tall `rock` (#7b7770) paver deck with a 500 mm chamfered granite `rock` (#928e86) curb turning cleanly 30 degrees to mate with `c12_cobble_road_bend_30_6x6`.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      150.0,
+      3000.0
+    ],
+    "tris": 36,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_corner_30_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

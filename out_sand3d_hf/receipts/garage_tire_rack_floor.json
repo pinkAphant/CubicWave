@@ -1,0 +1,25 @@
+{
+  "id": "garage_tire_rack_floor",
+  "prompt": "Heavy 2-tier tubular steel garage tire rack loaded with 8 tires seated at z=0 (1800x580x1720 mm): bolted yellow-and-grey painted_metal (#E2AE22, #3A4048) angled A-end upright frames linked by twin horizontal cradle bars at z=320 and z=1040, holding 8 thick faceted matte-black rubber (#1E2024) automotive tires (torus/tube d=660, width=210 mm, facets(12)) standing upright side-by-side.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      1720.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1720.0,
+      580.0
+    ],
+    "tris": 960,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_tire_rack_floor.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

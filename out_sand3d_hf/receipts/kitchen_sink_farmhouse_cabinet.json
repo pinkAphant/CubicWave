@@ -1,0 +1,28 @@
+{
+  "id": "kitchen_sink_farmhouse_cabinet",
+  "prompt": "900mm farmhouse apron-front ceramic kitchen sink cabinet complete with gooseneck faucet 900x600x1140mm, front at -Y, floor z=0, counter height z=900mm. Painted cream birch base cabinet (birch #EAE4D8, 100mm toe kick) cradling a bold exposed white ceramic farmhouse apron basin (820x540x240mm at z=660..900, real hollowed deep bowl 740x440x210mm, ceramic #F5F6F7), rear marble faucet deck with tall brass bridge-style faucet and twin cross handles (brass #CCA03D to z=1140). Hollow lower under-sink storage cavity (860x540x540mm) closed by twin shaker doors via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.0,
+      900.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      1140.0,
+      600.0
+    ],
+    "tris": 348,
+    "nodes": 19,
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_sink_farmhouse_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

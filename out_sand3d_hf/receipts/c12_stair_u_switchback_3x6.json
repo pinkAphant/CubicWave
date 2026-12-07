@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_u_switchback_3x6",
+  "prompt": "C12 3000x6000x3000 mm generous commercial/civic concrete U-switchback stairwell seated at z=0: two parallel 1250 mm wide `concrete` (#90918d) flights (8 treads up +Y to a 2650x1400 mm mid-landing at z=1500 mm, 8 treads back -Y to z=3000 mm, 187/188 mm rises) with high-vis yellow `painted_metal` (#e5ba24) nosing bars on every tread and continuous galvanized `steel` (#8c939b) tubular handrails.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2996.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2996.0,
+      6000.0
+    ],
+    "tris": 564,
+    "nodes": 47,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_u_switchback_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

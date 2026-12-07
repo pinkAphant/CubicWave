@@ -1,0 +1,25 @@
+{
+  "id": "kit_utensil_crock",
+  "prompt": "Chunky countertop ceramic (#E2DDD2 with #3A6B6C teal base band) cylindrical utensil crock (140 mm dia x 170 mm, hollowed with >=12 mm wall) holding 4 angled utensils resting on the crock floor and leaning against the rim: birch (#D5B17E) mixing spoon, oak (#9A6A3A) slotted spatula, brushed_steel (#CBD0D6) ladle, and red plastic (#C93B32) whisk handle.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      146.0,
+      153.5,
+      320.4
+    ],
+    "world_xyz_mm": [
+      153.5,
+      320.4,
+      146.0
+    ],
+    "tris": 280,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_utensil_crock.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

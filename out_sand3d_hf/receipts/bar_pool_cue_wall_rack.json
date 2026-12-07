@@ -1,0 +1,25 @@
+{
+  "id": "bar_pool_cue_wall_rack",
+  "prompt": "Wall-mounted 6-cue tavern walnut billiard rack (720x110x1480 mm): dark walnut (#563520) top clip rail, bottom butt-cup base ledge, and backboard holding 6 tapered birch-and-walnut (#DEC08C, #4A2B18) pool cue cones (d=32..14, h=1420 mm, facets(8)) plus two blue foam (#2D7CC8) chalk cubes.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      720.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      1480.0,
+      110.0
+    ],
+    "tris": 420,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_pool_cue_wall_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

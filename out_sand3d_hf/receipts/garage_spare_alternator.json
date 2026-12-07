@@ -1,0 +1,25 @@
+{
+  "id": "garage_spare_alternator",
+  "prompt": "Lootable cast-aluminium car alternator seated at z=0 (190x180x180 mm, dynamic loot prop ~5.5 kg): vented octagonal cast aluminium (#C2C8CE) cylindrical housing (d=145, l=130 mm, facets(12)) with twin bolt-mounting ears, internal copper (#B86836) stator winding glimpsed through vents, front ribbed dark-steel serpentine drive pulley (d=68 mm), and black rear voltage-regulator cap.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      180.0,
+      190.0
+    ],
+    "world_xyz_mm": [
+      190.0,
+      180.0,
+      180.0
+    ],
+    "tris": 208,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spare_alternator.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

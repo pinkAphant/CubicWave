@@ -1,0 +1,27 @@
+{
+  "id": "kit_tea_kettle_whistle",
+  "prompt": "Retro domed stovetop whistling tea kettle (200 mm base dia x 230 mm high): painted_metal (#D84339 glossy red) bell dome body on chrome (#DDE1E6) base ring, top chrome knob lid, arched black rubber (#222427) carry handle spanning the dome, angled tapered spout tube on +X, and small hinged chrome whistle flap on revolute joint `whistle_cap_hinge` (axis='Y', range=(0, 65)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      220.32,
+      230.0
+    ],
+    "world_xyz_mm": [
+      220.32,
+      230.0,
+      200.0
+    ],
+    "tris": 336,
+    "nodes": 11,
+    "joints": [
+      "whistle_cap_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_tea_kettle_whistle.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

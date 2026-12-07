@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_eurogap_rail_3x6",
+  "prompt": "C12 3000x6000x1950 mm competition Euro-gap flanked by rail and hubba ledge seated at z=0: central `concrete` (#d6d2c6) bank-to-step-up Euro-gap (200 -> 900 mm bank jumping to 1500 mm deck), flanked on -X by a 450 mm wide sloped concrete hubba ledge capped in `brushed_steel` and on +X by a matching sloped 60 mm square `painted_metal` (#d93829) steel grind rail rising 450 mm above the deck.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1950.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1950.0,
+      6000.0
+    ],
+    "tris": 136,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_eurogap_rail_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

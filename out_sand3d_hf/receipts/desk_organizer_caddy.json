@@ -1,0 +1,27 @@
+{
+  "id": "desk_organizer_caddy",
+  "prompt": "Tiered birch (#D5B17E) desktop stationery organizer (260 x 160 x 144 mm): open rear tall letter/envelope slot, twin open center pen cubbies, front sticky-note tray with a yellow plastic (#F7DC5B) sticky-note cube inside, and a lower recessed bay holding a real sliding birch mini drawer with brass knob on prismatic joint `drawer_slide` (axis='Y', range=(-110, 0)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      144.0,
+      160.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      144.0,
+      160.0
+    ],
+    "tris": 144,
+    "nodes": 11,
+    "joints": [
+      "drawer_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_organizer_caddy.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

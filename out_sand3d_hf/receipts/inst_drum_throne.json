@@ -1,0 +1,27 @@
+{
+  "id": "inst_drum_throne",
+  "prompt": "Padded drummer throne stool (460 x 460 x 540 mm, 12-gon): sturdy double-braced chrome (#D4D9DF) tripod base with oversized black rubber (#23262A) feet at z=0, threaded spindle post, and thick 330 mm dia x 92 mm round black leather (#26292E) cushioned seat spinning on revolute joint `seat_swivel` (axis='Z', range=(0, 360)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      459.0,
+      459.0,
+      540.0
+    ],
+    "world_xyz_mm": [
+      459.0,
+      540.0,
+      459.0
+    ],
+    "tris": 240,
+    "nodes": 12,
+    "joints": [
+      "seat_swivel"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_throne.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

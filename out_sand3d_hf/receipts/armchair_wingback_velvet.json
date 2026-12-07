@@ -1,0 +1,25 @@
+{
+  "id": "armchair_wingback_velvet",
+  "prompt": "High-back velvet wingback armchair 820x840x1060mm, front at -Y, z=0. Four tapered dark walnut legs (48x48x200mm, walnut #4A2F1C); seat frame box (760x760x140mm at z=200, velvet #264A5E); rolled-profile armrests (110x740x360mm at z=280), tall sloped backrest (680x150x720mm at z=340..1060) flanked by two faceted forward-angled cheek wings (80x260x480mm at z=580..1060), and one plump removable-look chamfered velvet seat cushion (580x600x130mm at z=340, seat top z=470mm, velvet #2E5970).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      840.0,
+      1060.0
+    ],
+    "world_xyz_mm": [
+      820.0,
+      1060.0,
+      840.0
+    ],
+    "tris": 740,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\armchair_wingback_velvet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

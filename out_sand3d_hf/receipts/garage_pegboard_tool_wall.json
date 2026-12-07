@@ -1,0 +1,25 @@
+{
+  "id": "garage_pegboard_tool_wall",
+  "prompt": "Wall-mounted garage steel mechanic pegboard loaded with hand tools (1220x120x880 mm): dark-grey painted_metal (#363B42) framed pegboard backing (24 mm thick) holding a graduated row of 5 chunky chrome box-end wrenches, 4 red-and-blue handled screwdrivers, a birch-handled claw hammer, pliers, hack saw silhouette, and a bottom row of 4 red plastic small-parts tilt bins.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      880.0,
+      1220.0
+    ],
+    "world_xyz_mm": [
+      1220.0,
+      880.0,
+      120.0
+    ],
+    "tris": 340,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_pegboard_tool_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

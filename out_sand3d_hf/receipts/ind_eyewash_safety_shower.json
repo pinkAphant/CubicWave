@@ -1,0 +1,25 @@
+{
+  "id": "ind_eyewash_safety_shower",
+  "prompt": "Industrial emergency safety drench shower and eyewash stanchion seated at z=0 (680x680x2320 mm): bolted safety-green painted_metal (#248844) steel floor flange and vertical supply pipe rising to z=2320, mid-height circular safety-yellow glossy_plastic (#F0C418) eyewash catch bowl (d=310 mm, facets(12)) with twin chrome spray heads and hand push-paddle plus foot treadle, overhead gooseneck drench showerhead cone, and a hanging yellow triangular pull-rod handle.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      680.0,
+      2320.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      2320.0,
+      680.0
+    ],
+    "tris": 400,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_eyewash_safety_shower.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

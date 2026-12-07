@@ -1,0 +1,27 @@
+{
+  "id": "diner_stand_mixer_20qt",
+  "prompt": "Commercial 20-quart planetary bakery dough mixer seated at z=0 (480x560x840 mm): heavy industrial grey painted_metal (#7A828A) pedestal base, column, and rounded gearbox head with side gear-shift lever and handwheel, brushed_steel (#D0D6DC) deep mixing bowl (d=340, h=290 mm, facets(14)) seated in twin cradle arms, and a front curved chrome safety-wire bowl guard hinged via s3d.joint('bowl_guard_hinge', ..., kind='revolute', axis='Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      560.0,
+      840.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      840.0,
+      560.0
+    ],
+    "tris": 328,
+    "nodes": 11,
+    "joints": [
+      "bowl_guard_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_stand_mixer_20qt.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

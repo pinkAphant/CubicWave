@@ -1,0 +1,25 @@
+{
+  "id": "bodega_produce_wet_rack",
+  "prompt": "Wall-backed refrigerated leafy-greens produce wet rack seated at z=0 (1800x860x2050 mm): explicitly open-front green painted_metal (#2E593F) base carcass with brushed_steel trim rail, 3 angled slatted plastic (#24282C) display decks filled with chunky green leaf (#3D8B40, #68B048) lettuce, broccoli, and herb clusters, topped by an angled overhanging mirror-glass (#C8DCE4) reflection canopy and warm light (#FFF4DC) mist bar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      1800.0,
+      2050.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      2050.0,
+      860.0
+    ],
+    "tris": 312,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_produce_wet_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

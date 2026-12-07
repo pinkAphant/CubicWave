@@ -1,0 +1,25 @@
+{
+  "id": "ind_pallet_loaded_sacks",
+  "prompt": "Warehouse pallet stacked with bagged cement and dry-mix sacks seated at z=0 (1200x1000x960 mm): slatted pine (#C2965E) pallet base (z=0..150) holding 5 cross-stacked courses of plump chamfered concrete-grey and tan fabric (#ABA89E, #C4B496) bulk material sacks.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1000.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      960.0,
+      1000.0
+    ],
+    "tris": 772,
+    "nodes": 35,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_pallet_loaded_sacks.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

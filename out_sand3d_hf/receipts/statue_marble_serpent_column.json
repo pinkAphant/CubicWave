@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_serpent_column",
+  "prompt": "Coiled faceted marble serpent wrapping a fluted plaza column at z=0 (920x920x2650mm). Octagonal marble plinth (d=920, z=0..460), fluted 12-facet marble Doric shaft (d=440, z=460..2260) wrapped tightly by a thick green-patina copper/marble segmented helical serpent coil ascending 2.5 turns to a hooded diamond-faceted serpent head poised atop the column capital at z=2650. Materials: marble, copper, concrete.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      920.0,
+      2650.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      2650.0,
+      920.0
+    ],
+    "tris": 712,
+    "nodes": 29,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_serpent_column.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

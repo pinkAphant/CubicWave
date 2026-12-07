@@ -1,0 +1,25 @@
+{
+  "id": "tech_vinyl_record_sleeve",
+  "prompt": "Chunky upright 12-inch vinyl LP record in sleeve (356 x 20 x 316 mm): 18 mm thick square graphic album jacket (316 x 18 x 316 mm) in retro cream-and-coral plastic (#F0E8D8 / #DE5842) with geometric diagonal cover stripe, and a chunky 10 mm thick black glossy_plastic (#1C1E22) 16-gon vinyl disc with bright yellow center label peeking 40 mm out the +X open edge.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      20.0,
+      316.0,
+      356.0
+    ],
+    "world_xyz_mm": [
+      356.0,
+      316.0,
+      20.0
+    ],
+    "tris": 112,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_vinyl_record_sleeve.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

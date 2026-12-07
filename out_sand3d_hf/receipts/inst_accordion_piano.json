@@ -1,0 +1,25 @@
+{
+  "id": "inst_accordion_piano",
+  "prompt": "Classic vintage red pearl-glossy_plastic (#C82E2C) piano accordion seated upright on 4 rubber feet at z=0 (440 x 220 x 420 mm): stepped chrome-grilled treble casing with mini white/black piano keybed on right, deeply zigzag-pleated matte-black fabric (#25282E) bellows block in center with silver corner strips, and left-hand bass casing dotted with rows of white button studs plus black leather hand strap.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      420.0,
+      443.0
+    ],
+    "world_xyz_mm": [
+      443.0,
+      420.0,
+      220.0
+    ],
+    "tris": 288,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_accordion_piano.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

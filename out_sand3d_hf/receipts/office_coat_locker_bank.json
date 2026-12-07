@@ -1,0 +1,28 @@
+{
+  "id": "office_coat_locker_bank",
+  "prompt": "Twin-column birch and steel office staff coat locker seated at z=0 (900x480x1860 mm): matte slate painted_metal (#464E58) cabinet carcass on 80 mm toe-kick hollowed into two vertical coat compartments with chrome hanger rods and top hat shelves inside, closed by twin flush birch (#D4B484) doors with brushed_steel pull handles hinged via s3d.joint('coat_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('coat_door_r', ..., kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      900.0,
+      1860.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      1860.0,
+      480.0
+    ],
+    "tris": 152,
+    "nodes": 8,
+    "joints": [
+      "coat_door_l",
+      "coat_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_coat_locker_bank.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

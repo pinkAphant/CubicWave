@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_electric_wall",
+  "prompt": "Wall-mounted surf-turquoise glossy_plastic (#3EA8A6) offset solid-body electric guitar suspended cleanly from a walnut (#664125) wall plaque and black rubber (#23262A) U-yoke neck hanger (340 x 130 x 1040 mm), featuring cream pickguard, chrome vibrato plate, birch neck, and 6 inline chrome headstock tuners.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      340.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      1040.0,
+      130.0
+    ],
+    "tris": 352,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_electric_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

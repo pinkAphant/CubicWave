@@ -1,0 +1,25 @@
+{
+  "id": "diner_milkshake_mixer",
+  "prompt": "Retro diner triple-spindle countertop milkshake malt mixer seated at z=0 (340x260x500 mm): mint-green painted_metal (#9ED8C2) heavy splayed cast base and streamlined 3-head motor hood with chrome accents, three vertical chrome spindle shafts dipping into three tapered brushed_steel (#D4DCE2) malt mixing cups (d=100, h=170 mm, facets(10)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      340.0,
+      500.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      500.0,
+      260.0
+    ],
+    "tris": 324,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_milkshake_mixer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

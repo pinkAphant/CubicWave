@@ -1,0 +1,27 @@
+{
+  "id": "decor_music_box_hinged",
+  "prompt": "Heirloom walnut (#633E22) tabletop wind-up music box (164 x 122 x 98 mm): chamfered hollowed box base lined with crimson velvet (#8E232B), internal brass (#D8AB4E) pinned drum cylinder + steel comb block, protruding brass T-wing winding key on the right side, and beveled hinged walnut lid on revolute joint `lid_hinge` (axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      98.0,
+      122.0,
+      164.0
+    ],
+    "world_xyz_mm": [
+      164.0,
+      98.0,
+      122.0
+    ],
+    "tris": 160,
+    "nodes": 7,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_music_box_hinged.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

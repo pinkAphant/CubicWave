@@ -1,0 +1,107 @@
+{
+  "checked": 12,
+  "passed": 0,
+  "contact_sheet": null,
+  "results": [
+    {
+      "id": "awning_metal_window_1500",
+      "ok": false,
+      "problems": [
+        "world sorted extents [790.0, 990.0, 3207.11] mm != target [560.0, 750.0, 1500.0] mm (tol 2.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: canopy_rib_0 & cheek_left share coplanar outer plane (offset one face by >=4mm or trim cleanly); canopy_rib_0 & cheek_slat_left_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); canopy_rib_0 & cheek_slat_left_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); canopy_rib_0 & cheek_slat_left_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['cheek_slat_left_1 buried inside cheek_left', 'cheek_slat_left_2 buried inside cheek_left', 'cheek_slat_left_3 buried inside cheek_left', 'cheek_slat_left_4 buried inside cheek_left', 'cheek_slat_left_5 buried inside cheek_left', 'cheek_slat_right_1 buried inside cheek_right', 'cheek_slat_right_2 buried inside cheek_right', 'cheek_slat_right_3 buried inside cheek_right', 'cheek_slat_right_4 buried inside cheek_right', 'cheek_slat_right_5 buried inside cheek_right']"
+      ]
+    },
+    {
+      "id": "c12_awning_storefront_slope_3000",
+      "ok": false,
+      "problems": [
+        "world sorted extents [1354.92, 1396.28, 4500.0] mm != target [860.0, 1100.0, 3000.0] mm (tol 2.0 mm)",
+        "disconnected floating mesh(es) require flush 0mm surface contact with main structure (connected AABB x=-2250.0..2250.0, y=-127.2..1227.7, z=0.0..1396.3 mm): canopy_valance(x=-1500..1500, y=0..180, z=0..180)",
+        "coplanar overlapping faces causing Z-fighting: canopy_valance & fabric_canopy share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "id": "c12_breezeway_open_3x3",
+      "ok": false,
+      "problems": [
+        "world sorted extents [3000.0, 3300.0, 3750.0] mm != target [3000.0, 3000.0, 3750.0] mm (tol 2.0 mm)",
+        "disconnected floating mesh(es) require flush 0mm surface contact with main structure (connected AABB x=-1650.0..1650.0, y=-1500.0..1500.0, z=0.0..3750.0 mm): knee_brace_-1_-1(x=-1405..-1345, y=-1186..-705, z=2599..3080), knee_brace_-1_1(x=-1405..-1345, y=705..1186, z=2599..3080), knee_brace_1_-1(x=1345..1405, y=-1186..-705, z=2599..3080), knee_brace_1_1(x=1345..1405, y=705..1186, z=2599..3080)",
+        "coplanar overlapping faces causing Z-fighting: carrier_beam_n & post_e_n share coplanar outer plane (offset one face by >=4mm or trim cleanly); carrier_beam_n & post_w_n share coplanar outer plane (offset one face by >=4mm or trim cleanly); carrier_beam_s & post_e_s share coplanar outer plane (offset one face by >=4mm or trim cleanly); carrier_beam_s & post_w_s share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "id": "c12_breezeway_pergola_3x3",
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 25, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_pergola_3x3.py\", line 32\n    return s3d.assembly(\"c12_breezeway_pergola_3x3\", *posts, *beams, *rafters)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: 'return' outside function"
+      ]
+    },
+    {
+      "id": "c12_porch_deck_3x3",
+      "ok": false,
+      "problems": [
+        "world sorted extents [900.0, 3000.0, 3000.0] mm != target [750.0, 3000.0, 3000.0] mm (tol 2.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: concrete_footings & deck_slab share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_0_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_1_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); concrete_footings & lattice_rail_1_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['lattice_rail_0_0 buried inside deck_slab', 'lattice_rail_0_1 buried inside deck_slab', 'lattice_rail_1_0 buried inside deck_slab', 'lattice_rail_1_1 buried inside deck_slab']"
+      ]
+    },
+    {
+      "id": "c12_porch_deck_corner_wrap_3x3",
+      "ok": false,
+      "problems": [
+        "world sorted extents [750.0, 3169.24, 3176.31] mm != target [750.0, 3000.0, 3000.0] mm (tol 2.0 mm)",
+        "disconnected floating mesh(es) require flush 0mm surface contact with main structure (connected AABB x=-1588.2..1588.2, y=-1584.6..1584.6, z=0.0..750.0 mm): pier_4(x=-150..150, y=-150..150, z=0..200)",
+        "coplanar overlapping faces causing Z-fighting: herringbone_0 & herringbone_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); herringbone_0 & herringbone_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly); herringbone_0 & herringbone_3 share coplanar outer plane (offset one face by >=4mm or trim cleanly); herringbone_0 & herringbone_4 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['lattice_south_rail_bot buried inside rim_x', 'lattice_south_rail_top buried inside rim_x', 'lattice_south_slat_0_a buried inside rim_x', 'lattice_south_slat_1_a buried inside rim_x', 'lattice_south_slat_1_b buried inside rim_x', 'lattice_south_slat_2_a buried inside rim_x', 'lattice_south_slat_2_b buried inside rim_x', 'lattice_south_slat_3_a buried inside rim_x', 'lattice_south_slat_3_b buried inside rim_x', 'lattice_south_slat_4_a buried inside rim_x', 'lattice_south_slat_4_b buried inside rim_x', 'lattice_south_slat_5_a buried inside rim_x', 'lattice_south_slat_5_b buried inside rim_x', 'lattice_south_slat_6_b buried inside rim_x', 'lattice_west_slat_0_b buried inside rim_y', 'lattice_west_slat_1_a buried inside rim_y', 'lattice_west_slat_1_b buried inside rim_y', 'lattice_west_slat_2_a buried inside rim_y', 'lattice_west_slat_2_b buried inside rim_y', 'lattice_west_slat_3_a buried inside rim_y', 'lattice_west_slat_3_b buried inside rim_y', 'lattice_west_slat_4_a buried inside rim_y', 'lattice_west_slat_4_b buried inside rim_y', 'lattice_west_slat_5_a buried inside rim_y', 'lattice_west_slat_5_b buried inside rim_y', 'lattice_west_slat_6_a buried inside rim_y']"
+      ]
+    },
+    {
+      "id": "c12_porch_deck_high_3x3",
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm surface contact with main structure (connected AABB x=-1500.0..1500.0, y=-1500.0..1500.0, z=0.0..1500.0 mm): knee_brace_0(x=-1101..-691, y=-1280..-1220, z=869..1279), knee_brace_1(x=691..1101, y=-1280..-1220, z=869..1279), knee_brace_2(x=691..1101, y=1220..1280, z=869..1279), knee_brace_3(x=-1101..-691, y=1220..1280, z=869..1279)"
+      ]
+    },
+    {
+      "id": "c12_porch_deck_tri_3m",
+      "ok": false,
+      "problems": [
+        "world sorted extents [750.0, 2668.08, 3164.22] mm != target [750.0, 2598.0, 3000.0] mm (tol 2.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: rim_base & rim_east share coplanar outer plane (offset one face by >=4mm or trim cleanly); rim_base & rim_west share coplanar outer plane (offset one face by >=4mm or trim cleanly); rim_east & rim_west share coplanar outer plane (offset one face by >=4mm or trim cleanly); skirt_slat_0_a & skirt_slat_1_a share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['skirt_rail_bot buried inside rim_base', 'skirt_rail_top buried inside rim_base', 'skirt_slat_0_a buried inside rim_base', 'skirt_slat_1_a buried inside rim_base', 'skirt_slat_1_b buried inside rim_base', 'skirt_slat_2_a buried inside rim_base', 'skirt_slat_2_b buried inside rim_base', 'skirt_slat_3_a buried inside rim_base', 'skirt_slat_3_b buried inside rim_base', 'skirt_slat_4_a buried inside rim_base', 'skirt_slat_4_b buried inside rim_base', 'skirt_slat_5_a buried inside rim_base', 'skirt_slat_5_b buried inside rim_base', 'skirt_slat_6_a buried inside rim_base', 'skirt_slat_6_b buried inside rim_base', 'skirt_slat_7_a buried inside rim_base', 'skirt_slat_7_b buried inside rim_base', 'skirt_slat_8_b buried inside rim_base']"
+      ]
+    },
+    {
+      "id": "c12_porch_railing_gate_1500",
+      "ok": false,
+      "problems": [
+        "D:\\CubicWave\\out_sand3d_hf\\c12_porch_railing_gate_1500.py:25: MissedCut: cut: no tool cuts into 'picket' \u2014 they miss it, or only touch it (its box (-450, -20, 100) .. (450, 20, 1120); the tools' (-460, -86, 160) .. (460, -50, 196))\n  part = s3d.cut(part, s3d.at(s3d.box(\"strap_recess\", 920, 36, 36), y=-68, z=160))\nTraceback (most recent call last):\n  File \"<string>\", line 45, in <module>\n    summary = export_piece(obj, out_glb, meta=meta)\n  File \"D:\\CubicWave\\sand3d\\export_khr.py\", line 395, in export_piece\n    mech.check()\n    ~~~~~~~~~~^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\urdf.py\", line 144, in check\n    raise ValueError(f\"export: {_core.given_name(c)!r} hangs on {_core.given_name(p)!r}, which is not in \"\n                     f\"{top!r}: export a group that holds both\")\nValueError: export: 'picket' hangs on 'picket', which is not in 'c12_porch_railing_gate_1500': export a group that holds both"
+      ]
+    },
+    {
+      "id": "c12_porch_railing_picket_3m",
+      "ok": false,
+      "problems": [
+        "world sorted extents [140.0, 1010.0, 3060.0] mm != target [140.0, 950.0, 3000.0] mm (tol 2.0 mm)",
+        "disconnected floating mesh(es) require flush 0mm surface contact with main structure (connected AABB x=-1560.0..1500.0, y=-70.0..70.0, z=0.0..1010.0 mm): picket_02(x=-1402..-1368, y=-70..70, z=150..1010), picket_03(x=-1326..-1291, y=-70..70, z=150..1010), picket_04(x=-1249..-1214, y=-70..70, z=150..1010), picket_05(x=-1172..-1138, y=-70..70, z=150..1010), picket_06(x=-1096..-1061, y=-70..70, z=150..1010), picket_07(x=-1019..-984, y=-70..70, z=150..1010)",
+        "coplanar overlapping faces causing Z-fighting: picket_cap_l & picket_post_l share coplanar outer plane (offset one face by >=4mm or trim cleanly); picket_cap_r & picket_post_r share coplanar outer plane (offset one face by >=4mm or trim cleanly); picket_post_l & picket_shoe share coplanar outer plane (offset one face by >=4mm or trim cleanly); picket_post_r & picket_shoe share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['picket_cap_l buried inside picket_post_l', 'picket_cap_r buried inside picket_post_r']"
+      ]
+    },
+    {
+      "id": "c12_porch_roof_shed_3x3",
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: header_beam & shed_roof share coplanar outer plane (offset one face by >=4mm or trim cleanly); house_ledger & shed_roof share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "id": "c12_porch_screen_door_3x3",
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 28, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_porch_screen_door_3x3.py\", line 67, in build\n    s3d.joint(\"screen_door_hinge\", door, on=s3d.bbox(stile_w, \"-X+Y\"),\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              kind=\"revolute\", axis=\"Z\", range=(-105, 0))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\joints.py\", line 312, in joint\n    raise ValueError(f\"{verb}: on is read on {where}: read it on the part {_name(ob)!r} moves on\")\nValueError: joint 'screen_door_hinge': on is read on 'door_stile_hinge', which is inside the child: read it on the part 'screen_leaf' moves on"
+      ]
+    }
+  ]
+}

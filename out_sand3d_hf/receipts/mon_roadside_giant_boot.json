@@ -1,0 +1,25 @@
+{
+  "id": "mon_roadside_giant_boot",
+  "prompt": "Playful roadside Americana giant fiberglass-style cowboy boot landmark at z=0 (1600x2900x4400mm) \u2014 iconic highway oddness. Heavy rectangular concrete pad (1600x2900x240), chunky faceted leather-brown glossy_plastic cowboy boot rising from thick dark rubber sole & stacked angled heel (z=240..720), rounded toe vamp extending forward along +Y, tall scalloped calf shaft (z=720..4400) with twin side pull-straps, geometric stitched-chevron relief panels in cream ceramic/plastic, and a chrome decorative spur rowel projecting from the heel. Materials: concrete, rubber, glossy_plastic, ceramic, chrome.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1600.0,
+      2900.0,
+      4400.0
+    ],
+    "world_xyz_mm": [
+      1600.0,
+      4400.0,
+      2900.0
+    ],
+    "tris": 408,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_roadside_giant_boot.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

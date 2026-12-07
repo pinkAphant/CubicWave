@@ -1,0 +1,28 @@
+{
+  "id": "kit_trash_bin_rect_step",
+  "prompt": "Modern rectangular matte painted_metal (#343A40 charcoal) kitchen step trash & recycling bin (420 x 320 x 660 mm) with chamfered vertical corners, hollow interior bin lip, wide brushed_steel (#CDD2D8) front foot pedal on revolute joint `step_pedal_hinge` (axis='X', range=(-15, 0)), and flat chamfered hinged top lid on revolute joint `lid_hinge` (axis='X', range=(0, 88)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      420.0,
+      660.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      660.0,
+      320.0
+    ],
+    "tris": 128,
+    "nodes": 3,
+    "joints": [
+      "lid_hinge",
+      "step_pedal_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_trash_bin_rect_step.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

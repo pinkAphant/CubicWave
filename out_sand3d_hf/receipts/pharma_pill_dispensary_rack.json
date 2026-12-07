@@ -1,0 +1,25 @@
+{
+  "id": "pharma_pill_dispensary_rack",
+  "prompt": "High-density pharmacy prescription pill dispensary shelving bay seated at z=0 (1200x440x2100 mm): clean white painted_metal (#EEF0EE) upright shelving frame with 6 slanted gravity-feed shelves packed with clustered translucent amber plastic (#D87B1E) medicine vial cylinders (d=48, h=95 mm, facets(8)) with white safety caps and tidy white prescription box stacks.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      1200.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      2100.0,
+      440.0
+    ],
+    "tris": 1212,
+    "nodes": 53,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pharma_pill_dispensary_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

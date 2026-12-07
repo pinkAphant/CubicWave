@@ -1,0 +1,25 @@
+{
+  "id": "desk_tape_roll_masking",
+  "prompt": "Loose chunky roll of painter/masking tape lying flat at z=0 (108 mm outer dia x 48 mm tall, 16-gon): thick cream matte plastic (#EAE0C4) hollow tube (108 mm OD, 76 mm ID) lined inside with a kraft-brown birch-toned (#A67D52) core tube (76 mm OD, 64 mm ID).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      48.0,
+      108.0,
+      108.0
+    ],
+    "world_xyz_mm": [
+      108.0,
+      48.0,
+      108.0
+    ],
+    "tris": 128,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_tape_roll_masking.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

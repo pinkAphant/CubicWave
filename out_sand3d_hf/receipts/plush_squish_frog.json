@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_frog",
+  "prompt": "Chunky faceted marshmallow oval mint-green frog squishy plushie (240 x 220 x 250 mm, 12-gon): plump flat-bottomed mint velvet (#7EC489) egg body with cream velvet (#F1EFE3) rounded front belly patch, twin large bulging eye domes perched atop the crown with glossy black plastic pupils, rosy pink cheek discs, and a wide smiling ridge.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      221.42,
+      241.65,
+      250.0
+    ],
+    "world_xyz_mm": [
+      241.65,
+      250.0,
+      221.42
+    ],
+    "tris": 360,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_frog.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wild_crow_flying",
+  "prompt": "Blunt-faceted flying black crow soaring with wide spread wings (880x440x180mm, mounted in air, centered cleanly). Sleek 8-facet jet-black velvet/leather spindle body along Y, tucked rear claws under belly, fanned trapezoidal 5-feather-notch tail plank along -Y, bold swept-forward faceted plank wings (880mm span, 22mm thick with stepped primary-tip notches and slight upward dihedral), blocky head with glossy_plastic black eyes, and stout wedge charcoal beak. Materials: velvet, leather, glossy_plastic, rubber.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      441.0,
+      880.0
+    ],
+    "world_xyz_mm": [
+      880.0,
+      180.0,
+      441.0
+    ],
+    "tris": 152,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_crow_flying.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

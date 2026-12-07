@@ -1,0 +1,25 @@
+{
+  "id": "tech_keyboard_fullsize",
+  "prompt": "Vintage heavy beige plastic (#DDD6C3) full-size 104-key mechanical keyboard (456 x 168 x 42 mm): tall wedge deck with stepped alpha block, function row, arrow cluster, and right-hand numpad keycap blocks in light cream (#ECE6D8) and taupe (#B5AEA0) plus 3 tiny green light (#39DC6A) lock indicator pips.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      42.0,
+      169.94,
+      456.0
+    ],
+    "world_xyz_mm": [
+      456.0,
+      42.0,
+      169.94
+    ],
+    "tris": 356,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_keyboard_fullsize.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

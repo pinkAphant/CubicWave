@@ -1,0 +1,27 @@
+{
+  "id": "bodega_pizza_warmer_case",
+  "prompt": "Countertop heated 4-sided glass pizza and empanada warmer seated at z=0 (480x480x680 mm): red painted_metal (#B82E28) heated base box (z=0..120) and matching top header cap (z=600..680) with warm glowing light (#FFCC66) interior ceiling bulb, 4 chrome corner posts, 3 clear glass (#E4F2F6, opacity=0.30) fixed walls, 3 circular chrome carousel pizza racks (d=360 mm, facets(12)) holding cheesy ochre foam (#E6B03C) slice wedges, and a real front framed glass access door hinged via s3d.joint('warmer_door', ..., kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      480.0,
+      680.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      680.0,
+      480.0
+    ],
+    "tris": 464,
+    "nodes": 24,
+    "joints": [
+      "warmer_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_pizza_warmer_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

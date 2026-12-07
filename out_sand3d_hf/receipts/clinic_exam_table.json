@@ -1,0 +1,30 @@
+{
+  "id": "clinic_exam_table",
+  "prompt": "Medical clinic examination table seated at z=0 (740x1520x880 mm): putty-white painted_metal (#E8EAE4) heavy pedestal base hollowed for a sliding front patient footstep with dark rubber tread on s3d.joint('step_slide', ..., kind='prismatic', axis='-Y', range=(0, 280)) plus 3 side-mounted supply drawers with chrome pulls via s3d.joint('exam_drawer_1', ..., kind='prismatic', axis='X', range=(0, 340)), s3d.joint('exam_drawer_2', ..., kind='prismatic', axis='X', range=(0, 340)), and s3d.joint('exam_drawer_3', ..., kind='prismatic', axis='X', range=(0, 340)); topped by a thick teal leather (#2F8A8C) upholstered exam bed with an elevated inclined backrest and crisp white paper-roll holder.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      882.92,
+      1516.57
+    ],
+    "world_xyz_mm": [
+      740.0,
+      882.92,
+      1516.57
+    ],
+    "tris": 228,
+    "nodes": 8,
+    "joints": [
+      "exam_drawer_1",
+      "exam_drawer_2",
+      "exam_drawer_3",
+      "step_slide"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_exam_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

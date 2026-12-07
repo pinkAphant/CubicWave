@@ -1,0 +1,25 @@
+{
+  "id": "office_cubicle_panel_1500",
+  "prompt": "Modular grey office cubicle acoustic partition panel seated at z=0 (1500x80x1520 mm): anodized aluminium (#8A929A) perimeter rail frame and slotted vertical connector posts on twin low steel stabilizer feet, dark painted_metal (#363B42) lower raceway baseboard with power outlet cutouts, and upholstered cool-grey fabric (#8E969E) acoustic tackboard panels on both faces.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      80.0,
+      1500.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1520.0,
+      80.0
+    ],
+    "tris": 120,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_cubicle_panel_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

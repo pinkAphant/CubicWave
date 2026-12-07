@@ -1,0 +1,32 @@
+{
+  "id": "hutch_cabinet_china_farmhouse",
+  "prompt": "Tall farmhouse dining china hutch cabinet with glass display doors, drawers, and sideboard base 1320x480x2040mm, front at -Y, floor z=0. Lower buffet base (1320x480x860mm, painted cream birch #EBE5D9 + chamfered oak serving counter at z=820..860mm oak #A57848): two upper cutlery drawers (s3d.joint('drawer_l'|'drawer_r', kind='prismatic', axis='-Y', range=(0, 320))) above twin hinged cupboard doors (s3d.joint('lower_door_l'|'lower_door_r', kind='revolute', axis='-Z'/'Z', range=(0, 105)), clear dish shelf 1240x410x250mm x2). Recessed upper china hutch (1260x340x1180mm at z=860..2040, open serving niche at z=860..1100mm + 3 clear glass-display dish shelves 1210x295x275mm at z=1120, 1415, 1710mm) closed by twin mullioned clear glass doors (glass #D8EAF0, opacity 0.32) via s3d.joint('upper_door_l'|'upper_door_r', kind='revolute', axis='-Z'/'Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      1320.0,
+      2040.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      2040.0,
+      480.0
+    ],
+    "tris": 384,
+    "nodes": 20,
+    "joints": [
+      "drawer_l",
+      "drawer_r",
+      "lower_door_l",
+      "lower_door_r",
+      "upper_door_l",
+      "upper_door_r"
+    ],
+    "physics_joints": 6,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hutch_cabinet_china_farmhouse.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

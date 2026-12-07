@@ -1,0 +1,25 @@
+{
+  "id": "sofa_3seat_leather_chesterfield",
+  "prompt": "Classic rolled-arm 3-seat Chesterfield sofa 2240x920x780mm, front at -Y, z=0. Four turned dark walnut bun feet (d=80mm h=90mm, s3d.facets(10), walnut #3D2516); deep box apron (2160x880x210mm at z=90, leather #5E301F); rolled cylindrical scroll arms (d=240mm along Y, z=540..780, s3d.facets(12)) matching the equal-height rolled backrest (1760x220x480mm at z=300) with diamond-grid carved tuft pockets (12mm deep); three thick chamfered leather seat cushions (580x640x150mm at z=300, seat top z=450mm, leather #6B3824) and brass nailhead trim strip along arm fronts (brass #C99B3B).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      780.0,
+      920.0,
+      2240.0
+    ],
+    "world_xyz_mm": [
+      2240.0,
+      780.0,
+      920.0
+    ],
+    "tris": 460,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sofa_3seat_leather_chesterfield.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

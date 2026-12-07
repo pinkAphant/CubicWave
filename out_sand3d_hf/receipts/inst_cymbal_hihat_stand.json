@@ -1,0 +1,27 @@
+{
+  "id": "inst_cymbal_hihat_stand",
+  "prompt": "Acoustic hi-hat cymbal stand (460 x 460 x 1020 mm, 16-gon): tripod chrome (#D4D9DF) rubber-footed base at z=0 with hinged cast-aluminium (#B8BEC4) foot footboard on revolute joint `pedal_hinge` (axis='X', range=(-20, 0)), tall central tube topped by two stacked 360 mm dia x 10 mm thick chunky brass (#DFB44D) hi-hat cymbals and clutch.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      459.53,
+      459.9,
+      1020.42
+    ],
+    "world_xyz_mm": [
+      459.9,
+      1020.42,
+      459.53
+    ],
+    "tris": 400,
+    "nodes": 17,
+    "joints": [
+      "pedal_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_cymbal_hihat_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

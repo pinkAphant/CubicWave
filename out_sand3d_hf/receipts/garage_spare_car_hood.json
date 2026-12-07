@@ -1,0 +1,25 @@
+{
+  "id": "garage_spare_car_hood",
+  "prompt": "Salvage primer-grey stamped-steel sedan car hood panel resting flat at z=0 (1480x1260x120 mm, dynamic loot prop ~18 kg): slightly crowned chamfered primer painted_metal (#888E94) trapezoid sheet panel (24 mm thick with perimeter under-hem lip) featuring a bold central raised power-bulge ridge and twin recessed rear windshield spray nozzle nubs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      1260.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      1480.0,
+      120.0,
+      1260.0
+    ],
+    "tris": 48,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spare_car_hood.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

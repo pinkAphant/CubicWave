@@ -1,0 +1,25 @@
+{
+  "id": "inst_drum_djembe",
+  "prompt": "Goblet-shaped hand-carved walnut (#664024) African djembe drum standing at z=0 (320 mm dia x 610 mm, 16-gon): flared open foot pedestal, narrow waist, wide rounded bowl head crowned with a stretched parchment leather (#E8DEC6) drumskin and chunky corded dark fabric (#332E2A) zig-zag tuning collar band.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      320.0,
+      610.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      610.0,
+      320.0
+    ],
+    "tris": 424,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_djembe.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bodega_tobacco_overhead_rack",
+  "prompt": "Behind-counter wall-mounted bodega tobacco and carton pusher rack (1200x320x1100 mm): matte-black painted_metal (#24262A) wall cabinet with 5 shallow shelves packed with brightly colored rectangular plastic pack-column blocks (#D93829, #2E86AB, #2E7D32, #D4A017, #ECEAE0), closed at the front by twin frosted-glass (#DCE6EC, opacity=0.45) security doors with chrome handles hinged via s3d.joint('tobacco_cover_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('tobacco_cover_r', ..., kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      319.0,
+      1100.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1100.0,
+      319.0
+    ],
+    "tris": 528,
+    "nodes": 42,
+    "joints": [
+      "tobacco_cover_l",
+      "tobacco_cover_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_tobacco_overhead_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

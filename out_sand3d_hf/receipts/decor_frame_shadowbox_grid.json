@@ -1,0 +1,25 @@
+{
+  "id": "decor_frame_shadowbox_grid",
+  "prompt": "Unified 3-pane gallery triptych wall shadowbox frame (900 x 48 x 340 mm): continuous birch (#D5B17E) outer frame with two internal vertical mullion dividers creating three 260 x 260 mm recessed art bays, each holding a distinct chunky geometric sculpture block (teal sphere, ochre arch, coral prism) fused to the cream backing.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      48.0,
+      340.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      340.0,
+      48.0
+    ],
+    "tris": 200,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_frame_shadowbox_grid.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

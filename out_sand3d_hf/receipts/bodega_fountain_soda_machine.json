@@ -1,0 +1,25 @@
+{
+  "id": "bodega_fountain_soda_machine",
+  "prompt": "Countertop 6-head fountain soda and ice dispenser seated at z=0 (680x620x860 mm): black plastic (#22252A) and brushed_steel (#C2C8CE) insulated ice-bin turret (680x560x660 mm) overhanging a recessed cup-fill bay with stainless slotted drain grate, 6 stepped black plastic valve nozzles with bright flavored push-lever paddles (#E63946, #F4A261, #2A9D8F, #457B9D, #9B5DE5, #E9C46A) plus central brushed_steel ice chute, topped by an illuminated red-and-white light (#FF5C5C) brand header panel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      680.0,
+      860.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      860.0,
+      620.0
+    ],
+    "tris": 228,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_fountain_soda_machine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

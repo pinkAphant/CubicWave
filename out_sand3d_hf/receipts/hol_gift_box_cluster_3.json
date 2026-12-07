@@ -1,0 +1,25 @@
+{
+  "id": "hol_gift_box_cluster_3",
+  "prompt": "Ready-to-drop under-tree cluster of 3 wrapped holiday gift boxes all seated at z=0 (560 x 440 x 340 mm overall): large navy plastic (#264B82) and gold velvet (#E3B543) rectangular box, medium crimson plastic (#C9322C) and cream fabric (#F4EFE4) square box rotated 15 deg, and small peppermint-striped plastic box tucked in front, each with proud crisscross ribbon bands and chunky top bows.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      436.0,
+      562.47
+    ],
+    "world_xyz_mm": [
+      562.47,
+      340.0,
+      436.0
+    ],
+    "tris": 204,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_gift_box_cluster_3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

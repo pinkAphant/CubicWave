@@ -1,0 +1,25 @@
+{
+  "id": "garage_tire_rack_wall",
+  "prompt": "Wall-mounted triangular-brace steel garage tire rack holding 4 mounted wheels (1320x560x620 mm): dark steel (#32363C) wall brackets with diagonal gusset struts and dual horizontal support tubes holding 4 upright black rubber (#1E2024) tires mounted on silver aluminium (#C2C8CE) 5-spoke rims (facets(12)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      620.0,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      620.0,
+      560.0
+    ],
+    "tris": 656,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_tire_rack_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

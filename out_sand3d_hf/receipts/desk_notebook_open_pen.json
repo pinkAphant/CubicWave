@@ -1,0 +1,25 @@
+{
+  "id": "desk_notebook_open_pen",
+  "prompt": "Open lay-flat hardcover journal (360 x 240 x 36 mm) with burgundy leather (#6E262E) flat cover base at z=0, twin gently arched cream (#F4F0E5) left and right page blocks (>=16 mm thick) meeting at a center gutter crease, and a chunky 14 mm dia black-and-brass (#23262A / #D8AB4E) fountain pen resting diagonally across the right page.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      36.0,
+      240.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      36.0,
+      240.0
+    ],
+    "tris": 84,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_notebook_open_pen.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

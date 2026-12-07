@@ -1,0 +1,27 @@
+{
+  "id": "mon_liberty_spoof_coffee_torch",
+  "prompt": "Funny playful folk-icon Statue of Liberty spoof ('Lady Caffeine / Liberty of the Diner') on a 6000x6000mm C12 star-fort plinth at z=0 (total h=11400mm). Base (z=0..4200): stepped 8-facet concrete star-shaped pedestal (d=5600..3200) hollowed with an entry vestibule on +Y and a real hinged bronze-trimmed steel access door (joint pedestal_door_hinge, revolute axis Z, range 0..105 deg). Colossal blunt-faceted oxidized verdigris copper figure (z=4200..9800): pleated angular robe loft, draped sash shoulder wedge, left arm cradling a chunky marble rulebook tablet etched with bold raised block bars, right arm raised high holding an oversized brass diner coffee-mug torch overflowing with a faceted glowing amber light flame/steam cone reaching z=11400; faceted head wearing a 7-spike sunburst copper crown. Materials: concrete, marble, copper, brass, steel, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      6000.0,
+      6000.0,
+      11400.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      11400.0,
+      6000.0
+    ],
+    "tris": 404,
+    "nodes": 20,
+    "joints": [
+      "pedestal_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_liberty_spoof_coffee_torch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

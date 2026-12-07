@@ -1,0 +1,28 @@
+{
+  "id": "bookshelf_glass_barrister_walnut",
+  "prompt": "Tall walnut bookcase with twin mullioned glass doors 960x380x1920mm, front at -Y, floor z=0. Molded cornice crown and plinth base in walnut (walnut #54351F); four interior clear shelf cavities (880x310x390mm each, shelf tops at z=110, 525, 940, 1355mm). Two full-height walnut-framed clear glass doors (glass #DCE8EE, opacity 0.35) with horizontal walnut muntin bars and brass knobs (brass #CAA03D) hinging outward via s3d.joint('glass_door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('glass_door_r', dr, kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      960.0,
+      1920.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      1920.0,
+      380.0
+    ],
+    "tris": 324,
+    "nodes": 11,
+    "joints": [
+      "glass_door_l",
+      "glass_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bookshelf_glass_barrister_walnut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

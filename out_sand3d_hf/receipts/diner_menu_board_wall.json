@@ -1,0 +1,25 @@
+{
+  "id": "diner_menu_board_wall",
+  "prompt": "Wall-mounted 3-panel diner grooved letterboard menu (1800x120x920 mm): brushed aluminium (#C4CCD2) perimeter frame dividing 3 matte-black fabric (#1C1F22) letterboard bays inlaid with stepped white plastic (#F0EFE6) header and price-line strips, topped by a projecting brushed_steel hood canopy with warm glowing light (#FFF2C6) menu illumination bar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      920.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      920.0,
+      120.0
+    ],
+    "tris": 312,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_menu_board_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

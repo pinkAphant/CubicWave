@@ -1,0 +1,25 @@
+{
+  "id": "wild_stray_dog_sitting",
+  "prompt": "Loyal blunt-faceted stray dog sitting patiently on haunches at z=0 (340x640x660mm). Folded dark-brown leather hind haunches & rear paws grounded at z=0, straight vertical front legs planted forward, angled barrel chest with white fabric chest patch, sweeping bushy tail resting along ground on the right, tilted curious blocky head with big snout, dark nose wedge, and twin triangular floppy ears. Materials: leather, fabric, rubber, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      338.86,
+      639.36,
+      660.51
+    ],
+    "world_xyz_mm": [
+      338.86,
+      660.51,
+      639.36
+    ],
+    "tris": 216,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_stray_dog_sitting.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

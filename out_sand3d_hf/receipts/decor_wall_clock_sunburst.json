@@ -1,0 +1,25 @@
+{
+  "id": "decor_wall_clock_sunburst",
+  "prompt": "Mid-century modern starburst wall clock (520 x 52 x 520 mm): central circular walnut (#6A4326) dial hub (200 mm dia x 36 mm) with white raised hands and brass center cap, surrounded by 12 alternating long tapered brass (#D8AB4E) sun rays and shorter walnut-ball tipped spokes (>=10 mm thick).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      52.0,
+      516.52,
+      520.0
+    ],
+    "world_xyz_mm": [
+      516.52,
+      520.0,
+      52.0
+    ],
+    "tris": 400,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_wall_clock_sunburst.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

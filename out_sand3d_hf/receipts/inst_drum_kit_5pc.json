@@ -1,0 +1,25 @@
+{
+  "id": "inst_drum_kit_5pc",
+  "prompt": "Complete stage-ready 5-piece acoustic drum kit seated squarely on a 12 mm thick dark charcoal fabric (#2D3138) drum rug at z=0 so every piece connects cleanly (1850 x 1550 x 1320 mm): ruby glossy_plastic (#B8292F) 22-inch kick drum with cream plastic (#F0EBDC) front head + chrome hoops + kick pedal, twin kick-mounted rack toms, 16-inch floor tom on 3 chrome legs, chrome snare on tripod stand, hi-hat stand with paired 10 mm thick brass (#DDB44E) cymbals, tilted crash and ride cymbals on chrome stands, and a padded black leather (#222428) round drum throne seated behind; 12-gon facets throughout.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1320.45,
+      1550.0,
+      1850.0
+    ],
+    "world_xyz_mm": [
+      1850.0,
+      1320.45,
+      1550.0
+    ],
+    "tris": 700,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_kit_5pc.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

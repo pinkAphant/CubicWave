@@ -1,0 +1,25 @@
+{
+  "id": "ind_floor_platform_scale",
+  "prompt": "Heavy-duty warehouse floor pallet platform weigh scale seated at z=0 (1560x1240x1280 mm): low-profile dark steel (#383E46) 1200x1200x110 mm treadplate weigh platform with yellow perimeter curb strips and low access ramp lip, wired to a freestanding brushed_steel readout column topped by an angled digital weight head with glowing red light (#FF3B30) numeric display.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1240.0,
+      1280.0,
+      1560.0
+    ],
+    "world_xyz_mm": [
+      1560.0,
+      1280.0,
+      1240.0
+    ],
+    "tris": 104,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_floor_platform_scale.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

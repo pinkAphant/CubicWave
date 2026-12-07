@@ -1,0 +1,27 @@
+{
+  "id": "ind_gas_cylinder_cage",
+  "prompt": "Heavy steel-bar industrial compressed-gas cylinder storage cage seated at z=0 (1160x880x1840 mm): safety-yellow painted_metal (#E4B01E) heavy angle-steel base, sloped sheet roof, and spaced 14 mm cage bars on three sides containing 4 chained tall gas cylinders (2 green oxygen, 1 maroon acetylene, 1 blue argon, d=230, h=1380 mm, facets(12)), closed in front by a hinged steel bar security door with padlock hasp via s3d.joint('cylinder_cage_door', ..., kind='revolute', axis='-Z', range=(0, 115)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      880.0,
+      1160.0,
+      1840.0
+    ],
+    "world_xyz_mm": [
+      1160.0,
+      1840.0,
+      880.0
+    ],
+    "tris": 948,
+    "nodes": 31,
+    "joints": [
+      "cylinder_cage_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_gas_cylinder_cage.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

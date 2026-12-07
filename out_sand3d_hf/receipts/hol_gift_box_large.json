@@ -1,0 +1,25 @@
+{
+  "id": "hol_gift_box_large",
+  "prompt": "Large festive holiday wrapped gift box seated at z=0 (340 x 340 x 320 mm): crisp crimson matte plastic (#C9322C) cube body with slightly overhanging box-top rim, proud 28 mm wide x 10 mm thick crisscross gold velvet (#E3B543) satin ribbon bands wrapping all four sides and top, crowned with a chunky 4-loop faceted gold bow.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      340.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      320.0,
+      340.0
+    ],
+    "tris": 216,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_gift_box_large.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

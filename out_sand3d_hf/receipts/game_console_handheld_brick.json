@@ -1,0 +1,25 @@
+{
+  "id": "game_console_handheld_brick",
+  "prompt": "Chunky retro upright pocket handheld game console standing on its flat bottom edge (92 x 36 x 150 mm) in warm beige-grey plastic (#CFCBC0): recessed sage-green glass (#7E9864) dot-matrix screen bezel, glowing red light (#E53935) battery pip, black rubber (#23262A) cross D-pad, twin angled magenta glossy_plastic (#B8326A) A/B buttons, and bottom-right rounded corner chamfer.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      36.0,
+      92.0,
+      150.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      150.0,
+      36.0
+    ],
+    "tris": 144,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_console_handheld_brick.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "statue_bronze_atlas_armillary",
+  "prompt": "Civic plaza bronze Atlas figure hoisting a giant brass armillary sphere at z=0 (1500x1500x3420mm). Stepped octagonal dark rock & marble pedestal (d=1500, z=0..980), kneeling blunt-faceted dark copper heroic figure (z=980..2260) with raised forearms supporting four interlocking tilted 16-facet brass celestial torus rings (d=1220, z=2180..3420) pierced by a diagonal polar arrow rod. Materials: rock, marble, copper, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1500.0,
+      1500.0,
+      3416.45
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      3416.45,
+      1500.0
+    ],
+    "tris": 2292,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_atlas_armillary.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

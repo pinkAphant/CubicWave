@@ -1,0 +1,30 @@
+{
+  "id": "oven_wall_double_600",
+  "prompt": "600mm tall built-in double wall-oven kitchen tower cabinet 600x600x2100mm, front at -Y, floor z=0. Cream birch tower cabinet (birch #EAE4D8) housing a brushed_steel double wall oven at z=560..1620mm (two hollowed 480x480x380mm baking cavities with racks + upper digital panel), upper baking-sheet cupboard (z=1640..2080) with hinged door via s3d.joint('door_top', dt, kind='revolute', axis='-Z', range=(0, 105)), and lower warming/pan drawer (z=100..540) via s3d.joint('drawer_bottom', db, kind='prismatic', axis='-Y', range=(0, 380)). Both glass-windowed oven doors drop open via s3d.joint('oven_door_upper'|'oven_door_lower', d, kind='revolute', axis='-X', range=(0, 90)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.0,
+      601.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      2100.0,
+      601.0
+    ],
+    "tris": 396,
+    "nodes": 20,
+    "joints": [
+      "door_top",
+      "drawer_bottom",
+      "oven_door_lower",
+      "oven_door_upper"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\oven_wall_double_600.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

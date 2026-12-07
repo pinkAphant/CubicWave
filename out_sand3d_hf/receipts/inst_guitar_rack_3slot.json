@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_rack_3slot",
+  "prompt": "Open 3-slot multi-guitar studio floor rack seated at z=0 (620 x 420 x 740 mm): welded tubular matte-black steel (#24272C) end frames linked by twin lower padded dark foam (#3A3E45) body-rest rails and an upper backrest bar fitted with 4 foam-sleeved neck dividers forming 3 wide open guitar bays.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      620.0,
+      740.39
+    ],
+    "world_xyz_mm": [
+      620.0,
+      740.39,
+      420.0
+    ],
+    "tris": 388,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_rack_3slot.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

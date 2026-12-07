@@ -1,0 +1,25 @@
+{
+  "id": "game_cases_stack_vertical",
+  "prompt": "Tidy upright shelf row of 6 chunky keep-case disc game boxes (each 16 x 140 x 192 mm, total 108 mm wide) seated tightly side by side at z=0 in cobalt, charcoal, crimson, emerald, mustard, and white glossy_plastic spines with recessed spine label strips.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      108.0,
+      141.0,
+      192.0
+    ],
+    "world_xyz_mm": [
+      108.0,
+      192.0,
+      141.0
+    ],
+    "tris": 144,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_cases_stack_vertical.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

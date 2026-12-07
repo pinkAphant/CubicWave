@@ -1,0 +1,25 @@
+{
+  "id": "bodega_frozen_coffin_case",
+  "prompt": "Open-top island supermarket frozen-food coffin freezer seated at z=0 (2200x1020x920 mm): explicitly open-top refrigerated well (no lid) with crisp white painted_metal (#EDF0EB) outer cabinet, dark rubber (#22252A) shopping-cart bumper rail wrapping all four sides, clear glass (#DCF0F4, opacity=0.30) low perimeter sneeze-guard collars around the rim, and a recessed brushed_steel cold well packed with bright frozen dinner cartons and ice-cream tubs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      920.0,
+      1020.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      2200.0,
+      920.0,
+      1020.0
+    ],
+    "tris": 256,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_frozen_coffin_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

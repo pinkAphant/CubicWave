@@ -1,0 +1,25 @@
+{
+  "id": "garage_oil_bottles_pack",
+  "prompt": "Shop carry tray of 6 chunky 1-quart motor oil bottles seated at z=0 (320x220x240 mm, dynamic loot prop ~5.5 kg): shallow open tan pine/cardboard-colored plastic (#C29B68) 6-pack carton tray holding 6 angled long-neck glossy_plastic oil bottles (2 cobalt #2255A4, 2 crimson #C82E28, 2 gold #E0AE20) with ribbed caps.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      240.0,
+      320.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      240.0,
+      220.0
+    ],
+    "tris": 460,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_oil_bottles_pack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

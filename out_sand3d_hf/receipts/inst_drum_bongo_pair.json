@@ -1,0 +1,25 @@
+{
+  "id": "inst_drum_bongo_pair",
+  "prompt": "Joined pair of acoustic hand bongo drums seated at z=0 (420 x 210 x 190 mm, 12-gon): macho 170 mm and hembra 210 mm tapered oak (#B57E46) barrel shells linked by a solid walnut center bridge block, topped with taut cream leather (#ECE2CC) drumheads and chrome (#D4D9DF) tension rims + vertical lug rods.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      190.0,
+      210.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      190.0,
+      210.0
+    ],
+    "tris": 380,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_bongo_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

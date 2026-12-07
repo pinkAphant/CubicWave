@@ -1,0 +1,25 @@
+{
+  "id": "garage_jack_stand_pair",
+  "prompt": "Matched pair of heavy 3-ton automotive ratcheting jack stands seated at z=0 (480x240x380 mm, dynamic loot prop ~7 kg): two truncated 4-leg pyramidal safety-orange painted_metal (#E2641E) welded steel bases with foot pads, each supporting a notched dark-steel (#363B42) ratcheting center post with curved U-saddle head and side locking pawl lever.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      238.0,
+      380.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      380.0,
+      238.0
+    ],
+    "tris": 252,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_jack_stand_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

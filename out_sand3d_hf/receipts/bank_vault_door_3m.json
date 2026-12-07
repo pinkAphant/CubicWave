@@ -1,0 +1,28 @@
+{
+  "id": "bank_vault_door_3m",
+  "prompt": "C12 3 m heavy bank vault blast-door wall module seated at z=0 (3000x560x3000 mm): thick reinforced concrete (#8C9094) and brushed_steel (#AEB6BE) armored surround wall with a deeply cut walk-through circular-arch vault doorway (1160x560x2120 mm), massive 240 mm-thick brushed_steel (#C4CCD4) armored vault door slab ringed by 10 protruding solid chrome (#E0E6EC) cylindrical locking bolts (d=56 mm, facets(10)) and twin combination dial bezels, mounted on an oversized twin-knuckle steel crane hinge assembly via s3d.joint('vault_door_hinge', ..., kind='revolute', axis='-Z', range=(0, 115)), plus a central 3-spoke brass-and-chrome locking capstan wheel rotating via s3d.joint('vault_wheel_spin', ..., kind='revolute', axis='Y', range=(-360, 360)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      561.12,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      561.12
+    ],
+    "tris": 696,
+    "nodes": 7,
+    "joints": [
+      "vault_door_hinge",
+      "vault_wheel_spin"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bank_vault_door_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

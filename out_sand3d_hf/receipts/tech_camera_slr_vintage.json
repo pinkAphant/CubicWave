@@ -1,0 +1,25 @@
+{
+  "id": "tech_camera_slr_vintage",
+  "prompt": "Vintage 35mm SLR film camera resting upright at z=0 (146 x 112 x 96 mm): rectangular brushed_steel (#CFD4DA) top/bottom plates sandwiching a textured black leather (#24262A) body grip, angular center pentaprism hump with hot-shoe rail, top shutter/rewind chrome dials, and a stepped cylindrical black rubber + glass (#1B2634) lens barrel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      96.0,
+      112.0,
+      146.0
+    ],
+    "world_xyz_mm": [
+      146.0,
+      96.0,
+      112.0
+    ],
+    "tris": 200,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_camera_slr_vintage.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

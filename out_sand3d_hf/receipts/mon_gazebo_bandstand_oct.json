@@ -1,0 +1,25 @@
+{
+  "id": "mon_gazebo_bandstand_oct",
+  "prompt": "Octagonal town-square bandstand gazebo centered on a 6000x6000mm C12 pad at z=0 (h=4600mm). Use facets(8) for a raised concrete foundation skirt (d=5400, z=0..650) capped by a 100mm birch stage deck (z=650..750) with a 1800mm-wide three-step front staircase on +Y leading down to z=0. Place 8 chamfered birch corner posts (140x140, z=750..3150) joined on 7 sides by birch balusters and top/bottom handrails (z=750..1700), leaving the +Y stair side open. Top with an 8-facet ring beam fascia (z=3150..3400), flared 8-facet painted_metal green pagoda roof cone (d=6000, z=3400..4450), and copper cupola finial to z=4600. Materials: concrete, birch, oak, painted_metal, copper.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      4600.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      4600.0,
+      6000.0
+    ],
+    "tris": 448,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_gazebo_bandstand_oct.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

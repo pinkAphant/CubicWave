@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_ledge_curved_3x3",
+  "prompt": "C12 3000x3000x680 mm curved 90-degree C-ledge street obstacle seated at z=0: 200 mm `concrete` (#d6d2c6) base slab carrying an 8-segment quarter-circle sweeping `concrete` (#c5c1b6) grind bench (600 mm wide, top z=680 mm) trimmed along both curved edges with segmented `chrome` (#c8d0d8) angle coping.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      680.0,
+      3000.0
+    ],
+    "tris": 216,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_ledge_curved_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_capybara",
+  "prompt": "Chunky faceted marshmallow oval chill capybara squishy plushie (240 x 240 x 290 mm, 12-gon): warm cocoa-tan velvet (#A67A52) plump egg body with darker espresso (#5E422C) boxy blunt snout block and tiny folded side ears, calm half-closed sleepy black plastic eyes, and a bright tangerine orange velvet (#F08329) miniature citrus fruit with a tiny green leaf (#4F8A46) balanced snugly on top of its head.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      240.0,
+      289.81
+    ],
+    "world_xyz_mm": [
+      240.0,
+      289.81,
+      240.0
+    ],
+    "tris": 340,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_capybara.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

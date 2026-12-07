@@ -1,0 +1,27 @@
+{
+  "id": "inst_piano_upright",
+  "prompt": "Classic acoustic walnut (#5C391E) upright piano standing at z=0 (1480 x 620 x 1240 mm): tall paneled body with lower toe kick, 3 angled brass (#DFB24C) foot pedals recessed in the bottom rail, carved front console legs supporting the protruding keybed, stepped white glossy_plastic (#F4F3EE) and black plastic (#1E2025) 88-key grouped key blocks, upper fold-out music ledge, and a hinged walnut key-cover fallboard on revolute joint `fallboard_hinge` (axis='X', range=(0, 95)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      1240.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      1480.0,
+      1240.0,
+      620.0
+    ],
+    "tris": 164,
+    "nodes": 11,
+    "joints": [
+      "fallboard_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_piano_upright.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "garage_spark_plug_box",
+  "prompt": "Lootable 4-pack ignition spark plug retail box with two loose plugs seated at z=0 (180x120x100 mm, dynamic loot prop ~0.4 kg): crisp red-and-white plastic (#D6342C, #F2F2EC) rectangular 4-pack retail carton (120x70x90 mm) paired alongside two chunky low-poly spark plugs built from hexagonal brushed_steel nuts (facets(6)), ribbed white ceramic (#F4F4EE) insulator barrels, and brass terminal tips (all >=10 mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      100.0,
+      120.0,
+      180.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      100.0,
+      120.0
+    ],
+    "tris": 208,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spark_plug_box.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

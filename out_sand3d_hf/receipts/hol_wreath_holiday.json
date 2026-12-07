@@ -1,0 +1,25 @@
+{
+  "id": "hol_wreath_holiday",
+  "prompt": "Thick evergreen holiday entry/wall wreath (480 x 110 x 520 mm): lush 16-gon torus ring in forest-green leaf (#285E3B, 380 mm ring dia, 96 mm tube dia) overlaid with staggered chunky darker pine-needle leaf wedges, clusters of crimson glossy_plastic (#D9322C) holly berries, and a big red velvet (#C4292B) bow with twin trailing ribbon tails at the bottom.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      108.0,
+      480.0,
+      523.39
+    ],
+    "world_xyz_mm": [
+      480.0,
+      523.39,
+      108.0
+    ],
+    "tris": 552,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_wreath_holiday.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

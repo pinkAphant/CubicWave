@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_roof_gable_entry_3x3",
+  "prompt": "C12 3000x3000x4100 mm gabled front-entry rambler portico bay seated at z=0: 750 mm `concrete` (#999892) & `pine` entry deck, twin square white `birch` (#f3f0e8) columns with molded capitals, open vaulted `pine` (#c69a64) beadboard underside ceiling with centered brass-and-`light` (#ffefc2) hanging lantern, and a crisp symmetric 6:12 front-facing gable roof in charcoal `painted_metal` (#373e45) with triangular white `birch` pediment.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      4100.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      4100.0,
+      3000.0
+    ],
+    "tris": 236,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_roof_gable_entry_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

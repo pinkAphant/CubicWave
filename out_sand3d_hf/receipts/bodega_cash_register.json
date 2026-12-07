@@ -1,0 +1,27 @@
+{
+  "id": "bodega_cash_register",
+  "prompt": "Countertop electronic cash register seated at z=0 (420x440x290 mm): charcoal painted_metal (#2B2F34) lower cash-box shell (420x420x110 mm) hollowed at the front with s3d.cut() for a real sliding plastic (#22252A) 5-compartment bill-and-coin drawer mounted on s3d.joint('cash_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 260)) with a chrome (#D4DBE0) key-lock boss; upper angled beige plastic (#D5CEBE) terminal housing at z=110..220 with chunky 4x4 grid keycaps (16x16x12 mm), receipt paper roll slot, and elevated swivel-pillar customer display box with glowing green light (#48F07C) readout.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      290.0,
+      420.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      290.0,
+      440.0
+    ],
+    "tris": 388,
+    "nodes": 23,
+    "joints": [
+      "cash_drawer_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_cash_register.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

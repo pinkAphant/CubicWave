@@ -1,0 +1,25 @@
+{
+  "id": "arcade_skeeball_lane",
+  "prompt": "Classic arcade skee-ball alley rolling lane seated at z=0 (820x2900x2060 mm): long oak (#B8844A) and crimson painted_metal (#B82828) inclined bowling lane with low side bumper rails, curved jump-ramp lip at the far end, tall netted target headbox housing 5 concentric circular scoring rings (facets(12)) with recessed ball holes, right-side ball return gutter with 5 oak balls, and an illuminated yellow-and-red light (#FFD43B) score marquee hood rising to z=2060.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      2060.0,
+      2900.0
+    ],
+    "world_xyz_mm": [
+      820.0,
+      2060.0,
+      2900.0
+    ],
+    "tris": 836,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\arcade_skeeball_lane.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

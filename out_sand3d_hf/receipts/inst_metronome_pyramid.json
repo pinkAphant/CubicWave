@@ -1,0 +1,27 @@
+{
+  "id": "inst_metronome_pyramid",
+  "prompt": "Classic pyramidal walnut (#633D22) mechanical clockwork metronome seated at z=0 (116 x 116 x 224 mm): truncated square pyramid walnut shell with recessed front tempo face plate in brushed brass (#DBAE4E), side chrome winding key, and a vertical steel pendulum rod + sliding brass trapezoid weight oscillating on revolute joint `pendulum_pivot` (axis='Y', range=(-28, 28)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      116.0,
+      116.0,
+      224.0
+    ],
+    "world_xyz_mm": [
+      116.0,
+      224.0,
+      116.0
+    ],
+    "tris": 232,
+    "nodes": 6,
+    "joints": [
+      "pendulum_pivot"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_metronome_pyramid.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "garage_engine_stand_v8",
+  "prompt": "Rolling red H-base engine assembly stand holding a low-poly V8 engine block seated at z=0 (880x1020x1180 mm): crimson painted_metal (#C42824) welded H-frame on 4 steel caster wheels with upright support mast and rotatable 4-arm mounting head holding a chunky cast-iron orange painted_metal (#D85622) V8 engine block with 90-degree twin angled cylinder banks, ribbed chrome valve covers, cast aluminium intake manifold with 4-barrel air cleaner disc, front pulley stack, and twin exhaust headers.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      880.0,
+      1020.0,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      880.0,
+      1180.0,
+      1020.0
+    ],
+    "tris": 444,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_engine_stand_v8.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

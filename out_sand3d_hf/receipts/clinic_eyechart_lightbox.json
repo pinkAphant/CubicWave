@@ -1,0 +1,25 @@
+{
+  "id": "clinic_eyechart_lightbox",
+  "prompt": "Wall-mounted illuminated clinic Snellen eye-exam light box (340x110x680 mm): brushed aluminium (#C4CCD2) beveled box housing a bright frosted white light (#F8FCFF) diffuser face inlaid with 7 descending rows of crisp dark plastic (#1A1D20) geometric optotype letter bars plus green and red horizontal calibration bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      340.0,
+      680.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      680.0,
+      110.0
+    ],
+    "tris": 392,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_eyechart_lightbox.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

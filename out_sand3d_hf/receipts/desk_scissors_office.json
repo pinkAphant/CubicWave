@@ -1,0 +1,27 @@
+{
+  "id": "desk_scissors_office",
+  "prompt": "Chunky Kolmo office scissors lying flat at z=0 (84 x 214 x 18 mm): lower brushed_steel (#CFD4DA) tapered blade (>=10 mm thick, named 'blade_lower') fused into an oval teal plastic (#2C8F92) thumb loop handle, paired with an upper matching blade and wider finger-loop handle on revolute joint `blade_pivot` (axis='Z', range=(0, 38)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      18.0,
+      84.15,
+      213.44
+    ],
+    "world_xyz_mm": [
+      84.15,
+      18.0,
+      213.44
+    ],
+    "tris": 216,
+    "nodes": 3,
+    "joints": [
+      "blade_pivot"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_scissors_office.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tech_vr_headset",
+  "prompt": "Chunky standalone VR headset resting at z=0 (210 x 240 x 114 mm): rounded off-white glossy_plastic (#ECEEF2) front visor block with dark glass (#1A2029) tracking camera bezel, thick black foam (#24262A) facial interface cushion, and rigid white halo headstrap ring + top fabric (#383C42) band arching behind so the strap rear touches z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      114.0,
+      210.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      210.0,
+      114.0,
+      240.0
+    ],
+    "tris": 84,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_vr_headset.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

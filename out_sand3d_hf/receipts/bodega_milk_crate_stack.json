@@ -1,0 +1,25 @@
+{
+  "id": "bodega_milk_crate_stack",
+  "prompt": "Stacked column of 4 plastic dairy milk crates seated at z=0 (340x340x1120 mm, dynamic prop ~14 kg): four interlocking 280 mm-tall ribbed plastic crates alternating blue (#1F66A8), red (#C8322C), yellow (#E6B422), and green (#2E7D46) with corner pillars and recessed side grip slots, the top crate holding four chunky white glossy_plastic (#F2F4F0) 1-gallon milk jugs with red caps.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      340.0,
+      1120.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      1120.0,
+      340.0
+    ],
+    "tris": 320,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_milk_crate_stack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "garage_obd_diagnostic_cart",
+  "prompt": "Rolling automotive ECU diagnostic computer trolley seated at z=0 (660x540x1280 mm): dark-blue and black painted_metal (#22447A, #262A30) castered workshop cart with lower battery shelf, mid hollowed drawer housing fitted with a sliding keyboard/cable drawer via s3d.joint('diag_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 300)), angled top monitor hood with glowing green light (#3EE876) oscilloscope screen, and coiled black OBD diagnostic cable.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      540.0,
+      660.0,
+      1280.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      1280.0,
+      540.0
+    ],
+    "tris": 400,
+    "nodes": 15,
+    "joints": [
+      "diag_drawer_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_obd_diagnostic_cart.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

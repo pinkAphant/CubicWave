@@ -1,0 +1,27 @@
+{
+  "id": "ind_forklift_charging_dock",
+  "prompt": "Warehouse electric-forklift battery charging dock station seated at z=0 (1480x760x1340 mm): heavy industrial dark-steel (#363C44) stand-mounted battery rectifier charger cabinet flanked by two bolted safety-yellow painted_metal (#E8B820) protective floor bollards (d=140, h=1020 mm, facets(12)), front analog ammeter & glowing amber charging light (#FFAA2B), side coiled heavy black rubber charging cable with chunky grey Anderson plug on a hook, and a hinged lower transformer access door via s3d.joint('charger_service_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      1340.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      1480.0,
+      1340.0,
+      760.0
+    ],
+    "tris": 360,
+    "nodes": 14,
+    "joints": [
+      "charger_service_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_forklift_charging_dock.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

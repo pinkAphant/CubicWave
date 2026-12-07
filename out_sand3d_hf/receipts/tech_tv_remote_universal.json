@@ -1,0 +1,25 @@
+{
+  "id": "tech_tv_remote_universal",
+  "prompt": "Retro brushed_steel-silver (#C4C9CF) curved universal media remote (60 x 224 x 28 mm) with tapered rubber (#2B2E33) battery belly, recessed tiny LCD readout strip, and color-coded plastic (#3B82C4 blue, #E5A93B gold, #3DA35D green) media transport button bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      28.0,
+      60.0,
+      224.0
+    ],
+    "world_xyz_mm": [
+      60.0,
+      28.0,
+      224.0
+    ],
+    "tris": 84,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_tv_remote_universal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

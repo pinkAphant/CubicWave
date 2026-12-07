@@ -1,0 +1,27 @@
+{
+  "id": "salon_mirror_station",
+  "prompt": "Wall-mounted barbershop and salon styling mirror station (920x440x1880 mm): tall dark walnut (#54341E) framed glass (#CCE0E8) mirror panel (z=780..1880) with twin warm frosted light (#FFF2D0) side sconce cylinders, projecting walnut styling counter box at z=660..800 with chrome hairdryer holster rings, blue barbicide comb jar, and a real front sliding clipper/scissor drawer via s3d.joint('tool_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 260)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      443.0,
+      920.0,
+      1880.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      1880.0,
+      443.0
+    ],
+    "tris": 356,
+    "nodes": 19,
+    "joints": [
+      "tool_drawer_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\salon_mirror_station.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

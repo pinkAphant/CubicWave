@@ -1,0 +1,28 @@
+{
+  "id": "stove_gas_4burner_home",
+  "prompt": "760mm residential 4-burner gas range stove with hinged oven door and bottom broiler drawer 760x660x1160mm, front at -Y, floor z=0, cooktop surface z=900mm. Brushed_steel and white enamel body (painted_metal #ECEEEB, brushed_steel #AEB5BC): cooktop deck at z=900mm with four black cast-steel spider grates over burner rings (steel #24272B), rear control backsplash rising to z=1160mm with digital clock display (light #6BE5A0) and 5 chunky rotary burner knobs. Hollowed oven chamber (620x500x460mm at z=320..780, 2 wire racks) closed by a windowed oven door (glass #23282E, opacity 0.45 + chrome towel-bar handle) swinging down via s3d.joint('oven_door', door, kind='revolute', axis='-X', range=(0, 90)); lower storage/broiler drawer (z=80..290) slides via s3d.joint('broiler_drawer', dr, kind='prismatic', axis='-Y', range=(0, 380)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      760.0,
+      1160.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      1160.0,
+      660.0
+    ],
+    "tris": 624,
+    "nodes": 33,
+    "joints": [
+      "broiler_drawer",
+      "oven_door"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\stove_gas_4burner_home.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

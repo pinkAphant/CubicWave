@@ -1,0 +1,25 @@
+{
+  "id": "mon_liberty_spoof_roadside_mini",
+  "prompt": "Cheeky roadside auto-lot miniature Liberty spoof statue at z=0 (1600x1600x4200mm): glossy_plastic verdigris-green faceted robed figure mounted on a painted concrete drum plinth (d=1400, h=1100), wearing a 7-ray crown, cradling an oversized chrome mechanic wrench under the left arm and hoisting a glowing red-and-amber beacon torch cone in the right hand to z=4200. Bold low-facet arcade-sim silhouette. Materials: concrete, glossy_plastic, chrome, brass, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1600.0,
+      1600.0,
+      4200.0
+    ],
+    "world_xyz_mm": [
+      1600.0,
+      4200.0,
+      1600.0
+    ],
+    "tris": 268,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_liberty_spoof_roadside_mini.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "c12_win_bay_box_garden_3x3",
+  "prompt": "C12 3000x680x3000 mm contemporary kitchen garden-box window wall seated at z=0: sage `pine` (#95a193) wall framing a 1500x1100 mm opening at z=1050..2150 mm projecting 460 mm outward in dark `aluminium` (#343940) greenhouse box framing with sloped `glass` (#a8d8f0) roof pane, fixed front display glass, two interior `birch` (#f2efe8) herb shelves, and twin real vertically sliding glazed side vents (`s3d.joint('garden_vent_l_slide', vent_l, kind='prismatic', axis='Z', range=(0, 420))` and `s3d.joint('garden_vent_r_slide', vent_r, kind='prismatic', axis='Z', range=(0, 420))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      680.0
+    ],
+    "tris": 216,
+    "nodes": 14,
+    "joints": [
+      "garden_vent_l_slide",
+      "garden_vent_r_slide"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_bay_box_garden_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

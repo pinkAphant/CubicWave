@@ -1,0 +1,25 @@
+{
+  "id": "plush_bear_polar_sleepy",
+  "prompt": "Sprawled belly-down sleepy polar bear plushie resting flat at z=0 (210 x 360 x 160 mm, 12-gon facets): elongated snow-white velvet (#F3F5F7) loaf torso, four stubby paws splayed flat forward and back, resting chin-down oval head with tiny round top ears, dark charcoal plastic (#22252A) snout button nose, and pale-ice fabric (#9BC4E2) knit neck scarf.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      210.0,
+      364.0
+    ],
+    "world_xyz_mm": [
+      210.0,
+      160.0,
+      364.0
+    ],
+    "tris": 368,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_bear_polar_sleepy.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

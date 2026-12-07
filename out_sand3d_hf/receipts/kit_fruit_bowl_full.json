@@ -1,0 +1,25 @@
+{
+  "id": "kit_fruit_bowl_full",
+  "prompt": "Wide flared walnut (#734B2B) or glazed ceramic (#E7DFD2) fruit bowl (280 mm dia x 96 mm, 16-gon hollowed >=12 mm) heaped with chunky faceted low-poly fruit resting cleanly in mutual contact inside: 3 glossy_plastic crimson apples (#C9342C) with tiny bark stems, 2 textured orange spheres (#E67E22), 1 green pear (#7EA844), and a 3-banana curved yellow (#F2C938) bunch draped over one rim.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      173.67,
+      280.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      173.67,
+      280.0
+    ],
+    "tris": 472,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_fruit_bowl_full.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

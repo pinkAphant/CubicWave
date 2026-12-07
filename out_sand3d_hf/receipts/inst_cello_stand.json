@@ -1,0 +1,25 @@
+{
+  "id": "inst_cello_stand",
+  "prompt": "Full-size acoustic walnut (#944D1E) orchestral cello standing upright in a black steel (#24272B) floor cradle stand at z=0 (480 x 420 x 1280 mm): hourglass figure-8 lofted body with recessed f-holes, maple-colored birch bridge, dark ebony-walnut (#231C18) tailpiece and fingerboard, extended brushed_steel endpin touching the base, carved scroll pegbox, and companion bow hooked cleanly to the side stand clip.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      480.0,
+      1280.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      1280.0,
+      420.0
+    ],
+    "tris": 240,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_cello_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

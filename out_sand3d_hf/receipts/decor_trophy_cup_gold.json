@@ -1,0 +1,25 @@
+{
+  "id": "decor_trophy_cup_gold",
+  "prompt": "Championship gold loving-cup trophy (190 x 130 x 340 mm, 12-gon): stepped dark walnut (#59361C) square base plinth at z=0 with front brass (#DFB24C) engraving plate, turned brass stem neck, flared hollow gold brass goblet cup, and twin sweeping C-scroll brass ear handles spanning 190 mm wide.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      190.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      190.0,
+      340.0,
+      130.0
+    ],
+    "tris": 428,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_trophy_cup_gold.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

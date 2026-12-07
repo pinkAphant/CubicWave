@@ -1,0 +1,25 @@
+{
+  "id": "garage_jerrycan_diesel",
+  "prompt": "20L heavy-duty yellow plastic diesel fuel jug seated at z=0 (350x200x440 mm, dynamic loot prop ~17 kg): chamfered safety-yellow glossy_plastic (#E6B81E) blow-molded tank body with cut-through rear/top carry handle slot, side gallon-level sight rib, black plastic screw collar, and angled tapered pour spout nozzle.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      202.0,
+      350.0,
+      436.44
+    ],
+    "world_xyz_mm": [
+      350.0,
+      436.44,
+      202.0
+    ],
+    "tris": 136,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_jerrycan_diesel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

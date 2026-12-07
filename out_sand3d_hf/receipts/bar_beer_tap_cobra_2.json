@@ -1,0 +1,25 @@
+{
+  "id": "bar_beer_tap_cobra_2",
+  "prompt": "Sculpted brass twin-faucet cobra draft beer tower seated at z=0 (240x260x420 mm): beveled dark marble (#2E3236) plinth with recessed stainless drip grate, faceted flared brass (#D6A84A) cobra-head pedestal neck rising to z=340, and twin curved brass faucets with turned walnut (#5A3922) tap levers.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      260.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      420.0,
+      260.0
+    ],
+    "tris": 316,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_beer_tap_cobra_2.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "diner_sheet_pan_speed_rack",
+  "prompt": "Rolling commercial aluminium 10-tier bakery sheet-pan speed rack seated at z=0 (540x680x1780 mm): open welded aluminium (#C4CCD4) 4-post rectangular frame on 4 black rubber caster wheels with side pan-slide runners carrying 7 staggered rimmed brushed_steel baking sheet pans (460x660x24 mm).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      540.0,
+      680.0,
+      1780.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      1780.0,
+      680.0
+    ],
+    "tris": 628,
+    "nodes": 47,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_sheet_pan_speed_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

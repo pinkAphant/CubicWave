@@ -1,0 +1,27 @@
+{
+  "id": "stair_attic_pulldown_1400",
+  "prompt": "Metric 760x1400x3000 mm residential pull-down ceiling attic staircase seated in deployed posture (floor base at z=0, ceiling frame at z=2800..3000 mm): framed `birch` (#f3f0e8) ceiling rough-opening box with pull-cord ring, and a pivoted `pine` (#c89c64) ladder assembly (11 individual slotted treads, twin `steel` scissor-arm braces) hinged to the ceiling frame via `s3d.joint('attic_ladder_hinge', ladder_group, kind='revolute', axis='X', range=(0, 72))`.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      1400.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      3000.0,
+      1400.0
+    ],
+    "tris": 252,
+    "nodes": 4,
+    "joints": [
+      "attic_ladder_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\stair_attic_pulldown_1400.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

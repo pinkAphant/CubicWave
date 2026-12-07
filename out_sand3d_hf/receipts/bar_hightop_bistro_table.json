@@ -1,40 +1,25 @@
 {
   "id": "bar_hightop_bistro_table",
   "prompt": "Round pub high-top drinking table seated at z=0 (760x760x1060 mm): heavy 4-foot dark steel (#26292E) cast base and central column (d=90, h=1000 mm, facets(10)) ringed by a brass (#D4A446) footrest torus at z=280, supporting a thick beveled round walnut (#5C3A22) tabletop (d=760, h=46 mm, facets(16)) with a brass edge trim band.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bar_hightop_bistro_table.py",
-  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\bar_hightop_bistro_table.glb",
-  "glb_sha256": "7a44e49561d0ebb726aaab9cbb0f7887263e9878dd623e3473e56253cf3fad10",
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      780.0,
-      780.0,
-      1046.0
+      760.0,
+      760.0,
+      1060.0
     ],
     "world_xyz_mm": [
-      780.0,
-      1046.0,
-      780.0
+      760.0,
+      1060.0,
+      760.0
     ],
-    "tris": 6044,
-    "nodes": 5,
+    "tris": 400,
+    "nodes": 8,
     "joints": [],
     "physics_joints": 0,
     "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_hightop_bistro_table.png",
     "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
     "ok": true
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 613,
-      "elapsed_sec": 11.06,
-      "tok_per_sec": 55.4,
-      "ok": true,
-      "problems": []
-    }
-  ]
+  }
 }

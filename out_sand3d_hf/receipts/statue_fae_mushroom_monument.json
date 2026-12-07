@@ -1,0 +1,25 @@
+{
+  "id": "statue_fae_mushroom_monument",
+  "prompt": "Whimsical stylized mushroom & fae folklore plaza monument on a 3000x3000mm C12 pad at z=0 (h=3600mm). Tiered moss-rimmed faceted rock mound (d=2850, z=0..560) spiraling with 5 stepped concrete fairy-ring stepping slabs. Three clustered curved lofted birch/marble toadstool stalks (main central stalk rising to z=2600, two leaning side stalks at z=1550 and z=1180) crowned by wide 10-facet crimson ceramic mushroom caps studded with raised cream marble spots and warm glowing amber light under-gill rings. Materials: rock, moss, concrete, marble, ceramic, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3600.0,
+      3000.0
+    ],
+    "tris": 1548,
+    "nodes": 30,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_fae_mushroom_monument.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

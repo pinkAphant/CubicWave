@@ -1,0 +1,28 @@
+{
+  "id": "video_tape_return_drop",
+  "prompt": "Heavy indoor video-rental VHS and DVD return drop-box bin seated at z=0 (580x560x1180 mm): royal-blue painted_metal (#224A8C) armored bin with sloped rain/hood top, hollowed interior cushioned with grey foam at the bottom, an angled brushed_steel tape-deposit flap hinged via s3d.joint('drop_flap', ..., kind='revolute', axis='X', range=(-75, 0)), and a rear/lower hinged clerk retrieval door with padlock hasp via s3d.joint('retrieval_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      563.0,
+      580.0,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      1180.0,
+      563.0
+    ],
+    "tris": 92,
+    "nodes": 5,
+    "joints": [
+      "drop_flap",
+      "retrieval_door"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\video_tape_return_drop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kit_dish_insert_plates_bowls_mugs",
+  "prompt": "Open-air pre-arranged interior shelf dish-set insert cluster (500 x 280 x 165 mm, no enclosure) sized to drop cleanly onto a standard 540 x 300 mm upper kitchen shelf: left side stack of 4 cream ceramic (#F4F0E7) 250 mm dinner plates, center-right stack of 3 sage ceramic (#8AA686) 150 mm cereal bowls, and 2 cobalt ceramic (#2F5F90) mugs seated upright in front; every bottom piece rests at z=0 and all rims stay >=10 mm thick.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      165.0,
+      280.0,
+      500.0
+    ],
+    "world_xyz_mm": [
+      500.0,
+      165.0,
+      280.0
+    ],
+    "tris": 480,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_dish_insert_plates_bowls_mugs.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

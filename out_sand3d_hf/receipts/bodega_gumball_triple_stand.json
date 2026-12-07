@@ -1,0 +1,25 @@
+{
+  "id": "bodega_gumball_triple_stand",
+  "prompt": "Classic triple-head coin gumball and capsule candy vending stand seated at z=0 (540x340x1260 mm): heavy black painted_metal (#22252A) circular base plate (d=340, h=30 mm, facets(12)), chrome (#D4DCE0) center column (d=56, h=720 mm) and horizontal crossbar supporting 3 side-by-side red painted_metal (#D42F28) coin-mechanism housings with chrome turn knobs and clear glass (#E4F2F6, opacity=0.35) faceted candy globes packed with multi-colored glossy_plastic gumball clusters.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      540.0,
+      1260.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      1260.0,
+      340.0
+    ],
+    "tris": 380,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_gumball_triple_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

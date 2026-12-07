@@ -1,0 +1,27 @@
+{
+  "id": "diner_chalkboard_aframe",
+  "prompt": "Hinged sidewalk cafe pine-framed A-frame menu chalkboard seated at z=0 (620x540x1080 mm): twin sturdy pine (#B8844A) rectangular frames enclosing matte charcoal painted_metal (#24282C) slate writing panels with chalk ledges, joined at the top ridge by brass hinges via s3d.joint('aframe_hinge', ..., kind='revolute', axis='X', range=(0, 35)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      539.05,
+      620.0,
+      1078.95
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1078.95,
+      539.05
+    ],
+    "tris": 144,
+    "nodes": 8,
+    "joints": [
+      "aframe_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_chalkboard_aframe.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

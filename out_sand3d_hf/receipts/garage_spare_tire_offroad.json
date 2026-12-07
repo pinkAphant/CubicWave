@@ -1,0 +1,25 @@
+{
+  "id": "garage_spare_tire_offroad",
+  "prompt": "Lootable mounted knobby off-road car wheel and tire seated upright at z=0 (740x280x740 mm, dynamic loot prop ~24 kg): thick matte-black rubber (#1D1F22) off-road tire (outer d=740, bead d=420, width=280 mm, facets(16)) ringed by 16 chunky alternating outer tread lug blocks (24 mm thick), mounted over a recessed gunmetal painted_metal (#565E66) steel off-road rim with central hub boss and 5 chrome lug nuts.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      740.0,
+      740.0
+    ],
+    "world_xyz_mm": [
+      740.0,
+      740.0,
+      280.0
+    ],
+    "tris": 508,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spare_tire_offroad.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

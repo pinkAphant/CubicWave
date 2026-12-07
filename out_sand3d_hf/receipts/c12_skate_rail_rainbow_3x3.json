@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_rail_rainbow_3x3",
+  "prompt": "C12 3000x3000x1080 mm arched rainbow grind rail over low concrete speed-bump seated at z=0: 200 mm `concrete` (#d6d2c6) slab with a low 240 mm tall center concrete spine bump, spanned lengthwise by a 9-segment faceted arched bright orange `painted_metal` (#e86e24) 60 mm diameter steel rainbow rail (`s3d.facets(10)`) cresting at z=1080 mm on four welded vertical legs.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1080.26,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1080.26,
+      3000.0
+    ],
+    "tris": 496,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_rail_rainbow_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

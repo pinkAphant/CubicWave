@@ -1,0 +1,25 @@
+{
+  "id": "ind_pallet_loaded_pipes",
+  "prompt": "Heavy pine warehouse skid loaded with bundled steel conduit pipes seated at z=0 (1800x1000x740 mm): long slatted pine (#BD925B) timber skid base with 4 upright corner chock stakes cradling a hexagonal bundle of 9 hollow galvanized brushed_steel (#B4BCC4) industrial pipes (d=110, l=1760 mm, facets(10)) cinched by twin dark-steel strapping bands.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      1000.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      740.0,
+      1000.0
+    ],
+    "tris": 996,
+    "nodes": 32,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_pallet_loaded_pipes.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

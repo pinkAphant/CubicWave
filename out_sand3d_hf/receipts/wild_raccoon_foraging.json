@@ -1,0 +1,25 @@
+{
+  "id": "wild_raccoon_foraging",
+  "prompt": "Hunched bandit-masked raccoon prowling near trash cans at z=0 (260x740x340mm). Stout arched pear-shaped grey-brown fabric/velvet torso on four dark rubber/leather clawed paws at z=0, lowered pointed wedge snout with white muzzle trim, iconic black velvet bandit mask band across glossy dark eyes, small rounded ears, and a chunky thick horizontal tail built from 7 alternating charcoal velvet and pale-grey fabric faceted rings. Materials: fabric, velvet, leather, rubber, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      340.0,
+      736.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      340.0,
+      736.0
+    ],
+    "tris": 284,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_raccoon_foraging.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

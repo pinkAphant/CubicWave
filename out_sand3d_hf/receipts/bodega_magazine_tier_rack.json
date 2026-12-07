@@ -1,0 +1,25 @@
+{
+  "id": "bodega_magazine_tier_rack",
+  "prompt": "Slanted 4-tier supermarket magazine and comic wall rack seated at z=0 (1200x460x1550 mm): charcoal painted_metal (#2F343A) stepped cascade chassis with 4 chrome retainer rails holding upright 14 mm-thick glossy_plastic magazine cover slabs in vivid editorial hues (#E74C3C, #3498DB, #F1C40F, #2ECC71, #9B59B6, #F5F3EE) beneath a slanted white header bar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      1200.0,
+      1550.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1550.0,
+      460.0
+    ],
+    "tris": 444,
+    "nodes": 37,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_magazine_tier_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

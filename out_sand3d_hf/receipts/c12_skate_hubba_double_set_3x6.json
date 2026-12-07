@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_hubba_double_set_3x6",
+  "prompt": "C12 3000x6000x1920 mm iconic 10-step skatepark double-set with twin concrete hubbas seated at z=0: 200 mm slab rising to 1500 mm deck via two 5-step `concrete` (#d4d0c5) stair runs separated by a 1400 mm mid-landing (each tread an individual solid), flanked on both \u00b1X edges by 500 mm wide flat-down-flat sloped `concrete` (#c4c0b5) hubba ledges rising 420 mm above the steps with waxed `brushed_steel` (#b5bcc4) angle-iron grind edges.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1920.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1920.0,
+      6000.0
+    ],
+    "tris": 216,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_hubba_double_set_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

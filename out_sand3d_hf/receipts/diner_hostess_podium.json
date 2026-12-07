@@ -1,0 +1,27 @@
+{
+  "id": "diner_hostess_podium",
+  "prompt": "Restaurant entrance walnut hostess podium seated at z=0 (620x520x1160 mm): walnut (#5B3A24) cabinet pedestal with brass kick strip, hollowed interior with menu shelves closed on the rear by a hinged door via s3d.joint('podium_door', ..., kind='revolute', axis='Z', range=(0, 105)), sloped top reading desk (z=1020..1160) with lip bar, open red leather (#9E2A2B) reservation ledger, and small brass lamp shade.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      620.0,
+      1160.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1160.0,
+      520.0
+    ],
+    "tris": 192,
+    "nodes": 12,
+    "joints": [
+      "podium_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_hostess_podium.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

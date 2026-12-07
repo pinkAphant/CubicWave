@@ -1,0 +1,27 @@
+{
+  "id": "tech_pc_tower_glass",
+  "prompt": "Modern matte-black steel (#23262B) gaming PC tower (220 x 450 x 460 mm) with hollowed main chamber housing chunky motherboard plate, horizontal GPU shroud block with cyan light (#38BDF8) edge strip, PSU shroud, and 3 glowing front intake fan rings, closed on the left side by a steel-framed tinted glass (#8FB8C8) door on revolute joint `side_panel_hinge` (axis='Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      451.0,
+      460.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      460.0,
+      451.0
+    ],
+    "tris": 432,
+    "nodes": 13,
+    "joints": [
+      "side_panel_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_pc_tower_glass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "diner_range_hood_3m",
+  "prompt": "C12 3 m ceiling-mounted commercial brushed_steel kitchen exhaust range hood (3000x1200x680 mm): tapered trapezoidal brushed_steel (#C0C8D0) capture canopy with underside recessed plenum cavity, 5 angled ribbed aluminium (#AEB6BE) grease-baffle filter panels along the rear incline, two recessed glowing warm-white light (#FFF4D4) vapor-proof globes, and a top rectangular exhaust duct collar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      1200.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      680.0,
+      1200.0
+    ],
+    "tris": 188,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_range_hood_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

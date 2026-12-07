@@ -1,0 +1,27 @@
+{
+  "id": "c12_fire_escape_hinged_stair_3x3",
+  "prompt": "C12-hybrid 950x2600x3000 mm lower-level counterweighted pivoting dark `steel` (#2b3036) fire-escape stair seated at z=0 (wall-bracket C12 root at +Y, pivoted bottom grade touch at -Y): steel wall pivot trunnion with concrete counterweight drum (`concrete` #7c7e7b) and a 12-tread grated `steel` escape stair with handrails swinging via `s3d.joint('fire_stair_swing', stair_flight, kind='revolute', axis='X', range=(-38, 0))`.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      950.0,
+      2600.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      950.0,
+      3000.0,
+      2600.0
+    ],
+    "tris": 312,
+    "nodes": 4,
+    "joints": [
+      "fire_stair_swing"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_fire_escape_hinged_stair_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

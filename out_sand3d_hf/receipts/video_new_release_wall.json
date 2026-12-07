@@ -1,0 +1,25 @@
+{
+  "id": "video_new_release_wall",
+  "prompt": "Wall-backed 5-tier video rental new-release face-out shelf bay seated at z=0 (1800x340x2050 mm): navy painted_metal (#1B2D52) stepped wall rack with 5 shallow display ledges showing forward-facing rectangular glossy_plastic cassette cover boxes in contrasting bold colors stacked 3 deep per title, beneath an illuminated yellow light (#FFE047) NEW RELEASES valance header.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      1800.0,
+      2050.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      2050.0,
+      340.0
+    ],
+    "tris": 492,
+    "nodes": 41,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\video_new_release_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

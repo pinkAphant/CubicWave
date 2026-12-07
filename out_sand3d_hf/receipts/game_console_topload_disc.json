@@ -1,0 +1,27 @@
+{
+  "id": "game_console_topload_disc",
+  "prompt": "Chunky mid-90s warm-grey plastic (#C8C9C3) top-loading disc game console (270 x 196 x 68 mm): stepped square chassis with side grill slots, twin protruding front controller/memory port blocks, circular power/reset/open buttons, internal disc spindle bay, and a circular hinged top disc cover on revolute joint `disc_lid_hinge` (axis='X', range=(0, 82)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      68.0,
+      200.0,
+      270.0
+    ],
+    "world_xyz_mm": [
+      270.0,
+      68.0,
+      200.0
+    ],
+    "tris": 176,
+    "nodes": 8,
+    "joints": [
+      "disc_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_console_topload_disc.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

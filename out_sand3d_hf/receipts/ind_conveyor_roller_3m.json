@@ -1,0 +1,25 @@
+{
+  "id": "ind_conveyor_roller_3m",
+  "prompt": "C12 3 m heavy gravity steel-roller warehouse conveyor bay seated at z=0 (3000x780x820 mm): three bolted dark steel (#383E46) adjustable H-leg stands supporting twin industrial green painted_metal (#34644E) side rail channels bridged by 18 evenly spaced brushed_steel (#C4CCD2) cylindrical rollers (d=60, l=680 mm, facets(8)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      780.0,
+      820.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      820.0,
+      780.0
+    ],
+    "tris": 672,
+    "nodes": 32,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_conveyor_roller_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tech_keyboard_mechanical",
+  "prompt": "Chunky Kolmo 65% mechanical desktop keyboard (330 x 126 x 38 mm): wedged charcoal aluminium (#30343B) case sloping from 20 mm front to 32 mm rear, populated with 5 stepped rows of chunky off-white (#ECE7DC) and slate (#6B727D) plastic keycap bars plus a bright safety-orange (#E6642E) Esc key and Enter keycap.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      38.0,
+      126.0,
+      330.0
+    ],
+    "world_xyz_mm": [
+      330.0,
+      38.0,
+      126.0
+    ],
+    "tris": 156,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_keyboard_mechanical.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

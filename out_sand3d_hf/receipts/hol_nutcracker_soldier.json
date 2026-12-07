@@ -1,0 +1,27 @@
+{
+  "id": "hol_nutcracker_soldier",
+  "prompt": "Classic painted birch (#D6B07E) toy nutcracker soldier figurine (120 x 114 x 380 mm): octagonal green painted_metal base at z=0, black boots, white trousers, crimson jacket with brass (#DFB24C) epaulettes and belt buckle, tall black cylindrical shako hat, sculpted mustache and white beard attached to an articulated lower jaw and rear lever on revolute joint `jaw_hinge` (axis='X', range=(-22, 0)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      114.0,
+      120.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      120.0,
+      380.0,
+      114.0
+    ],
+    "tris": 348,
+    "nodes": 23,
+    "joints": [
+      "jaw_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_nutcracker_soldier.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

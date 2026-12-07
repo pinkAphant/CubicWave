@@ -1,0 +1,38 @@
+00:01.188  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_porch_deck_3x3.png'
+00:05.672  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_porch_deck_tri_3m.png'
+{
+  "checked": 3,
+  "passed": 2,
+  "contact_sheet": "D:\\CubicWave\\out_sand3d_hf\\contact_sheets\\sheet_shard_001.png",
+  "results": [
+    {
+      "id": "c12_porch_deck_3x3",
+      "ok": true,
+      "dims_mm": [
+        750.0,
+        3000.0,
+        3000.0
+      ],
+      "joints": [],
+      "tris": 660
+    },
+    {
+      "id": "c12_porch_deck_corner_wrap_3x3",
+      "ok": false,
+      "problems": [
+        "triangles 1132 > tri_budget 880"
+      ]
+    },
+    {
+      "id": "c12_porch_deck_tri_3m",
+      "ok": true,
+      "dims_mm": [
+        750.0,
+        2598.0,
+        3000.0
+      ],
+      "joints": [],
+      "tris": 384
+    }
+  ]
+}

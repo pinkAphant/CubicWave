@@ -1,0 +1,27 @@
+{
+  "id": "office_reception_desk",
+  "prompt": "Stepped corporate lobby walnut and marble reception desk seated at z=0 (2200x900x1140 mm): faceted walnut (#5A3A24) apron facade inlaid with horizontal brushed_steel (#C4CCD2) reveal strips, raised white marble (#EEEAE0) visitor sign-in gallery ledge at z=1080..1140, lower open-knee clerk workdesk at z=740, and a right-hand steel pedestal housing a real sliding clerk supply drawer via s3d.joint('recep_drawer_slide', ..., kind='prismatic', axis='Y', range=(0, 340)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      900.0,
+      1140.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      2200.0,
+      1140.0,
+      900.0
+    ],
+    "tris": 168,
+    "nodes": 13,
+    "joints": [
+      "recep_drawer_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_reception_desk.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

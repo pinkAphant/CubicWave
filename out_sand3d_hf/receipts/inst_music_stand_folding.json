@@ -1,0 +1,27 @@
+{
+  "id": "inst_music_stand_folding",
+  "prompt": "Lightweight chrome (#D4D9DF) folding practice music stand (440 x 380 x 1120 mm): tripod chrome legs at z=0, slender vertical tube, and chunky >=10 mm framed open-back folding desk cradle supporting a bright white open songbook booklet on revolute joint `desk_tilt_hinge` (axis='X', range=(-30, 30)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.78,
+      440.0,
+      1119.66
+    ],
+    "world_xyz_mm": [
+      440.0,
+      1119.66,
+      380.78
+    ],
+    "tris": 356,
+    "nodes": 12,
+    "joints": [
+      "desk_tilt_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_music_stand_folding.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

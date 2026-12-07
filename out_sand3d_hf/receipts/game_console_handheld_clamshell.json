@@ -1,0 +1,27 @@
+{
+  "id": "game_console_handheld_clamshell",
+  "prompt": "Foldable dual-screen clamshell portable game console (148 x 86 x 44 mm closed) in metallic cobalt glossy_plastic (#2A5EB8): lower control base (>=20 mm thick) with inset lower glass (#1B232E) touchscreen, chunky D-pad and 4 face buttons, and hinged upper display clamshell lid with inset top screen on revolute joint `screen_hinge` (axis='X', range=(0, 155)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      44.0,
+      86.0,
+      148.0
+    ],
+    "world_xyz_mm": [
+      148.0,
+      44.0,
+      86.0
+    ],
+    "tris": 164,
+    "nodes": 10,
+    "joints": [
+      "screen_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_console_handheld_clamshell.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

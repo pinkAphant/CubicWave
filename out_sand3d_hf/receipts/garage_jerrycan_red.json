@@ -1,0 +1,27 @@
+{
+  "id": "garage_jerrycan_red",
+  "prompt": "Iconic 20L stamped-steel red gasoline jerrycan seated at z=0 (340x170x470 mm, dynamic loot prop ~18 kg): chamfered crimson painted_metal (#C42822) fuel can body with recessed X-cross stiffening indents cut into both broad faces, triple-bar top tubular carry handle bridge, angled filler neck collar, and a real stamped-steel cam-lock spout cap hinged via s3d.joint('spout_cap_hinge', ..., kind='revolute', axis='Y', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      170.0,
+      340.0,
+      468.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      468.0,
+      170.0
+    ],
+    "tris": 284,
+    "nodes": 8,
+    "joints": [
+      "spout_cap_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_jerrycan_red.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "arcade_claw_crane",
+  "prompt": "Illuminated arcade plushie claw crane machine seated at z=0 (820x840x1940 mm): vivid magenta-and-cyan painted_metal (#C92A7A, #1EA8D8) lower cabinet base (z=0..840) with projecting red joystick & button control shelf, hollowed lower coin service bay closed by a hinged black steel coin door via s3d.joint('coin_service_door', ..., kind='revolute', axis='-Z', range=(0, 105)), prize pickup well closed by a swinging clear glass drop flap via s3d.joint('prize_chute_flap', ..., kind='revolute', axis='X', range=(-70, 0)); upper 4-sided clear glass (#E4F4F8, opacity=0.25) showcase (z=840..1760) packed with chunky colored velvet plushie mounds, overhead aluminium X/Y gantry rails suspending a 3-prong chrome grabber claw, and glowing neon light (#FFE45E) arcade crown topper at z=1760..1940.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      840.0,
+      1940.0
+    ],
+    "world_xyz_mm": [
+      820.0,
+      1940.0,
+      840.0
+    ],
+    "tris": 576,
+    "nodes": 33,
+    "joints": [
+      "coin_service_door",
+      "prize_chute_flap"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\arcade_claw_crane.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

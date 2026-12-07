@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_mushroom",
+  "prompt": "Chunky faceted marshmallow oval toadstool mushroom squishy plushie (240 x 240 x 270 mm, 12-gon): plump cream velvet (#F3EDE0) lower stalk belly seated flat at z=0 with black bead eyes and rosy cheeks, seamlessly capped by an overhanging crimson velvet (#D23E38) mushroom dome studded with 7 proud chunky white velvet (#F8F8F8) dots.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      240.0,
+      270.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      270.0,
+      240.0
+    ],
+    "tris": 396,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_mushroom.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

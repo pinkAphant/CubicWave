@@ -1,0 +1,28 @@
+{
+  "id": "bodega_coffee_carafe_station",
+  "prompt": "Self-serve bodega hot-coffee counter station seated at z=0 (1200x640x1320 mm): walnut (#5C3D26) base cabinet (1200x620x860 mm) hollowed inside with twin hinged doors on s3d.joint('cabinet_door_l', ..., kind='revolute', axis='Z', range=(0, 100)) and s3d.joint('cabinet_door_r', ..., kind='revolute', axis='-Z', range=(0, 100)); black marble (#2A2D30) top at z=860..900 supporting 3 tall brushed_steel thermal pump airpots (d=170, h=380 mm, facets(12)) with colored decaf/dark-roast levers plus a stepped plastic (#24262A) paper-cup, lid, and sugar-packet organizer caddy.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      641.0,
+      1200.0,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1320.0,
+      641.0
+    ],
+    "tris": 444,
+    "nodes": 15,
+    "joints": [
+      "cabinet_door_l",
+      "cabinet_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_coffee_carafe_station.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

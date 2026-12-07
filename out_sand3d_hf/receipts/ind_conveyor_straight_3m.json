@@ -1,0 +1,25 @@
+{
+  "id": "ind_conveyor_straight_3m",
+  "prompt": "C12 3 m straight powered warehouse belt conveyor segment seated at z=0 (3000x820x840 mm): industrial grey painted_metal (#5C646C) steel H-leg support stands with cross-bracing, yellow painted_metal (#E8B422) C-channel side guide rails with safety guard lips, continuous matte-black rubber (#1E2024) conveyor belt loop wrapping chrome end drive drums (d=110 mm, facets(12)), and an under-slung electric drive gearbox.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      840.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      840.0,
+      820.0
+    ],
+    "tris": 312,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_conveyor_straight_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

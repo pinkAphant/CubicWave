@@ -1,0 +1,25 @@
+{
+  "id": "decor_figurine_matryoshka_set",
+  "prompt": "Graduated shelf lineup of 4 painted glossy_plastic-varnished birch nesting dolls standing side by side at z=0 (heights 176 mm, 138 mm, 106 mm, 78 mm; 12-gon peanut-shaped turned figures) painted in bold crimson (#C9342C), cobalt (#2A5DA6), mustard (#E5B23E), and emerald (#2E7A50) folk headscarves with cream faces and apron ovals.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      84.0,
+      176.0,
+      270.0
+    ],
+    "world_xyz_mm": [
+      270.0,
+      176.0,
+      84.0
+    ],
+    "tris": 540,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_figurine_matryoshka_set.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

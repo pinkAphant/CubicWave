@@ -1,0 +1,25 @@
+{
+  "id": "inst_maracas_pair",
+  "prompt": "Festive pair of painted acoustic maracas resting side by side at z=0 (220 x 170 x 92 mm combined, 12-gon): ovoid striped glossy_plastic gourds (one crimson #D6392E and yellow #F0C438, one teal #2E8F8E and orange #EB7A28) fused seamlessly onto turned natural birch (#D8B584) grip handles.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      92.0,
+      170.0,
+      220.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      92.0,
+      170.0
+    ],
+    "tris": 288,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_maracas_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bodega_stock_uboat_cart",
+  "prompt": "Narrow steel supermarket U-boat stockroom flatbed cart seated at z=0 (460x1520x1480 mm): dark brushed_steel (#7A828A) low deck plate (460x1440x40 mm at z=160..200) supported on 6 black rubber (#1D1F22) wheels (2 larger center rigid wheels d=160, 4 corner casters d=110, facets(10)), with tall tubular chrome (#C8D0D8) U-frame push handles rising at both narrow ends to z=1480 and 3 stacked tan pine/box freight cartons.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      1480.0,
+      1516.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      1480.0,
+      1516.0
+    ],
+    "tris": 536,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_stock_uboat_cart.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

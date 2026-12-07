@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_electric_v",
+  "prompt": "Angular rock flying-V solid-body electric guitar resting upright on a black steel (#25282D) tripod floor cradle at z=0 (480 x 380 x 1100 mm): bold chevron-V white glossy_plastic (#F2F1EC) body (>=40 mm thick) with brass (#DFB24C) pickguard, twin humbucker blocks, chrome bridge, walnut neck, and arrowhead headstock with 6 tuners.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      480.0,
+      1100.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      1100.0,
+      380.0
+    ],
+    "tris": 604,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_electric_v.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

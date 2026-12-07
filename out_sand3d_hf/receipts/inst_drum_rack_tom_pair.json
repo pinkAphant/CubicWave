@@ -1,0 +1,25 @@
+{
+  "id": "inst_drum_rack_tom_pair",
+  "prompt": "Paired 10-inch and 12-inch ruby glossy_plastic (#B8292F) rack toms mounted side by side on a double tripod chrome (#D4D9DF) floor tom stand (640 x 480 x 1040 mm, 12-gon): tripod rubber-tipped base at z=0, central post with twin angled L-rod clamps holding both tilted white-headed toms cleanly.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      479.99,
+      641.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      641.0,
+      1040.0,
+      479.99
+    ],
+    "tris": 640,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_rack_tom_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

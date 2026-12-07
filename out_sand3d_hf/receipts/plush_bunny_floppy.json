@@ -1,0 +1,25 @@
+{
+  "id": "plush_bunny_floppy",
+  "prompt": "Seated blush-pink velvet (#E8B4BC) floppy-eared bunny plushie (210 x 190 x 320 mm, 12-gon facets): plump oval seated body, forward-splayed bunny feet with cream pads, round head with tiny pink plastic nose and black bead eyes, two chunky curved droopy velvet ears draping down past the cheeks, and a fluffy cream pom-pom tail at rear.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      190.0,
+      206.3,
+      316.0
+    ],
+    "world_xyz_mm": [
+      206.3,
+      316.0,
+      190.0
+    ],
+    "tris": 540,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_bunny_floppy.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "diner_range_hood_1800",
+  "prompt": "Compact 1.8 m line-cook commercial brushed_steel exhaust hood (1800x1050x620 mm): chamfered brushed_steel (#C0C8D0) open-bottom canopy with 3 sloped grooved aluminium (#AEB6BE) baffle filters, central warm light (#FFF4D4) work strip, and top square flue riser collar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      1050.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      620.0,
+      1050.0
+    ],
+    "tris": 104,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_range_hood_1800.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

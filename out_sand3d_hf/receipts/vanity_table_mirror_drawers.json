@@ -1,0 +1,30 @@
+{
+  "id": "vanity_table_mirror_drawers",
+  "prompt": "Bedroom dressing vanity table with three drawers and tilting oval mirror 1080x480x1360mm, front at -Y, floor z=0. Four tapered birch legs (44x44x720mm, birch #E3D7C5) framing a tabletop at z=740..770mm with clear under-knee stool space (540x440x580mm) flanked by left/right drawers (each 220x400x120mm) and a slim center cosmetics drawer (500x400x100mm) sliding via s3d.joint('drawer_l'|'drawer_c'|'drawer_r', d, kind='prismatic', axis='-Y', range=(0, 260)). Twin tabletop yoke posts along +Y hold a framed oval mirror (460x36x540mm, s3d.facets(14), glass #D2E0E8) pivoting via s3d.joint('mirror_tilt', mirror, kind='revolute', axis='X', range=(-25, 25)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      1080.0,
+      1360.23
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      1360.23,
+      480.0
+    ],
+    "tris": 356,
+    "nodes": 12,
+    "joints": [
+      "drawer_c",
+      "drawer_l",
+      "drawer_r",
+      "mirror_tilt"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\vanity_table_mirror_drawers.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

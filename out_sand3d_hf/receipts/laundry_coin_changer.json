@@ -1,0 +1,27 @@
+{
+  "id": "laundry_coin_changer",
+  "prompt": "Armored steel bill-to-quarter coin changer machine on pedestal seated at z=0 (460x440x1480 mm): dark steel (#343A42) bolted floor pedestal (z=0..720) topped by a thick cobalt painted_metal (#234E8C) safe box (z=720..1480) hollowed inside with recessed stainless coin-dispense cup, illuminated green bill validator bezel, glowing red light (#FF3B30) CHANGE header plaque, and a real heavy T-handle steel front service door hinged via s3d.joint('changer_service_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      460.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      1480.0,
+      440.0
+    ],
+    "tris": 112,
+    "nodes": 5,
+    "joints": [
+      "changer_service_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_coin_changer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

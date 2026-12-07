@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_spiral_tri_steel_3m",
+  "prompt": "C12 exact 3000 mm equilateral-triangle industrial spiral steel staircase seated at z=0 (exact height 1500*sqrt(3)=2598.076 mm): central 160 mm diameter galvanized `steel` (#777e86) pipe column (`s3d.facets(12)`) on bolted triangular baseplate, 15 individual wedge-shaped folded `steel` (#5c636b) grated treads (200 mm rise each, 240-degree clockwise sweep) with bright yellow `painted_metal` (#dfb428) front safety nosing strips, and outer tubular `steel` balusters supporting a faceted continuous handrail.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2598.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      2598.0
+    ],
+    "tris": 716,
+    "nodes": 57,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_spiral_tri_steel_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "decor_vase_ceramic_tall",
+  "prompt": "Sculptural cobalt-blue glazed ceramic (#26548C) amphora table vase (196 mm dia x 360 mm, 16-gon): solid base foot at z=0, bulbous midsection tapering smoothly into a narrow neck and flared lip (hollowed >=12 mm thick), flanked by twin curved stub ceramic loop handles.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      196.0,
+      196.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      196.0,
+      360.0,
+      196.0
+    ],
+    "tris": 328,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_vase_ceramic_tall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

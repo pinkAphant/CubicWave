@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_bee",
+  "prompt": "Chunky faceted marshmallow oval bumblebee squishy plushie (250 x 220 x 240 mm, 12-gon): plump egg body striped horizontally in golden-yellow velvet (#F2C94C) and charcoal velvet (#2E3036), tiny white velvet (#F4F6FA) side wing ovals, twin stubby black antennae bulbs on top, and cheerful bead eyes.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      240.0,
+      250.0
+    ],
+    "world_xyz_mm": [
+      250.0,
+      240.0,
+      220.0
+    ],
+    "tris": 460,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_bee.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

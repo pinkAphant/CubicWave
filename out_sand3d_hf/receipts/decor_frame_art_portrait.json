@@ -1,0 +1,25 @@
+{
+  "id": "decor_frame_art_portrait",
+  "prompt": "Vertical stepped brass (#CE9E44) gallery art frame (460 x 36 x 640 mm) enclosing a recessed cream plastic (#F4F0E5) mat board (>=14 mm thick) with a chunky abstract geometric botanical composition in deep emerald (#2E694D), mustard (#E4B140), and charcoal (#272B32) relief slabs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      40.0,
+      460.0,
+      640.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      640.0,
+      40.0
+    ],
+    "tris": 152,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_frame_art_portrait.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

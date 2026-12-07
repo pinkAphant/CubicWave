@@ -1,0 +1,25 @@
+{
+  "id": "tech_vr_controllers_pair",
+  "prompt": "Matched left and right VR motion controllers both seated upright on their flat grip bases at z=0 (220 x 126 x 136 mm combined): contoured matte-black plastic (#25282E) ergonomic handles, tilted white glossy_plastic (#E8EAEE) 12-gon tracking halo torus rings (14 mm tube dia), thumbsticks, trigger paddles, and subtle blue light (#3BA4FF) ring pips.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      123.25,
+      136.21,
+      220.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      136.21,
+      123.25
+    ],
+    "tris": 352,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_vr_controllers_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

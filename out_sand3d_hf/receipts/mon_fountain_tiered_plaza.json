@@ -1,0 +1,25 @@
+{
+  "id": "mon_fountain_tiered_plaza",
+  "prompt": "Grand 3-tier civic plaza fountain centered on a 6000x6000mm C12 footprint at z=0. Build a 12-facet concrete stepped outer curb ring (d=5600, h=480, inner basin recessed with s3d.cut to z=160) filled with a turquoise water disc (z=160..410). Rise a fluted 12-facet marble central pedestal (d=900, z=160..1400) supporting three stacked scalloped marble catch bowls (d=2800 at z=1200, d=1800 at z=2050, d=960 at z=2750) each holding a shallow water disc and linked by tapered translucent water-sheet cones, topped by a brass finial spire reaching z=3400; use facets(12) with all parts solidly seated. Materials: concrete, marble, water, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3400.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      3400.0,
+      6000.0
+    ],
+    "tris": 736,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_fountain_tiered_plaza.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

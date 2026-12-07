@@ -1,0 +1,25 @@
+{
+  "id": "inst_banjo_stand",
+  "prompt": "5-string bluegrass resonator banjo resting upright in a black steel (#25282D) A-frame floor stand at z=0 (360 x 340 x 980 mm): circular 330 mm dia chrome (#D6DBE1) flanged rim enclosing a taut cream plastic (#F3EFE4) drumhead, walnut (#684226) back resonator, small birch bridge, slender walnut neck with fifth-string side peg, and ornate fiddle-cut headstock.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      336.78,
+      360.0,
+      980.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      980.0,
+      336.78
+    ],
+    "tris": 580,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_banjo_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

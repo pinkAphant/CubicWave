@@ -1,0 +1,25 @@
+{
+  "id": "tech_rotary_phone",
+  "prompt": "Classic chunky avocado-green glossy_plastic (#6F8F46) desktop rotary telephone (224 x 210 x 134 mm): sloped trapezoidal bell body on rubber feet, angled clear glass (#DCECF0) scalloped finger wheel over a cream dial disc, chrome (#D8DDE3) twin cradle forks, and a thick sculpted double-cupped handset resting securely across the forks.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      134.0,
+      210.0,
+      224.0
+    ],
+    "world_xyz_mm": [
+      224.0,
+      134.0,
+      210.0
+    ],
+    "tris": 332,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_rotary_phone.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

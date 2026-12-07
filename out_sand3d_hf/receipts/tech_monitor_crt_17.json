@@ -1,0 +1,27 @@
+{
+  "id": "tech_monitor_crt_17",
+  "prompt": "Chunky late-90s beige plastic (#DBD4C2) 17-inch CRT computer monitor (420 x 430 x 420 mm): square beveled desk foot base at z=0 supporting the upper CRT body on revolute joint `swivel_base` (axis='Z', range=(-35, 35)), featuring a deeply framed slightly convex dark glass (#2A333A) screen, lower power button + green light (#35E068) LED, and stepped trapezoidal rear cathode-tube housing with top cooling louver grooves.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      420.0,
+      434.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      420.0,
+      434.0
+    ],
+    "tris": 152,
+    "nodes": 3,
+    "joints": [
+      "swivel_base"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_monitor_crt_17.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "decor_incense_censer_ceramic",
+  "prompt": "Chunky tripod glazed teal ceramic (#347B7E) incense burner censer bowl (134 mm dia x 154 mm, 12-gon): three stubby ceramic tripod feet seated at z=0 supporting a hollowed bulbous incense cauldron with twin side ear handles, crowned by a pierced domed brass (#D8AB4E) smoke lid with finial knob on prismatic joint `lid_lift` (axis='Z', range=(0, 80)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      134.0,
+      134.0,
+      154.0
+    ],
+    "world_xyz_mm": [
+      134.0,
+      154.0,
+      134.0
+    ],
+    "tris": 369,
+    "nodes": 7,
+    "joints": [
+      "lid_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_incense_censer_ceramic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

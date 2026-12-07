@@ -1,0 +1,28 @@
+{
+  "id": "office_breakroom_coffee_station",
+  "prompt": "Office breakroom coffee and refreshment counter station seated at z=0 (1500x660x1420 mm): light oak (#C49862) base cabinet (z=0..860) with dark rubber kick strip and hollowed interior closed by twin hinged doors via s3d.joint('break_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('break_door_r', ..., kind='revolute', axis='Z', range=(0, 105)); dark marble (#32363C) countertop at z=860..900 supporting a twin-burner commercial brushed_steel coffee brewer with two glass carafes filled with dark coffee, stacked white ceramic mug pyramid, and black plastic cup/stirrer caddy.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      1420.0,
+      1500.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1420.0,
+      660.0
+    ],
+    "tris": 380,
+    "nodes": 19,
+    "joints": [
+      "break_door_l",
+      "break_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_breakroom_coffee_station.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "office_server_rack_42u",
+  "prompt": "42U enterprise data-center server rack cabinet seated at z=0 (640x1020x2060 mm): matte-black painted_metal (#1D2024) steel enclosure on leveling feet with roof cable-entry cutouts and side ventilation louvers, deeply hollowed rack interior populated from z=160 to z=1900 with 8 stacked 2U/4U dark steel server blades, patch panels, and UPS battery units sporting tiny glowing green and cyan light (#2EF078, #38C6FF) status LED bars, closed in front by a real hinged perforated-bar & smoked-glass steel door with vertical lock handle via s3d.joint('rack_mesh_door', ..., kind='revolute', axis='-Z', range=(0, 120)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      640.0,
+      1020.0,
+      2060.0
+    ],
+    "world_xyz_mm": [
+      640.0,
+      2060.0,
+      1020.0
+    ],
+    "tris": 384,
+    "nodes": 22,
+    "joints": [
+      "rack_mesh_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_server_rack_42u.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

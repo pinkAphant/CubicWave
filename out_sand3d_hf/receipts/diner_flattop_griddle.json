@@ -1,0 +1,25 @@
+{
+  "id": "diner_flattop_griddle",
+  "prompt": "Commercial 36-inch flat-top diner griddle on an open stainless stand seated at z=0 (920x760x1020 mm): open tubular brushed_steel (#BDC4CC) 4-leg stand with lower sheet-pan shelf at z=220, upper stainless burner housing (z=720..880) with 4 black plastic (#22252A) temperature knobs, heavy 24 mm-thick dark steel (#52575E) cooking griddle plate with recessed front grease trough and 120 mm-tall brushed_steel side and rear splash guards.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      764.0,
+      920.0,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      1020.0,
+      764.0
+    ],
+    "tris": 268,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_flattop_griddle.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

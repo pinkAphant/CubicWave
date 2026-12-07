@@ -1,0 +1,27 @@
+{
+  "id": "kit_waffle_iron",
+  "prompt": "Clamshell chrome (#D6DBE1) round countertop waffle maker (250 x 280 x 120 mm): lower circular housing on rubber (#23262A) feet with grooved dark steel (#34373D) lower waffle grid and glowing amber ready light (#FFB840), and matching domed upper chrome lid with chunky cool-touch black plastic front handle on revolute joint `top_lid_hinge` (axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      250.0,
+      281.0
+    ],
+    "world_xyz_mm": [
+      250.0,
+      120.0,
+      281.0
+    ],
+    "tris": 328,
+    "nodes": 9,
+    "joints": [
+      "top_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_waffle_iron.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

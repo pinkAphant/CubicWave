@@ -1,0 +1,25 @@
+{
+  "id": "garage_spare_radiator",
+  "prompt": "Lootable automotive engine coolant radiator seated at z=0 (720x110x460 mm, dynamic loot prop ~7 kg): central finned aluminium (#B6BEC6) core slab lined with horizontal cooling rib bars, capped on left and right (or top and bottom) by thick matte-black plastic (#22252A) end header tanks with mounting flanges, twin protruding rubber-hose inlet/outlet neck tubes (d=42 mm, facets(10)), and a winged brass (#D4A446) pressure filler cap on the top tank.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      460.0,
+      720.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      460.0,
+      110.0
+    ],
+    "tris": 364,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spare_radiator.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

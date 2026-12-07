@@ -1,0 +1,27 @@
+{
+  "id": "office_conference_table",
+  "prompt": "3 m corporate boardroom conference table seated at z=0 (3000x1200x760 mm): twin recessed dark brushed_steel (#4A5058) architectural slab pedestals linked by a concealed under-top modesty beam, thick chamfered walnut (#5A3922) boat-shaped tabletop (3000x1200x48 mm at z=712..760) with a deeply cut central power/data well holding socket blocks and closed by a flush brushed_steel cable hatch hinged via s3d.joint('cable_hatch_hinge', ..., kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      1200.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      760.0,
+      1200.0
+    ],
+    "tris": 104,
+    "nodes": 6,
+    "joints": [
+      "cable_hatch_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_conference_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

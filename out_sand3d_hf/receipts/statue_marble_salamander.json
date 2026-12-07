@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_salamander",
+  "prompt": "Stylized S-curved marble salamander park statue at z=0 (1040x1780x960mm). Elongated stepped concrete-and-rock plinth (1040x1780x440) topped by an honest blunt-faceted white marble salamander built from a sweeping 9-section S-curve loft tapering into a curling whip tail, blunt rounded snout with raised ridge brows, dorsal spine crest ridge, and four splayed angled stubby legs planted solidly onto the plinth top. Materials: concrete, rock, marble.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1040.0,
+      1780.0
+    ],
+    "world_xyz_mm": [
+      1040.0,
+      960.0,
+      1780.0
+    ],
+    "tris": 364,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_salamander.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,79 +1,25 @@
 {
   "id": "inst_cajon_acoustic",
   "prompt": "Seated acoustic percussion box cajon standing on 4 rubber (#23262A) feet at z=0 (310 x 310 x 490 mm): chamfered birch (#D8B480) box enclosure hollowed inside with a contrasting dark walnut (#664024) front tapa slap faceplate screwed along the edges, a 120 mm circular sound-port hole cut cleanly through the back panel, and a subtle non-slip charcoal foam (#32363D) seat pad on top.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "found_sq_3x3",
-    "prop_bookshelf"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\inst_cajon_acoustic.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
       310.0,
-      322.0,
-      470.0
+      310.0,
+      490.0
     ],
     "world_xyz_mm": [
       310.0,
-      470.0,
-      322.0
+      490.0,
+      310.0
     ],
-    "tris": 232,
-    "nodes": 4,
+    "tris": 246,
+    "nodes": 11,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "coplanar overlapping faces causing Z-fighting: back & body share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_cajon_acoustic.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 2600,
-      "elapsed_sec": 48.74,
-      "tok_per_sec": 53.3,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\inst_cajon_acoustic.py\", line 77\n    body = s3d.cut(body, s3d.at(s3d.box(\"face_bore41\", 160, 20, 160),\n                               ^\nSyntaxError: '(' was never closed"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 707,
-      "elapsed_sec": 13.06,
-      "tok_per_sec": 54.1,
-      "ok": false,
-      "problems": [
-        "world sorted extents [465.0, 940.0, 1830.0] mm != target [310.0, 310.0, 490.0] mm (tol 120.0 mm)",
-        "coplanar overlapping faces causing Z-fighting: body & seat share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 899,
-      "elapsed_sec": 16.61,
-      "tok_per_sec": 54.1,
-      "ok": false,
-      "problems": [
-        "world sorted extents [515.0, 940.0, 1595.0] mm != target [310.0, 310.0, 490.0] mm (tol 120.0 mm)",
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-470.0..470.0, y=-155.0..360.0, z=0.0..490.0 mm): body#island1(x=-470..470, y=30..360, z=800..825), body#island2(x=-470..470, y=30..360, z=1185..1210), body#island3(x=-470..470, y=30..360, z=1570..1595)"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 905,
-      "elapsed_sec": 16.92,
-      "tok_per_sec": 53.5,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: back & body share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

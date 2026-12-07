@@ -1,0 +1,25 @@
+{
+  "id": "inst_cymbal_ride_boom",
+  "prompt": "20-inch heavy acoustic ride cymbal mounted on an angled chrome (#D4D9DF) counterweight boom stand (680 x 540 x 1340 mm, 16-gon): double-braced tripod stand at z=0, angled boom rod with rear rubber balance knob, and a broad 510 mm dia chunky brass (#D4A642, >=10 mm thick) ride cymbal with pronounced bell dome.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      539.39,
+      680.42,
+      1340.79
+    ],
+    "world_xyz_mm": [
+      680.42,
+      1340.79,
+      539.39
+    ],
+    "tris": 356,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_cymbal_ride_boom.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wild_raccoon_standing",
+  "prompt": "Curious upright raccoon standing on its hind legs sniffing upward at z=0 (260x480x560mm). Broad grey-brown faceted rump and thick 7-ring striped tail braced on z=0 as a solid tripod with two flat hind feet, plump upright belly torso, twin small dark forepaws held tucked against chest, pointed upturned snout, crisp black bandit eye mask, and rounded ears reaching z=560. Materials: fabric, velvet, leather, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      476.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      560.0,
+      476.0
+    ],
+    "tris": 332,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_raccoon_standing.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

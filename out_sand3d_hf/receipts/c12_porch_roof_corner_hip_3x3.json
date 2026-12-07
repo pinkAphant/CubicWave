@@ -1,0 +1,25 @@
+{
+  "id": "c12_porch_roof_corner_hip_3x3",
+  "prompt": "C12 3000x3000x3600 mm wrap-around porch outside-corner hip roof bay seated at z=0: 750 mm mitered `pine` (#b88c5a) corner deck, one corner Craftsman column (`rock` #7c7972 base + white `birch` #f3f0e8 shaft) at (-1350,-1350), L-shaped header beams, and a 3:12 charcoal `painted_metal` (#373e45) hipped corner roof with diagonal hip cap matching `c12_porch_roof_shed_3x3` eaves.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3600.0,
+      3000.0
+    ],
+    "tris": 84,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_porch_roof_corner_hip_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

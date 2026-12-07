@@ -1,0 +1,25 @@
+{
+  "id": "inst_mic_vintage_broadcast",
+  "prompt": "Iconic 1950s vintage ribbed chrome (#D8DDE3) bullet vocal microphone on a straight floor stand (300 x 300 x 1480 mm, 16-gon): heavy domed black painted_metal (#24272B) circular cast base at z=0, tall straight chrome pole, swivel yoke, and classic slotted egg-shaped chrome bullet mic head with dark fabric acoustic liner visible inside.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      300.0,
+      300.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      300.0,
+      1480.0,
+      300.0
+    ],
+    "tris": 360,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_mic_vintage_broadcast.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

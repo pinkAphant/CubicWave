@@ -1,0 +1,27 @@
+{
+  "id": "sofa_sleeper_pullout",
+  "prompt": "Pull-out sleeper sofa 2020x920x860mm, front at -Y, z=0. Boxy fabric carcass (fabric #6E6A63) on short walnut block feet (70x70x50mm, walnut #4E3422) with twin wide arms (170x900x560mm at z=50), back frame (1680x180x810mm at z=50), two seat cushions (830x660x150mm at z=290, seat top z=440mm) and two back cushions (830x160x420mm at z=440). Cut lower front cavity (1640x780x210mm at z=60..270) housing a real sliding trundle sleeper deck (steel #555A60 frame + foam #DCD8CE 1600x740x140mm mattress slab + fabric front apron panel w/ dual pull handles) joined via s3d.joint('sleeper_drawer', trundle, kind='prismatic', axis='-Y', range=(0, 680)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      920.0,
+      2020.0
+    ],
+    "world_xyz_mm": [
+      2020.0,
+      860.0,
+      920.0
+    ],
+    "tris": 220,
+    "nodes": 13,
+    "joints": [
+      "sleeper_drawer"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sofa_sleeper_pullout.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

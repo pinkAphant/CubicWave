@@ -1,0 +1,25 @@
+{
+  "id": "game_board_mogul_open",
+  "prompt": "Open parody property-trading board game 'Rent Baron' (480 x 480 x 56 mm): 18 mm thick sage-green plastic (#C8DFC8) folding board slab bordered by colorful perimeter property-block strips (purple, sky, magenta, orange, red, yellow, emerald, navy), two angled card decks (orange & blue) in the center, 6 chunky miniature green plastic houses + 2 red hotels along one side, 4 brass player tokens, and twin white plastic 18 mm cube dice.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      56.0,
+      480.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      56.0,
+      480.0
+    ],
+    "tris": 284,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_board_mogul_open.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

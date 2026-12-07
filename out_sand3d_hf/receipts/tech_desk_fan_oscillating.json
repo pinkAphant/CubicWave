@@ -1,0 +1,28 @@
+{
+  "id": "tech_desk_fan_oscillating",
+  "prompt": "Vintage retro tabletop oscillating desk fan (280 x 210 x 370 mm): weighted painted_metal (#5C9C92 seafoam) teardrop base at z=0 with 3 speed pushbuttons and short angled neck supporting the bullet motor housing and chunky 12-gon chrome (#D4D9DF) circular cage ring + radial struts (>=10 mm thick) on revolute joint `head_oscillate` (axis='Z', range=(-45, 45)), enclosing a 4-blade aluminium (#C6CCD2) rotor hub on revolute joint `blade_spin` (axis='Y', range=(0, 360)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      280.0,
+      370.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      370.0,
+      210.0
+    ],
+    "tris": 292,
+    "nodes": 7,
+    "joints": [
+      "blade_spin",
+      "head_oscillate"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_desk_fan_oscillating.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

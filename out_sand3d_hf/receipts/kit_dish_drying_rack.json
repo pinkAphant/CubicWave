@@ -1,0 +1,25 @@
+{
+  "id": "kit_dish_drying_rack",
+  "prompt": "Countertop sink-side dish drying rack (440 x 320 x 195 mm): sloped matte plastic (#D8DDE2) drainboard tray (>=12 mm thick) with side pour spout lip, chunky >=10 mm brushed_steel (#C5CBD1) perimeter basket rails, 4 ceramic (#F4F0E7) vertical plates leaning in slots, 2 inverted ceramic mugs on pegs, and a side utensil cup holding chunky cutlery; every rail and dish meets the tray cleanly.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      195.0,
+      320.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      195.0,
+      320.0
+    ],
+    "tris": 404,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_dish_drying_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

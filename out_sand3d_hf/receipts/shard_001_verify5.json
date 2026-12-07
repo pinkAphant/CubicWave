@@ -1,0 +1,14 @@
+{
+  "checked": 1,
+  "passed": 0,
+  "contact_sheet": null,
+  "results": [
+    {
+      "id": "c12_porch_deck_corner_wrap_3x3",
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: hb_east_plank_0 & hb_east_plank_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); hb_east_plank_0 & hb_east_plank_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly); hb_east_plank_1 & hb_east_plank_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly); hb_east_plank_1 & hb_east_plank_3 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    }
+  ]
+}

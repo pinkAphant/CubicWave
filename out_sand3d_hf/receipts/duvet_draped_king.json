@@ -1,0 +1,25 @@
+{
+  "id": "duvet_draped_king",
+  "prompt": "Separate luxury king-size draped duvet comforter 2140x1740x380mm, folded-back cuff at +Y, overhanging side/foot skirts to z=0. Hollow overhanging lofted shell (55mm thick plush top baffle layer at z=280..380mm, gently pleated corner drops along +/-X and -Y, fabric #D4C8B4) with a contrasting sage-green rolled turn-down cuff along +Y (fabric #7D8E7E).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      1740.0,
+      2140.0
+    ],
+    "world_xyz_mm": [
+      2140.0,
+      380.0,
+      1740.0
+    ],
+    "tris": 96,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\duvet_draped_king.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

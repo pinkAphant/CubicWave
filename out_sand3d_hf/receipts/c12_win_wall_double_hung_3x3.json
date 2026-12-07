@@ -1,0 +1,28 @@
+{
+  "id": "c12_win_wall_double_hung_3x3",
+  "prompt": "C12 3000x240x3000 mm classic American rambler double-hung front-way window wall seated at z=0: sage `pine` (#95a193) lap siding on separate piers/sill/lintel framing a clear 1100x1500 mm opening at z=850..2350 mm, white `birch` (#f4f2ec) projecting sill/casing, and TWO independent real vertically sliding glazed sashes (`birch` stiles + muntin bars + `glass` #9ed0ec) on offset tracks via `s3d.joint('sash_lower_slide', lower_sash, kind='prismatic', axis='Z', range=(0, 640))` and `s3d.joint('sash_upper_slide', upper_sash, kind='prismatic', axis='Z', range=(-640, 0))`.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      240.0
+    ],
+    "tris": 240,
+    "nodes": 10,
+    "joints": [
+      "sash_lower_slide",
+      "sash_upper_slide"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_double_hung_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

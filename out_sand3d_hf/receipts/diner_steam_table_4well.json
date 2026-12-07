@@ -1,0 +1,25 @@
+{
+  "id": "diner_steam_table_4well",
+  "prompt": "Commercial 4-well stainless hot-food bain-marie steam table seated at z=0 (1520x820x1280 mm): open-leg brushed_steel (#C0C8CE) frame with lower tray shelf (z=220), insulated steam tank body (z=680..880) holding 4 recessed brushed_steel hotel pans filled with warm food slabs, front removable oak (#B8864E) serving board ledge, and an angled clear glass (#E0F2F6, opacity=0.30) sneeze guard canopy on chrome posts.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      1281.09,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      1520.0,
+      1281.09,
+      820.0
+    ],
+    "tris": 380,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_steam_table_4well.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

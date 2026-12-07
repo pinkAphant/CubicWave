@@ -1,0 +1,27 @@
+{
+  "id": "bodega_deli_meat_slicer",
+  "prompt": "Commercial countertop tilted deli meat slicer seated at z=0 (520x440x400 mm): cast aluminium (#C6CCD2) contoured motor base on 4 rubber (#1E2022) feet, angled circular brushed_steel (#DCE2E8) rotary blade disc (d=280, h=14 mm, facets(16)) inside a thicker guard rim, thickness-adjust dial knob, and an inclined brushed_steel food carriage chute with black plastic handle riding on s3d.joint('carriage_slide', ..., kind='prismatic', axis='X', range=(-120, 120)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      397.04,
+      440.44,
+      520.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      397.04,
+      440.44
+    ],
+    "tris": 420,
+    "nodes": 10,
+    "joints": [
+      "carriage_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_deli_meat_slicer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

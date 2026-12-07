@@ -1,0 +1,25 @@
+{
+  "id": "tech_tv_remote",
+  "prompt": "Chunky low-poly black plastic (#23262A) TV remote control lying flat at z=0 (54 x 210 x 24 mm): chamfered rectangular body (>=16 mm thick), red rubber (#D63A32) power button, raised circular rubber (#3E424A) D-pad ring, grouped channel/volume rocker bars, number-pad button rows, and dark glass (#1A1E24) front IR emitter nose.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      24.0,
+      54.0,
+      210.0
+    ],
+    "world_xyz_mm": [
+      54.0,
+      24.0,
+      210.0
+    ],
+    "tris": 144,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_tv_remote.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

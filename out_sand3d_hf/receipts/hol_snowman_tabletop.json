@@ -1,0 +1,25 @@
+{
+  "id": "hol_snowman_tabletop",
+  "prompt": "Charming tabletop winter snowman figurine (180 x 180 x 320 mm, 12-gon facets): 3 stacked snow (#F4F7FA) spheres with flat seated bottom at z=0, charcoal coal plastic (#22252A) belly buttons and eyes, bright orange cone carrot nose (#EE7424), chunky crimson fabric (#C9322C) wrap scarf with hanging tail, stubby bark stick arms, and a tilted black velvet (#23252A) top hat with red band.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      180.0,
+      323.68
+    ],
+    "world_xyz_mm": [
+      180.0,
+      323.68,
+      180.0
+    ],
+    "tris": 352,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_snowman_tabletop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

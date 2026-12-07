@@ -1,0 +1,25 @@
+{
+  "id": "ind_pallet_loaded_drums",
+  "prompt": "Heavy pine warehouse pallet carrying four strapped 55-gallon industrial steel drums seated at z=0 (1200x1200x1040 mm): reinforced slatted pine (#BD925B) pallet base (z=0..150) supporting 4 ribbed painted_metal drums (2 cobalt #22559C, 1 crimson #B82C26, 1 olive #4A5E36, d=560, h=880 mm, facets(12)) with top bung plugs lashed together by black steel tension bands.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1040.0,
+      1200.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1040.0,
+      1200.0
+    ],
+    "tris": 812,
+    "nodes": 33,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_pallet_loaded_drums.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

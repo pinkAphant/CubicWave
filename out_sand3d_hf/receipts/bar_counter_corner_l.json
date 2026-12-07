@@ -1,0 +1,25 @@
+{
+  "id": "bar_counter_corner_l",
+  "prompt": "Mitered 90-degree L-corner tavern bar counter module seated at z=0 (1200x1200x1100 mm): open-back corner work deck (no doors) matching bar_counter_straight_3m with recessed walnut (#5B3822) exterior panels, mitered dark-red leather (#6E2226) padded armrest rim at z=1040..1100, walnut bar top, and 90-degree mitered brass (#D4A446) tubular footrail at z=190.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      1200.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1100.0,
+      1200.0
+    ],
+    "tris": 164,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_counter_corner_l.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

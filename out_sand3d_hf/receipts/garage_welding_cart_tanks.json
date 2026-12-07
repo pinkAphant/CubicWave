@@ -1,0 +1,25 @@
+{
+  "id": "garage_welding_cart_tanks",
+  "prompt": "Wheeled shop welding cart with chained gas cylinders and MIG welder seated at z=0 (760x960x1460 mm): dark steel (#2E3238) angled flatbed cart riding on 2 large rear solid rubber wheels (d=240 mm, facets(12)) and 2 front casters, rear cradle holding a tall forest-green painted_metal (#236A3E) oxygen tank (d=220, h=1320 mm, facets(12)) and shorter maroon painted_metal (#7A2428) acetylene tank with brass pressure regulator gauges, front angled shelf carrying a cobalt painted_metal (#225EA8) MIG welder box with coiled black rubber torch hose and grounding clamp.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      960.0,
+      1460.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      1460.0,
+      960.0
+    ],
+    "tris": 744,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_welding_cart_tanks.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

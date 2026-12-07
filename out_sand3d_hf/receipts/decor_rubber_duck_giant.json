@@ -1,0 +1,25 @@
+{
+  "id": "decor_rubber_duck_giant",
+  "prompt": "Oversized shelf-statement bright-yellow glossy_plastic (#F7CF2E) rubber duck (200 x 240 x 224 mm, 12-gon) wearing chunky black glossy_plastic (#1D2025) wayfarer sunglasses resting snugly across its orange bill bridge, with sculpted side wings and upturned tail.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      224.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      200.0,
+      224.0,
+      240.0
+    ],
+    "tris": 442,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_rubber_duck_giant.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

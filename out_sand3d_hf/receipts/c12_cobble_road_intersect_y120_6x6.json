@@ -1,0 +1,25 @@
+{
+  "id": "c12_cobble_road_intersect_y120_6x6",
+  "prompt": "C12 6000x6000x100 mm exact 120-degree Y-fork cobble intersection seated at z=0 (three equal carriageway exits aligned at C12 yaws 0, 4, and 8): `concrete` (#585754) base bed topped by radial cobble arms (`rock` #706d67) meeting around a centered 2000 mm 12-sided `rock` (#8c877f) circular compass inlay.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      100.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      100.0,
+      6000.0
+    ],
+    "tris": 92,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_road_intersect_y120_6x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

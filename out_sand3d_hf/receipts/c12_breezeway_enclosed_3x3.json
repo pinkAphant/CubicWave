@@ -1,0 +1,27 @@
+{
+  "id": "c12_breezeway_enclosed_3x3",
+  "prompt": "C12 3000x3000x3750 mm enclosed glazed mudroom breezeway module seated at z=0: 200 mm `ceramic` (#7d8287) tiled slab, open \u00b1X ends to snap between house and garage, +Y wall featuring a wide 1800x1400 mm fixed `glass` (#9ed0ec) garden picture window over `pine` (#d7d0c1) knee wall, -Y wall featuring a clear 920x2100 mm entry with a real hinged half-lite `birch`/`glass` exterior door (`s3d.joint('breezeway_door_hinge', door_leaf, kind='revolute', axis='Z', range=(0, 100))`), and 6:12 `painted_metal` (#373e45) gabled roof.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3750.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3750.0,
+      3000.0
+    ],
+    "tris": 216,
+    "nodes": 13,
+    "joints": [
+      "breezeway_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_breezeway_enclosed_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

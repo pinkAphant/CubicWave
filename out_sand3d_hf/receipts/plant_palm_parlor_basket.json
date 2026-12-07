@@ -1,0 +1,25 @@
+{
+  "id": "plant_palm_parlor_basket",
+  "prompt": "Multi-frond indoor Parlor Palm in textured woven belly basket 760x760x1380mm, floor z=0. Bulging 12-facet woven-ribbed birch/pine belly basket (d_max=360mm h=330mm, s3d.facets(12), pine #C09760) with dark soil; cluster of 7 slender reed-like green stalks rising from soil and unfurling into arching feathered chevron palm fronds (leaf #367A3D and #458D49, 12mm thick solid blades).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.98,
+      760.98,
+      1381.53
+    ],
+    "world_xyz_mm": [
+      760.98,
+      1381.53,
+      760.98
+    ],
+    "tris": 368,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_palm_parlor_basket.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

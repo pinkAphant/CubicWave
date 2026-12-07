@@ -1,0 +1,25 @@
+{
+  "id": "diner_pass_through_heatlamp",
+  "prompt": "Kitchen-to-server pass-through stainless double overshelf with heat lamps seated at z=0 (1800x420x740 mm): four chrome tubular posts supporting two brushed_steel (#C6CCD2) plate-warming shelves at z=360 and z=680, an aluminium ticket-grab rail across the front edge with white paper order-ticket tabs, and two underside copper (#C47442) heat-lamp shades emitting warm red-orange light (#FF6B35).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      421.0,
+      740.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      740.0,
+      421.0
+    ],
+    "tris": 544,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_pass_through_heatlamp.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "inst_dj_turntable_deck",
+  "prompt": "Club-standard heavy direct-drive DJ turntable deck (450 x 356 x 146 mm): matte brushed_steel (#A9B0B8) die-cast top deck over a thick black rubber (#22252A) isolation plinth at z=0, strobed aluminium platter holding a black glossy_plastic 12-inch vinyl record with orange center label, glowing red light (#FF3B30) strobe tower, large rectangular start/stop pad, chrome S-tonearm, and sliding right-edge tempo pitch fader on prismatic joint `pitch_fader_slide` (axis='Y', range=(-50, 50)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      146.0,
+      356.0,
+      450.0
+    ],
+    "world_xyz_mm": [
+      450.0,
+      146.0,
+      356.0
+    ],
+    "tris": 500,
+    "nodes": 19,
+    "joints": [
+      "pitch_fader_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_dj_turntable_deck.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

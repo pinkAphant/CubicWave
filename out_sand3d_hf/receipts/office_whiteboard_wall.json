@@ -1,0 +1,25 @@
+{
+  "id": "office_whiteboard_wall",
+  "prompt": "Large wall-mounted dry-erase office whiteboard (1800x90x1200 mm): brushed aluminium (#C4CCD2) mitered outer perimeter frame enclosing a crisp glossy ceramic (#F6F8F8) dry-erase writing board, full-width projecting aluminium bottom marker tray holding 4 chunky colored plastic marker cylinders (#1E2024, #D63228, #2468B8, #288A4C) and a black foam felt eraser block.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      90.0,
+      1200.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1200.0,
+      90.0
+    ],
+    "tris": 196,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_whiteboard_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

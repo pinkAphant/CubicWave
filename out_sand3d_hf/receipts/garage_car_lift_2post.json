@@ -1,0 +1,28 @@
+{
+  "id": "garage_car_lift_2post",
+  "prompt": "Heavy asymmetric 2-post hydraulic automotive car lift seated at z=0 (3360x1100x3620 mm): two massive bolted cobalt painted_metal (#1F5AA6) steel H-columns (280x360x3560 mm) standing on 520x520x30 mm floor anchor plates 2840 mm apart clear-span, bridged at z=3480..3620 by a bolted steel overhead cable crossbar with yellow rubber shutoff bar, side-mounted electric hydraulic pump motor & translucent white fluid reservoir tank on the right column, and TWO real vertical sliding steel lift carriages carrying twin telescoping swing arms with thick black rubber (#1D1F22) lift pads riding up and down via s3d.joint('lift_carriage_l', ..., kind='prismatic', axis='Z', range=(0, 1850)) and s3d.joint('lift_carriage_r', ..., kind='prismatic', axis='Z', range=(0, 1850)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1099.64,
+      3360.0,
+      3620.0
+    ],
+    "world_xyz_mm": [
+      3360.0,
+      3620.0,
+      1099.64
+    ],
+    "tris": 372,
+    "nodes": 11,
+    "joints": [
+      "lift_carriage_l",
+      "lift_carriage_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_car_lift_2post.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hol_xmas_tree_tabletop",
+  "prompt": "Charming 520 mm tabletop mini Christmas tree (280 x 280 x 520 mm): tapered burlap-tan fabric (#B5976E) wrapped ceramic pot base with red ribbon collar at z=0, short bark trunk, 3 stacked 10-gon deep-green leaf (#2A663F) pine cones studded with 12 bright red and gold glossy_plastic mini ornaments, topped by a chunky brass (#DFB24C) star.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      280.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      520.0,
+      280.0
+    ],
+    "tris": 632,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_xmas_tree_tabletop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

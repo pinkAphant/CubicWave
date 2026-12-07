@@ -1,0 +1,27 @@
+{
+  "id": "tech_boombox_retro",
+  "prompt": "Chunky 1980s portable stereo ghettoblaster boombox (520 x 160 x 290 mm): brushed_steel (#C4C9CF) and charcoal plastic (#262A30) body with twin large chrome-ringed circular woofer grilles flanking a central illuminated amber light (#F5C35A) radio tuner dial, top chunky carry handle bar, angled telescoping chrome antenna, top transport buttons, and hinged center cassette tape door on revolute joint `cassette_door_hinge` (axis='X', range=(-55, 0)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      290.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      290.0,
+      160.0
+    ],
+    "tris": 440,
+    "nodes": 16,
+    "joints": [
+      "cassette_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_boombox_retro.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

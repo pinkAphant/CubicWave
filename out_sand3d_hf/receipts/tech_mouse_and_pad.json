@@ -1,0 +1,25 @@
+{
+  "id": "tech_mouse_and_pad",
+  "prompt": "Desktop mouse and mousepad pair (260 x 220 x 52 mm): 10 mm thick rounded-corner charcoal fabric (#2D323A) desk mousepad seated at z=0 with a sculpted ergonomic white glossy_plastic (#EAECEF) computer mouse (66 x 118 x 42 mm) resting squarely on top with left/right button seam groove and black rubber (#222428) scroll wheel.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      52.0,
+      220.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      52.0,
+      220.0
+    ],
+    "tris": 152,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_mouse_and_pad.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

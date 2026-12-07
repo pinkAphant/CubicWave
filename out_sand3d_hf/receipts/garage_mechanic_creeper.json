@@ -1,0 +1,25 @@
+{
+  "id": "garage_mechanic_creeper",
+  "prompt": "Low rolling under-car mechanic creeper board seated at z=0 (440x1020x110 mm, dynamic prop ~6 kg): dark steel (#282C32) perimeter tube frame riding on 6 small black rubber casters, red padded leather (#C42C28) contoured torso deck cushion with raised thick padded headrest pillow at one end and twin side bolt trays.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      440.0,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      110.0,
+      1020.0
+    ],
+    "tris": 360,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_mechanic_creeper.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

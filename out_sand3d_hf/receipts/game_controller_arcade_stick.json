@@ -1,0 +1,25 @@
+{
+  "id": "game_controller_arcade_stick",
+  "prompt": "Heavy tabletop fighting-game arcade joystick controller box (340 x 220 x 126 mm): sloped dark painted_metal (#262A30) steel chassis flanked by chunky walnut (#6C4628) side cheeks, chrome (#DCE1E6) joystick shaft topped with a bright red glossy_plastic (#DC352E) 38 mm ball top on left, and 6 convex arcade buttons in two curved rows on right.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      126.0,
+      220.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      126.0,
+      220.0
+    ],
+    "tris": 232,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_controller_arcade_stick.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

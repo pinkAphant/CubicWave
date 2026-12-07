@@ -1,0 +1,25 @@
+{
+  "id": "statue_bronze_mayor_pointing",
+  "prompt": "Full-length standing bronze civic founder / mayor statue pointing dramatically skyward at z=0 (1320x1320x3250mm). Two-step octagonal concrete & marble monument plinth (d=1320, z=0..1180) with brass inscription tablet. Standing dark oxidized copper/brass faceted figure (z=1180..3250) in a long boxy overcoat, boots planted astride, left hand holding a rolled scroll tube, right arm extended forward-and-upward pointing across the plaza, topped with a jaunty faceted top hat. Materials: concrete, marble, copper, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1320.0,
+      1320.0,
+      3250.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      3250.0,
+      1320.0
+    ],
+    "tris": 276,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_mayor_pointing.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

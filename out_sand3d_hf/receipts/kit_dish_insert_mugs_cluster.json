@@ -1,0 +1,25 @@
+{
+  "id": "kit_dish_insert_mugs_cluster",
+  "prompt": "Open-air pre-arranged interior shelf mug cluster (400 x 240 x 104 mm, no enclosure): 6 chunky glazed ceramic coffee mugs (90 mm dia x 104 mm with D-handles) arranged in a lively 3x2 grid with varied handle rotations in crimson (#C93D33), mustard (#E5B342), teal (#3B8686), cream (#F3EFE5), cobalt (#2D5D91), and terracotta (#CD6F4B); every mug seated directly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      104.0,
+      240.0,
+      400.0
+    ],
+    "world_xyz_mm": [
+      400.0,
+      104.0,
+      240.0
+    ],
+    "tris": 684,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_dish_insert_mugs_cluster.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

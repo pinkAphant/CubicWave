@@ -1,0 +1,25 @@
+{
+  "id": "video_vhs_aisle_rack",
+  "prompt": "Double-sided 1990s video-rental VHS and DVD aisle display rack seated at z=0 (1500x660x1640 mm): dark navy painted_metal (#1C2E54) A-base and center spine with 4 angled lipped shelf rows per side densely stocked with upright chunky clamshell VHS tape boxes (30x115x195 mm) in punchy retro colors (#E63946, #F2C94C, #2ECC71, #3498DB, #F4F4EE, #22252A), crowned by a bold yellow-on-blue plastic (#F4C824) genre aisle topper plaque.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      1500.0,
+      1640.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1640.0,
+      660.0
+    ],
+    "tris": 1128,
+    "nodes": 94,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\video_vhs_aisle_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

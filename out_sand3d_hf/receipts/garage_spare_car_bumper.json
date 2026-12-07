@@ -1,0 +1,25 @@
+{
+  "id": "garage_spare_car_bumper",
+  "prompt": "Salvage front sedan bumper fascia resting at z=0 (1740x440x420 mm, dynamic loot prop ~11 kg): wrap-around matte charcoal plastic (#2C3036) molded C-profile bumper shell with chrome (#D4DCE0) top rub strip, central cut-out lower radiator intake grille bay with horizontal slats, license-plate plinth, and twin recessed amber fog-light pockets.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      444.0,
+      1740.0
+    ],
+    "world_xyz_mm": [
+      1740.0,
+      420.0,
+      444.0
+    ],
+    "tris": 128,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spare_car_bumper.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

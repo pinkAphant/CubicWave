@@ -1,0 +1,25 @@
+{
+  "id": "desk_binder_ring_upright",
+  "prompt": "Thick 3-ring office binder standing upright at z=0 (64 x 268 x 314 mm): angled wedge spine in navy plastic (#264A7A) with white spine label bar and chrome (#D8DDE3) finger-pull ring grommet, enclosing a recessed cream (#F2EFE6) paper block >=36 mm thick between twin 10 mm thick hard cover boards.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      64.0,
+      268.0,
+      314.0
+    ],
+    "world_xyz_mm": [
+      64.0,
+      314.0,
+      268.0
+    ],
+    "tris": 88,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_binder_ring_upright.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

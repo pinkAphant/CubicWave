@@ -1,0 +1,30 @@
+{
+  "id": "hall_tree_mudroom_cabinet",
+  "prompt": "Full-height entryway hall tree with coat hooks, bench drawers, and upper cabinets 1160x440x1980mm, front at -Y, floor z=0. Lower bench box (1160x440x480mm, oak #A67A4B seat deck at z=450..480 over painted birch #E4DDD0 base) cut with two real drawer cavities fitted with sliding shoe drawers via s3d.joint('bench_drawer_l'|'bench_drawer_r', d, kind='prismatic', axis='-Y', range=(0, 300)); beadboard-grooved vertical backboard (z=480..1580) with five double steel coat hooks at z=1420mm (steel #2E3237); upper overhead cabinet box (1160x320x400mm at z=1580..1980, clear interior 1100x280x340mm) closed by twin hinged doors via s3d.joint('upper_door_l'|'upper_door_r', door, kind='revolute', axis='-Z'/'Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      441.0,
+      1160.0,
+      1980.0
+    ],
+    "world_xyz_mm": [
+      1160.0,
+      1980.0,
+      441.0
+    ],
+    "tris": 348,
+    "nodes": 23,
+    "joints": [
+      "bench_drawer_l",
+      "bench_drawer_r",
+      "upper_door_l",
+      "upper_door_r"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hall_tree_mudroom_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

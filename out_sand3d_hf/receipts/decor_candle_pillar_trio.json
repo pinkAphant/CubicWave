@@ -1,64 +1,25 @@
 {
   "id": "decor_candle_pillar_trio",
   "prompt": "Cozy cluster of 3 staggered-height pillar candles (12-gon cream matte plastic #F4EDE0 wax, heights 200 mm, 155 mm, and 115 mm, diameters 68 mm) seated firmly on a 200 mm dia x 18 mm rimmed circular walnut (#664125) candle tray at z=0, each candle topped with a shallow recessed wax pool and a glowing golden teardrop flame light (#FFCA4B).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "tree_canopy_umbrella_cap_3x3",
-    "prop_log_chassis_3m"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\decor_candle_pillar_trio.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
-    "ok": false,
-    "stage": "sand3d_compile",
-    "problems": [
-      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\decor_candle_pillar_trio.py\", line 49, in build\n    s3d.emit(s3d.at(s3d.extrude(\"flame_0\", s3d.polygon(12, 42), 4, both=True), ry=90, x=-300, y=-280, z=194), FLAME_MAT, 0.9, 0.85, 1.15),\n    ^^^^^^^^\nAttributeError: module 'sand3d' has no attribute 'emit'. Did you mean: 'edit'?"
-    ]
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 1354,
-      "elapsed_sec": 25.85,
-      "tok_per_sec": 52.4,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\decor_candle_pillar_trio.py\", line 45, in build\n    s3d.emit(candle_t, \"light\", 1.0, 0.9, 0.8, 0.9)\n    ^^^^^^^^\nAttributeError: module 'sand3d' has no attribute 'emit'. Did you mean: 'edit'?"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 771,
-      "elapsed_sec": 14.68,
-      "tok_per_sec": 52.5,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: pool_0(6.0mm), pool_1(6.0mm), pool_2(6.0mm)",
-        "coplanar overlapping faces causing Z-fighting: candle_0 & candle_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly); candle_0 & pool_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); candle_1 & candle_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly); candle_1 & pool_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 900,
-      "elapsed_sec": 16.9,
-      "tok_per_sec": 53.3,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: flame_0(6.0mm), flame_1(6.0mm), flame_2(6.0mm)",
-        "coplanar overlapping faces causing Z-fighting: candle_0 & flame_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); candle_0 & candle_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); candle_0 & candle_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly); candle_1 & candle_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1216,
-      "elapsed_sec": 22.97,
-      "tok_per_sec": 52.9,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\decor_candle_pillar_trio.py\", line 49, in build\n    s3d.emit(s3d.at(s3d.extrude(\"flame_0\", s3d.polygon(12, 42), 4, both=True), ry=90, x=-300, y=-280, z=194), FLAME_MAT, 0.9, 0.85, 1.15),\n    ^^^^^^^^\nAttributeError: module 'sand3d' has no attribute 'emit'. Did you mean: 'edit'?"
-      ]
-    }
-  ]
+    "world_dims_sorted_mm": [
+      200.0,
+      200.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      200.0,
+      240.0,
+      200.0
+    ],
+    "tris": 368,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_candle_pillar_trio.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
 }

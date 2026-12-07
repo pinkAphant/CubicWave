@@ -1,0 +1,25 @@
+{
+  "id": "garage_steering_wheel_sport",
+  "prompt": "Lootable 3-spoke deep-dish aftermarket sport steering wheel seated at z=0 (360x120x360 mm, dynamic loot prop ~2.2 kg): matte-black rubber (#1E2024) grip torus (d=360, d_wire=34 mm, facets(16)) with a crisp red leather top-center stripe band, 3 angled slotted brushed aluminium (#C8D0D8) dish spokes converging on a central dark steel boss hub with a round yellow horn button.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      360.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      360.0,
+      120.0
+    ],
+    "tris": 616,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_steering_wheel_sport.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

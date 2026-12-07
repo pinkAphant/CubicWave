@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_ukulele",
+  "prompt": "Charming soprano ukulele seated upright on a tiny oak (#A97C4A) tabletop cradle stand at z=0 (210 x 160 x 560 mm): warm honey birch (#D8AE72) figure-8 body (64 mm deep) with recessed round sound hole, walnut bridge and fretboard, and 4 white plastic side tuning pegs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      159.5,
+      208.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      208.0,
+      560.0,
+      159.5
+    ],
+    "tris": 308,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_ukulele.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

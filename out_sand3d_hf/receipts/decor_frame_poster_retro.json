@@ -1,0 +1,25 @@
+{
+  "id": "decor_frame_poster_retro",
+  "prompt": "Large framed retro music/racing concert wall poster (620 x 28 x 920 mm): matte-black painted_metal (#23262B) slender box frame (22 mm face x 28 mm deep) housing a thick 16 mm dark navy (#1F3354) poster panel accented with bold diagonal crimson (#D83E35), cyan (#3BB5D8), and cream (#F2ECE0) Bauhaus graphic bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      28.0,
+      620.0,
+      920.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      920.0,
+      28.0
+    ],
+    "tris": 140,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_frame_poster_retro.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

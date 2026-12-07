@@ -1,0 +1,25 @@
+{
+  "id": "game_board_chess_open",
+  "prompt": "Open mid-game chunky chess board (420 x 420 x 92 mm): 22 mm thick walnut (#5C3B20) framed board with recessed alternating birch (#E2C99E) and walnut checkered tile grid, populated with 16 faceted 8-gon low-poly chess pieces (kings with cross caps, crowned queens, castellated rooks, faceted pawns in ivory ceramic #F3EEE2 and ebony walnut #2B211B) seated cleanly on board squares.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      90.0,
+      420.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      90.0,
+      420.0
+    ],
+    "tris": 1112,
+    "nodes": 66,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_board_chess_open.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

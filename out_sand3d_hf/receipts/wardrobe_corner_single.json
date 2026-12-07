@@ -1,0 +1,27 @@
+{
+  "id": "wardrobe_corner_single",
+  "prompt": "Pentagonal corner bedroom wardrobe 900x900x2000mm, perpendicular back walls along +X/+Y, angled 45-deg front opening facing -X/-Y, floor z=0. Oak carcass (oak #A57848) with 70mm toe kick, deep corner hanging interior fitted with angled chrome closet rod at z=1560mm and triangular upper hat shelf at z=1640mm. Single beveled-edge paneled door (580mm wide x 1860mm tall) with brushed_steel handle (brushed_steel #A4ACB2) hinges outward on the 45-deg front frame via s3d.joint('door_corner', door, kind='revolute', axis='-Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      900.0,
+      900.0,
+      2000.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      2000.0,
+      900.0
+    ],
+    "tris": 116,
+    "nodes": 6,
+    "joints": [
+      "door_corner"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wardrobe_corner_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

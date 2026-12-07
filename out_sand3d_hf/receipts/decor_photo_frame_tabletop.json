@@ -1,0 +1,27 @@
+{
+  "id": "decor_photo_frame_tabletop",
+  "prompt": "Standing tabletop 5x7 oak (#AD7F4C) desk photo frame tilted back 12 deg (164 x 110 x 214 mm): chamfered oak frame border, recessed pastel photo panel behind clear glass (#DCF0F4), and a hinged dark plastic (#2C3036) rear easel kick-leg propped behind at z=0 on revolute joint `easel_hinge` (axis='X', range=(0, 35)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      109.33,
+      164.0,
+      213.54
+    ],
+    "world_xyz_mm": [
+      164.0,
+      213.54,
+      109.33
+    ],
+    "tris": 96,
+    "nodes": 8,
+    "joints": [
+      "easel_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_photo_frame_tabletop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_electric_stand",
+  "prompt": "Classic double-cutaway electric guitar resting upright in a black steel (#24272B) A-frame floor stand at z=0 (420 x 360 x 1040 mm): contoured cherry-red glossy_plastic (#C82E29) solid body (>=42 mm thick) with cream pickguard, 3 brushed_steel pickup bars, volume knobs, birch (#DEC08E) neck with dark walnut fretboard and 6 chrome tuning pegs, plus a chunky dark leather (#342720) guitar strap looped cleanly across the horns.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      356.78,
+      420.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      1040.0,
+      356.78
+    ],
+    "tris": 720,
+    "nodes": 36,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_electric_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wild_alley_cat_walking",
+  "prompt": "Lithe blunt-faceted tuxedo alley cat mid-stride at z=0 (180x620x380mm). Four slender tapered black velvet legs with white paw socks stepped into a natural walk touching z=0, sleek arched black velvet torso with white fabric bib, long curved question-mark tail loft rising cleanly to z=380, small angular wedge head with bright green glossy_plastic eyes, pink nose dot, and sharp upright triangular ears. Materials: velvet, fabric, glossy_plastic, plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      380.0,
+      617.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      380.0,
+      617.0
+    ],
+    "tris": 336,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_alley_cat_walking.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

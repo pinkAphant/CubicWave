@@ -1,0 +1,25 @@
+{
+  "id": "tech_desktop_speakers_pair",
+  "prompt": "Pair of retro late-90s beige plastic (#DCD5C4) 2.0 computer speakers seated side by side at z=0 (each 100 x 124 x 194 mm, spaced cleanly at 280 mm overall width): slightly backward-tilted speaker enclosures with charcoal fabric (#3A3E45) front grille panels, lower power/volume chrome dial knob, and tiny green light (#35DF6A) power LED.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      122.0,
+      194.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      194.0,
+      122.0
+    ],
+    "tris": 100,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_desktop_speakers_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

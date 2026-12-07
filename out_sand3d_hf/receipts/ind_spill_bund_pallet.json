@@ -1,0 +1,25 @@
+{
+  "id": "ind_spill_bund_pallet",
+  "prompt": "Bright yellow 4-drum hazardous spill-containment bund pallet seated at z=0 (1320x1320x320 mm): thick chamfered safety-yellow plastic (#E8BC1E) containment sump tub with side forklift-pocket channels, topped flush with two ribbed matte-black plastic (#24282C) slatted floor deck grating panels.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      1320.0,
+      1320.0
+    ],
+    "world_xyz_mm": [
+      1320.0,
+      320.0,
+      1320.0
+    ],
+    "tris": 380,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_spill_bund_pallet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

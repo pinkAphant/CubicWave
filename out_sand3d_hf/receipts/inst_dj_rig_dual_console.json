@@ -1,0 +1,27 @@
+{
+  "id": "inst_dj_rig_dual_console",
+  "prompt": "Complete twin-turntable DJ battle console mounted inside an aluminium-trimmed black plastic (#22252A) flight coffin resting atop a heavy folding black steel (#2B2F36) Z-frame performance table at z=0 (1360 x 520 x 940 mm): two flanking direct-drive turntables loaded with glossy_plastic vinyl discs and tonearms, central 2-channel mixer with lit EQ meters and sliding horizontal crossfader on prismatic joint `crossfader_slide` (axis='X', range=(-38, 38)), plus a raised side laptop tray.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      940.0,
+      1360.0
+    ],
+    "world_xyz_mm": [
+      1360.0,
+      940.0,
+      520.0
+    ],
+    "tris": 312,
+    "nodes": 18,
+    "joints": [
+      "crossfader_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_dj_rig_dual_console.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

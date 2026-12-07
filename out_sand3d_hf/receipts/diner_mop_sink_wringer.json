@@ -1,0 +1,25 @@
+{
+  "id": "diner_mop_sink_wringer",
+  "prompt": "Commercial janitorial floor mop-basin sink paired with rolling yellow wringer bucket seated at z=0 (980x660x1020 mm): low white ceramic (#E8EAE4) curbed floor mop sink (600x600x260 mm, hollowed basin) with rear wall-mount chrome utility faucet, flanked by a bright yellow glossy_plastic (#F0C418) castered mop bucket with side press-wringer lever and a birch-handled mop leaning inside.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      656.0,
+      980.0,
+      1020.84
+    ],
+    "world_xyz_mm": [
+      980.0,
+      1020.84,
+      656.0
+    ],
+    "tris": 228,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_mop_sink_wringer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hol_gift_box_tall",
+  "prompt": "Tall wrapped holiday present box seated at z=0 (240 x 240 x 390 mm): deep emerald plastic (#276E48) tall box with stepped top-cap overhang, crisp white fabric (#F4F2EC) crisscross wrap bands, and a chunky multi-loop top bow plus tiny tilted white gift tag.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      240.0,
+      390.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      390.0,
+      240.0
+    ],
+    "tris": 228,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_gift_box_tall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

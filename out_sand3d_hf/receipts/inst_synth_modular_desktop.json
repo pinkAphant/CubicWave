@@ -1,0 +1,25 @@
+{
+  "id": "inst_synth_modular_desktop",
+  "prompt": "Angled tabletop analog polysynth groovebox seated at z=0 (560 x 300 x 114 mm): sloped brushed_steel (#363B42) wedge deck with walnut (#6A4326) side cheek panels, 32-key mini keyboard row along the front, 3 rows of chunky knurled black rubber (#23262A) synth knobs with colored caps, and glowing amber light (#FFB238) step-sequencer buttons.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      114.0,
+      300.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      114.0,
+      300.0
+    ],
+    "tris": 548,
+    "nodes": 35,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_synth_modular_desktop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "inst_studio_monitor_speaker",
+  "prompt": "Single nearfield studio reference monitor speaker seated on a 16 mm dark foam (#2B2E34) isolation pad at z=0 (230 x 280 x 350 mm): chamfered matte-black painted_metal (#22252A) rectangular acoustic enclosure with a recessed iconic golden-yellow plastic (#F0BE32) 150 mm woofer cone + dust cap, upper black tweeter waveguide recess, lower bass-reflex port slot, and tiny glowing white power LED.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      230.0,
+      284.0,
+      350.0
+    ],
+    "world_xyz_mm": [
+      230.0,
+      350.0,
+      284.0
+    ],
+    "tris": 322,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_studio_monitor_speaker.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

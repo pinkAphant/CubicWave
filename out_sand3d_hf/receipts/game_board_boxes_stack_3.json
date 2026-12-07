@@ -1,0 +1,25 @@
+{
+  "id": "game_board_boxes_stack_3",
+  "prompt": "Closet or game-shelf stack of 3 chunky rectangular family board game boxes seated flat at z=0..186 mm: bottom wide box in crimson plastic (#C6362E, 410 x 270 x 64 mm), middle box in royal navy (#284E8A, 380 x 260 x 62 mm, yaw +3 deg), top box in mustard gold (#DFA934, 340 x 250 x 60 mm, yaw -4 deg), each with stepped overhanging box-top lip.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      186.0,
+      279.53,
+      410.0
+    ],
+    "world_xyz_mm": [
+      410.0,
+      186.0,
+      279.53
+    ],
+    "tris": 72,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_board_boxes_stack_3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

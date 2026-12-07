@@ -1,0 +1,25 @@
+{
+  "id": "statue_fae_snail_rider_bronze",
+  "prompt": "Playful folklore bronze snail-and-sprite garden monument at z=0 (960x1420x1540mm). Hexagonal moss-trimmed concrete plinth (960x1420x420) bearing an oversized chunky faceted copper/brass snail with an 8-facet conical spiral shell and eye stalks, carrying a tiny hooded brass sprite holding an acorn-shaped warm light lantern aloft to z=1540. Materials: concrete, moss, copper, brass, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1420.0,
+      1540.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      1540.0,
+      1420.0
+    ],
+    "tris": 792,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_fae_snail_rider_bronze.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

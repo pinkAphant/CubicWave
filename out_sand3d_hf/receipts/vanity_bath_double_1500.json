@@ -1,0 +1,32 @@
+{
+  "id": "vanity_bath_double_1500",
+  "prompt": "Master bathroom 1500mm double-sink marble-top vanity 1520x540x940mm, front at -Y, floor z=0. Painted crisp white birch cabinet with recessed plinth (birch #EFECE6): left and right under-sink cabinets (each 560x480x690mm clear) each fitted with twin shaker doors via s3d.joint('door_l1'|'door_l2'|'door_r1'|'door_r2', d, kind='revolute', axis='-Z'/'Z', range=(0, 100)); center 320mm stack fitted with two deep sliding drawers via s3d.joint('drawer_c1'|'drawer_c2', dr, kind='prismatic', axis='-Y', range=(0, 360)). Marble counter + 90mm backsplash (marble #EAE7E0, counter top z=850mm) carved with two rectangular undermount ceramic bowls (440x310x130mm) and dual chrome faucets (chrome #D0D7DE).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      540.0,
+      940.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      1520.0,
+      940.0,
+      540.0
+    ],
+    "tris": 428,
+    "nodes": 16,
+    "joints": [
+      "door_l1",
+      "door_l2",
+      "door_r1",
+      "door_r2",
+      "drawer_c1",
+      "drawer_c2"
+    ],
+    "physics_joints": 6,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\vanity_bath_double_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "decor_rubber_duck_classic",
+  "prompt": "Iconic bright canary-yellow glossy_plastic (#F7CF2E) classic bath rubber duck (110 x 134 x 122 mm, 12-gon): plump flat-bottomed oval body seated at z=0 with upturned wedge tail and raised sculpted wing bosses, round head sphere fused onto the chest, protruding flat orange glossy_plastic (#F07824) duck bill, and twin black bead eyes.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      123.0,
+      134.0
+    ],
+    "world_xyz_mm": [
+      110.0,
+      123.0,
+      134.0
+    ],
+    "tris": 322,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_rubber_duck_classic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bodega_price_check_kiosk",
+  "prompt": "Wall-mounted supermarket aisle barcode price-checker terminal (240x160x320 mm): beveled red glossy_plastic (#C9322B) enclosure with recessed glowing cyan light (#4CC9F0) LCD readout screen on the upper half and an angled lower dark-glass (#202428) barcode scan window with a glowing red light (#FF2828) laser line.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      240.0,
+      320.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      320.0,
+      160.0
+    ],
+    "tris": 64,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_price_check_kiosk.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

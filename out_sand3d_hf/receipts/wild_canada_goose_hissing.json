@@ -1,0 +1,25 @@
+{
+  "id": "wild_canada_goose_hissing",
+  "prompt": "Territorial urban park Canada goose lunging forward with lowered hissing neck at z=0 (280x760x620mm). Dark rubber webbed feet planted wide at z=0, bulky grey-brown leather/fabric torso with white rump patch and slightly raised warning wing blades, long glossy-black velvet S-curved neck thrust aggressively forward, unmistakable white fabric chinstrap band under the cheek, and open flat black bill. Materials: rubber, leather, fabric, velvet.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      620.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      620.0,
+      760.0
+    ],
+    "tris": 200,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_canada_goose_hissing.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

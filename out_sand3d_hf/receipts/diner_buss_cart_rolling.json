@@ -1,0 +1,25 @@
+{
+  "id": "diner_buss_cart_rolling",
+  "prompt": "3-shelf stainless restaurant bussing and dish cart seated at z=0 (880x500x940 mm): tubular brushed_steel (#C4CCD2) end-handle frame on 4 rubber caster wheels with three lipped stainless shelves at z=200, z=520, and z=840 carrying two chunky grey plastic (#646B73) hollowed bus tubs stacked with white ceramic plate blocks.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      500.0,
+      880.0,
+      940.0
+    ],
+    "world_xyz_mm": [
+      880.0,
+      940.0,
+      500.0
+    ],
+    "tris": 404,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_buss_cart_rolling.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

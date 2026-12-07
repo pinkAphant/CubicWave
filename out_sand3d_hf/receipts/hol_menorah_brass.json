@@ -1,0 +1,25 @@
+{
+  "id": "hol_menorah_brass",
+  "prompt": "Classic nine-branched brass (#DBAE4E) candelabra menorah (310 x 96 x 280 mm): stepped oval brass pedestal foot at z=0, central stem rising to the elevated shamash cup, four symmetrical U-arched brass branch arms left and right (>=10 mm thick), holding 9 chunky cobalt-blue and white plastic wax candles topped with tiny glowing amber light (#FFD25A) flame cones.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      96.0,
+      280.0,
+      310.0
+    ],
+    "world_xyz_mm": [
+      310.0,
+      280.0,
+      96.0
+    ],
+    "tris": 580,
+    "nodes": 42,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_menorah_brass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

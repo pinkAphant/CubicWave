@@ -1,0 +1,25 @@
+{
+  "id": "wild_owl_swooping",
+  "prompt": "Silent night-glide faceted barn/horned owl swooping with wide rounded plank wings (1160x520x240mm, mount_surface air). Stout cream-and-walnut mottled 8-facet body pitched gently downward, trailing fanned tail wedge, twin extended clawed talons reaching slightly forward, broad blunt-tipped faceted wings spanning 1160mm, flat heart-shaped cream facial disc with large staring dark glossy eyes, and hooked beak. Materials: fabric, leather, birch, walnut, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      520.0,
+      1160.0
+    ],
+    "world_xyz_mm": [
+      1160.0,
+      240.0,
+      520.0
+    ],
+    "tris": 164,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_owl_swooping.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

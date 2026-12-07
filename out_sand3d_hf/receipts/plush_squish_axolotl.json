@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_axolotl",
+  "prompt": "Chunky faceted marshmallow oval bubblegum-pink axolotl squishy plushie (290 x 230 x 250 mm, 12-gon): soft pastel-pink velvet (#F2A8C2) plump oval body with paler cream-pink belly patch, 6 thick coral-magenta velvet (#E65A8A) feathery gill plumes radiating 3 per cheek, stubby rounded side flippers, glossy black bead eyes, and a flat finned tail nub behind.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      230.0,
+      250.0,
+      290.0
+    ],
+    "world_xyz_mm": [
+      290.0,
+      250.0,
+      230.0
+    ],
+    "tris": 440,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_axolotl.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

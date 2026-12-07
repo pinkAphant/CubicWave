@@ -1,0 +1,28 @@
+{
+  "id": "c12_win_wall_picture_flank_3x3",
+  "prompt": "C12 3000x240x3000 mm signature American rambler front living-room picture window wall seated at z=0: sage `pine` (#95a193) wall framing a generous 2280x1500 mm aperture at z=850..2350 mm with white `birch` (#f4f2ec) casing and projecting sill, large 1240x1420 mm fixed center `glass` (#9ed0ec) picture pane, flanked by two 460x1420 mm real outward-swinging hinged casement vent sashes (`s3d.joint('flank_casement_l_hinge', vent_l, kind='revolute', axis='Z', range=(-90, 0))` and `s3d.joint('flank_casement_r_hinge', vent_r, kind='revolute', axis='Z', range=(0, 90))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      240.0
+    ],
+    "tris": 228,
+    "nodes": 11,
+    "joints": [
+      "flank_casement_l_hinge",
+      "flank_casement_r_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_picture_flank_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

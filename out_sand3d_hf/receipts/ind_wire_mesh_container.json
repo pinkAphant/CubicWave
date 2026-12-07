@@ -1,0 +1,27 @@
+{
+  "id": "ind_wire_mesh_container",
+  "prompt": "Industrial galvanized wire-mesh bulk parts stillage cage seated at z=0 (1200x1000x960 mm): heavy channel brushed_steel (#A4ACB4) 4-foot stackable fork-entry base supporting 14 mm spaced steel grid walls on three sides filled partway with grey industrial cast parts, and a real front half-height drop-down mesh access gate hinged at mid-height via s3d.joint('drop_gate_hinge', ..., kind='revolute', axis='X', range=(0, 165)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      1000.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      960.0,
+      1000.0
+    ],
+    "tris": 648,
+    "nodes": 48,
+    "joints": [
+      "drop_gate_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_wire_mesh_container.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

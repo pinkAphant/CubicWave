@@ -1,0 +1,25 @@
+{
+  "id": "kit_flatware_place_setting",
+  "prompt": "Complete single-seat dining place setting cluster (440 x 310 x 38 mm): 10 mm thick woven fabric (#C8B79E) rectangular placemat seated at z=0 supporting a centered 260 mm cream ceramic (#F5F1E8) dinner plate, chunky brushed_steel (#D0D5DB) fork on the left, butter knife and soup spoon on the right, and folded navy fabric (#2C4364) napkin tucked beside the fork; every piece physically contacts the placemat (>=10 mm thick).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      38.0,
+      310.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      38.0,
+      310.0
+    ],
+    "tris": 312,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_flatware_place_setting.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

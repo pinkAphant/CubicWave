@@ -1,0 +1,27 @@
+{
+  "id": "tech_monitor_flat_24",
+  "prompt": "Clean 24-inch flat LCD desktop monitor (560 x 190 x 410 mm): weighted brushed_steel (#B8BEC4) rectangular desk foot and angled upright neck column supporting a matte-black plastic (#23262B) 28 mm thick display panel with recessed glossy glass (#1C242E) screen face and status LED on revolute joint `tilt_hinge` (axis='X', range=(-10, 22)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      190.0,
+      410.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      410.0,
+      190.0
+    ],
+    "tris": 60,
+    "nodes": 3,
+    "joints": [
+      "tilt_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_monitor_flat_24.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

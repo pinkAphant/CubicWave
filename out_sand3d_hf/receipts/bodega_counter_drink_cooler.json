@@ -1,0 +1,27 @@
+{
+  "id": "bodega_counter_drink_cooler",
+  "prompt": "Countertop energy-drink single-door glass chiller seated at z=0 (480x500x760 mm): dark painted_metal (#1F242B) shell hollowed at front with s3d.cut() (cavity 400x400x560 mm), glowing light (#E6F6FF) inner strip, 3 chrome (#CCD2D8) wire shelves carrying slim neon-green and cyan glossy_plastic can cylinders (facets(8)), backlit top fascia header, and a framed glass (#DDF0F4, opacity=0.28) front door hinged on the front-left jamb via s3d.joint('mini_cooler_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      500.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      760.0,
+      500.0
+    ],
+    "tris": 448,
+    "nodes": 19,
+    "joints": [
+      "mini_cooler_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_counter_drink_cooler.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

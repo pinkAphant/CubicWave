@@ -1,0 +1,25 @@
+{
+  "id": "tech_vr_kit_docked",
+  "prompt": "Complete docked VR headset and twin motion controllers kit seated on a unified walnut (#6B4527) and brushed_steel (#C4C9CF) charging cradle slab (280 x 260 x 24 mm at z=0): central angled visor stand holding the glossy_plastic (#EFF1F5) VR headset and black foam cushion, flanked left and right by socket cradles holding both ringed VR motion controllers with tiny glowing cyan light (#38D9F5) charge indicators.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      168.0,
+      260.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      168.0,
+      260.0
+    ],
+    "tris": 400,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_vr_kit_docked.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kit_dish_insert_pantry_cans",
+  "prompt": "Open-air pre-arranged pantry shelf dry-goods cluster (520 x 260 x 300 mm, no enclosure): tall yellow cereal box (200 x 72 x 300 mm) on left, two tall glass (#D5ECEF) pasta and rice canisters with walnut stoppers in center, and a 2-tier stack of 4 colorful soup cans (red, green, gold) on right; every bottom unit seated at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      300.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      300.0,
+      260.0
+    ],
+    "tris": 516,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_dish_insert_pantry_cans.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

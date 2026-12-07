@@ -1,0 +1,27 @@
+{
+  "id": "dormer_gable_single_1800",
+  "prompt": "Metric 1800x2100x1850 mm pitched-roof single gable dormer seated at z=0: angled-bottom sage `pine` (#95a193) cheek walls tailored to nest on a 6:12 roof slope, front wall framing a clear 840x1050 mm window opening with white `birch` (#f3f0e8) casing, fixed upper glazed sash + real vertically sliding lower `birch`/`glass` (#a4d5f0) sash (`s3d.joint('dormer_sash_slide', lower_sash, kind='prismatic', axis='Z', range=(0, 460))`), and a crisp 6:12 charcoal `painted_metal` (#373e45) mini-gable roof.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1800.11,
+      1852.89,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      1800.11,
+      1852.89,
+      2100.0
+    ],
+    "tris": 248,
+    "nodes": 17,
+    "joints": [
+      "dormer_sash_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dormer_gable_single_1800.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

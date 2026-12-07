@@ -1,0 +1,25 @@
+{
+  "id": "bar_pub_stool_backrest",
+  "prompt": "High tavern walnut and leather bar stool with backrest seated at z=0 (460x480x1040 mm): four tapered walnut (#5B3822) legs linked by square stretchers with a brass (#D4A446) front kick-plate strip, padded cognac leather (#8C4A28) seat cushion at z=740, and angled walnut backrest uprights with curved leather lumbar pad rising to z=1040.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      480.0,
+      1040.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      1040.0,
+      480.0
+    ],
+    "tris": 168,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_pub_stool_backrest.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

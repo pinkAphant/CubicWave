@@ -1,0 +1,25 @@
+{
+  "id": "statue_marble_dolphin_pair",
+  "prompt": "Coastal plaza sculpture of twin arching marble dolphins leaping around a wave pillar at z=0 (1380x1380x2180mm). Octagonal stepped concrete & marble fountain plinth (d=1380, z=0..560), twin symmetric curved lofted marble dolphins rising tail-first from sculpted water-foam swirls at z=560 and meeting beak-to-beak beneath a brass maritime compass sphere at z=2180. Materials: concrete, marble, water, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1380.0,
+      1380.0,
+      2180.0
+    ],
+    "world_xyz_mm": [
+      1380.0,
+      2180.0,
+      1380.0
+    ],
+    "tris": 520,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_marble_dolphin_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

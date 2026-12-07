@@ -1,0 +1,25 @@
+{
+  "id": "tech_webcam_clip",
+  "prompt": "Chunky pill-shaped desktop streaming webcam seated on its folded weighted rubber (#26292E) clip foot at z=0 (96 x 68 x 76 mm): dark plastic (#2E323A) capsule head with recessed brushed_steel (#C4C9CF) lens ring, convex dark glass (#1A2430) eye, and tiny glowing green light (#32E06B) active LED.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      68.0,
+      76.0,
+      96.0
+    ],
+    "world_xyz_mm": [
+      96.0,
+      76.0,
+      68.0
+    ],
+    "tris": 112,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_webcam_clip.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

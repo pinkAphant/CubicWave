@@ -1,0 +1,28 @@
+{
+  "id": "tech_desk_lamp_architect",
+  "prompt": "Classic counterbalanced painted_metal (#2E5A4C dark emerald) architect desk lamp (200 x 360 x 480 mm): weighted stepped circular base (190 mm dia x 32 mm at z=0) with push switch, angled lower parallel bar arm connected via revolute joint `arm_hinge` (axis='X', range=(-35, 35)) to the upper arm, and a 12-gon conical lamp shade enclosing a glowing warm bulb light (#FFE09E) on revolute joint `shade_hinge` (axis='X', range=(-45, 45)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      360.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      200.0,
+      480.0,
+      360.0
+    ],
+    "tris": 336,
+    "nodes": 6,
+    "joints": [
+      "arm_hinge",
+      "shade_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_desk_lamp_architect.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

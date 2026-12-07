@@ -1,0 +1,29 @@
+{
+  "id": "medicine_cabinet_triview",
+  "prompt": "Tri-view three-door mirrored bathroom medicine cabinet 1080x160x740mm, wall back at +Y, front at -Y. Three-bay painted_metal cabinet box (painted_metal #EEF0F1, three interior bays each 336x115x700mm with two interior shelves giving 220mm clear vertical tiers). Three hinged beveled mirror doors (each 356x24x740mm, glass #D6E4EC) so side doors angle inward for side-view grooming: s3d.joint('mirror_door_l', door_l, kind='revolute', axis='Z', range=(0, 100)), s3d.joint('mirror_door_c', door_c, kind='revolute', axis='-Z', range=(0, 100)), s3d.joint('mirror_door_r', door_r, kind='revolute', axis='-Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      740.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      1080.0,
+      740.0,
+      160.0
+    ],
+    "tris": 204,
+    "nodes": 10,
+    "joints": [
+      "mirror_door_c",
+      "mirror_door_l",
+      "mirror_door_r"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\medicine_cabinet_triview.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

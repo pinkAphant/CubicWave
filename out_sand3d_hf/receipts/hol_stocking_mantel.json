@@ -1,0 +1,25 @@
+{
+  "id": "hol_stocking_mantel",
+  "prompt": "Plush knit fireplace holiday stocking (220 x 74 x 440 mm): chunky L-shaped crimson velvet (#C42B2D) boot sock with contrasting cream velvet (#F4F0E6) heel and toe caps, plump white fold-over top cuff, and a sturdy hanging fabric loop at the top rear corner.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      74.0,
+      221.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      221.0,
+      440.0,
+      74.0
+    ],
+    "tris": 296,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_stocking_mantel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

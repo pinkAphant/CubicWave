@@ -1,0 +1,27 @@
+{
+  "id": "fire_escape_drop_ladder_3m",
+  "prompt": "Metric 850x520x3200 mm lower-storey counterweighted sliding dark `steel` (#2b3036) fire-escape drop ladder seated at z=0: fixed wall-mounted twin vertical steel guide channels with cast `steel` (#454c54) counterweight block, and a sliding 520 mm wide 11-rung `steel` escape ladder moving vertically inside the guides via `s3d.joint('fire_ladder_drop', ladder_leaf, kind='prismatic', axis='Z', range=(-1600, 0))`.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      850.0,
+      3200.0
+    ],
+    "world_xyz_mm": [
+      850.0,
+      3200.0,
+      520.0
+    ],
+    "tris": 228,
+    "nodes": 7,
+    "joints": [
+      "fire_ladder_drop"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fire_escape_drop_ladder_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

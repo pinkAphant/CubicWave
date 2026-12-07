@@ -1,0 +1,25 @@
+{
+  "id": "bodega_convex_security_mirror",
+  "prompt": "Wall-mounted wide-angle convex bodega security mirror (520x260x520 mm): square painted_metal (#2A2D32) mounting flange with articulated 180 mm steel offset arm supporting a faceted dome chrome (#E0E6EC) reflective mirror dish (d=500, h=110 mm, facets(16)) rimmed by a chunky black rubber (#1B1D20) bumper gasket.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      520.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      520.0,
+      260.0
+    ],
+    "tris": 260,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_convex_security_mirror.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

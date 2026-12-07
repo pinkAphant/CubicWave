@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_spiral_tri_ccw_3m",
+  "prompt": "C12 exact 3000 mm equilateral-triangle counter-clockwise mirror spiral timber staircase seated at z=0 (exact height 1500*sqrt(3)=2598.076 mm): central 220 mm octagonal `walnut` (#5e3c24) newel column at triangle centroid, 15 individual pie-wedge `oak` (#be8f58) treads climbing 240 degrees counter-clockwise (200 mm rise each to z=3000 mm) with outer `birch` (#efeae0) balusters and `walnut` rail segments so twin triangle towers mirror symmetrically.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2598.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      2598.0
+    ],
+    "tris": 520,
+    "nodes": 42,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_spiral_tri_ccw_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

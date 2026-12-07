@@ -1,0 +1,25 @@
+{
+  "id": "game_controller_dual_analog",
+  "prompt": "Classic Kolmo horned dual-analog gamepad controller (158 x 102 x 56 mm) in charcoal plastic (#262A30): twin angled cylindrical grip horns, center bridge housing, dual domed black rubber (#1A1D21) analog thumbsticks, cross D-pad on left, 4 colored glossy_plastic action buttons on right, and chunky twin shoulder bumper bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      56.0,
+      101.95,
+      158.05
+    ],
+    "world_xyz_mm": [
+      158.05,
+      56.0,
+      101.95
+    ],
+    "tris": 288,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_controller_dual_analog.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

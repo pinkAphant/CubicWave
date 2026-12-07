@@ -1,0 +1,27 @@
+{
+  "id": "laundry_soap_vending_machine",
+  "prompt": "Wall-mounted 4-column laundromat detergent box vending dispenser (560x260x880 mm): cream painted_metal (#E6E0D0) rectangular steel box hollowed inside with 4 vertical detergent-box columns visible behind a small glass preview strip, 4 chrome pull-knobs and coin slots along the mid fascia, lower box pickup chute pocket, and a hinged front reload service door via s3d.joint('soap_reload_door', ..., kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      560.0,
+      880.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      880.0,
+      260.0
+    ],
+    "tris": 196,
+    "nodes": 6,
+    "joints": [
+      "soap_reload_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_soap_vending_machine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

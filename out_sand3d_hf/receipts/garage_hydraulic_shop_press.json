@@ -1,0 +1,27 @@
+{
+  "id": "garage_hydraulic_shop_press",
+  "prompt": "20-ton red steel H-frame floor hydraulic shop press seated at z=0 (820x620x1860 mm): bolted twin-channel crimson painted_metal (#C42A24) vertical frame columns on wide flanged floor feet with pin-height holes, adjustable horizontal twin-beam bolster press bed at z=860 holding two steel arbor plates, top crosshead supporting a red hydraulic bottle jack + pressure gauge and a real vertically sliding press ram plate via s3d.joint('press_ram_slide', ..., kind='prismatic', axis='-Z', range=(0, 180)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      620.0,
+      820.0,
+      1860.0
+    ],
+    "world_xyz_mm": [
+      820.0,
+      1860.0,
+      620.0
+    ],
+    "tris": 408,
+    "nodes": 23,
+    "joints": [
+      "press_ram_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_hydraulic_shop_press.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

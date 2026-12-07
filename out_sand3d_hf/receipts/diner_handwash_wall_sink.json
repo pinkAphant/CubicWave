@@ -1,0 +1,25 @@
+{
+  "id": "diner_handwash_wall_sink",
+  "prompt": "Compact wall-mounted commercial brushed_steel kitchen handwash basin (460x420x560 mm): brushed_steel (#C4CCD2) bowl hollowed with s3d.cut() featuring high side splash guards, rear backsplash wall plate, chrome gooseneck faucet with twin wrist-blade handles, underside chrome P-trap pipe, and a white plastic wall soap dispenser box mounted on the splash.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      460.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      560.0,
+      420.0
+    ],
+    "tris": 184,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_handwash_wall_sink.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

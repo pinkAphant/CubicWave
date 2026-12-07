@@ -1,82 +1,25 @@
 {
   "id": "bodega_wet_floor_cone",
   "prompt": "Folded-open safety-yellow wet-floor caution A-frame sign seated at z=0 (310x340x630 mm, dynamic prop ~1.4 kg): two opposing tilted 14 mm-thick glossy_plastic (#F2C418) trapezoidal sign boards meeting at a top carry-handle cutout ridge with dark painted_metal (#1F2226) triangular caution-icon relief plaques on both faces.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bodega_wet_floor_cone.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      320.0,
-      604.59,
-      727.04
+      310.0,
+      339.58,
+      631.69
     ],
     "world_xyz_mm": [
-      604.59,
-      727.04,
-      320.0
+      310.0,
+      631.69,
+      339.58
     ],
-    "tris": 44,
+    "tris": 132,
     "nodes": 5,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "world sorted extents [320.0, 604.59, 727.04] mm != target [310.0, 340.0, 630.0] mm (tol 150.0 mm)",
-      "thin sub-8mm part(s) require >=10mm thickness: caution_relief(4.0mm), caution_relief_r(4.0mm)",
-      "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-302.3..302.3, y=-164.0..150.0, z=0.0..138.9 mm): carry_handle(x=-32..32, y=-170..-132, z=679..727), caution_relief(x=-27..-2, y=-168..-149, z=677..681), caution_relief_r(x=7..49, y=-168..-149, z=677..681)"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_wet_floor_cone.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 772,
-      "elapsed_sec": 13.87,
-      "tok_per_sec": 55.6,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: relief(6.0mm), relief.001(6.0mm)",
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-155.0..155.0, y=-170.0..170.0, z=0.0..14.0 mm): handle(x=-3..99, y=-186..-148, z=544..592), relief(x=-10..20, y=-6..0, z=533..567), relief.001(x=-20..10, y=-6..0, z=533..567)"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 657,
-      "elapsed_sec": 11.87,
-      "tok_per_sec": 55.4,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: relief(4.0mm), relief.001(4.0mm)",
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-155.0..155.0, y=-169.7..156.9, z=0.0..261.6 mm): handle(x=-62..62, y=-188..-150, z=672..720), relief(x=-27..7, y=-4..0, z=661..695), relief.001(x=-7..27, y=-4..0, z=661..695)",
-        "coplanar overlapping faces causing Z-fighting: relief & relief.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1052,
-      "elapsed_sec": 19.02,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: caution_relief(6.0mm)",
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-155.0..155.0, y=150.0..164.0, z=0.0..34.0 mm): carry_handle(x=-32..32, y=-21..21, z=616..664), caution_relief(x=-25..5, y=-21..9, z=640..646), caution_relief#island1(x=12..42, y=-11..19, z=640..646), sign_board_l(x=-155..155, y=-164..-150, z=34..68)"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1012,
-      "elapsed_sec": 18.32,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "world sorted extents [320.0, 604.59, 727.04] mm != target [310.0, 340.0, 630.0] mm (tol 150.0 mm)",
-        "thin sub-8mm part(s) require >=10mm thickness: caution_relief(4.0mm), caution_relief_r(4.0mm)",
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-302.3..302.3, y=-164.0..150.0, z=0.0..138.9 mm): carry_handle(x=-32..32, y=-170..-132, z=679..727), caution_relief(x=-27..-2, y=-168..-149, z=677..681), caution_relief_r(x=7..49, y=-168..-149, z=677..681)"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

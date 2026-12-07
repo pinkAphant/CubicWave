@@ -1,0 +1,28 @@
+{
+  "id": "post_parcel_drop_cabinet",
+  "prompt": "Indoor postal parcel and stamped-letter drop chute cabinet seated at z=0 (680x640x1340 mm): postal-blue painted_metal (#224B8E) heavy steel body with red-and-white stripe band, hollowed interior parcel vault, top-front angled pull-down brushed_steel mail hopper chute hinged via s3d.joint('parcel_hopper_flap', ..., kind='revolute', axis='X', range=(0, 65)), and a rear/lower hinged clerk retrieval door via s3d.joint('clerk_access_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      642.0,
+      680.0,
+      1340.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      1340.0,
+      642.0
+    ],
+    "tris": 144,
+    "nodes": 10,
+    "joints": [
+      "clerk_access_door",
+      "parcel_hopper_flap"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\post_parcel_drop_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

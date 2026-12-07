@@ -1,0 +1,28 @@
+{
+  "id": "bank_safety_deposit_wall",
+  "prompt": "Bank vault modular safety-deposit lockbox wall nest seated at z=0 (1200x580x2000 mm): heavy matte steel (#343840) cabinet body faced with a grid of recessed brushed_steel (#C4CCD2) and brass (#D4A446) dual-key lockbox faceplates (12 mm beveled grooves) plus TWO genuinely hollowed hero deposit compartments with pull-out black steel bond tins inside closed by real hinged steel box doors via s3d.joint('box_door_upper', ..., kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('box_door_lower', ..., kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      1200.0,
+      2000.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      2000.0,
+      580.0
+    ],
+    "tris": 540,
+    "nodes": 43,
+    "joints": [
+      "box_door_lower",
+      "box_door_upper"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bank_safety_deposit_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

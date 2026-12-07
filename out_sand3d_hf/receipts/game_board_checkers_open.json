@@ -1,0 +1,25 @@
+{
+  "id": "game_board_checkers_open",
+  "prompt": "Open retro red-and-black checkers game board (380 x 380 x 48 mm): 18 mm thick birch (#D6B484) bordered board with crimson (#C4322A) and charcoal (#23262A) alternating square tiles, populated with 12 chunky 34 mm dia x 12 mm thick red and black glossy_plastic checker discs including one stacked double-high king.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      48.0,
+      380.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      48.0,
+      380.0
+    ],
+    "tris": 500,
+    "nodes": 33,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_board_checkers_open.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

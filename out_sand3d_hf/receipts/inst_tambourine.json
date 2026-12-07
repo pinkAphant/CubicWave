@@ -1,0 +1,25 @@
+{
+  "id": "inst_tambourine",
+  "prompt": "Chunky birch (#D9B582) frame acoustic tambourine lying flat at z=0 (260 mm dia x 56 mm, 16-gon): thick cylindrical birch shell hoop (20 mm wall) topped with a taut cream leather (#EFE6D2) drumhead and ringed with 8 evenly spaced notched rim slots housing paired chunky brass (#E0B44A) jingle cymbal discs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      56.0,
+      260.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      56.0,
+      260.0
+    ],
+    "tris": 364,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_tambourine.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

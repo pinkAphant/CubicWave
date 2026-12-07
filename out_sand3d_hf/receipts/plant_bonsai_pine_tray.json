@@ -1,0 +1,25 @@
+{
+  "id": "plant_bonsai_pine_tray",
+  "prompt": "Sculpted miniature Japanese-style pine Bonsai tree in shallow oval glazed tray 360x260x380mm, base z=0 for shelf, console, or coffee table. Low rectangular-oval footed ceramic bonsai tray (280x200x68mm, ceramic #2F4F66) filled with mossy soil mound (moss #4F7842) and two small decorative rocks (rock #7A7D80); S-curved leaning gnarled bark trunk (d=42..22mm, bark #5C3F2B) splitting into three swept branches each capped with crisp flattened faceted pine-needle cloud pads (leaf #2D6136).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      360.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      380.0,
+      260.0
+    ],
+    "tris": 492,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_bonsai_pine_tray.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

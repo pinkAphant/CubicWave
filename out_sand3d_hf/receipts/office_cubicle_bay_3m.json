@@ -1,0 +1,28 @@
+{
+  "id": "office_cubicle_bay_3m",
+  "prompt": "C12 3 m L-shaped office cubicle workstation bay seated at z=0 (3000x1600x1560 mm): 3-sided modular cool-grey fabric (#8A929A) acoustic partition walls framed in aluminium (#6E767E) trim, wrap-around birch (#DAC29A) corner desktop at z=720..760 with dark cable-pass grommets, under-desk grey steel file pedestal with a real sliding drawer via s3d.joint('pedestal_drawer', ..., kind='prismatic', axis='-Y', range=(0, 340)), and a wall-hung overhead steel binder hutch closed by an upward-flipping steel door via s3d.joint('overhead_bin_flap', ..., kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1560.0,
+      1602.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1560.0,
+      1602.0
+    ],
+    "tris": 200,
+    "nodes": 11,
+    "joints": [
+      "overhead_bin_flap",
+      "pedestal_drawer"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_cubicle_bay_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

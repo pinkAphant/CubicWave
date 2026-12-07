@@ -1,0 +1,25 @@
+{
+  "id": "wild_fox_trotting",
+  "prompt": "Sleek blunt-faceted red fox trotting stealthily at z=0 (260x1020x480mm). Four slim black-velvet-socked tapered legs stepped cleanly at z=0, lean burnt-orange leather/fabric body with crisp white bib chest, sharp triangular diamond head with long narrow wedge muzzle, dark nose tip, tall black-backed triangular ears, and an oversized straight-streaming bushy faceted orange tail ending in a bright white tip cone along -Y. Materials: leather, fabric, velvet, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      480.0,
+      1021.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      480.0,
+      1021.0
+    ],
+    "tris": 324,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_fox_trotting.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

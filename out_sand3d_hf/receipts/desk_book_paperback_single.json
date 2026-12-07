@@ -1,0 +1,25 @@
+{
+  "id": "desk_book_paperback_single",
+  "prompt": "Chunky trade paperback novel lying flat at z=0 (138 x 208 x 30 mm): matte teal plastic (#2C7B88) wraparound cover with bold mustard (#E5B53E) cover graphic band and recessed warm-cream (#EFE8D8) trimmed page block.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      30.0,
+      138.0,
+      208.0
+    ],
+    "world_xyz_mm": [
+      138.0,
+      30.0,
+      208.0
+    ],
+    "tris": 60,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_book_paperback_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

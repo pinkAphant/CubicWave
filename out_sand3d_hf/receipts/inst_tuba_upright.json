@@ -1,0 +1,25 @@
+{
+  "id": "inst_tuba_upright",
+  "prompt": "Chunky concert brass (#DFB246) upright tuba standing boldly bell-up on its broad flat-trimmed bottom bow ring at z=0 (520 x 460 x 1020 mm, 12-gon): massive coiled tapered brass horn loop expanding smoothly into a 440 mm wide flared bell overhead, nested inner tuning branches, and a front 3-piston chrome-capped valve cluster.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      520.0,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      1020.0,
+      460.0
+    ],
+    "tris": 552,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_tuba_upright.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

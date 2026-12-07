@@ -1,0 +1,25 @@
+{
+  "id": "tech_wifi_router",
+  "prompt": "Chunky dual-band Wi-Fi router (240 x 160 x 170 mm): chamfered matte-black plastic (#25282E) horizontal box (240 x 150 x 44 mm at z=0) with cobalt-blue accent bevel, front strip of 4 glowing cyan light (#38D9F5) status LEDs, and 4 thick 12 mm articulated paddle antennas rising neatly along the rear edge.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      159.0,
+      170.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      170.0,
+      159.0
+    ],
+    "tris": 120,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_wifi_router.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

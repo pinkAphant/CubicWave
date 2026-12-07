@@ -1,0 +1,29 @@
+{
+  "id": "garage_tool_cart_2drawer",
+  "prompt": "Compact matte-black mechanic rolling service tool cart seated at z=0 (780x460x960 mm): charcoal painted_metal (#262A30) 4-post angle frame on 4 casters with lower deep open parts shelf (z=140..220), side chrome push bar and spray-can caddy, upper hollowed drawer chest with 2 real sliding drawers via s3d.joint('cart_drawer_1', ..., kind='prismatic', axis='-Y', range=(0, 320)) and s3d.joint('cart_drawer_2', ..., kind='prismatic', axis='-Y', range=(0, 320)), plus a top tool tray covered by a flip-up lid hinged via s3d.joint('cart_top_lid', ..., kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      461.0,
+      780.0,
+      960.0
+    ],
+    "world_xyz_mm": [
+      780.0,
+      960.0,
+      461.0
+    ],
+    "tris": 560,
+    "nodes": 33,
+    "joints": [
+      "cart_drawer_1",
+      "cart_drawer_2",
+      "cart_top_lid"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_tool_cart_2drawer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "c12_win_wall_double_hung_twin_3x3",
+  "prompt": "C12 3000x240x3000 mm mulled twin double-hung front window wall seated at z=0: sage `pine` (#95a193) siding piers and lintel framing a wide 2040x1500 mm twin aperture split by a 100 mm central white `birch` (#f4f2ec) mullion post, fixed upper glazed sashes, and twin real vertically sliding lower glazed sashes (`s3d.joint('twin_sash_l_slide', sash_l, kind='prismatic', axis='Z', range=(0, 640))` and `s3d.joint('twin_sash_r_slide', sash_r, kind='prismatic', axis='Z', range=(0, 640))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      240.0
+    ],
+    "tris": 324,
+    "nodes": 19,
+    "joints": [
+      "twin_sash_l_slide",
+      "twin_sash_r_slide"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_wall_double_hung_twin_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

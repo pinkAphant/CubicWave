@@ -1,0 +1,27 @@
+{
+  "id": "inst_trombone_stand",
+  "prompt": "Polished brass (#E2B84A) tenor slide trombone supported upright on a tripod black steel (#24272B) bell peg stand at z=0 (360 x 360 x 1180 mm, 12-gon): flared brass bell and upper tuning bow locked onto the stand, paired with the long parallel U-shaped brass hand-slide tubing (>=14 mm dia tubes) telescoping along prismatic joint `slide_prismatic` (axis='Z', range=(0, 320)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      358.0,
+      358.0,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      358.0,
+      1180.0,
+      358.0
+    ],
+    "tris": 540,
+    "nodes": 16,
+    "joints": [
+      "slide_prismatic"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_trombone_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

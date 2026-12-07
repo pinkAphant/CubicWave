@@ -1,0 +1,25 @@
+{
+  "id": "bodega_neon_open_sign",
+  "prompt": "Window-or-wall-mounted glowing neon OPEN sign (680x90x360 mm): matte-black painted_metal (#1B1D20) backing transformer frame box (620x40x300 mm) with twin top chrome hanging chains, framed by a chunky 16 mm square cyan light (#22E5FF) perimeter neon border tube standing off on dark rubber standoffs, spelling bold geometric O-P-E-N block letters built from 16 mm glowing red-orange light (#FF4B2B) bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      90.0,
+      360.0,
+      680.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      360.0,
+      90.0
+    ],
+    "tris": 312,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_neon_open_sign.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "garage_wheel_rim_steel",
+  "prompt": "Lootable stamped grey-steel utilitarian spare wheel rim seated at z=0 (420x180x420 mm, dynamic loot prop ~9.5 kg): heavy dark-grey painted_metal (#565C64) stepped outer rim barrel (d=420, depth=180 mm, facets(14)) with dished central face pierced by 8 circular ventilation holes via s3d.hole() around a 5-bolt center hub ring.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      417.36,
+      417.36
+    ],
+    "world_xyz_mm": [
+      417.36,
+      417.36,
+      180.0
+    ],
+    "tris": 534,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_wheel_rim_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

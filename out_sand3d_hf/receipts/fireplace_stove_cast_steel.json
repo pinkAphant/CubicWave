@@ -1,0 +1,27 @@
+{
+  "id": "fireplace_stove_cast_steel",
+  "prompt": "Freestanding cast-steel parlor stove with hinged glass firebox door and vertical flue pipe 680x580x1480mm, front at -Y, floor z=0. Square concrete hearth pad (680x580x40mm at z=0..40, concrete #686B70); four splayed steel stub legs (z=40..180mm, steel #26292D); beveled firebox body (560x480x620mm at z=180..800, steel #2B2F34) hollowed with real fire chamber containing two split bark logs (bark #5D402C) and ember bed (light #FF581A); vertical 12-facet stovepipe flue collar + stack (d=150mm, z=800..1480mm, s3d.facets(12)). Front cast-steel door frame with inset heat-glass pane (glass #D8C7A8, opacity 0.4) and brass turn latch (brass #CFA13E) hinges via s3d.joint('firebox_door', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      580.0,
+      680.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      1480.0,
+      580.0
+    ],
+    "tris": 348,
+    "nodes": 16,
+    "joints": [
+      "firebox_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fireplace_stove_cast_steel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

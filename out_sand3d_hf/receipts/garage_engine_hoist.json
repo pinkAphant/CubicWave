@@ -1,0 +1,27 @@
+{
+  "id": "garage_engine_hoist",
+  "prompt": "Red 2-ton folding hydraulic shop engine hoist cherry-picker seated at z=0 (1060x1680x1640 mm): splayed heavy square-tube crimson painted_metal (#C92A24) outrigger legs riding on 6 dark steel swivel casters (d=90 mm, facets(10)), angled upright mast post with diagonal gusset braces, long cylindrical hydraulic ram piston with manual pump lever, and an inclined telescoping box-section boom arm with forged dark steel (#34383E) dangling chain links and engine hook hinged on the mast top pivot via s3d.joint('boom_lift_hinge', ..., kind='revolute', axis='X', range=(-15, 45)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1060.0,
+      1638.7,
+      1680.55
+    ],
+    "world_xyz_mm": [
+      1060.0,
+      1638.7,
+      1680.55
+    ],
+    "tris": 384,
+    "nodes": 16,
+    "joints": [
+      "boom_lift_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_engine_hoist.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

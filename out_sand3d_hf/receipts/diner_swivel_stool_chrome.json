@@ -1,0 +1,27 @@
+{
+  "id": "diner_swivel_stool_chrome",
+  "prompt": "Classic chrome diner counter swivel stool seated at z=0 (420x420x760 mm): four splayed chrome (#DCE2E8) tubular legs braced by a torus chrome foot ring (d=360, d_wire=18 mm, facets(14)) at z=260, topped by a plump circular crimson leather (#C8282B) ribbed vinyl cushion (d=380, h=110 mm, facets(14)) with a crisp white leather piping band rotating freely via s3d.joint('stool_swivel', ..., kind='revolute', axis='Z', range=(-180, 180)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      418.0,
+      418.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      418.0,
+      760.0,
+      418.0
+    ],
+    "tris": 748,
+    "nodes": 11,
+    "joints": [
+      "stool_swivel"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_swivel_stool_chrome.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "diner_ice_maker_bin",
+  "prompt": "Commercial under-counter stainless cube ice maker seated at z=0 (760x740x980 mm): brushed_steel (#C2C8CE) cabinet on 4 black plastic legs (z=0..140) with lower slatted compressor intake grille, hollowed top insulated ice-storage well filled with faceted translucent snow (#EAF6FA) ice mound, and a sloped black plastic (#24282E) lift-up bin door with horizontal handle hinged via s3d.joint('ice_bin_door', ..., kind='revolute', axis='X', range=(0, 85)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      760.0,
+      980.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      980.0,
+      740.0
+    ],
+    "tris": 268,
+    "nodes": 15,
+    "joints": [
+      "ice_bin_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_ice_maker_bin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

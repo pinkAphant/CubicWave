@@ -1,0 +1,28 @@
+{
+  "id": "c12_dormer_shed_double_3000",
+  "prompt": "C12 3000x2200x1750 mm full-bay contemporary shed-roof attic dormer seated at z=0: sage `pine` (#95a193) sloped cheek walls, low-slope 2:12 charcoal `painted_metal` (#373e45) roof cap with white `birch` fascia, and front wall framing twin side-by-side 960x1050 mm clear window openings each fitted with a real vertically sliding lower glazed sash (`s3d.joint('dormer_win_l_slide', sash_l, kind='prismatic', axis='Z', range=(0, 440))` and `s3d.joint('dormer_win_r_slide', sash_r, kind='prismatic', axis='Z', range=(0, 440))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1750.0,
+      2200.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1750.0,
+      2200.0
+    ],
+    "tris": 228,
+    "nodes": 15,
+    "joints": [
+      "dormer_win_l_slide",
+      "dormer_win_r_slide"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_dormer_shed_double_3000.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

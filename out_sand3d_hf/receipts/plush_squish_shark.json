@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_shark",
+  "prompt": "Chunky faceted marshmallow oval friendly shark squishy plushie (260 x 230 x 260 mm, 12-gon): slate-blue velvet (#6B8FA8) plump egg body with white velvet (#F4F6F8) belly patch, curved wedge dorsal fin on the crown, twin chubby side pectoral flippers, stubby rear tail fin, and a cute jagged white toothy grin band.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      231.0,
+      260.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      260.0,
+      231.0
+    ],
+    "tris": 336,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_shark.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

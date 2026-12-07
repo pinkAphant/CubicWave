@@ -1,0 +1,25 @@
+{
+  "id": "bodega_open_chiller_case",
+  "prompt": "Open-front refrigerated grab-and-go dairy and sandwich multideck chiller seated at z=0 (1800x820x1980 mm): explicitly open-aperture cabinet (no front doors) with dark-grey painted_metal (#32373E) outer shell and protective side glass (#DDF0F4, opacity=0.35) cheek wings, lower compressor base at z=0..380 with stainless bumper rail, overhanging canopy header with warm-white light (#FFF8E8) downstrip, and 4 tiered brushed_steel shelves stocked with chunky plastic milk cartons and triangle sandwich wedge packs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      1800.0,
+      1980.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1980.0,
+      820.0
+    ],
+    "tris": 452,
+    "nodes": 43,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_open_chiller_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

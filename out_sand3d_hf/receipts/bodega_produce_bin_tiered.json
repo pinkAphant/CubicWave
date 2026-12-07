@@ -1,0 +1,25 @@
+{
+  "id": "bodega_produce_bin_tiered",
+  "prompt": "Slanted 2-tier supermarket produce display table seated at z=0 (1800x950x1080 mm): dark-steel (#2D3136) skirted base with pine (#C89D66) side trim planks, two opposing tilted display decks divided into 6 open crate bins packed with low-poly faceted fruit mounds (red apples #C9302C, oranges #E87A24, green limes #5CA832, yellow lemons #F0CE36 using facets(8)), crowned by a central black painted_metal price-board rail.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      950.0,
+      1080.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1080.0,
+      950.0
+    ],
+    "tris": 996,
+    "nodes": 47,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_produce_bin_tiered.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

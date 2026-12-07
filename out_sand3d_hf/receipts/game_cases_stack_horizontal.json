@@ -1,0 +1,25 @@
+{
+  "id": "game_cases_stack_horizontal",
+  "prompt": "Casual tabletop flat stack of 5 chunky disc game cases (each 190 x 136 x 16 mm) stacked from z=0 to z=86 mm with playful +/-6 deg Z yaw offsets per case in bold cobalt (#2A5FB5), crimson (#C93832), charcoal (#2B2E34), teal (#32868A), and amber (#DF9A2B) glossy_plastic.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      86.0,
+      150.48,
+      196.77
+    ],
+    "world_xyz_mm": [
+      196.77,
+      86.0,
+      150.48
+    ],
+    "tris": 60,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_cases_stack_horizontal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

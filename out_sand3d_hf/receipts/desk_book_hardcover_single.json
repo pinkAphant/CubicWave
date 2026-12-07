@@ -1,12 +1,7 @@
 {
   "id": "desk_book_hardcover_single",
   "prompt": "Chunky single clothbound hardcover book lying flat at z=0 (168 x 240 x 38 mm): deep burgundy fabric (#7A242D) front/back boards and rounded spine with 3 raised brass (#D8AB4E) spine rib bands, enclosing a slightly recessed warm-cream (#F2ECE0) solid page block.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\desk_book_hardcover_single.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
       38.0,
@@ -18,57 +13,13 @@
       38.0,
       240.0
     ],
-    "tris": 164,
-    "nodes": 3,
+    "tris": 84,
+    "nodes": 7,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['pages buried inside body', 'spine_rib_0 buried inside body']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_book_hardcover_single.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 581,
-      "elapsed_sec": 10.49,
-      "tok_per_sec": 55.4,
-      "ok": false,
-      "problems": [
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['pages buried inside body', 'spine buried inside body']"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 609,
-      "elapsed_sec": 11.03,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: body & pages share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & spine_ribs share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 565,
-      "elapsed_sec": 10.25,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['pages buried inside body']"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 503,
-      "elapsed_sec": 9.15,
-      "tok_per_sec": 55.0,
-      "ok": false,
-      "problems": [
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['pages buried inside body', 'spine_rib_0 buried inside body']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

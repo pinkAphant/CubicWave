@@ -1,0 +1,25 @@
+{
+  "id": "tech_alarm_clock_digital",
+  "prompt": "Retro 1980s bedside LED digital clock radio (168 x 104 x 76 mm): walnut (#6D4729) veneer outer sleeve wrapping a matte-black plastic (#23262A) angled front face with dark glass (#1A1D22) display window, chunky glowing red light (#FF3329) 7-segment digit bars inside, wide silver top snooze bar, and side speaker louver slots.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      76.0,
+      104.0,
+      168.0
+    ],
+    "world_xyz_mm": [
+      168.0,
+      76.0,
+      104.0
+    ],
+    "tris": 132,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_alarm_clock_digital.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

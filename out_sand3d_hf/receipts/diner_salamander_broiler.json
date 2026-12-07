@@ -1,0 +1,27 @@
+{
+  "id": "diner_salamander_broiler",
+  "prompt": "Wall-mounted commercial stainless infrared salamander broiler (900x480x460 mm): explicitly open-front brushed_steel (#C2C8CE) cooking hood with top glowing orange light (#FF6B2B) ceramic broiler emitter bar, side heat-control knobs, drip tray floor, and a pull-out chrome wire broiling grate riding on s3d.joint('broiler_rack_slide', ..., kind='prismatic', axis='-Y', range=(0, 260)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      480.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      460.0,
+      480.0
+    ],
+    "tris": 284,
+    "nodes": 9,
+    "joints": [
+      "broiler_rack_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_salamander_broiler.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

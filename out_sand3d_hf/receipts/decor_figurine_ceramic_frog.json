@@ -1,0 +1,25 @@
+{
+  "id": "decor_figurine_ceramic_frog",
+  "prompt": "Glossy emerald ceramic (#368A57) seated decorative frog figurine (144 x 152 x 140 mm, 12-gon) perched cleanly atop a thick notched leaf-green ceramic (#5C9E54) lily-pad coaster base at z=0, with tucked haunches, upright front legs, cream belly, and twin proud golden-eyed brow bumps.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      144.0,
+      150.61
+    ],
+    "world_xyz_mm": [
+      144.0,
+      140.0,
+      150.61
+    ],
+    "tris": 296,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_figurine_ceramic_frog.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

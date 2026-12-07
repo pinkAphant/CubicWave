@@ -1,0 +1,28 @@
+{
+  "id": "bed_king_headboard_storage",
+  "prompt": "King oak bookcase-headboard bed with bare mattress 2080x2260x1140mm, headboard at +Y, floor z=0. Solid oak platform frame (2040x2060x300mm at z=0..300, oak #A37648) with bare chamfered king mattress (1930x2030x260mm at z=300..560, fabric #ECE8E0, top z=560mm). Deep 220mm storage headboard at +Y (2080x220x1140mm) with center open book/clock cubby (860x180x240mm clear at z=820..1060) flanked by left and right closed bedside cubbies (each 520x180x240mm clear) with hinged drop-front doors via s3d.joint('headboard_door_l'|'headboard_door_r', d, kind='revolute', axis='-X', range=(0, 90)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1140.0,
+      2080.0,
+      2260.0
+    ],
+    "world_xyz_mm": [
+      2080.0,
+      1140.0,
+      2260.0
+    ],
+    "tris": 132,
+    "nodes": 5,
+    "joints": [
+      "headboard_door_l",
+      "headboard_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bed_king_headboard_storage.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

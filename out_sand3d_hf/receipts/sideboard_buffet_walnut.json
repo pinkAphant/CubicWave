@@ -1,0 +1,31 @@
+{
+  "id": "sideboard_buffet_walnut",
+  "prompt": "Mid-century walnut dining sideboard buffet with sliding doors and three center drawers 1620x460x820mm, front at -Y, floor z=0, serving top z=820mm. Four splayed walnut legs (z=0..180mm, walnut #5B3B22); wide carcass (1620x460x640mm at z=180..820): center 480mm column with 3 sliding linen/flatware drawers via s3d.joint('drawer_1'..'drawer_3', kind='prismatic', axis='-Y', range=(0, 320)); flanking left and right 520mm dish cabinets (2 clear 285mm shelves each) closed by grooved sliding walnut doors via s3d.joint('door_slide_l', dl, kind='prismatic', axis='X', range=(0, 480)) and s3d.joint('door_slide_r', dr, kind='prismatic', axis='-X', range=(0, 480)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      460.0,
+      820.0,
+      1620.0
+    ],
+    "world_xyz_mm": [
+      1620.0,
+      820.0,
+      460.0
+    ],
+    "tris": 312,
+    "nodes": 18,
+    "joints": [
+      "door_slide_l",
+      "door_slide_r",
+      "drawer_1",
+      "drawer_2",
+      "drawer_3"
+    ],
+    "physics_joints": 5,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sideboard_buffet_walnut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

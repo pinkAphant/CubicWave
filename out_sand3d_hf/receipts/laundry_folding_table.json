@@ -1,0 +1,25 @@
+{
+  "id": "laundry_folding_table",
+  "prompt": "Heavy laundromat island clothes-folding table seated at z=0 (1800x820x860 mm): welded grey painted_metal (#4B525A) tubular steel H-frame base with lower basket-storage rail bars at z=200, thick chamfered birch (#DCC094) laminate folding top at z=810..860 wrapped by a dark rubber (#22252A) impact bumper rim.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      860.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      860.0,
+      820.0
+    ],
+    "tris": 180,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_folding_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "desk_bookends_pair_loaded",
+  "prompt": "Pair of heavy cream marble (#E8E3D9) stepped geometric L-bookends flanking and clamping 5 upright varied-height hardcover books cleanly in between (320 x 176 x 256 mm overall), all bases seated at z=0 with direct side-to-side contact.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      178.0,
+      256.0,
+      320.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      256.0,
+      178.0
+    ],
+    "tris": 192,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_bookends_pair_loaded.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

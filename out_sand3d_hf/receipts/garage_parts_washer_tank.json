@@ -1,0 +1,27 @@
+{
+  "id": "garage_parts_washer_tank",
+  "prompt": "Red recirculating garage solvent parts-washer tank seated at z=0 (780x560x940 mm): four angle-steel red painted_metal (#C62B24) legs with lower drip shelf supporting a deeply hollowed red steel wash tub (760x520x280 mm) fitted with a perforated brushed_steel work grate, side solvent pump housing, curved chrome flexible rinse nozzle, and a safety lid hinged along the back edge via s3d.joint('washer_lid_hinge', ..., kind='revolute', axis='X', range=(0, 88)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      780.0,
+      940.0
+    ],
+    "world_xyz_mm": [
+      780.0,
+      940.0,
+      560.0
+    ],
+    "tris": 192,
+    "nodes": 11,
+    "joints": [
+      "washer_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_parts_washer_tank.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

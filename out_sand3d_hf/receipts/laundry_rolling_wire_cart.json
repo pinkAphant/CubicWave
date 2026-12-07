@@ -1,0 +1,25 @@
+{
+  "id": "laundry_rolling_wire_cart",
+  "prompt": "Laundromat rolling chrome wire basket cart with overhead garment-hanger rack seated at z=0 (680x540x1740 mm): dark rubber (#1D1F22) 4-caster base frame supporting an open-ribbed chrome (#D2D8DE) wire basket tub (660x500x320 mm at z=460..780) lined with folded blue and coral fabric (#4B7CB0, #D86A5A) laundry bundles, plus twin tubular chrome uprights arching over the top at z=1740 as a hanger bar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      540.0,
+      680.0,
+      1740.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      1740.0,
+      540.0
+    ],
+    "tris": 520,
+    "nodes": 38,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_rolling_wire_cart.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

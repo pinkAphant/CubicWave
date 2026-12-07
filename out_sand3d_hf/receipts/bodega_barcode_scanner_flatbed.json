@@ -1,0 +1,25 @@
+{
+  "id": "bodega_barcode_scanner_flatbed",
+  "prompt": "Countertop bi-optic flatbed barcode scanner and produce weigh platen seated at z=0 (360x320x110 mm): dark grey painted_metal (#3A3E44) beveled plinth (360x320x50 mm), brushed_steel (#BCC4CC) top weigh plate at z=50..66 with recessed dark glass (#26343C) laser scan window, and a vertical rear hooded tower (260x80x110 mm) with glowing red light (#FF3030) scan emitter slit.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      320.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      110.0,
+      320.0
+    ],
+    "tris": 124,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_barcode_scanner_flatbed.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

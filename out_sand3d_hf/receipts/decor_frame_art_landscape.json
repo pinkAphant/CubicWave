@@ -1,0 +1,25 @@
+{
+  "id": "decor_frame_art_landscape",
+  "prompt": "Chunky gallery-framed horizontal landscape art piece (720 x 36 x 520 mm): mitered walnut (#664125) perimeter frame (38 mm face width x 36 mm deep), cream matte plastic (#F2EDE2) backing mat (>=12 mm thick), and bold stepped low-poly modernist horizon relief blocks in cobalt sky (#3C74A8), warm terracotta hills (#D16C4B), and a glowing amber sun disc (#F2B642).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      36.0,
+      520.0,
+      720.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      520.0,
+      36.0
+    ],
+    "tris": 136,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_frame_art_landscape.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

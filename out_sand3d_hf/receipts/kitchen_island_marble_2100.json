@@ -1,0 +1,32 @@
+{
+  "id": "kitchen_island_marble_2100",
+  "prompt": "Large 2100mm marble-top breakfast-bar kitchen island 2100x960x900mm, cabinet doors at -Y, 320mm overhang for 3 bar stools along +Y, floor z=0, counter top z=900mm. White veined marble slab countertop (2100x960x45mm at z=855..900, marble #ECE9E2) supported on a 640mm-deep cream birch island base (birch #E8E2D6) with paneled end pilasters and 100mm toe kick. Three 640mm bays each containing an upper sliding utensil drawer (s3d.joint('drawer_1'..'drawer_3', kind='prismatic', axis='-Y', range=(0, 380))) above a hinged lower cupboard door (s3d.joint('door_1'..'door_3', kind='revolute', axis='-Z', range=(0, 105)), clear interior shelf height 260mm x2 per bay).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      900.0,
+      960.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      2100.0,
+      900.0,
+      960.0
+    ],
+    "tris": 264,
+    "nodes": 16,
+    "joints": [
+      "door_1",
+      "door_2",
+      "door_3",
+      "drawer_1",
+      "drawer_2",
+      "drawer_3"
+    ],
+    "physics_joints": 6,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kitchen_island_marble_2100.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "plant_pothos_hanging_ceiling",
+  "prompt": "Hanging trailing Pothos vine in suspended ceramic bowl with macrame-style cords 380x380x1080mm, ceiling hook at top z=1080mm, vine tips hang down to z=0. Brass ceiling hook ring (brass #CCA03D) with four thick taut braided-look fabric suspension cords (d=12mm, fabric #DFD5C3) descending to cradle a rounded cream ceramic pot (d=220mm h=180mm at z=460..640, ceramic #EFEAE0, soil #3E2B1E); dense leafy crown at pot rim sending 7 stepped trailing vine stems cascading 280..460mm below the pot with 10mm-thick heart-shaped leaves (leaf #478C3E and #73AB4B) physically bridged along each vine.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      380.0,
+      1077.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      1077.0,
+      380.0
+    ],
+    "tris": 692,
+    "nodes": 34,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plant_pothos_hanging_ceiling.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

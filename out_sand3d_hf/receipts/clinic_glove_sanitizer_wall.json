@@ -1,0 +1,25 @@
+{
+  "id": "clinic_glove_sanitizer_wall",
+  "prompt": "Wall-mounted clinic triple glove-box holder and hand-sanitizer dispenser station (480x130x420 mm): white painted_metal (#EFF2F0) open wire-rack bracket holding 3 stacked teal-and-white plastic exam-glove cartons (small/medium/large) with recessed pull slots, mounted alongside a white plastic automatic sanitizer dispenser with clear reservoir window and drip tray.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      420.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      420.0,
+      130.0
+    ],
+    "tris": 176,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_glove_sanitizer_wall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

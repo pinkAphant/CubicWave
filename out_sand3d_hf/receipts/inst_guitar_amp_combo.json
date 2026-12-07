@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_amp_combo",
+  "prompt": "Vintage tweed guitar vacuum-tube combo amplifier standing on 4 rubber feet at z=0 (580 x 280 x 500 mm): chamfered tan woven fabric (#C8A972) enclosure with dark leather (#3A271C) corner guards and top strap handle, recessed oxblood fabric (#6E2E2B) speaker grille cloth with brass logo bar, and top chrome (#D8DDE3) control panel loaded with 6 chicken-head knobs, toggle switches, and a glowing ruby pilot light (#FF3B30).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      500.0,
+      580.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      500.0,
+      280.0
+    ],
+    "tris": 412,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_amp_combo.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

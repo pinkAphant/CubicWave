@@ -1,71 +1,27 @@
 {
   "id": "kit_french_press",
   "prompt": "Countertop glass (#D5EBF0) French press coffee maker (110 mm dia x 230 mm) wrapped in a chunky chrome (#D8DDE3) base ring, top collar, and 3 vertical cage ribs (>=10 mm wide), black plastic (#222528) handle on +X, domed lid, and vertical chrome plunger rod + top knob on prismatic joint `plunger_slide` (axis='Z', range=(-90, 0)).",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "prop_nightstand",
-    "prop_filing_cabinet"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_french_press.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      245.0,
-      292.0,
-      305.0
+      110.0,
+      150.0,
+      230.0
     ],
     "world_xyz_mm": [
-      305.0,
-      292.0,
-      245.0
+      150.0,
+      230.0,
+      110.0
     ],
-    "tris": 1296,
-    "nodes": 2,
+    "tris": 340,
+    "nodes": 11,
     "joints": [
       "plunger_slide"
     ],
     "physics_joints": 1,
-    "preview_png": null,
-    "problems": [
-      "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-55.0..55.0, y=-100.0..100.0, z=0.0..292.0 mm): body_glass#island1(x=-50..50, y=103..137, z=110..140), body_glass#island2(x=-15..15, y=133..145, z=274..286), body_glass#island3(x=135..145, y=-100..100, z=20..220), body_glass#island4(x=240..250, y=-100..100, z=20..220)",
-      "coplanar overlapping faces causing Z-fighting: body_glass & plunger_rod share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_french_press.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 930,
-      "elapsed_sec": 18.12,
-      "tok_per_sec": 51.3,
-      "ok": false,
-      "problems": [
-        "D:\\CubicWave\\out_sand3d_hf\\kit_french_press.py:35: MissedCut: hole: no tool cuts into 'lid' \u2014 they miss it, or only touch it (its box (-55, 60, 210) .. (55, 170, 230); the tools' (-52, -52, -252.318) .. (52, 52, 712.318))\n  lid = s3d.hole(lid, 104)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\kit_french_press.py\", line 44, in build\n    s3d.joint(\"plunger_slide\", plunger, kind=\"prismatic\", axis=\"Z\", range=(-90, 0))\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: joint() missing 1 required positional argument: 'on'"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 934,
-      "elapsed_sec": 17.73,
-      "tok_per_sec": 52.7,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: body_base & body_glass share coplanar outer plane (offset one face by >=4mm or trim cleanly); body_collar & body_lid share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 945,
-      "elapsed_sec": 17.83,
-      "tok_per_sec": 53.0,
-      "ok": false,
-      "problems": [
-        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-55.0..55.0, y=-100.0..100.0, z=0.0..292.0 mm): body_glass#island1(x=-50..50, y=103..137, z=110..140), body_glass#island2(x=-15..15, y=133..145, z=274..286), body_glass#island3(x=135..145, y=-100..100, z=20..220), body_glass#island4(x=240..250, y=-100..100, z=20..220)",
-        "coplanar overlapping faces causing Z-fighting: body_glass & plunger_rod share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

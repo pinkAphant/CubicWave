@@ -1,0 +1,25 @@
+{
+  "id": "hol_xmas_tree_bare",
+  "prompt": "Unadorned 1.85 m indoor holiday pine tree ready for decorating (1040 x 1040 x 1850 mm): dark steel (#2A2E34) cross-foot stand at z=0, exposed lower bark (#5E3F27) trunk cylinder, and 5 stacked overlapping faceted 10-gon evergreen leaf (#2A633E) needle-tier cones tapering neatly to a natural pointed crown.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1040.0,
+      1040.0,
+      1850.0
+    ],
+    "world_xyz_mm": [
+      1040.0,
+      1850.0,
+      1040.0
+    ],
+    "tris": 340,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_xmas_tree_bare.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

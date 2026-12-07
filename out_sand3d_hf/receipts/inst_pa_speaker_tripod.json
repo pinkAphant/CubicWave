@@ -1,0 +1,25 @@
+{
+  "id": "inst_pa_speaker_tripod",
+  "prompt": "Rugged live-sound trapezoidal PA loudspeaker mounted high on a heavy steel (#24272B) tripod floor stand at z=0 (720 x 720 x 1720 mm): splayed tubular legs with center collar, vertical mast, and chunky molded black plastic (#2A2D33) speaker enclosure featuring dark painted_metal perforated-look front grille, recessed horn tweeter silhouette, and molded side carry handles.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      717.18,
+      722.0,
+      1720.0
+    ],
+    "world_xyz_mm": [
+      722.0,
+      1720.0,
+      717.18
+    ],
+    "tris": 412,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_pa_speaker_tripod.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "inst_xylophone_concert",
+  "prompt": "Tabletop trapezoidal birch (#D6B27E) concert xylophone (620 x 320 x 120 mm): tapered open resonator box frame seated at z=0 topped with 12 graduated-length chunky dark walnut (#6A3E24) tone bars (each >=14 mm thick) resting on black felt strips, with two birch-handled rubber-ball mallets resting cleanly across the bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      320.0,
+      620.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      120.0,
+      320.0
+    ],
+    "tris": 380,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_xylophone_concert.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

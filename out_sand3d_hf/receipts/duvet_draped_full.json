@@ -1,0 +1,25 @@
+{
+  "id": "duvet_draped_full",
+  "prompt": "Separate draped puffy comforter/duvet for a full bed 1560x1600x340mm, turned-down head edge at +Y, skirt hangs to z=0. Hollow overhanging saddle shell (45mm puffy baffled top layer at z=255..340mm with subtle 12mm box-stitch grid ribs, gently rippling 35mm side/foot drape skirts hanging along +/-X and -Y, fabric #9E5141) with a soft turned-down cream sheet fold along +Y (fabric #EFE9DF).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      1560.0,
+      1600.0
+    ],
+    "world_xyz_mm": [
+      1560.0,
+      340.0,
+      1600.0
+    ],
+    "tris": 96,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\duvet_draped_full.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

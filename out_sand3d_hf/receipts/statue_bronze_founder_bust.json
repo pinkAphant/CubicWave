@@ -1,0 +1,25 @@
+{
+  "id": "statue_bronze_founder_bust",
+  "prompt": "Civic bronze founder portrait bust on a tall marble pedestal at z=0 (880x880x2140mm). Stepped square marble pedestal (880x880 base tapering to 560x560 fluted shaft, z=0..1360) with an inset front brass name plaque. Seated atop a flared dark bronze/copper socle collar (z=1360..1500): heroic blunt-faceted chest & coat-lapel shoulders, stern faceted head with heavy brow ridge, aquiline wedge nose, prominent handlebar mustache & mutton-chop sideburns reaching z=2140. Materials: marble, copper, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      880.0,
+      880.0,
+      2140.0
+    ],
+    "world_xyz_mm": [
+      880.0,
+      2140.0,
+      880.0
+    ],
+    "tris": 196,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_founder_bust.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

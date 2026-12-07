@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_wallride_bank_3x3",
+  "prompt": "C12 3000x3000x2500 mm street wallride quarter-bank seated at z=0: 200 mm `concrete` (#d4d0c5) floor slab curving via a tight 900 mm radius `concrete` transition into a steep 78-degree planked `pine` (#b68a57) & `steel` framed wallride panel rising to z=2500 mm with top `steel` pipe lip (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2500.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2500.0,
+      3000.0
+    ],
+    "tris": 104,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_wallride_bank_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

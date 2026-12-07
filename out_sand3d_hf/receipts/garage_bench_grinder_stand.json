@@ -1,0 +1,25 @@
+{
+  "id": "garage_bench_grinder_stand",
+  "prompt": "Floor-pedestal cast-steel twin-wheel shop bench grinder seated at z=0 (480x440x1140 mm): heavy circular dark grey painted_metal (#4A5058) cast floor flange, sturdy column with side quench water cup tray, topped at z=940..1140 by a cylindrical dark-blue motor body flanked by twin hooded abrasive concrete (#9A9E9C) grinding wheels (d=200, w=32 mm, facets(14)), adjustable steel tool rests, and clear glass spark eye-shields.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      480.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      1140.0,
+      440.0
+    ],
+    "tris": 480,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_bench_grinder_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

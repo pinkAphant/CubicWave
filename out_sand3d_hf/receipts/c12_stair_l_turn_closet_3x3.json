@@ -1,0 +1,27 @@
+{
+  "id": "c12_stair_l_turn_closet_3x3",
+  "prompt": "C12 3000x3000x3000 mm residential L-turn staircase with real enterable under-stair storage closet seated at z=0: 15 separate `oak` (#be8f58) treads wrapping around a 1000x1000 mm corner landing at z=1000 mm, underneath enclosed by matte `ceramic` (#efece4) drywall partition panels containing a clear 750x1750 mm framed closet opening beneath the tall upper flight and a real hinged `birch` (#f3f0e8) panel door (`s3d.joint('under_stair_door_hinge', closet_door, kind='revolute', axis='Z', range=(0, 100))`) with `brass` knob.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      3000.0
+    ],
+    "tris": 312,
+    "nodes": 25,
+    "joints": [
+      "under_stair_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_l_turn_closet_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

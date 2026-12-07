@@ -1,0 +1,25 @@
+{
+  "id": "c12_stair_spiral_tri_timber_3m",
+  "prompt": "C12 exact 3000 mm equilateral-triangle Rust-style spiral timber staircase seated at z=0 (exact plan footprint 3000 x 1500*sqrt(3)=2598.076 mm, base edge at y=-1299.038, apex at y=+1299.038): central 220 mm octagonal `walnut` (#5e3c24) newel column at triangle centroid (0, -433.013) rising z=0..3000 mm, 15 individual pie-wedge `pine` (#c4955e) treads (200 mm rise each, 16-degree angular step, spanning 240 degrees clockwise from entry edge to upper triangle landing wedge at z=3000 mm) each as its own solid box/extrude for step colliders, with outer `walnut` stair posts and sloped handrail segments following the triangle perimeter.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2598.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      2598.0
+    ],
+    "tris": 520,
+    "nodes": 42,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_spiral_tri_timber_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

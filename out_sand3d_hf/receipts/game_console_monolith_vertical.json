@@ -1,0 +1,27 @@
+{
+  "id": "game_console_monolith_vertical",
+  "prompt": "Vertical standing edition of the ribbed matte-black plastic (#1D2025) 2000s monolith disc game console (110 x 196 x 316 mm) cradled squarely in a beveled translucent-blue glossy_plastic (#2663B8) vertical base stand at z=0, with ribbed front air slats, twin controller/memory slots, glowing blue LED badge, and prismatic optical tray on joint `disc_tray_slide` (axis='Y', range=(-115, 0)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      198.0,
+      316.0
+    ],
+    "world_xyz_mm": [
+      110.0,
+      316.0,
+      198.0
+    ],
+    "tris": 132,
+    "nodes": 11,
+    "joints": [
+      "disc_tray_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_console_monolith_vertical.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

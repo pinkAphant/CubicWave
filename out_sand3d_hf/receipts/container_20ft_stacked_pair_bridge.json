@@ -1,0 +1,28 @@
+{
+  "id": "container_20ft_stacked_pair_bridge",
+  "prompt": "Industrial stacked-container compound outpost at z=0 (7200x3600x5220mm): a lower rust-orange 20ft container (z=0..2591) with full walk-in hollow bay and real hinged double rear cargo doors (joints lower_door_left_hinge 0..250 deg and lower_door_right_hinge -250..0 deg, revolute axis Z) supporting a second offset blue 20ft container rotated 15 deg across the roof (z=2591..5182) with open-cut side balcony archway, exterior bolted steel safety railings, and a straight steel caged access ladder climbing the side from z=0 to the upper deck. Materials: painted_metal, steel, oak.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3600.27,
+      5220.0,
+      7201.0
+    ],
+    "world_xyz_mm": [
+      7201.0,
+      5220.0,
+      3600.27
+    ],
+    "tris": 268,
+    "nodes": 20,
+    "joints": [
+      "lower_door_left_hinge",
+      "lower_door_right_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\container_20ft_stacked_pair_bridge.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

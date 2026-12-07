@@ -1,0 +1,28 @@
+{
+  "id": "arcade_pinball_cabinet",
+  "prompt": "Classic wide-body arcade pinball machine seated at z=0 (720x1340x1880 mm): four tall bolted chrome (#C8D0D6) angled steel legs supporting a sloped cobalt-and-gold painted_metal (#22387A, #E8B422) playfield cabinet (z=780..1040) topped by a slanted clear glass (#E2F2F6, opacity=0.25) sheet over visible low-poly bumper cones, ramps, twin flippers, and glowing amber light (#FFAA2B) targets; tall rear backbox (z=1040..1880) with glowing multi-color light (#FF4E8A) backglass marquee and red LED score display bar, side flipper buttons, real spring-loaded chrome plunger on s3d.joint('plunger_slide', ..., kind='prismatic', axis='-Y', range=(0, 80)), and hinged front black steel coin door via s3d.joint('coin_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      720.0,
+      1340.0,
+      1880.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      1880.0,
+      1340.0
+    ],
+    "tris": 432,
+    "nodes": 28,
+    "joints": [
+      "coin_door",
+      "plunger_slide"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\arcade_pinball_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

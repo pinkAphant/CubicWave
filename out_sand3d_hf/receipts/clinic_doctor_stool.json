@@ -1,0 +1,27 @@
+{
+  "id": "clinic_doctor_stool",
+  "prompt": "Rolling 5-caster chrome medical exam doctor stool seated at z=0 (480x480x560 mm): 5-star polished chrome (#D4DCE2) spider leg base on black rubber hooded casters, central pneumatic cylinder with under-seat height lever, topped by a thick circular slate-blue leather (#366A94) padded seat cushion (d=360, h=90 mm, facets(14)) rotating via s3d.joint('stool_swivel', ..., kind='revolute', axis='Z', range=(-180, 180)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      478.59,
+      478.59,
+      560.0
+    ],
+    "world_xyz_mm": [
+      478.59,
+      560.0,
+      478.59
+    ],
+    "tris": 332,
+    "nodes": 13,
+    "joints": [
+      "stool_swivel"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_doctor_stool.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

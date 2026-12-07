@@ -1,0 +1,25 @@
+{
+  "id": "bodega_lottery_ticket_rack",
+  "prompt": "Countertop scratch-off lottery ticket dispenser rack seated at z=0 (620x340x460 mm): open-front stepped clear glass (#DDEEF2, opacity=0.45) 3-row x 4-column dispenser cubby grid built from 10 mm thick dividers mounted on a black plastic (#24262A) stepped plinth, holding bright colored glossy_plastic ticket stacks (#F2C94C, #EB5757, #27AE60, #2D9CDB) visible inside each slot, crowned by a glowing yellow light (#FFD84D) header marquee box at z=380..460.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      460.0,
+      620.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      460.0,
+      340.0
+    ],
+    "tris": 288,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_lottery_ticket_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

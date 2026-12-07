@@ -1,0 +1,28 @@
+{
+  "id": "container_20ft_living_shack",
+  "prompt": "Survivalist off-grid 20ft shipping-container shack at z=0 (6058x2680x3120mm) in faded olive painted_metal. Hollow walk-in interior lined with pine floor planks and a rear sleeping bunk ledge; cut a real 920x2040 side doorway on +Y with hinged heavy steel door & timber threshold step (joint entry_door_hinge, revolute axis Z, range 0..115 deg), plus a real 1100x820 cut side window opening with glass pane and upward-hinged corrugated steel storm shutter (joint shutter_hinge, revolute axis X, range 0..105 deg). Roof holds a vertical cast-steel stove chimney stack capped at z=3120. Materials: painted_metal, steel, pine, glass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2679.0,
+      3120.0,
+      6058.0
+    ],
+    "world_xyz_mm": [
+      6058.0,
+      3120.0,
+      2679.0
+    ],
+    "tris": 228,
+    "nodes": 9,
+    "joints": [
+      "entry_door_hinge",
+      "shutter_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\container_20ft_living_shack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

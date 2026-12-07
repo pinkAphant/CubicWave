@@ -1,0 +1,25 @@
+{
+  "id": "diner_coffee_grinder_hopper",
+  "prompt": "Commercial countertop espresso burr grinder seated at z=0 (220x340x580 mm): dark matte painted_metal (#262A30) motor tower (180x240x320 mm) with front brushed_steel doser chamber cylinder (d=110, h=140 mm, facets(12)) and portafilter fork rest, crowned at z=320..560 by a flared smoked glass (#706050, opacity=0.45) conical bean hopper (facets(12)) filled with dark walnut (#3B2416) bean mass and a black plastic top cap.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      340.0,
+      580.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      580.0,
+      340.0
+    ],
+    "tris": 216,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_coffee_grinder_hopper.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

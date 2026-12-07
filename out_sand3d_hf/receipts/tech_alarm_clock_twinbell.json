@@ -1,0 +1,27 @@
+{
+  "id": "tech_alarm_clock_twinbell",
+  "prompt": "Classic twin-bell analog bedside alarm clock (124 x 68 x 168 mm): cylindrical painted_metal (#C9382E retro red) drum housing standing on two brass (#D8AB4E) ball feet at z=0, recessed cream ceramic (#F4F0E5) face with 12 hour pips and black hands behind a recessed glass (#D8EDF0) face ring, twin brass dome bells atop angled posts, and a central brass striker hammer on revolute joint `hammer_pivot` (axis='Y', range=(-22, 22)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      68.0,
+      122.96,
+      168.0
+    ],
+    "world_xyz_mm": [
+      122.96,
+      168.0,
+      68.0
+    ],
+    "tris": 356,
+    "nodes": 11,
+    "joints": [
+      "hammer_pivot"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_alarm_clock_twinbell.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "garage_spray_cans_tray",
+  "prompt": "Mechanic aerosol spray-can and shop-rag organizer tray seated at z=0 (360x180x230 mm, dynamic prop ~3.2 kg): red painted_metal (#C62E28) lipped steel tray holding 5 chunky aerosol spray-can cylinders (d=66, h=200 mm, facets(10)) in penetrating-oil blue/yellow, brake-cleaner red, primer grey, and carb-cleaner green with dome caps plus a folded red fabric shop rag.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      230.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      230.0,
+      180.0
+    ],
+    "tris": 432,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spray_cans_tray.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

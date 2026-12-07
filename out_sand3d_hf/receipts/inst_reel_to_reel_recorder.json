@@ -1,0 +1,25 @@
+{
+  "id": "inst_reel_to_reel_recorder",
+  "prompt": "Vintage upright studio reel-to-reel analog tape deck standing on rubber feet at z=0 (440 x 240 x 480 mm): walnut (#684226) wraparound chassis framing a brushed_steel (#C8CDD3) faceplate, twin large 210 mm dia 3-spoke aluminium (#D8DDE3) open tape reels wound with dark brown tape hubs, central brushed head block cover, twin warm-lit amber light (#FFCC66) VU meters, and chunky mechanical transport lever buttons.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      238.0,
+      440.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      480.0,
+      238.0
+    ],
+    "tris": 692,
+    "nodes": 33,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_reel_to_reel_recorder.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "hutch_corner_display_oak",
+  "prompt": "Corner oak china display hutch cabinet 840x840x1960mm, perpendicular wall backs at +X/+Y, beveled front facing -X/-Y, floor z=0. Warm oak pentagonal carcass (oak #A47647) with stepped crown molding: lower cabinet (z=60..820mm, 2 interior shelves) closed by a solid paneled oak door via s3d.joint('lower_door', dl, kind='revolute', axis='-Z', range=(0, 100)); upper display cabinet (z=840..1880mm, 3 triangular display shelves with 320mm clear heights) closed by a mullioned glass door (glass #D8EAF0, opacity 0.32) via s3d.joint('upper_door', du, kind='revolute', axis='-Z', range=(0, 100)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      840.0,
+      840.0,
+      1960.0
+    ],
+    "world_xyz_mm": [
+      840.0,
+      1960.0,
+      840.0
+    ],
+    "tris": 228,
+    "nodes": 12,
+    "joints": [
+      "lower_door",
+      "upper_door"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hutch_corner_display_oak.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

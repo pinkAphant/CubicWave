@@ -1,0 +1,25 @@
+{
+  "id": "inst_keytar_stand",
+  "prompt": "Bold 1980s electric-red glossy_plastic (#D93232) shoulder-strap keytar synthesizer resting upright on a compact black steel (#24272B) tabletop/floor cradle stand at z=0 (940 x 320 x 520 mm): angled 37-key white/black keybed body, long left-hand grip neck with white pitch-bend ribbon bar and mod triggers, and silver stripe accents.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      520.0,
+      940.0
+    ],
+    "world_xyz_mm": [
+      940.0,
+      520.0,
+      320.0
+    ],
+    "tris": 420,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_keytar_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

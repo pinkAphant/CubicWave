@@ -1,0 +1,27 @@
+{
+  "id": "diner_prep_table_drawer",
+  "prompt": "Commercial 1.2 m brushed_steel prep workbench with sliding utensil drawer seated at z=0 (1200x740x920 mm): four cylindrical steel legs (facets(10)) supporting a lower pot-storage shelf at z=220, rolled-edge brushed_steel (#CCD2DA) worktop at z=840..880 with 40 mm rear upstand, and an under-mounted steel drawer housing enclosing a sliding brushed_steel utensil pan with recessed pull via s3d.joint('prep_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 380)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      740.0,
+      920.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      920.0,
+      740.0
+    ],
+    "tris": 412,
+    "nodes": 16,
+    "joints": [
+      "prep_drawer_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_prep_table_drawer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

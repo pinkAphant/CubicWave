@@ -1,0 +1,25 @@
+{
+  "id": "mon_eiffel_spoof_lattice_tower",
+  "prompt": "Playful faceted Eiffel Tower spoof landmark ('Eyeful Civic Lattice Tower') centered on a 6000x6000mm C12 pad at z=0 (h=18000mm). Four splayed angled steel lattice legs rooted on chamfered concrete plinths at (+-2400, +-2400, z=0..600) rising and converging to the first observation gallery deck at z=4800 (4200x4200 with steel perimeter railings and 4 semicircular faceted steel decorative arches spanning between legs beneath z=4400). Tapered cross-braced X-truss mid-shaft rises z=4800..10200 to a second square gallery deck (2400x2400 with safety rails), then a steep four-chord steel lattice needle narrows z=10200..16400 to an upper lantern cage (1100x1100, glowing amber light core) and chrome antenna mast to z=18000. Honest chunky steel beams >=60mm thick. Materials: concrete, steel, painted_metal, chrome, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      6000.0,
+      6000.0,
+      18000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      18000.0,
+      6000.0
+    ],
+    "tris": 492,
+    "nodes": 29,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_eiffel_spoof_lattice_tower.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

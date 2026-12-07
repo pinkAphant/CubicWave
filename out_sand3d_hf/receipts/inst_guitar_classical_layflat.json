@@ -1,0 +1,25 @@
+{
+  "id": "inst_guitar_classical_layflat",
+  "prompt": "Nylon-string classical acoustic guitar lying flat on its back at z=0 (370 x 990 x 118 mm) for bed or sofa placement: warm cedar-pine (#CC9258) top, deep walnut (#633D22) back and ribs, recessed sound hole, tied walnut bridge, wide flat dark fretboard, and slotted headstock with ivory-white plastic tuning buttons.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      114.0,
+      370.0,
+      991.39
+    ],
+    "world_xyz_mm": [
+      370.0,
+      114.0,
+      991.39
+    ],
+    "tris": 428,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_guitar_classical_layflat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

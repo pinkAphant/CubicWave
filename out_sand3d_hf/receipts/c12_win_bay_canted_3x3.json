@@ -1,0 +1,28 @@
+{
+  "id": "c12_win_bay_canted_3x3",
+  "prompt": "C12 3000x860x3000 mm classic American rambler 3-facet canted bay window wall seated at z=0: 220 mm sage `pine` (#95a193) host wall projecting 640 mm outward (-Y) with exact 30-degree C12 canted side cheeks, lower insulated skirt with corbel brackets, sloped `copper` (#9f6340) standing-seam mini hip roof cap above z=2350 mm, deep interior `oak` (#be8f58) window seat bench at z=480 mm, fixed center `glass` (#9ed0ec) picture pane (1200x1450 mm), and twin real outward-swinging hinged flanking casement sashes (`s3d.joint('bay_casement_l_hinge', sash_l, kind='revolute', axis='Z', range=(-90, 0))` and `s3d.joint('bay_casement_r_hinge', sash_r, kind='revolute', axis='Z', range=(0, 90))`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      860.0
+    ],
+    "tris": 248,
+    "nodes": 16,
+    "joints": [
+      "bay_casement_l_hinge",
+      "bay_casement_r_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_win_bay_canted_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

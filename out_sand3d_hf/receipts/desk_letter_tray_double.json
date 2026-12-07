@@ -1,0 +1,25 @@
+{
+  "id": "desk_letter_tray_double",
+  "prompt": "Two-tier stacked matte-black painted_metal (#2D3138) desktop inbox/outbox letter tray (260 x 340 x 168 mm) joined by 4 chunky 12 mm corner riser posts: both open-front trays hold tidy 26 mm thick off-white plastic (#F2EFE8) document ream stacks plus a manila folder tab.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      170.0,
+      260.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      170.0,
+      340.0
+    ],
+    "tris": 192,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_letter_tray_double.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hol_skull_decor",
+  "prompt": "Chunky faceted Kolmo decorative ivory ceramic (#EAE3D2) shelf skull (160 x 210 x 190 mm, 12-gon): bulbous cranium dome over blocky cheekbones, deeply cut dark charcoal (#1E2025) recessed eye orbits and inverted triangular nasal cavity, and a sculpted notched upper-and-lower teeth jaw block seated flat at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      159.06,
+      190.0,
+      207.71
+    ],
+    "world_xyz_mm": [
+      159.06,
+      190.0,
+      207.71
+    ],
+    "tris": 298,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_skull_decor.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

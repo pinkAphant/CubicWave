@@ -1,0 +1,25 @@
+{
+  "id": "bodega_eas_security_gate",
+  "prompt": "Matched pair of retail storefront EAS anti-theft security pedestal gates seated at z=0 (1500x140x1540 mm, spaced 1120 mm clear walkway between towers): two rounded-arch aluminium (#C4CCD2) antenna frames bolted onto chamfered dark painted_metal (#2A2D32) base shoes with clear glass (#DDEEF2, opacity=0.35) central infill panels and tiny glowing red light (#FF2A2A) top alarm lenses.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      1500.0,
+      1540.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1540.0,
+      140.0
+    ],
+    "tris": 156,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_eas_security_gate.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hol_pumpkin_whole",
+  "prompt": "Chunky harvest autumn pumpkin seated flat at z=0 (280 x 280 x 250 mm): 8 overlapping radially arrayed vertical ribbed oval lobes in rich pumpkin-orange plastic (#E47124, 10-gon facets each) forming classic deep gourd ridges, topped by a twisted curved brown bark (#5E4328) stem stalk.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      248.01,
+      280.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      248.01,
+      280.0
+    ],
+    "tris": 336,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_pumpkin_whole.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

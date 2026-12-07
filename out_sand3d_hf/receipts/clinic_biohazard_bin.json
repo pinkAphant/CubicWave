@@ -1,0 +1,27 @@
+{
+  "id": "clinic_biohazard_bin",
+  "prompt": "Red foot-pedal hospital biohazard waste bin seated at z=0 (400x380x620 mm): tapered crimson glossy_plastic (#C82424) hollowed waste tub with protruding front brushed_steel foot treadle pedal and black biohazard emblem plaque on the front wall, closed by a fitted red dome-beveled lid hinged along the rear edge via s3d.joint('bio_lid_hinge', ..., kind='revolute', axis='X', range=(0, 85)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      400.0,
+      620.0
+    ],
+    "world_xyz_mm": [
+      400.0,
+      620.0,
+      380.0
+    ],
+    "tris": 316,
+    "nodes": 4,
+    "joints": [
+      "bio_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_biohazard_bin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "clinic_autoclave_sterilizer",
+  "prompt": "Countertop brushed_steel clinic steam autoclave sterilizer seated at z=0 (460x560x400 mm): white painted_metal (#E8ECE8) outer jacket with top pressure gauge dial and green/amber status switches, deeply hollowed circular brushed_steel (#C4CCD2) sterilization pressure chamber (d=250, depth=420 mm, facets(14)) holding two stainless instrument trays, closed by a heavy machined brushed_steel latch door hinged via s3d.joint('autoclave_door', ..., kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      400.0,
+      460.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      460.0,
+      400.0,
+      560.0
+    ],
+    "tris": 280,
+    "nodes": 12,
+    "joints": [
+      "autoclave_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_autoclave_sterilizer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

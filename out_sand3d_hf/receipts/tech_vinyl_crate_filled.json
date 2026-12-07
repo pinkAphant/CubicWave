@@ -1,0 +1,25 @@
+{
+  "id": "tech_vinyl_crate_filled",
+  "prompt": "Slatted pine (#CE9F66) record milk crate (360 x 360 x 310 mm with side cutout grip rails and corner posts) packed tightly with 12 chunky upright colorful 12-inch vinyl LP sleeves (each 316 x 18 x 316 mm in varied jewel and pastel colors, slightly staggered in depth) resting cleanly on the crate floor.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      360.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      340.0,
+      360.0
+    ],
+    "tris": 348,
+    "nodes": 29,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_vinyl_crate_filled.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

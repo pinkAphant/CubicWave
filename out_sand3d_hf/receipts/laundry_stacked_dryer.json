@@ -1,0 +1,28 @@
+{
+  "id": "laundry_stacked_dryer",
+  "prompt": "Commercial twin-deck stacked coin-op laundromat tumble dryer seated at z=0 (800x960x1980 mm): white painted_metal (#EBEFE8) and brushed_steel (#C2C8CE) tall cabinet with center horizontal coin-box and glowing green light (#3EE876) timer display strip at z=940..1080, lower lint-trap grille vent, TWO deeply hollowed circular stainless tumble drums (d=580 mm, facets(16)) at z=460 and z=1460, each closed by a real hinged circular chrome-and-glass porthole door via s3d.joint('dryer_door_top', ..., kind='revolute', axis='-Z', range=(0, 125)) and s3d.joint('dryer_door_bot', ..., kind='revolute', axis='-Z', range=(0, 125)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      800.0,
+      960.0,
+      1980.0
+    ],
+    "world_xyz_mm": [
+      800.0,
+      1980.0,
+      960.0
+    ],
+    "tris": 568,
+    "nodes": 6,
+    "joints": [
+      "dryer_door_bot",
+      "dryer_door_top"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_stacked_dryer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

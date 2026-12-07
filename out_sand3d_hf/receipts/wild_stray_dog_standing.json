@@ -1,0 +1,25 @@
+{
+  "id": "wild_stray_dog_standing",
+  "prompt": "Scrappy blunt-faceted medium stray mutt dog standing alert at z=0 (320x880x620mm). Four tapered blocky tan-leather legs with paw blocks planted squarely at z=0, deep chest & tucked waist torso built from chamfered prisms/lofts in warm scruffy tan leather & cream fabric belly, slightly ragged curved upright tail, red plastic collar strip around neck, chunky wedge snout with black rubber nose block, glossy dark eyes, one perked triangular ear and one charmingly flopped ear. Materials: leather, fabric, plastic, rubber, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      318.0,
+      620.0,
+      877.73
+    ],
+    "world_xyz_mm": [
+      318.0,
+      620.0,
+      877.73
+    ],
+    "tris": 240,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_stray_dog_standing.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

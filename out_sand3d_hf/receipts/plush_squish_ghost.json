@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_ghost",
+  "prompt": "Chunky faceted marshmallow spooky-cute ghost squishy plushie (230 x 230 x 270 mm, 12-gon): soft snow-white velvet (#F6F7FA) teardrop blob standing on 6 rounded scalloped skirt lobes seated at z=0, twin tiny raised side arm nubs, big oval matte-black plastic (#1E2025) eyes, and pastel lavender blush cheek discs.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      230.0,
+      230.0,
+      270.0
+    ],
+    "world_xyz_mm": [
+      230.0,
+      270.0,
+      230.0
+    ],
+    "tris": 492,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_ghost.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

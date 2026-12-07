@@ -1,0 +1,140 @@
+00:01.172  render           | Saved: 'D:\CubicWave\out_sand3d_hf\awning_metal_window_1500.png'
+00:02.813  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_awning_storefront_slope_3000.png'
+00:04.453  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_breezeway_open_3x3.png'
+00:06.266  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_breezeway_pergola_3x3.png'
+00:10.969  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_porch_deck_high_3x3.png'
+00:13.594  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_porch_railing_gate_1500.png'
+00:15.328  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_porch_railing_picket_3m.png'
+00:17.031  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_porch_roof_shed_3x3.png'
+00:18.719  render           | Saved: 'D:\CubicWave\out_sand3d_hf\c12_porch_screen_door_3x3.png'
+{
+  "checked": 12,
+  "passed": 9,
+  "contact_sheet": "D:\\CubicWave\\out_sand3d_hf\\contact_sheets\\sheet_shard_001.png",
+  "results": [
+    {
+      "id": "awning_metal_window_1500",
+      "ok": true,
+      "dims_mm": [
+        560.0,
+        750.0,
+        1500.0
+      ],
+      "joints": [],
+      "tris": 332
+    },
+    {
+      "id": "c12_awning_storefront_slope_3000",
+      "ok": true,
+      "dims_mm": [
+        860.0,
+        1100.0,
+        3000.0
+      ],
+      "joints": [],
+      "tris": 84
+    },
+    {
+      "id": "c12_breezeway_open_3x3",
+      "ok": true,
+      "dims_mm": [
+        3000.0,
+        3000.0,
+        3750.0
+      ],
+      "joints": [],
+      "tris": 152
+    },
+    {
+      "id": "c12_breezeway_pergola_3x3",
+      "ok": true,
+      "dims_mm": [
+        2750.0,
+        3000.0,
+        3000.0
+      ],
+      "joints": [],
+      "tris": 316
+    },
+    {
+      "id": "c12_porch_deck_3x3",
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: lattice_east_rail_bot & rim_back share coplanar outer plane (offset one face by >=4mm or trim cleanly); lattice_east_rail_bot & rim_front share coplanar outer plane (offset one face by >=4mm or trim cleanly); lattice_east_rail_top & rim_back share coplanar outer plane (offset one face by >=4mm or trim cleanly); lattice_east_rail_top & rim_front share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "id": "c12_porch_deck_corner_wrap_3x3",
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: lattice_west_rail_bot & rim_back share coplanar outer plane (offset one face by >=4mm or trim cleanly); lattice_west_rail_bot & rim_front share coplanar outer plane (offset one face by >=4mm or trim cleanly); lattice_west_rail_top & rim_back share coplanar outer plane (offset one face by >=4mm or trim cleanly); lattice_west_rail_top & rim_front share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "id": "c12_porch_deck_high_3x3",
+      "ok": true,
+      "dims_mm": [
+        1500.0,
+        3000.0,
+        3000.0
+      ],
+      "joints": [],
+      "tris": 432
+    },
+    {
+      "id": "c12_porch_deck_tri_3m",
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: rim_base & rim_east share coplanar outer plane (offset one face by >=4mm or trim cleanly); rim_base & rim_west share coplanar outer plane (offset one face by >=4mm or trim cleanly); skirt_slat_0_a & skirt_slat_1_a share coplanar outer plane (offset one face by >=4mm or trim cleanly); skirt_slat_0_b & skirt_slat_1_b share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "id": "c12_porch_railing_gate_1500",
+      "ok": true,
+      "dims_mm": [
+        140.0,
+        950.0,
+        1500.0
+      ],
+      "joints": [
+        "porch_gate_hinge"
+      ],
+      "tris": 264
+    },
+    {
+      "id": "c12_porch_railing_picket_3m",
+      "ok": true,
+      "dims_mm": [
+        140.0,
+        950.0,
+        3000.0
+      ],
+      "joints": [],
+      "tris": 288
+    },
+    {
+      "id": "c12_porch_roof_shed_3x3",
+      "ok": true,
+      "dims_mm": [
+        3000.0,
+        3000.0,
+        3600.0
+      ],
+      "joints": [],
+      "tris": 564
+    },
+    {
+      "id": "c12_porch_screen_door_3x3",
+      "ok": true,
+      "dims_mm": [
+        160.0,
+        2400.0,
+        3000.0
+      ],
+      "joints": [
+        "screen_door_hinge"
+      ],
+      "tris": 312
+    }
+  ]
+}

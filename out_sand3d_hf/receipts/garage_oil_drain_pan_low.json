@@ -1,0 +1,25 @@
+{
+  "id": "garage_oil_drain_pan_low",
+  "prompt": "Low-profile rolling under-car motor oil drain pan seated at z=0 (580x960x180 mm, dynamic prop ~6 kg): molded matte-black plastic (#202226) hollowed rectangular catch tank (580x780x140 mm) on 4 low rubber caster wheels, dark steel perforated splash screen resting over glossy dark-brown oil surface, rear pour spout, and a folding chrome tubular T-pull handle.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      580.0,
+      960.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      180.0,
+      960.0
+    ],
+    "tris": 232,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_oil_drain_pan_low.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ind_pipe_manifold_valves",
+  "prompt": "Wall-mounted industrial 3-pipe steel steam and process header manifold (1440x380x1680 mm): dark steel strut channel wall brackets clamping a horizontal brushed_steel (#9AA2AA) main header pipe (d=140, l=1440 mm, facets(12)) feeding 3 vertical riser pipes with bolted flange collars, 3 brass pressure dial gauges, and 3 chunky crimson painted_metal (#CC2824) spoked gate-valve handwheels.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      1440.0,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      1440.0,
+      1680.0,
+      380.0
+    ],
+    "tris": 1232,
+    "nodes": 35,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_pipe_manifold_valves.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

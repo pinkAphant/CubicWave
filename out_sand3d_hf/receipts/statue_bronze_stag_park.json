@@ -1,0 +1,25 @@
+{
+  "id": "statue_bronze_stag_park",
+  "prompt": "Noble bronze park stag sculpture standing alert atop a low rock outcrop at z=0 (1120x1980x2680mm). Faceted rock-and-concrete mound plinth (1120x1980x580), angular oxidized copper/brass deer body with four tapered legs grounded on the rock, proud upright neck, wedge muzzle, and wide symmetric multi-tine branching brass antler rack reaching z=2680. Materials: rock, concrete, copper, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      1120.0,
+      1980.0,
+      2678.04
+    ],
+    "world_xyz_mm": [
+      1120.0,
+      2678.04,
+      1980.0
+    ],
+    "tris": 272,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_stag_park.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "inst_drum_machine_retro",
+  "prompt": "Iconic 1990s hip-hop beat sampler and drum machine (380 x 320 x 96 mm): chunky warm-beige plastic (#DBD4C3) sloped workstation chassis with a 4x4 grid of thick soft-grey rubber (#9499A1) velocity drum trigger pads on the left, tilted backlit cyan light (#4AD0E8) LCD screen at top center, big data-wheel dial, and red/black transport buttons.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      96.0,
+      322.23,
+      380.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      96.0,
+      322.23
+    ],
+    "tris": 488,
+    "nodes": 28,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_machine_retro.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

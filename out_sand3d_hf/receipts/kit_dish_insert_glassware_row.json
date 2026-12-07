@@ -1,0 +1,25 @@
+{
+  "id": "kit_dish_insert_glassware_row",
+  "prompt": "Open-air pre-arranged interior shelf glassware insert cluster (420 x 240 x 216 mm, no enclosure) sized for kitchen shelf cavities: front row of 4 faceted 12-gon clear glass (#D4ECEF) 80 x 134 mm tumblers and back row of 3 chunky stemmed glass wine goblets (84 x 216 mm), all seated cleanly at z=0 with >=10 mm solid bases/walls.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      216.0,
+      240.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      216.0,
+      240.0
+    ],
+    "tris": 640,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_dish_insert_glassware_row.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "laundry_coin_washer",
+  "prompt": "Commercial front-load coin-operated laundromat washing machine seated at z=0 (720x820x1120 mm): brushed_steel (#C4CCD2) and cobalt painted_metal (#2E5A88) heavy bolted chassis with top angled coin-slide meter box, soap-dispenser funnel lid, dark rubber (#1E2024) circular door boot, deeply cut circular perforated brushed_steel wash drum cavity (d=500, depth=460 mm, facets(16)), and a real thick chrome (#D8E0E6) porthole bezel with domed clear glass (#DFF0F4, opacity=0.35) window and latch handle hinged via s3d.joint('washer_porthole_door', ..., kind='revolute', axis='-Z', range=(0, 125)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      720.0,
+      820.0,
+      1120.0
+    ],
+    "world_xyz_mm": [
+      720.0,
+      1120.0,
+      820.0
+    ],
+    "tris": 440,
+    "nodes": 6,
+    "joints": [
+      "washer_porthole_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_coin_washer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

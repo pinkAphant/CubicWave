@@ -1,0 +1,25 @@
+{
+  "id": "laundry_waiting_bench",
+  "prompt": "3-seat bolted fiberglass laundromat and clinic waiting bench seated at z=0 (1680x560x780 mm): heavy dark steel (#2C3036) horizontal beam and twin inverted-T floor legs supporting 3 sculpted curved mustard-orange glossy_plastic (#E08E2B) contoured bucket shells separated by 60 mm gaps.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      561.66,
+      780.16,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      1680.0,
+      780.16,
+      561.66
+    ],
+    "tris": 168,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\laundry_waiting_bench.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

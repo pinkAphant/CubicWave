@@ -1,0 +1,25 @@
+{
+  "id": "decor_figurine_ceramic_owl",
+  "prompt": "Plump retro 1970s glazed ceramic (#7B9C86 celadon green with #EFE7D4 cream breast) shelf owl figurine (124 x 118 x 204 mm, 12-gon): chunky egg torso on tiny twin ochre feet at z=0, flared side wing relief lobes, twin pointed ear tufts, big concentric yellow-and-black round eyes, and a triangular amber beak.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      119.04,
+      124.0,
+      204.0
+    ],
+    "world_xyz_mm": [
+      124.0,
+      204.0,
+      119.04
+    ],
+    "tris": 380,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_figurine_ceramic_owl.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

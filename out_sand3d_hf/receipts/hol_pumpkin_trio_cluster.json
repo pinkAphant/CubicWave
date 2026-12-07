@@ -1,0 +1,25 @@
+{
+  "id": "hol_pumpkin_trio_cluster",
+  "prompt": "Autumn porch and hearth trio of 3 nestled ribbed pumpkins all resting at z=0 (480 x 360 x 260 mm overall): large bright orange gourd (260 mm), medium ghostly cream heirloom gourd (#EBE3D2, 200 mm), and squat sage-green gourd (#6F8A5B, 170 mm), each built from chunky faceted lobes with twisted bark stems.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      259.97,
+      360.47,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      259.97,
+      360.47
+    ],
+    "tris": 744,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hol_pumpkin_trio_cluster.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

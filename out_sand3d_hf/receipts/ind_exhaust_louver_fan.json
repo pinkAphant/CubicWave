@@ -1,0 +1,27 @@
+{
+  "id": "ind_exhaust_louver_fan",
+  "prompt": "Wall-mounted 1.2 m heavy industrial warehouse exhaust fan housing (1200x340x1200 mm): square galvanized brushed_steel (#A4ACB4) flanged shroud box hollowed through the center with rear angled horizontal rain louver slats, central dark-steel motor hub on 4 cross-struts, and a 4-blade angled aluminium (#C6CED4) propeller impeller rotating via s3d.joint('fan_blade_spin', ..., kind='revolute', axis='Y', range=(-360, 360)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      1200.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1200.0,
+      340.0
+    ],
+    "tris": 280,
+    "nodes": 14,
+    "joints": [
+      "fan_blade_spin"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_exhaust_louver_fan.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bathtub_soaking_oval_modern",
+  "prompt": "Freestanding modern oval deep soaking bathtub 1720x800x600mm, floor z=0. Clean double-walled sculpted oval capsule tub (1720x800x600mm, s3d.facets(16), glossy_plastic #F7F8F9) tapering subtly narrower at z=0 base, real hollowed interior cavity (1540x640x480mm deep) with smooth sloped ends, central chrome pop-up drain, linear overflow slot, and a low deck-mounted brushed_steel filler spout with mixer lever on the center rear +Y rim (brushed_steel #AEB5BC).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      600.0,
+      800.0,
+      1720.0
+    ],
+    "world_xyz_mm": [
+      1720.0,
+      600.0,
+      800.0
+    ],
+    "tris": 248,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bathtub_soaking_oval_modern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

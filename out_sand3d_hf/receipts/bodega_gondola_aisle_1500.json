@@ -1,0 +1,25 @@
+{
+  "id": "bodega_gondola_aisle_1500",
+  "prompt": "Half-bay 1.5 m double-sided bodega grocery aisle gondola seated at z=0 (1500x1000x1750 mm): off-white painted_metal (#E8E2D4) base deck (z=0..160) and center pegboard spine (z=160..1750), 3 shelf tiers per side with red plastic (#C9382E) edge price rails, stocked with grouped faceted cereal cartons, tin can cylinders (facets(8)), and snack box blocks.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1000.0,
+      1500.0,
+      1750.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1750.0,
+      1000.0
+    ],
+    "tris": 808,
+    "nodes": 46,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_gondola_aisle_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

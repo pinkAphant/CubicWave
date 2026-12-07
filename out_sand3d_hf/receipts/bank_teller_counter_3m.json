@@ -1,0 +1,28 @@
+{
+  "id": "bank_teller_counter_3m",
+  "prompt": "C12 3 m armored bank teller counter bay seated at z=0 (3000x960x2150 mm): stately walnut (#52331E) panelled front counter with brass (#D4A446) recessed toe-kick, thick cream marble (#E8E2D6) customer writing ledge at z=1040..1100, tall clear bullet-resistant glass (#DDF0F4, opacity=0.28) bandit barrier screen rising to z=2150 framed by 3 solid brass mullions with twin brushed_steel recessed cash deal trays and circular brass speak-through voice grilles; open clerk workspace behind fitted with two real sliding steel cash drawers via s3d.joint('teller_drawer_l', ..., kind='prismatic', axis='Y', range=(0, 380)) and s3d.joint('teller_drawer_r', ..., kind='prismatic', axis='Y', range=(0, 380)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      960.0,
+      2150.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      2150.0,
+      960.0
+    ],
+    "tris": 338,
+    "nodes": 15,
+    "joints": [
+      "teller_drawer_l",
+      "teller_drawer_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bank_teller_counter_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

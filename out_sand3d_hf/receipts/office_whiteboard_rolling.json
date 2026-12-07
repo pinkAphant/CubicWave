@@ -1,0 +1,27 @@
+{
+  "id": "office_whiteboard_rolling",
+  "prompt": "Mobile reversible double-sided office whiteboard on castered frame seated at z=0 (1340x560x1840 mm): powder-coated dark grey painted_metal (#3C424A) tubular H-stand on 4 locking rubber casters with lower crossbar marker tray, holding an aluminium-framed glossy ceramic (#F6F8F8) double-sided dry-erase board (1200x44x900 mm) centered at z=1320 that pivots 180 degrees via s3d.joint('board_flip_hinge', ..., kind='revolute', axis='X', range=(-180, 180)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      1340.0,
+      1840.0
+    ],
+    "world_xyz_mm": [
+      1340.0,
+      1840.0,
+      560.0
+    ],
+    "tris": 256,
+    "nodes": 12,
+    "joints": [
+      "board_flip_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_whiteboard_rolling.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

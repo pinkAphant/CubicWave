@@ -1,0 +1,25 @@
+{
+  "id": "decor_wall_clock_schoolhouse",
+  "prompt": "Classic round retro schoolhouse wall clock (340 mm dia x 56 mm deep, 16-gon): matte painted_metal (#2A343D slate-black) thick cylindrical bezel ring, recessed off-white ceramic (#F4F1E8) clock face with 12 raised charcoal hour pips, bold black plastic hour and minute hands plus a crimson red second hand, and center brass boss.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      56.0,
+      340.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      340.0,
+      56.0
+    ],
+    "tris": 332,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_wall_clock_schoolhouse.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

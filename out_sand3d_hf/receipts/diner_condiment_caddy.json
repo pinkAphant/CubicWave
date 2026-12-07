@@ -1,0 +1,25 @@
+{
+  "id": "diner_condiment_caddy",
+  "prompt": "Diner tabletop wire condiment caddy seated at z=0 (240x180x240 mm): chrome (#D2D8DE) tubular loop basket with central carry ring holding a red glossy_plastic (#CF2A27) squeeze ketchup bottle (d=58, h=190 mm, facets(8)), yellow glossy_plastic (#E8B923) mustard squeeze bottle, slim green-cap hot sauce bottle, pair of glass salt and pepper shakers with chrome caps, and a small white ceramic sugar-packet holder box.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      240.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      240.0,
+      180.0
+    ],
+    "tris": 444,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_condiment_caddy.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

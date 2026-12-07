@@ -1,0 +1,28 @@
+{
+  "id": "mon_clock_tower_square",
+  "prompt": "Hero town-square civic clock tower on a 6000x6000mm C12 plinth (h=14800mm, z=0). Base storey (z=0..3600): four corner concrete piers (1200x1200) framing vaulted walk-through archways on +X/-X/+Y and a recessed stair-core closet on -Y with a real open doorway (1000x2200) and hinged oak maintenance door (joint maintenance_door_hinge, revolute axis Z, range 0..105 deg). Mid shaft (z=3600..9600): chamfered 4200x4200 concrete masonry shaft with vertical corner pilasters and recessed louver vents. Clock drum (z=9600..12000): four recessed 1600mm glowing light dial faces framed by brass bezels with dark painted_metal hour/minute hands and 12 tick blocks. Open belfry (z=12000..13400): four corner pillars holding a swinging brass bell (joint bell_swing, revolute axis X, range -35..35 deg) under a copper-patina pyramid spire capped at z=14800. Materials: concrete, marble, oak, brass, copper, painted_metal, light.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      6000.0,
+      6000.0,
+      14800.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      14800.0,
+      6000.0
+    ],
+    "tris": 1312,
+    "nodes": 50,
+    "joints": [
+      "bell_swing",
+      "maintenance_door_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_clock_tower_square.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

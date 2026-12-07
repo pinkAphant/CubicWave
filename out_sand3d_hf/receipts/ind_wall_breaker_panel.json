@@ -1,0 +1,27 @@
+{
+  "id": "ind_wall_breaker_panel",
+  "prompt": "Wall-mounted industrial steel electrical circuit-breaker subpanel (520x180x880 mm): grey painted_metal (#767E86) NEMA box with twin top steel conduit pipes, hollowed front cavity showing a dual-column bank of 16 dark plastic toggle breaker switches and white circuit directory card, closed by a hinged flush steel cover door with chrome turn-latch and yellow lightning hazard plaque via s3d.joint('panel_door_hinge', ..., kind='revolute', axis='-Z', range=(0, 120)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      520.0,
+      880.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      880.0,
+      180.0
+    ],
+    "tris": 372,
+    "nodes": 25,
+    "joints": [
+      "panel_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_wall_breaker_panel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

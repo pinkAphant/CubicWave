@@ -1,66 +1,27 @@
 {
   "id": "bank_check_writing_kiosk",
   "prompt": "Freestanding bank lobby check-and-deposit-slip standing desk seated at z=0 (1200x620x1120 mm): fluted walnut (#563520) base pedestal hollowed for form storage with a real hinged rear access door via s3d.joint('kiosk_base_door', ..., kind='revolute', axis='Z', range=(0, 105)); thick cream marble (#EBE5D8) writing tabletop at z=960..1010 topped by a central brass-and-glass deposit-slip cubby divider with two chained black pens and a built-in waste slip chute.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [
-    "ss_door_double",
-    "door_hinged_single"
-  ],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bank_check_writing_kiosk.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
-    "ok": false,
-    "stage": "sand3d_compile",
-    "problems": [
-      "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bank_check_writing_kiosk.py\", line 62, in <module>\n    def _divider(w=OW, h=OH, t=LEAF_T):\n                               ^^^^^^\nNameError: name 'LEAF_T' is not defined"
-    ]
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 942,
-      "elapsed_sec": 25.49,
-      "tok_per_sec": 37.0,
-      "ok": false,
-      "problems": [
-        "D:\\CubicWave\\out_sand3d_hf\\bank_check_writing_kiosk.py:34: UserWarning: join (line 34): 'kiosk_base' keeps its 'pine #563520', and the parts joined into it lose theirs: 'painted_metal #23282d' on 'kiosk_base_door' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  base = s3d.join(base, door)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\bank_check_writing_kiosk.py\", line 53, in build\n    base = _base()\n  File \"D:\\CubicWave\\out_sand3d_hf\\bank_check_writing_kiosk.py\", line 35, in _base\n    s3d.joint(\"kiosk_base_door\", door, on=s3d.bbox(base, \"+X-Z\"), axis=\"Z\", range=(0, 105))\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: joint: 'kiosk_base_door' was used up by join(kiosk_base, ...) on line 34; a tool is consumed by the boolean. To keep it, pass s3d.copy(kiosk_base_door) to join instead."
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 1148,
-      "elapsed_sec": 22.31,
-      "tok_per_sec": 51.5,
-      "ok": false,
-      "problems": [
-        "world sorted extents [620.0, 1200.0, 1360.0] mm != target [620.0, 1120.0, 1200.0] mm (tol 120.0 mm)",
-        "coplanar overlapping faces causing Z-fighting: kiosk_base_door & kiosk_glass share coplanar outer plane (offset one face by >=4mm or trim cleanly); kiosk_base_door & kiosk_top share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['kiosk_glass buried inside kiosk_divider', 'kiosk_pen_l buried inside kiosk_divider', 'kiosk_pen_r buried inside kiosk_divider']"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 1165,
-      "elapsed_sec": 21.4,
-      "tok_per_sec": 54.4,
-      "ok": false,
-      "problems": [
-        "world sorted extents [620.0, 1200.0, 1950.0] mm != target [620.0, 1120.0, 1200.0] mm (tol 120.0 mm)",
-        "coplanar overlapping faces causing Z-fighting: kiosk_base & kiosk_divider share coplanar outer plane (offset one face by >=4mm or trim cleanly); kiosk_base & kiosk_top share coplanar outer plane (offset one face by >=4mm or trim cleanly); kiosk_chute & kiosk_divider share coplanar outer plane (offset one face by >=4mm or trim cleanly); kiosk_chute & kiosk_pen_l share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['kiosk_chute buried inside kiosk_divider', 'kiosk_pen_l buried inside kiosk_top', 'kiosk_pen_r buried inside kiosk_top']"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 1876,
-      "elapsed_sec": 35.11,
-      "tok_per_sec": 53.4,
-      "ok": false,
-      "problems": [
-        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bank_check_writing_kiosk.py\", line 62, in <module>\n    def _divider(w=OW, h=OH, t=LEAF_T):\n                               ^^^^^^\nNameError: name 'LEAF_T' is not defined"
-      ]
-    }
-  ]
+    "world_dims_sorted_mm": [
+      620.0,
+      1120.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1120.0,
+      620.0
+    ],
+    "tris": 212,
+    "nodes": 14,
+    "joints": [
+      "kiosk_base_door"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bank_check_writing_kiosk.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
 }

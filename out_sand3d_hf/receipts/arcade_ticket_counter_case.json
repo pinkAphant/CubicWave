@@ -1,0 +1,28 @@
+{
+  "id": "arcade_ticket_counter_case",
+  "prompt": "Arcade ticket-redemption glass prize showcase counter seated at z=0 (1800x680x1020 mm): deep purple painted_metal (#4A2C7A) lower kick pedestal (z=0..240), clear glass (#E0F2F6, opacity=0.28) front, top, and end display enclosure framed in anodized aluminium (#C4CCD2) with 3 lit glass shelves stocked with bright chunky toys, sunglasses, and plushie prize silhouettes, closed on the clerk side by twin hinged framed glass doors via s3d.joint('prize_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('prize_door_r', ..., kind='revolute', axis='Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      679.0,
+      1020.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      1020.0,
+      679.0
+    ],
+    "tris": 384,
+    "nodes": 30,
+    "joints": [
+      "prize_door_l",
+      "prize_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\arcade_ticket_counter_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

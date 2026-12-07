@@ -1,0 +1,28 @@
+{
+  "id": "diner_tray_return_cabinet",
+  "prompt": "Fast-casual diner waste and tray-return cabinet seated at z=0 (580x560x1140 mm): oak (#B6864E) laminate enclosure with raised 3-sided tray-stacking top rim (z=1020..1140) holding 4 stacked brown plastic (#6B442A) cafeteria trays, hollowed trash bin interior accessed via a top-hinged brushed_steel push flap on s3d.joint('trash_flap', ..., kind='revolute', axis='X', range=(-75, 0)) and a front hinged liner-bag emptying door on s3d.joint('bin_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      580.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      580.0,
+      1140.0,
+      560.0
+    ],
+    "tris": 192,
+    "nodes": 15,
+    "joints": [
+      "bin_door",
+      "trash_flap"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_tray_return_cabinet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

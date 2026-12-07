@@ -1,0 +1,25 @@
+{
+  "id": "bodega_produce_dump_bin",
+  "prompt": "Rustic slatted pine produce orchard dump bin seated at z=0 (900x900x860 mm): square slatted pine (#C99B63) box on 4 recessed corner posts with dark steel (#2F3338) corner brackets, raised interior floor at z=560 heaped with chunky faceted orange/red fruit spheres (facets(8), #E06824 and #C43228), plus a vertical chrome sign stem holding a black chalkboard price card.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      900.0,
+      900.0
+    ],
+    "world_xyz_mm": [
+      900.0,
+      860.0,
+      900.0
+    ],
+    "tris": 772,
+    "nodes": 36,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_produce_dump_bin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

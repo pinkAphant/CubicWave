@@ -1,0 +1,25 @@
+{
+  "id": "c12_skate_halfpipe_vert_9x3",
+  "prompt": "C12 9000x3000x4650 mm full competition vert half-pipe bay seated at z=0 (deck at z=3600 mm + 1050 mm rear safety rail): heavy `pine` (#b08450) truss framing clad in smooth `birch` (#d4ba91) & grey `plastic` (#8e9296) skatelite, 2600 mm flat bottom at z=200 mm, opposing 16-segment 2800 mm radius transitions + 600 mm true vertical wall to z=3600 mm top decks, 65 mm `chrome` (#ccd4dc) pipe coping, and rear tubular `painted_metal` (#323840) guardrails (`colliderMode: trimesh`).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      4650.0,
+      9000.0
+    ],
+    "world_xyz_mm": [
+      9000.0,
+      4650.0,
+      3000.0
+    ],
+    "tris": 332,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_halfpipe_vert_9x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

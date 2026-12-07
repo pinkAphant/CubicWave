@@ -1,0 +1,25 @@
+{
+  "id": "mon_triumphal_arch_civic",
+  "prompt": "Grand civic triumphal arch spanning a 6000mm roadway on a 9000x3000mm C12 footprint at z=0 (h=8400mm). Two massive marble-clad concrete flank piers (2200x2800x5400 at x=+-3400) with stepped base plinths, twin engaged fluted columns per pier face, and recessed relief niche pockets; leave a generous 4600mm-wide x 5400mm-tall central vaulted arch opening cleanly cut with a faceted 12-gon semicircular arch soffit and keystone wedge. Crown with protruding cornice ledge (z=5800..6300), inscribed concrete/marble attic parapet block (z=6300..7800), and brass civic wreath crest to z=8400. Materials: concrete, marble, brass.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      8400.58,
+      9000.0
+    ],
+    "world_xyz_mm": [
+      9000.0,
+      8400.58,
+      3000.0
+    ],
+    "tris": 692,
+    "nodes": 29,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mon_triumphal_arch_civic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

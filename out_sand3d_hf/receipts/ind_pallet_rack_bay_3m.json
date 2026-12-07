@@ -1,0 +1,25 @@
+{
+  "id": "ind_pallet_rack_bay_3m",
+  "prompt": "C12 3 m heavy selective warehouse pallet racking bay seated at z=0 (3000x1100x3600 mm): left and right bolted industrial teal-blue painted_metal (#1F5E78) upright steel truss frames (120x1100x3600 mm) with diagonal tubular web braces and anchor footplates, linked by 3 pairs of safety-orange painted_metal (#E65A1C) stepped steel load beams at z=1100, z=2250, and z=3400 fitted with galvanized steel wire-mesh decking grids ready to receive standard 1200x1000 pallets.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      3000.0,
+      3600.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3600.0,
+      1100.0
+    ],
+    "tris": 816,
+    "nodes": 68,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_pallet_rack_bay_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

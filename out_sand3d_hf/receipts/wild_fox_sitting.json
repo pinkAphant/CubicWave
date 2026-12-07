@@ -1,0 +1,25 @@
+{
+  "id": "wild_fox_sitting",
+  "prompt": "Alert seated red fox with bushy tail curled neatly across its paws at z=0 (320x560x560mm). Tucked rust-orange haunches and straight black-socked front paws resting on z=0, proud white-chested upright torso, sharp tilted wedge snout with dark bead eyes and huge pointed black-tipped ears reaching z=560, and a thick faceted orange-and-white tail swooping around the right side onto the ground. Materials: leather, fabric, velvet, glossy_plastic.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      323.55,
+      559.63,
+      560.0
+    ],
+    "world_xyz_mm": [
+      323.55,
+      560.0,
+      559.63
+    ],
+    "tris": 308,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_fox_sitting.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

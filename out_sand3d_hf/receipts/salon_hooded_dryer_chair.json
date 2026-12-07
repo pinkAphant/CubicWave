@@ -1,0 +1,27 @@
+{
+  "id": "salon_hooded_dryer_chair",
+  "prompt": "Vintage salon hooded hair-dryer chair seated at z=0 (660x940x1480 mm): pastel-pink leather (#E09AA8) padded salon armchair on chrome tubular frame with rear cream painted_metal (#ECE6DA) dryer stanchion column rising behind the backrest, supporting a tilted dome glossy_plastic (#F2EAE0) hair-dryer hood (d=360, h=320 mm, facets(14)) with smoked glass visor hinged via s3d.joint('dryer_hood_tilt', ..., kind='revolute', axis='X', range=(-30, 45)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      658.0,
+      940.0,
+      1480.6
+    ],
+    "world_xyz_mm": [
+      658.0,
+      1480.6,
+      940.0
+    ],
+    "tris": 360,
+    "nodes": 14,
+    "joints": [
+      "dryer_hood_tilt"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\salon_hooded_dryer_chair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

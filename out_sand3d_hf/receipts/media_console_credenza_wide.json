@@ -1,0 +1,30 @@
+{
+  "id": "media_console_credenza_wide",
+  "prompt": "Wide mid-century walnut media credenza 1860x480x580mm, front at -Y, floor z=0, top surface z=580mm. Steel hairpin sled base (z=0..140mm, steel #2D3136); walnut carcass (1860x480x440mm at z=140..580, walnut #5B3B22) with left and right cabinet bays (each 560x440x390mm clear, 1 interior shelf at z=340mm) and a center twin-drawer stack (640x440mm). Left/right doors hinge via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 100)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 100)); two center drawers with brushed_steel pulls (brushed_steel #A4ACB2) slide via s3d.joint('drawer_top'|'drawer_bottom', d, kind='prismatic', axis='-Y', range=(0, 310)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      580.0,
+      1860.0
+    ],
+    "world_xyz_mm": [
+      1860.0,
+      580.0,
+      480.0
+    ],
+    "tris": 312,
+    "nodes": 20,
+    "joints": [
+      "door_l",
+      "door_r",
+      "drawer_bottom",
+      "drawer_top"
+    ],
+    "physics_joints": 4,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\media_console_credenza_wide.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

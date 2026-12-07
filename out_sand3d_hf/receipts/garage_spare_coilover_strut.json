@@ -1,0 +1,25 @@
+{
+  "id": "garage_spare_coilover_strut",
+  "prompt": "Lootable automotive coilover suspension strut seated at z=0 (160x160x580 mm, dynamic loot prop ~6.5 kg): anodized brushed_steel (#B4BCC4) threaded shock damper tube with lower clevis fork mount, chrome piston rod, 6 stacked/inclined thick safety-yellow painted_metal (#E8B820) coil spring torus rings (d=130, d_wire=18 mm, facets(12)), and a dark aluminium 3-bolt top strut mount hat.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      160.0,
+      580.0
+    ],
+    "world_xyz_mm": [
+      160.0,
+      580.0,
+      160.0
+    ],
+    "tris": 580,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spare_coilover_strut.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

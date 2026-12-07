@@ -1,0 +1,28 @@
+{
+  "id": "office_mail_sorter_table",
+  "prompt": "Corporate mailroom 16-cubby pigeonhole sorting counter seated at z=0 (1500x660x1680 mm): putty-grey painted_metal (#889098) steel lower storage console (z=0..860) hollowed inside with twin hinged doors via s3d.joint('mail_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('mail_door_r', ..., kind='revolute', axis='Z', range=(0, 105)); birch (#D8BE94) worktop ledge supporting a 4x4 open oak (#B6864E) pigeonhole sorter hutch (z=900..1680) stocked with manila envelope and parcel bundles.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      1500.0,
+      1680.0
+    ],
+    "world_xyz_mm": [
+      1500.0,
+      1680.0,
+      660.0
+    ],
+    "tris": 316,
+    "nodes": 23,
+    "joints": [
+      "mail_door_l",
+      "mail_door_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_mail_sorter_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

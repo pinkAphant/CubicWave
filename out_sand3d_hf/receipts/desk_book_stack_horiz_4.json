@@ -1,0 +1,25 @@
+{
+  "id": "desk_book_stack_horiz_4",
+  "prompt": "Horizontal coffee-table stack of 4 graduated hardcover books (bottom 250 x 195 x 42 mm navy fabric #253E66 at z=0, second 230 x 175 x 38 mm ochre #C98F32 rotated +6 deg, third 212 x 162 x 36 mm forest #2B5E44 rotated -5 deg, top 190 x 148 x 32 mm crimson #9C2B2E rotated +4 deg), each with recessed cream page block and full contact.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      148.0,
+      210.54,
+      257.52
+    ],
+    "world_xyz_mm": [
+      257.52,
+      148.0,
+      210.54
+    ],
+    "tris": 144,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_book_stack_horiz_4.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

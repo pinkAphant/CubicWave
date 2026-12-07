@@ -1,0 +1,28 @@
+{
+  "id": "container_40ft_green",
+  "prompt": "Full 40ft high-cube dark-green ISO shipping container at z=0 (12192x2438x2896mm) with walk-in hollow cargo bay and REAL hinged rear doors. Eight ISO corner castings, heavy steel base chassis with gooseneck tunnel recess, continuous oak plank interior deck, deeply ribbed green painted_metal corrugated side/front/roof panels enclosing a 11960x2260x2620 interior cavity, and twin tall hinged rear steel cargo doors with four brushed_steel cam locking rods mounted via joints door_left_hinge (revolute axis Z, range 0..250 deg) and door_right_hinge (revolute axis Z, range -250..0 deg). Materials: painted_metal, steel, brushed_steel, oak, rubber.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      2438.0,
+      2896.0,
+      12192.0
+    ],
+    "world_xyz_mm": [
+      12192.0,
+      2896.0,
+      2438.0
+    ],
+    "tris": 208,
+    "nodes": 12,
+    "joints": [
+      "door_left_hinge",
+      "door_right_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\container_40ft_green.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

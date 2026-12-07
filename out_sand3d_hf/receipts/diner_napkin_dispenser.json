@@ -1,81 +1,25 @@
 {
   "id": "diner_napkin_dispenser",
   "prompt": "Classic chrome tabletop diner napkin dispenser seated at z=0 (110x140x190 mm): chamfered brushed_steel (#CFD6DC) rectangular shell on 4 tiny rubber pads with front and rear recessed rectangular cutouts revealing crisp white fabric (#F6F4EC) folded paper napkin faces inside.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\diner_napkin_dispenser.py",
-  "glb_path": null,
-  "glb_sha256": null,
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
-      116.0,
-      140.0,
+      110.0,
+      144.0,
       190.0
     ],
     "world_xyz_mm": [
-      116.0,
+      110.0,
       190.0,
-      140.0
+      144.0
     ],
-    "tris": 116,
-    "nodes": 4,
+    "tris": 120,
+    "nodes": 6,
     "joints": [],
     "physics_joints": 0,
-    "preview_png": null,
-    "problems": [
-      "thin sub-8mm part(s) require >=10mm thickness: napkin_pads(4.0mm)",
-      "coplanar overlapping faces causing Z-fighting: napkin_pads & napkin_shell share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-      "enclosed mesh(es) require placement on the outer surface of host volume: ['napkin_face_front buried inside napkin_shell', 'napkin_face_rear buried inside napkin_shell']"
-    ],
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_napkin_dispenser.png",
+    "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
-    "ok": false
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 585,
-      "elapsed_sec": 10.58,
-      "tok_per_sec": 55.3,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: napkin_pad_front & napkin_shell share coplanar outer plane (offset one face by >=4mm or trim cleanly); napkin_pad_rear & napkin_shell share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['napkin_face_front buried inside napkin_shell', 'napkin_face_rear buried inside napkin_shell']"
-      ]
-    },
-    {
-      "attempt": 2,
-      "tokens": 745,
-      "elapsed_sec": 13.5,
-      "tok_per_sec": 55.2,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: napkin_face_front(4.0mm), napkin_face_rear(4.0mm)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['napkin_face_front buried inside napkin_shell', 'napkin_face_rear buried inside napkin_shell']"
-      ]
-    },
-    {
-      "attempt": 3,
-      "tokens": 651,
-      "elapsed_sec": 11.82,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "coplanar overlapping faces causing Z-fighting: napkin_pads & napkin_shell share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['napkin_face_0 buried inside napkin_shell', 'napkin_face_1 buried inside napkin_shell']"
-      ]
-    },
-    {
-      "attempt": 4,
-      "tokens": 586,
-      "elapsed_sec": 10.64,
-      "tok_per_sec": 55.1,
-      "ok": false,
-      "problems": [
-        "thin sub-8mm part(s) require >=10mm thickness: napkin_pads(4.0mm)",
-        "coplanar overlapping faces causing Z-fighting: napkin_pads & napkin_shell share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
-        "enclosed mesh(es) require placement on the outer surface of host volume: ['napkin_face_front buried inside napkin_shell', 'napkin_face_rear buried inside napkin_shell']"
-      ]
-    }
-  ]
+    "ok": true
+  }
 }

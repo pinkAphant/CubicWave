@@ -1,0 +1,25 @@
+{
+  "id": "inst_upright_double_bass",
+  "prompt": "Towering jazz acoustic upright double bass seated in a heavy rubber-padded steel (#24272B) floor stand at z=0 (680 x 540 x 1880 mm): broad sloped-shoulder amber-walnut (#8C4B20) figure-8 resonant body (210 mm deep) with carved waist bouts, recessed f-holes, tall birch bridge, long ebony-toned walnut fingerboard, brushed_steel endpin grounded on the stand foot, and bold scroll headstock with 4 brass geared machine tuners.",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      540.0,
+      680.0,
+      1880.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      1880.0,
+      540.0
+    ],
+    "tris": 272,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_upright_double_bass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

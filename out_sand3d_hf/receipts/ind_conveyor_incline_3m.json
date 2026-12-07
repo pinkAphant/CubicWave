@@ -1,0 +1,25 @@
+{
+  "id": "ind_conveyor_incline_3m",
+  "prompt": "C12 3 m inclined warehouse mezzanine belt conveyor seated at z=0 (3000x820x2100 mm): sloped steel side bed climbing cleanly from z=820 at the intake end to z=2100 at the discharge end on graduated dark steel (#3A4048) truss legs, fitted with a cleated matte-black rubber (#1E2024) grip belt with 12 raised rubber chevron slats and an underside electric gearbox motor.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      2100.04,
+      3000.32
+    ],
+    "world_xyz_mm": [
+      3000.32,
+      2100.04,
+      820.0
+    ],
+    "tris": 316,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_conveyor_incline_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bodega_shopping_cart_corral",
+  "prompt": "Nested row of 4 interlocked supermarket shopping carts parked between tubular steel corral rails at z=0 (660x1780x980 mm): twin bolted yellow painted_metal (#E8B422) bumper rails flanking 4 simplified nested chrome (#CDD4DA) tapered cart baskets staggered by 240 mm along Y, each with red plastic (#D6342C) push handles and dark rubber (#1D1F22) wheel rows.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      660.0,
+      980.0,
+      1780.0
+    ],
+    "world_xyz_mm": [
+      660.0,
+      980.0,
+      1780.0
+    ],
+    "tris": 996,
+    "nodes": 67,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_shopping_cart_corral.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

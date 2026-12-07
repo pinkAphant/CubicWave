@@ -1,0 +1,25 @@
+{
+  "id": "kit_frying_pan_skillet",
+  "prompt": "Heavy dark steel (#2C2F34) cast skillet frying pan (280 mm pan dia, 460 mm total depth w/ handle, 64 mm high): 16-gon flared circular skillet wall hollowed cleanly via s3d.cut (>=12 mm bottom and wall), twin wedge pour spouts on +/-X, small helper tab on -Y, and chunky 28 x 180 x 18 mm steel handle with hanging hole on +Y.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      64.0,
+      280.0,
+      460.5
+    ],
+    "world_xyz_mm": [
+      280.0,
+      64.0,
+      460.5
+    ],
+    "tris": 266,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_frying_pan_skillet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

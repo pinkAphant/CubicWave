@@ -1,0 +1,25 @@
+{
+  "id": "fireplace_mantel_classic_hearth",
+  "prompt": "Classic architectural living-room fireplace mantel surround 1640x560x1340mm, front at -Y, wall back at +Y, floor z=0. Raised chamfered marble hearth slab (1640x560x90mm at z=0..90, marble #D9D5CC); fluted oak pilaster surround legs (240x320x1110mm at z=90..1200, oak #A67B4B) and stepped dentil crown mantel shelf (1640x380x140mm at z=1200..1340, flat mantel display surface z=1340mm for clocks/frames/candles). Real recessed dark concrete firebox cavity (860x360x760mm clear at z=90..850, concrete #2F3135) fitted with a black steel log grate (steel #222528), three stacked bark logs (bark #5A3E2B), and glowing ember coals (light #FF5E1F).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      564.0,
+      1340.0,
+      1640.0
+    ],
+    "world_xyz_mm": [
+      1640.0,
+      1340.0,
+      564.0
+    ],
+    "tris": 268,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fireplace_mantel_classic_hearth.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

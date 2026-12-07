@@ -1,0 +1,25 @@
+{
+  "id": "plush_squish_boba_cup",
+  "prompt": "Chunky faceted marshmallow milk-tea boba cup squishy plushie (210 x 210 x 310 mm, 12-gon): tapered caramel-tan velvet (#D9B382) plump cup body ringed near the base with 8 proud dark espresso (#33241D) tapioca pearl bumps, cute bead eyes + rosy cheeks, fluffy white velvet (#F5F4F0) domed whipped cap rim, and a fat 30 mm dia turquoise velvet (#4AC0C0) boba straw sticking out the crown.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      210.0,
+      310.0
+    ],
+    "world_xyz_mm": [
+      210.0,
+      310.0,
+      210.0
+    ],
+    "tris": 464,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\plush_squish_boba_cup.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

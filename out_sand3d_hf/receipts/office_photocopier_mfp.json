@@ -1,0 +1,29 @@
+{
+  "id": "office_photocopier_mfp",
+  "prompt": "Floor-standing enterprise multifunction office photocopier seated at z=0 (880x680x1140 mm): two-tone cool-grey and charcoal plastic (#DCE0E2, #32363C) castered copier body with projecting left-side collator finisher tray, angled touch-screen control bezel with glowing cyan light (#48C6F0) menu screen and green start button, TWO hollowed front paper-cassette bays fitted with real sliding trays holding white paper reams via s3d.joint('paper_tray_1', ..., kind='prismatic', axis='-Y', range=(0, 340)) and s3d.joint('paper_tray_2', ..., kind='prismatic', axis='-Y', range=(0, 340)), plus a glass scanner platen at z=960 covered by a heavy hinged automatic document-feeder lid via s3d.joint('scanner_lid_hinge', ..., kind='revolute', axis='X', range=(0, 75)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      880.0,
+      1140.0
+    ],
+    "world_xyz_mm": [
+      880.0,
+      1140.0,
+      680.0
+    ],
+    "tris": 312,
+    "nodes": 13,
+    "joints": [
+      "paper_tray_1",
+      "paper_tray_2",
+      "scanner_lid_hinge"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\office_photocopier_mfp.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

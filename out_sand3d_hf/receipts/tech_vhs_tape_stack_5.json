@@ -1,0 +1,25 @@
+{
+  "id": "tech_vhs_tape_stack_5",
+  "prompt": "Flat living-room stack of 5 retro VHS video cassettes in slipcases (each 192 x 108 x 28 mm, total 145 mm high) seated at z=0 with slight +/-5 deg yaw variation: bold retro plastic sleeves in cobalt, crimson, mustard, teal, and black with exposed black cassette spine edges and white handwritten spine label bars.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      122.3,
+      145.0,
+      199.07
+    ],
+    "world_xyz_mm": [
+      199.07,
+      145.0,
+      122.3
+    ],
+    "tris": 120,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\tech_vhs_tape_stack_5.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

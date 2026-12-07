@@ -1,0 +1,28 @@
+{
+  "id": "nightstand_cabinet_door_drawer",
+  "prompt": "Bedside cabinet nightstand with top sliding drawer and lower hinged door 540x460x660mm, front at -Y, floor z=0, top z=660mm. Painted soft-cream birch carcass (birch #E6DFD2) topped with chamfered oak slab (oak #A47647, 30mm thick); upper drawer cavity (480x410x130mm) + lower cupboard cavity (480x410x380mm clear, mid-shelf at z=260mm). Top drawer slides via s3d.joint('drawer_top', drawer, kind='prismatic', axis='-Y', range=(0, 300)); lower paneled door with brass knob (brass #C99C3D) swings via s3d.joint('cabinet_door', door, kind='revolute', axis='-Z', range=(0, 105)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      456.0,
+      540.0,
+      660.0
+    ],
+    "world_xyz_mm": [
+      540.0,
+      660.0,
+      456.0
+    ],
+    "tris": 344,
+    "nodes": 11,
+    "joints": [
+      "cabinet_door",
+      "drawer_top"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\nightstand_cabinet_door_drawer.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

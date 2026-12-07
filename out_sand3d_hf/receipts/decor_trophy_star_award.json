@@ -1,0 +1,25 @@
+{
+  "id": "decor_trophy_star_award",
+  "prompt": "Modern faceted gold star award trophy (120 x 120 x 260 mm): heavy jet-black marble (#25282D) cube plinth (120 x 120 x 90 mm at z=0) with brass (#DFB24C) front plaque and tapered chrome collar supporting a bold chunky 28 mm thick extruded 5-pointed brass star rising upright to z=260 mm.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      120.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      120.0,
+      260.0,
+      120.0
+    ],
+    "tris": 108,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_trophy_star_award.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

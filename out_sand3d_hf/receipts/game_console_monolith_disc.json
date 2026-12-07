@@ -1,0 +1,27 @@
+{
+  "id": "game_console_monolith_disc",
+  "prompt": "Iconic 2000s Kolmo-era matte-black plastic (#1D2025) stepped horizontal slab disc game console (300 x 184 x 78 mm): recessed lower half overhang, crisp ribbed top ventilation grooves (>=10 mm solid ribs), two recessed front controller port wells, glowing azure light (#2F8BFF) and green light (#2CE06E) power/eject LED pips, and a front sliding optical disc tray on prismatic joint `disc_tray_slide` (axis='Y', range=(-115, 0)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      78.0,
+      188.0,
+      300.0
+    ],
+    "world_xyz_mm": [
+      300.0,
+      78.0,
+      188.0
+    ],
+    "tris": 132,
+    "nodes": 11,
+    "joints": [
+      "disc_tray_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\game_console_monolith_disc.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

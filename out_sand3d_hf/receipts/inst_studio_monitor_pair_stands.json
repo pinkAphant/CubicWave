@@ -1,0 +1,25 @@
+{
+  "id": "inst_studio_monitor_pair_stands",
+  "prompt": "Matched stereo pair of studio reference monitors mounted atop tall black steel (#26292E) triangular-base floor isolation stands both seated at z=0 (960 x 340 x 1180 mm combined): each stand holds a matte-black studio monitor enclosure slightly toed inward with recessed white ceramic-toned (#ECEAE3) woofer cone and black dome tweeter.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.17,
+      960.22,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      960.22,
+      1180.0,
+      340.17
+    ],
+    "tris": 468,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_studio_monitor_pair_stands.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

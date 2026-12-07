@@ -1,0 +1,28 @@
+{
+  "id": "clinic_privacy_screen",
+  "prompt": "3-panel mobile hospital privacy curtain screen seated at z=0 (1860x420x1780 mm): center chrome (#D0D8DE) tubular steel frame (600x1740 mm) on wheeled horizontal caster T-feet enclosing a pleated pale-blue fabric (#A6CCE0) privacy curtain panel, flanked by left and right matching framed fabric wing panels hinged via s3d.joint('panel_fold_l', ..., kind='revolute', axis='Z', range=(-135, 135)) and s3d.joint('panel_fold_r', ..., kind='revolute', axis='-Z', range=(-135, 135)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      1780.0,
+      1860.0
+    ],
+    "world_xyz_mm": [
+      1860.0,
+      1780.0,
+      420.0
+    ],
+    "tris": 316,
+    "nodes": 13,
+    "joints": [
+      "panel_fold_l",
+      "panel_fold_r"
+    ],
+    "physics_joints": 2,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\clinic_privacy_screen.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

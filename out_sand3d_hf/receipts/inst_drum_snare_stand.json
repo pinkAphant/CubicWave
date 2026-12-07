@@ -1,0 +1,25 @@
+{
+  "id": "inst_drum_snare_stand",
+  "prompt": "14-inch chrome (#D6DBE1) acoustic snare drum mounted on a tripod concert basket stand (460 x 460 x 820 mm, 16-gon): three splayed chrome legs with black rubber (#23262A) feet at z=0, vertical center tube, 3-arm cradle basket gripping a gleaming chrome snare shell (360 mm dia x 150 mm) with white matte plastic (#F3F2EE) batter head, chrome rim hoops, and side throw-off lever.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      458.0,
+      463.0,
+      820.0
+    ],
+    "world_xyz_mm": [
+      463.0,
+      820.0,
+      458.0
+    ],
+    "tris": 384,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_drum_snare_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

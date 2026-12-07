@@ -1,0 +1,25 @@
+{
+  "id": "inst_cymbal_crash_stand",
+  "prompt": "16-inch acoustic crash cymbal on a straight chrome (#D4D9DF) tripod stand (520 x 520 x 1260 mm, 16-gon): wide braced chrome tripod legs with black rubber feet at z=0, tiered telescoping post, black felt tilter, and a gently domed 410 mm dia chunky brass (#DFB44D, >=10 mm thick) crash cymbal with raised center bell tilted 14 deg.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      519.44,
+      520.82,
+      1260.97
+    ],
+    "world_xyz_mm": [
+      520.82,
+      1260.97,
+      519.44
+    ],
+    "tris": 316,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_cymbal_crash_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

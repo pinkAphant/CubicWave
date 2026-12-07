@@ -1,0 +1,27 @@
+{
+  "id": "ind_pallet_jack_manual",
+  "prompt": "Manual hydraulic warehouse pallet jack seated at z=0 (560x1520x1220 mm): safety-orange painted_metal (#E65A1C) twin tapered steel fork tines (1150 mm long, 85 mm tall) with small nylon entry rollers, hydraulic pump cylinder housing over twin rear steer wheels, and an angled black-and-orange tubular tiller pump handle with triangular loop grip pivoting via s3d.joint('tiller_steer', ..., kind='revolute', axis='Z', range=(-80, 80)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      1220.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      1220.0,
+      1520.0
+    ],
+    "tris": 372,
+    "nodes": 10,
+    "joints": [
+      "tiller_steer"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_pallet_jack_manual.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "dresser_6drawer_double_wide",
+  "prompt": "Six-drawer wide double bedroom dresser 1520x500x860mm, front at -Y, floor z=0, wide top surface z=860mm for mirror/lamp/TV. Four angled mid-century oak legs (50x50x130mm, oak #A37648) supporting a wide oak carcass (1520x500x730mm at z=130..860) divided by a 24mm center stile into left and right 3-drawer columns (six clear bays each 710x460x210mm). Six full box drawers with recessed walnut bevel pulls (walnut #553620) slide via s3d.joint('drawer_l1'..'drawer_r3', d, kind='prismatic', axis='-Y', range=(0, 340)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      500.0,
+      860.0,
+      1520.0
+    ],
+    "world_xyz_mm": [
+      1520.0,
+      860.0,
+      500.0
+    ],
+    "tris": 384,
+    "nodes": 11,
+    "joints": [
+      "drawer_l1",
+      "drawer_l2",
+      "drawer_l3",
+      "drawer_r1",
+      "drawer_r2",
+      "drawer_r3"
+    ],
+    "physics_joints": 6,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dresser_6drawer_double_wide.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

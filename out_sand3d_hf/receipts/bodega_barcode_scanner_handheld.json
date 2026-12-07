@@ -1,0 +1,25 @@
+{
+  "id": "bodega_barcode_scanner_handheld",
+  "prompt": "Handheld retail laser barcode scanner seated in its weighted cradle at z=0 (120x180x210 mm): dark rubber (#1E2024) circular weighted base pad (d=110, h=24 mm, facets(12)), angled plastic (#343840) cradle neck rising to z=140, and angled pistol-grip matte-black plastic (#26292E) scanner body with a red glossy_plastic (#D9362C) trigger bar, flared head hood, and glowing red light (#FF2828) laser window.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      176.67,
+      207.8
+    ],
+    "world_xyz_mm": [
+      120.0,
+      207.8,
+      176.67
+    ],
+    "tris": 136,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_barcode_scanner_handheld.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

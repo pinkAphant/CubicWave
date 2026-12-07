@@ -1,0 +1,25 @@
+{
+  "id": "desk_pen_cup_filled",
+  "prompt": "Hexagonal glazed ceramic (#3B6B8C slate blue) desk pen cup (92 mm dia x 114 mm, hollowed >=10 mm wall) stuffed with chunky >=10 mm dia stationery resting on the cup floor and leaning against the rim: 2 yellow plastic (#F0C234) pencils with pink rubber erasers, 2 bold red and black markers, and a flat 180 mm brushed_steel (#C8CDD3) desk ruler.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      101.82,
+      105.14,
+      197.94
+    ],
+    "world_xyz_mm": [
+      101.82,
+      197.94,
+      105.14
+    ],
+    "tris": 200,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\desk_pen_cup_filled.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

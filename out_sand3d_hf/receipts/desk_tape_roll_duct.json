@@ -1,24 +1,19 @@
 {
   "id": "desk_tape_roll_duct",
   "prompt": "Heavy loose roll of silver duct tape lying flat at z=0 (124 mm outer dia x 52 mm tall, 16-gon): metallic silver glossy_plastic (#B5BCC4) thick tube (124 mm OD, 76 mm ID) wrapped around a warm tan birch (#A88156) inner core ring with a tiny 10 mm thick peeled start tab tucked flush on the side.",
-  "model": "cubicwave-sand3d",
-  "adapter": null,
-  "few_shot_ids": [],
-  "program_path": "D:\\CubicWave\\out_sand3d_hf\\desk_tape_roll_duct.py",
-  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\desk_tape_roll_duct.glb",
-  "glb_sha256": "4e459bba156e0fa429ffbcbe99f2b7b142a009d4064e29f743a84acf4087988b",
+  "tier": "7b-auto",
   "check": {
     "world_dims_sorted_mm": [
+      52.0,
       124.0,
-      159.0,
-      174.0
+      126.59
     ],
     "world_xyz_mm": [
-      159.0,
-      124.0,
-      174.0
+      126.59,
+      52.0,
+      124.0
     ],
-    "tris": 180,
+    "tris": 140,
     "nodes": 3,
     "joints": [],
     "physics_joints": 0,
@@ -26,15 +21,5 @@
     "problems": [],
     "validator": "VALID (0 errors, 0 warnings)",
     "ok": true
-  },
-  "attempts": [
-    {
-      "attempt": 1,
-      "tokens": 442,
-      "elapsed_sec": 8.01,
-      "tok_per_sec": 55.2,
-      "ok": true,
-      "problems": []
-    }
-  ]
+  }
 }

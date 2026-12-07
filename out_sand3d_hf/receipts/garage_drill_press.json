@@ -1,0 +1,27 @@
+{
+  "id": "garage_drill_press",
+  "prompt": "Floor-standing industrial cast-steel pillar drill press seated at z=0 (420x680x1640 mm): heavy slotted grey painted_metal (#5A626A) cast base plate, tall vertical polished brushed_steel pillar column (d=84, h=1440 mm, facets(12)), height-clamped slotted cast square worktable at z=880 with hand crank, heavy cast motor-and-spindle head at z=1240..1640 with 3-spoke chrome quill feed handles, tapered steel drill chuck + bit, and a top hollowed pulley belt housing closed by a hinged lid via s3d.joint('belt_guard_lid', ..., kind='revolute', axis='X', range=(0, 95)).",
+  "tier": "hero-gemini",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      680.0,
+      1640.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      1640.0,
+      680.0
+    ],
+    "tris": 404,
+    "nodes": 20,
+    "joints": [
+      "belt_guard_lid"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_drill_press.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bar_overhead_glass_rack",
+  "prompt": "Ceiling-suspended brass pub stemware hanging rack (1200x440x560 mm): four vertical brass (#D4A446) downrods holding a rectangular walnut-and-brass framed overhead shelf grid with 5 slotted brass wine-glass channels suspending 10 inverted clear glass (#E6F4F8, opacity=0.35, facets(8)) wine-glass silhouettes.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      440.0,
+      560.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      560.0,
+      440.0
+    ],
+    "tris": 860,
+    "nodes": 43,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bar_overhead_glass_rack.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

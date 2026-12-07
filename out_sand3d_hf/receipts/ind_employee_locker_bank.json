@@ -1,0 +1,29 @@
+{
+  "id": "ind_employee_locker_bank",
+  "prompt": "3-column industrial steel factory employee locker bank seated at z=0 (960x480x1860 mm): battleship-grey painted_metal (#6E767E) 3-bay steel carcass on 100 mm legs hollowed into 3 full-height compartments each with a top hat shelf and coat hook inside, closed by THREE real hinged louvered steel locker doors with chrome recessed latch handles and padlock loops via s3d.joint('locker_door_1', ..., kind='revolute', axis='-Z', range=(0, 110)), s3d.joint('locker_door_2', ..., kind='revolute', axis='-Z', range=(0, 110)), and s3d.joint('locker_door_3', ..., kind='revolute', axis='-Z', range=(0, 110)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      480.0,
+      960.0,
+      1860.0
+    ],
+    "world_xyz_mm": [
+      960.0,
+      1860.0,
+      480.0
+    ],
+    "tris": 348,
+    "nodes": 20,
+    "joints": [
+      "locker_door_1",
+      "locker_door_2",
+      "locker_door_3"
+    ],
+    "physics_joints": 3,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_employee_locker_bank.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

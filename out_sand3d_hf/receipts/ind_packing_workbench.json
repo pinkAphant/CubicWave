@@ -1,0 +1,25 @@
+{
+  "id": "ind_packing_workbench",
+  "prompt": "Warehouse shipping and packing workbench station seated at z=0 (1820x840x1860 mm): industrial blue painted_metal (#28527A) steel leg frame with lower vertical flat-carton divider slots holding flat tan shipping boxes, thick butcher-block birch (#D4B282) packing tabletop at z=840..880 with heavy tape gun and label printer, plus tall rear steel uprights supporting an overhead cardboard-box shelf and a cylindrical kraft-paper & translucent foam bubble-wrap dispenser bar.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      840.0,
+      1820.0,
+      1860.0
+    ],
+    "world_xyz_mm": [
+      1820.0,
+      1860.0,
+      840.0
+    ],
+    "tris": 384,
+    "nodes": 26,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_packing_workbench.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

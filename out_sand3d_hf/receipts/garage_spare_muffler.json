@@ -1,0 +1,25 @@
+{
+  "id": "garage_spare_muffler",
+  "prompt": "Lootable aluminized steel car exhaust muffler assembly seated at z=0 (860x240x180 mm, dynamic loot prop ~8 kg): flattened oval brushed_steel (#A8B0B8) muffler chamber (420x240x160 mm, facets(12)) with welded end seam ribs, bent steel inlet pipe stub extending from one end, twin angled steel hanger rods, and a dual-tip polished chrome (#DCE2E8) exhaust outlet tailpipe.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      240.0,
+      860.21
+    ],
+    "world_xyz_mm": [
+      860.21,
+      180.0,
+      240.0
+    ],
+    "tris": 372,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_spare_muffler.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

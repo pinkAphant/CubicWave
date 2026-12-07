@@ -1,0 +1,27 @@
+{
+  "id": "inst_dj_mixer_2ch",
+  "prompt": "Pro 2-channel club DJ battle mixer (260 x 356 x 112 mm): sloped dark painted_metal (#262A30) wedge console with twin 3-band EQ rubber knob columns, dual vertical channel faders, central glowing green/amber/red light (#3BE06A) LED level meter bars, and a crisp horizontal sliding crossfader knob on prismatic joint `crossfader_slide` (axis='X', range=(-38, 38)).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      112.0,
+      260.0,
+      356.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      112.0,
+      356.0
+    ],
+    "tris": 336,
+    "nodes": 20,
+    "joints": [
+      "crossfader_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\inst_dj_mixer_2ch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}
