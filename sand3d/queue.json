@@ -9961,5 +9961,60 @@
       1600
     ],
     "joints": []
+  },
+  {
+    "id": "c12_cobble_road_bend_30_3x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_bend_30_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      100
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_road_bend_30_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_bend_30_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_road_bend_60_3x3",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_bend_60_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      100
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_road_bend_60_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_bend_60_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": []
+  },
+  {
+    "id": "c12_cobble_road_bend_90_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_bend_90_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": []
   }
 ]
