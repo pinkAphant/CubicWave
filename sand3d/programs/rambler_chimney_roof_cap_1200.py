@@ -1,4 +1,4 @@
-"""Roof-penetrating rambler chimney with step flashing and rain cap."""
+"""Roof-penetrating rambler chimney with z-stacked step flashing and rain cap."""
 import sand3d as s3d
 
 STEEL = ("brushed_steel", "#9ea5ac")
@@ -16,7 +16,7 @@ def build():
         parts.append(s3d.material(
             s3d.at(s3d.box(f"step_flashing_{i}", w, w, 50), z=z), *STEEL))
     parts.append(s3d.material(
-        s3d.at(s3d.box("chimney_stack", 960, 960, 1450), z=0), *TERRA))
+        s3d.at(s3d.box("chimney_stack", 960, 960, 1300), z=150), *TERRA))
     cap = s3d.material(
         s3d.at(s3d.box("cap_slab", 1080, 1080, 80), z=1450), *CONCRETE)
     parts.append(s3d.chamfer(cap, 20))

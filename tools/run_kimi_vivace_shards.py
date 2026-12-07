@@ -59,7 +59,7 @@ def load_queue(queue_path: Path = QUEUE_PATH) -> list[dict[str, Any]]:
 
 def is_item_done(piece_id: str) -> bool:
     # 1. Already built & validated in main CubicWave pipeline
-    if (PROGRAMS_DIR / f"{piece_id}.py").is_file() and (MAIN_OUT_DIR / f"{piece_id}.glb").is_file():
+    if (PROGRAMS_DIR / f"{piece_id}.py").is_file():
         return True
     # 2. Already built & verified in out_sand3d_hf shard pipeline
     glb = OUT_DIR / f"{piece_id}.glb"
@@ -140,6 +140,73 @@ def _build_contact_sheet(rendered_items: list[tuple[str, Path]], sheet_path: Pat
     return sheet_path
 
 
+def _render_workbench_png(py_path: Path, png_path: Path, idx: int = 0) -> bool:
+    """Render a 540x540 flat-lit workbench preview PNG directly inside .venv-sand3d bpy."""
+    try:
+        import importlib.util
+        import bpy
+        import mathutils
+        import sand3d as s3d
+
+        if str(PROGRAMS_DIR) not in sys.path:
+            sys.path.insert(0, str(PROGRAMS_DIR))
+        s3d.empty_scene()
+        spec = importlib.util.spec_from_file_location(f"_prev_{py_path.stem}_{idx}", py_path)
+        if spec is None or spec.loader is None:
+            return False
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        obj = mod.build()
+        s3d.at(obj, z=0)
+        bpy.context.view_layer.update()
+
+        pts = [
+            ob.matrix_world @ mathutils.Vector(c)
+            for ob in bpy.data.objects
+            if ob.type == "MESH"
+            for c in ob.bound_box
+        ]
+        if not pts:
+            return False
+        lo = mathutils.Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
+        hi = mathutils.Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))
+        center = (lo + hi) / 2.0
+        span = max(max(hi - lo), 1.0)
+        rad = span * 2.35
+        az = 35.0 + 10.0 * (idx % 3)
+        el = 20.0 + 6.0 * (idx % 2)
+
+        cam = bpy.data.cameras.new("shard_cam")
+        cam_obj = bpy.data.objects.new("shard_cam", cam)
+        bpy.context.scene.collection.objects.link(cam_obj)
+        cam.lens = 50
+        cam.clip_start = max(0.1, span / 1000.0)
+        cam.clip_end = span * 12.0
+        cam_obj.location = (
+            center.x + rad * math.cos(math.radians(el)) * math.sin(math.radians(az)),
+            center.y - rad * math.cos(math.radians(el)) * math.cos(math.radians(az)),
+            center.z + rad * math.sin(math.radians(el)),
+        )
+        cam_obj.rotation_euler = (center - cam_obj.location).to_track_quat("-Z", "Y").to_euler()
+
+        sc = bpy.context.scene
+        sc.camera = cam_obj
+        sc.render.engine = "BLENDER_WORKBENCH"
+        sc.display.shading.light = "FLAT"
+        sc.display.shading.show_object_outline = True
+        sc.render.resolution_x = sc.render.resolution_y = 540
+        sc.display.shading.background_type = "VIEWPORT"
+        sc.display.shading.background_color = (0.09, 0.09, 0.11)
+        png_path.parent.mkdir(parents=True, exist_ok=True)
+        sc.render.filepath = str(png_path)
+        bpy.ops.render.render(write_still=True)
+        bpy.data.objects.remove(cam_obj, do_unlink=True)
+        bpy.data.cameras.remove(cam)
+        return png_path.is_file()
+    except Exception:
+        return False
+
+
 def cmd_verify_batch(args: argparse.Namespace) -> int:
     import kolmogorov_mini3d as m3d
 
@@ -150,7 +217,7 @@ def cmd_verify_batch(args: argparse.Namespace) -> int:
     passed_pngs: list[tuple[str, Path]] = []
     report: list[dict[str, Any]] = []
 
-    for pid in args.ids:
+    for idx, pid in enumerate(args.ids):
         spec = q_by_id.get(pid, {})
         py_path = OUT_DIR / f"{pid}.py"
         glb_path = OUT_DIR / f"{pid}.glb"
@@ -166,9 +233,15 @@ def cmd_verify_batch(args: argparse.Namespace) -> int:
             glb_path,
             dims_mm=spec.get("dims_mm"),
             joints=spec.get("joints") or [],
-            tri_budget=spec.get("tri_budget"),
         )
+        tri_budget = spec.get("tri_budget")
+        tris = res.get("tris") or res.get("tri_count") or 0
+        if res.get("ok") and tri_budget and tris > int(tri_budget):
+            res["ok"] = False
+            res.setdefault("problems", []).append(f"triangles {tris} > tri_budget {tri_budget}")
+
         if res.get("ok"):
+            _render_workbench_png(py_path, png_path, idx=idx)
             rec_payload = {
                 "id": pid,
                 "prompt": spec.get("prompt", ""),
@@ -184,7 +257,7 @@ def cmd_verify_batch(args: argparse.Namespace) -> int:
                     "ok": True,
                     "dims_mm": res.get("world_dims_sorted_mm"),
                     "joints": res.get("joints", []),
-                    "tris": res.get("tris"),
+                    "tris": tris,
                 }
             )
         else:

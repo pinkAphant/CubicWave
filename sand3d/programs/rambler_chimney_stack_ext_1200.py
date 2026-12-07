@@ -1,7 +1,8 @@
-"""Full-height exterior rambler chimney breast with shoulder taper and crown."""
+"""Full-height exterior rambler chimney breast with z-stacked courses, shoulder taper, and crown."""
 import sand3d as s3d
 
 TERRA = ("ceramic", "#9b4938")
+MORTAR = ("concrete", "#8d877d")
 CLAY = ("ceramic", "#a66248")
 CONCRETE = ("concrete", "#b2aea4")
 DARK = ("steel", "#383d42")
@@ -9,12 +10,13 @@ PIECE_META = {"colliderMode": "trimesh"}
 
 
 def build():
-    parts = [s3d.material(
-        s3d.at(s3d.box("hearth_chase_core", 1184, 884, 2400), z=0), *TERRA)]
+    parts = []
     for i in range(6):
+        z0 = i * 400
         parts.append(s3d.material(
-            s3d.at(s3d.box(f"mortar_course_band_{i}", 1200, 900, 370), z=i * 400),
-            *TERRA))
+            s3d.at(s3d.box(f"brick_course_{i}", 1200, 900, 370), z=z0), *TERRA))
+        parts.append(s3d.material(
+            s3d.at(s3d.box(f"mortar_recess_{i}", 1176, 876, 30), z=z0 + 370), *MORTAR))
     low = s3d.at(s3d.poly([(-600, -450), (600, -450), (600, 450), (-600, 450)]), z=2400)
     high = s3d.at(s3d.poly([(-420, -370), (420, -370), (420, 370), (-420, 370)]), z=2800)
     parts.append(s3d.material(s3d.loft("shoulder_taper", low, high), *CONCRETE))

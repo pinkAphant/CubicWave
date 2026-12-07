@@ -1,4 +1,4 @@
-"""Right-triangle half-gable attic wall with raked frieze and louvered vent."""
+"""Right-triangle half-gable attic wall with raked frieze and through-cut louvered vent."""
 import sand3d as s3d
 
 PINE = ("pine", "#95a193")
@@ -13,27 +13,39 @@ def panel(name, pts_xz, y0, y1, material):
 
 
 def build():
-    parts = [panel("half_gable_core", [(-1500, 0), (1500, 0), (1500, 1440),
-                                       (-1380, 0)], -98, 110, PINE),
-             panel("rake_frieze", [(-1500, 0), (1500, 1500), (1500, 1350),
-                                   (-1200, 0)], -110, 110, BIRCH)]
-    for i in range(7):
+    core = panel("half_gable_core", [(-1500, 0), (1500, 0), (1500, 1440), (-1380, 0)], -98, 110, PINE)
+    core = s3d.cut(core, s3d.at(s3d.box("vent_core_cut", 340, 260, 240), x=1000, y=0, z=230))
+    frieze = panel("rake_frieze", [(-1500, 0), (1500, 1500), (1500, 1350), (-1200, 0)], -110, 110, BIRCH)
+    parts = [core, frieze]
+
+    for i in range(6):
         z0 = i * 200
-        x0 = 2 * (z0 + 196) - 1470
+        z1 = z0 + 192
+        x_bot = 2 * z0 - 1180
+        x_top = 2 * z1 - 1180
         if i in (1, 2):
-            spans = [(x0, 780), (1220, 1470)]
+            parts.append(panel(
+                f"siding_course_{i}_0",
+                [(x_bot, z0), (772, z0), (772, z1), (x_top, z1)],
+                -108, -98, PINE))
+            parts.append(panel(
+                f"siding_course_{i}_1",
+                [(1228, z0), (1490, z0), (1490, z1), (1228, z1)],
+                -108, -98, PINE))
         else:
-            spans = [(x0, 1470)]
-        for j, (xa, xb) in enumerate(spans):
-            parts.append(s3d.material(
-                s3d.at(s3d.box(f"siding_course_{i}_{j}", xb - xa, 16, 196),
-                       x=(xa + xb) / 2, y=-102, z=z0), *PINE))
-    parts.append(s3d.material(
-        s3d.at(s3d.box("vent_frame", 440, 10, 340), x=1000, y=-95, z=180), *BIRCH))
-    for i, z in enumerate((260, 340, 420)):
+            parts.append(panel(
+                f"siding_course_{i}_0",
+                [(x_bot, z0), (1490, z0), (1490, z1), (x_top, z1)],
+                -108, -98, PINE))
+
+    vframe = s3d.material(
+        s3d.at(s3d.box("vent_frame", 440, 36, 340), x=1000, y=-88, z=180), *BIRCH)
+    vframe = s3d.cut(vframe, s3d.at(s3d.box("vent_frame_open", 340, 60, 240), x=1000, y=-88, z=230))
+    parts.append(vframe)
+
+    for i, z in enumerate((250, 325, 400)):
         parts.append(s3d.material(
-            s3d.at(s3d.box(f"vent_louver_{i}", 340, 14, 40), x=1000, y=-99, z=z),
-            *ALU))
+            s3d.at(s3d.box(f"vent_louver_{i}", 340, 18, 32), x=1000, y=-88, z=z), *ALU))
     return s3d.assembly("c12_rambler_wall_half_gable_3x1500", *parts)
 
 
