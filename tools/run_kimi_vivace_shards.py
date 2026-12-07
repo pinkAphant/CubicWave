@@ -389,21 +389,23 @@ def cmd_run(args: argparse.Namespace) -> int:
         return 0
 
     shards = [todo[i : i + args.shard_size] for i in range(0, len(todo), args.shard_size)]
+    existing_logs = list((OUT_DIR / "shard_logs").glob("shard_*.log")) if (OUT_DIR / "shard_logs").exists() else []
+    base_idx = len(existing_logs)
     sand3d_py = _detect_sand3d_py()
     print(
         f"[vivace-shards] Dispatching {len(todo)} items across {len(shards)} stateless `kimi -p` shards "
-        f"(shard_size={args.shard_size}, concurrency={args.concurrency}, model={args.model or 'default'}, thinking={args.thinking}, kimi={kimi_bin})",
+        f"(shards {base_idx:03d}..{base_idx + len(shards) - 1:03d}, shard_size={args.shard_size}, concurrency={args.concurrency}, model={args.model or 'default'}, thinking={args.thinking}, kimi={kimi_bin})",
         flush=True,
     )
 
     if args.dry_run:
-        print("\n--- SAMPLE SHARD 000 PROMPT ---\n")
-        print(build_shard_prompt(0, shards[0], args.thinking, sand3d_py))
+        print(f"\n--- SAMPLE SHARD {base_idx:03d} PROMPT ---\n")
+        print(build_shard_prompt(base_idx, shards[0], args.thinking, sand3d_py))
         return 0
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.concurrency) as ex:
         futs = [
-            ex.submit(_run_one_shard, idx, sh, kimi_bin, args.model, args.thinking, sand3d_py)
+            ex.submit(_run_one_shard, base_idx + idx, sh, kimi_bin, args.model, args.thinking, sand3d_py)
             for idx, sh in enumerate(shards)
         ]
         for fut in concurrent.futures.as_completed(futs):
