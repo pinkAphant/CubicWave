@@ -10305,5 +10305,305 @@
       1500
     ],
     "joints": []
+  },
+  {
+    "id": "c12_rambler_roof_gable_end_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_roof_gable_end_3x3.glb",
+    "dims_mm": [
+      3300,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "tri_budget": 820
+  },
+  {
+    "id": "c12_rambler_roof_ridge_cap_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_roof_ridge_cap_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      900
+    ],
+    "joints": [],
+    "tri_budget": 720
+  },
+  {
+    "id": "c12_rambler_roof_shed_low_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_roof_shed_low_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      900
+    ],
+    "joints": [],
+    "tri_budget": 640
+  },
+  {
+    "id": "c12_rambler_roof_slope_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_roof_slope_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "tri_budget": 780
+  },
+  {
+    "id": "c12_rambler_wall_boardbatten_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_boardbatten_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 660
+  },
+  {
+    "id": "c12_rambler_wall_corner_trim_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_corner_trim_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 880
+  },
+  {
+    "id": "c12_rambler_wall_full_gable_6x1500",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_full_gable_6x1500.glb",
+    "dims_mm": [
+      6000,
+      220,
+      1500
+    ],
+    "joints": [],
+    "tri_budget": 640
+  },
+  {
+    "id": "c12_rambler_wall_half_gable_3x1500",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_half_gable_3x1500.glb",
+    "dims_mm": [
+      3000,
+      220,
+      1500
+    ],
+    "joints": [],
+    "tri_budget": 460
+  },
+  {
+    "id": "c12_rambler_wall_masonry_base_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_masonry_base_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 720
+  },
+  {
+    "id": "c12_rambler_wall_siding_3x3",
+    "family": "c12_architecture",
+    "out": "c12_rambler_wall_siding_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 580
+  },
+  {
+    "id": "rambler_chimney_roof_cap_1200",
+    "family": "c12_architecture",
+    "out": "rambler_chimney_roof_cap_1200.glb",
+    "dims_mm": [
+      1200,
+      1200,
+      1800
+    ],
+    "joints": [],
+    "tri_budget": 740
+  },
+  {
+    "id": "rambler_chimney_stack_ext_1200",
+    "family": "c12_architecture",
+    "out": "rambler_chimney_stack_ext_1200.glb",
+    "dims_mm": [
+      1200,
+      900,
+      4500
+    ],
+    "joints": [],
+    "tri_budget": 920
+  },
+  {
+    "id": "c12_cobble_alley_straight_3x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_alley_straight_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      140
+    ],
+    "joints": [],
+    "tri_budget": 880
+  },
+  {
+    "id": "c12_cobble_culdesac_island_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_culdesac_island_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      360
+    ],
+    "joints": [],
+    "tri_budget": 1040
+  },
+  {
+    "id": "c12_cobble_culdesac_neck_6x3",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_culdesac_neck_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      150
+    ],
+    "joints": [],
+    "tri_budget": 920
+  },
+  {
+    "id": "c12_cobble_curb_bollard_3x1",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_curb_bollard_3x1.glb",
+    "dims_mm": [
+      3000,
+      500,
+      960
+    ],
+    "joints": [],
+    "tri_budget": 940
+  },
+  {
+    "id": "c12_cobble_gutter_channel_3x1",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_gutter_channel_3x1.glb",
+    "dims_mm": [
+      3000,
+      600,
+      120
+    ],
+    "joints": [],
+    "tri_budget": 620
+  },
+  {
+    "id": "c12_cobble_plaza_fan_3x3",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_plaza_fan_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      150
+    ],
+    "joints": [],
+    "tri_budget": 820
+  },
+  {
+    "id": "c12_cobble_plaza_tri_3m",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_plaza_tri_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      150
+    ],
+    "joints": [],
+    "tri_budget": 680
+  },
+  {
+    "id": "c12_cobble_road_asphalt_trans_6x3",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_asphalt_trans_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      100
+    ],
+    "joints": [],
+    "tri_budget": 740
+  },
+  {
+    "id": "c12_cobble_road_bend_90_3x3",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_bend_90_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      100
+    ],
+    "joints": [],
+    "tri_budget": 880
+  },
+  {
+    "id": "c12_cobble_road_crosswalk_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_crosswalk_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "tri_budget": 1160
+  },
+  {
+    "id": "c12_cobble_road_crosswalk_raised_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_crosswalk_raised_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      150
+    ],
+    "joints": [],
+    "tri_budget": 1280
+  },
+  {
+    "id": "c12_cobble_road_intersect_4way_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_intersect_4way_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "tri_budget": 1180
+  },
+  {
+    "id": "c12_cobble_road_intersect_tee_6x6",
+    "family": "c12_cobblestone_roads",
+    "out": "c12_cobble_road_intersect_tee_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "tri_budget": 1140
   }
 ]
