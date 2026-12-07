@@ -1,0 +1,63 @@
+{
+  "id": "c12_stair_guardrail_3m",
+  "prompt": "C12 3000x120x1050 mm straight interior stairwell perimeter guardrail seated at z=0: 110x110 mm `walnut` (#5e3c24) end newel posts with pyramidal caps, 90x55 mm molded `walnut` top cap rail, `birch` (#f3f0e8) bottom shoe rail, and 18 evenly spaced 35x35 mm square `birch` vertical balusters.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_stair_guardrail_3m.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_stair_guardrail_3m.py\", line 41, in build\n    return s3d.assembly(\"c12_stair_guardrail_3m\", *parts)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 181, in begin\n    raise ValueError(f\"{verb}: {name!r} is passed {seen[o.as_pointer()]} times; at moves an object, it \"\n                     f\"does not copy it: s3d.at({at}, on=s3d.ring(...)) places one copy per frame\")\nValueError: assembly: 'guardrail_baluster' is passed 18 times; at moves an object, it does not copy it: s3d.at(guardrail_baluster, on=s3d.ring(...)) places one copy per frame"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 828,
+      "elapsed_sec": 14.84,
+      "tok_per_sec": 55.8,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1555.0..1555.0, y=-77.9..77.9, z=0.0..180.0 mm): guardrail_baluster(x=-1386..-1351, y=-60..60, z=140..1080), guardrail_baluster#island1(x=-1234..-1199, y=-60..60, z=140..1080), guardrail_baluster#island2(x=-1081..-1046, y=-60..60, z=140..1080), guardrail_baluster#island3(x=-929..-894, y=-60..60, z=140..1080), guardrail_baluster#island4(x=-776..-741, y=-60..60, z=140..1080), guardrail_baluster#island5(x=-624..-589, y=-60..60, z=140..1080)",
+        "coplanar overlapping faces causing Z-fighting: guardrail_baluster & guardrail_cap_rail share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 731,
+      "elapsed_sec": 13.19,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1500.0..1500.0, y=-60.0..60.0, z=0.0..900.0 mm): guardrail_baluster(x=-1318..-1283, y=-85..-50, z=140..1080), guardrail_baluster.001(x=-1174..-1139, y=-85..-50, z=140..1080), guardrail_baluster.002(x=-1029..-994, y=-85..-50, z=140..1080), guardrail_baluster.003(x=-885..-850, y=-85..-50, z=140..1080), guardrail_baluster.004(x=-740..-705, y=-85..-50, z=140..1080), guardrail_baluster.005(x=-596..-561, y=-85..-50, z=140..1080)",
+        "coplanar overlapping faces causing Z-fighting: guardrail_post & guardrail_shoe share coplanar outer plane (offset one face by >=4mm or trim cleanly); guardrail_post.001 & guardrail_shoe share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 890,
+      "elapsed_sec": 16.08,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "world sorted extents [1077.5, 3000.0, 3110.0] mm != target [120.0, 1050.0, 3000.0] mm (tol 150.0 mm)",
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1555.0..1555.0, y=-1500.0..1500.0, z=0.0..940.0 mm): guardrail_post_left#island1(x=-1500..1500, y=-1500..1500, z=1022..1078), guardrail_top_rail(x=-1500..1500, y=-90..0, z=995..1050)",
+        "coplanar overlapping faces causing Z-fighting: guardrail_post_left & guardrail_shoe_rail share coplanar outer plane (offset one face by >=4mm or trim cleanly); guardrail_post_left & guardrail_top_rail share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 744,
+      "elapsed_sec": 13.49,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_stair_guardrail_3m.py\", line 41, in build\n    return s3d.assembly(\"c12_stair_guardrail_3m\", *parts)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 181, in begin\n    raise ValueError(f\"{verb}: {name!r} is passed {seen[o.as_pointer()]} times; at moves an object, it \"\n                     f\"does not copy it: s3d.at({at}, on=s3d.ring(...)) places one copy per frame\")\nValueError: assembly: 'guardrail_baluster' is passed 18 times; at moves an object, it does not copy it: s3d.at(guardrail_baluster, on=s3d.ring(...)) places one copy per frame"
+      ]
+    }
+  ]
+}

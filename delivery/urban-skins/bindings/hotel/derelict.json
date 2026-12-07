@@ -1,0 +1,215 @@
+{
+  "baked_features": [],
+  "bounds_gltf": {
+    "max": [
+      1.4199999570846558,
+      1.5,
+      0.25
+    ],
+    "min": [
+      -1.4199999570846558,
+      -1.5,
+      -0.25
+    ]
+  },
+  "collider_mode": "box",
+  "family": "hotel",
+  "generation_method": "procedural",
+  "geometry_policy": "bindings only; no geometry export or source mutation",
+  "id": "urban-skin.hotel.derelict",
+  "lora_generation": false,
+  "material_only": true,
+  "position_accessors": [
+    {
+      "accessor": 0,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.9,
+        0.45,
+        0.1
+      ],
+      "mesh": 0,
+      "min": [
+        -0.9,
+        -0.45,
+        -0.1
+      ],
+      "primitive": 0,
+      "sha256": "bd010356f19ab399c1edcc4b99ce2deedc99ca42710c4ecb92a8aebf6f4b6c87"
+    },
+    {
+      "accessor": 4,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.4,
+        0.22,
+        0.245
+      ],
+      "mesh": 1,
+      "min": [
+        -1.4,
+        -0.22,
+        -0.245
+      ],
+      "primitive": 0,
+      "sha256": "b242f5d3bfcaf6104a7c30304a1e9aa2d005b51aa4982bb7f035c0a888bb4f5f"
+    },
+    {
+      "accessor": 8,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.3,
+        1.5,
+        0.1
+      ],
+      "mesh": 2,
+      "min": [
+        -0.3,
+        -1.5,
+        -0.1
+      ],
+      "primitive": 0,
+      "sha256": "8d40d8ced8761d6f452c8adb319aab63c9f90dfc83c098d0c1f871a05e8afe72"
+    },
+    {
+      "accessor": 12,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.3,
+        1.5,
+        0.1
+      ],
+      "mesh": 3,
+      "min": [
+        -0.3,
+        -1.5,
+        -0.1
+      ],
+      "primitive": 0,
+      "sha256": "8d40d8ced8761d6f452c8adb319aab63c9f90dfc83c098d0c1f871a05e8afe72"
+    },
+    {
+      "accessor": 16,
+      "byte_length": 4608,
+      "count": 384,
+      "max": [
+        1.42,
+        0.2,
+        0.25
+      ],
+      "mesh": 4,
+      "min": [
+        -1.42,
+        -0.2,
+        -0.25
+      ],
+      "primitive": 0,
+      "sha256": "2fe9475b0b6ea6e1c20afbbee3de401fe0c6a2aef49334305ffe8861121b9936"
+    },
+    {
+      "accessor": 20,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.28,
+        0.15,
+        0.005
+      ],
+      "mesh": 5,
+      "min": [
+        -1.28,
+        -0.15,
+        -0.005
+      ],
+      "primitive": 0,
+      "sha256": "33db723010efab3a4f014674567dbbe2e2b730a9acef8b3ed0edb48d262bcf23"
+    },
+    {
+      "accessor": 24,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.42,
+        0.02,
+        0.012
+      ],
+      "mesh": 6,
+      "min": [
+        -1.42,
+        -0.02,
+        -0.012
+      ],
+      "primitive": 0,
+      "sha256": "8caf1ea4dfa083625a1927c6638211c896a20db012359effd03c289881fb19a4"
+    }
+  ],
+  "position_sha256": "a42fcea8828508f2f6207f6d5c9f79daa8a40c5162c275b751c63e51d2de970f",
+  "schema": 1,
+  "semantic_assignments": {
+    "accent": {
+      "material": "chain_hotel_accent",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/chain_hotel_accent__derelict.png",
+      "tile_sha256": "ae6048fc892862a8056918692db243175243554f6a3d10d2ae63d2de3154a5e7",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "glazing": {
+      "material": "blue_green_glazing",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/blue_green_glazing__derelict.png",
+      "tile_sha256": "65505e50561b28f7ddad75dcf59ad1e62e4f7ba9c55c400473e2f9da5e5abaf4",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "lobby_floor": {
+      "material": "stone_lobby_tile",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/stone_lobby_tile__derelict.png",
+      "tile_sha256": "5b4974c8e2b90a4215a45cc503fef05020245ba598784a120d994d58e7ca2b0c",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "walls": {
+      "material": "pale_precast",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/pale_precast__derelict.png",
+      "tile_sha256": "e9d763ca1c4499aa6a0b663d64863a17d116dabd3e8f18f35ac99e8a69d6e393",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "woodwork": {
+      "material": "warm_hotel_wood",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/warm_hotel_wood__derelict.png",
+      "tile_sha256": "d90375570cccd9523fa8005e549632030d2ba96a3f5f242596055c0a91fb62f5",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    }
+  },
+  "socket_type": "wall",
+  "source_glb": "out_sand3d/wall_marquee_lobby_3x3.glb",
+  "source_glb_sha256": "d727237352f3b0c36ecfc564cc8dce2f2ba31f1713f4d19b569f8b480c5a7030",
+  "surface_only": true,
+  "target_mm": [
+    3000,
+    700,
+    3000
+  ],
+  "variant": "derelict",
+  "work_order": "WO-C12-012",
+  "world_dims_mm": [
+    700.0,
+    3000.0,
+    3000.0
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "animations": 2,
+  "bytes": 764648,
+  "errors": [],
+  "export_summary": {
+    "animations": 2,
+    "colliders": 46,
+    "joints": [
+      "leaf_hinge"
+    ],
+    "mass_kg": {
+      "leaf_hinge": 81.81
+    },
+    "nodes": 46,
+    "physics_joints": 1,
+    "unused_no_collider": []
+  },
+  "extents_m": {
+    "max": [
+      19.5,
+      3.2,
+      19.237827990585327
+    ],
+    "min": [
+      -19.5,
+      -1.4901161138336505e-09,
+      -9.0
+    ],
+    "size": [
+      39.0,
+      3.200000001490116,
+      28.237827990585327
+    ]
+  },
+  "finite_transforms": true,
+  "glb": "delivery/urban-assembly-contract/c12_urban_contract_scene.glb",
+  "leaf_hinge_limits": [
+    {
+      "linearAxes": [
+        0,
+        1,
+        2
+      ],
+      "max": 0,
+      "min": 0
+    },
+    {
+      "angularAxes": [
+        0,
+        2
+      ],
+      "max": 0,
+      "min": 0
+    },
+    {
+      "angularAxes": [
+        1
+      ],
+      "max": 1.5707963267948966,
+      "min": 0.0
+    }
+  ],
+  "leaf_hinge_nodes": 1,
+  "meshes": 46,
+  "nodes": 46,
+  "numeric_suffix_names": [],
+  "ok": true,
+  "physics_joints": 1,
+  "scene_extras": {
+    "asset": "c12_urban_contract_scene",
+    "liveCharacterTraversal": "NOT RUN",
+    "placementClass": "c12-hybrid",
+    "recipe": "sand3d/recipes/urban/c12_urban_contract_scene.json",
+    "regions": [
+      "SQUARE DOOR",
+      "TRIANGLE RING",
+      "RECT 3X9",
+      "VERTICAL CORE",
+      "HYBRID DOCK"
+    ],
+    "so3Boundary": "shore_to_water",
+    "units": "metres; authored in millimetres",
+    "workOrder": "WO-C12-010"
+  },
+  "sha256": "2856ce05472780f71ce07e12c28712f7ef2d85f0ee58f33da89b6c7efac6afba",
+  "triangles": 7020,
+  "work_order": "WO-C12-010"
+}

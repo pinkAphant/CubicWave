@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-12-06T06:45:48.127801+00:00",
+  "processed_this_run": 6,
+  "target_this_run": 6,
+  "passed": 2,
+  "pass_at_1": 1,
+  "repaired_pass": 1,
+  "failed_to_hero": 4,
+  "pass_rate_pct": 33.33,
+  "avg_tok_per_sec": 52.4,
+  "fail_stages": {
+    "process_error": 4
+  },
+  "elapsed_min": 5.35
+}

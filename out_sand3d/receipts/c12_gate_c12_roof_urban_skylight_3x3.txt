@@ -1,0 +1,21 @@
+== c12_roof_urban_skylight_3x3 (c12_roof_urban, out c12_roof_urban_skylight_3x3.glb)
+   manifest: PASS
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500)  [err 3.58e-06 mm]
+     (-1500.000, -1320.000) mm -> x (-1500)  [err 3.58e-06 mm], z (-1320)  [err 5.25e-05 mm]
+     (-1500.000, -1320.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1320)  [err 3.58e-06 mm]
+     (-1500.000,  1320.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1320)  [err 3.58e-06 mm]
+     (-1500.000,  1320.000) mm -> x (-1500)  [err 3.58e-06 mm], z (1320)  [err 5.25e-05 mm]
+     (-1500.000,  1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1500)  [err 3.58e-06 mm]
+     (-1320.000, -1320.000) mm -> x (-1320)  [err 3.58e-06 mm], z (-1320)  [err 5.25e-05 mm]
+     (-1320.000,  1320.000) mm -> x (-1320)  [err 3.58e-06 mm], z (1320)  [err 5.25e-05 mm]
+     ( 1320.000, -1320.000) mm -> x (1320)  [err 3.58e-06 mm], z (-1320)  [err 5.25e-05 mm]
+     ( 1320.000,  1320.000) mm -> x (1320)  [err 3.58e-06 mm], z (1320)  [err 5.25e-05 mm]
+     ( 1500.000, -1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1500)  [err 3.58e-06 mm]
+     ( 1500.000, -1320.000) mm -> x (1500)  [err 3.58e-06 mm], z (-1320)  [err 5.25e-05 mm]
+     ( 1500.000, -1320.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1320)  [err 3.58e-06 mm]
+     ( 1500.000,  1320.000) mm -> x (1500)  [err 0.00e+00 mm], z (1320)  [err 3.58e-06 mm]
+     ( 1500.000,  1320.000) mm -> x (1500)  [err 3.58e-06 mm], z (1320)  [err 5.25e-05 mm]
+     ( 1500.000,  1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (1500)  [err 3.58e-06 mm]
+   C12 GATE: PASS

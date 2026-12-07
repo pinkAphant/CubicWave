@@ -1,0 +1,145 @@
+{
+  "schema": "c12-court-recipe/v1",
+  "workOrder": "WO-C12-027",
+  "name": "street_sports_dressing",
+  "units": "mm; yaw indices are exact 30-degree steps",
+  "parameters": {
+    "roadwayClearZone": "x > -3000 mm; no prop footprint enters vehicle lane",
+    "throughWalkClearZone": "x=-3300..-3000 mm plus local prop clearance metadata",
+    "allStreetProps": "metric with typed mounts; no decorative C12 stretching"
+  },
+  "placements": [
+    {
+      "asset": "urban_light_pole",
+      "glb": "urban_light_pole.glb",
+      "classification": "metric",
+      "role": "sidewalk-light",
+      "pose": {
+        "xMm": -4500,
+        "upMm": 0,
+        "zGroundMm": -6000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_light_pole",
+      "glb": "urban_light_pole.glb",
+      "classification": "metric",
+      "role": "sidewalk-light",
+      "pose": {
+        "xMm": -4500,
+        "upMm": 0,
+        "zGroundMm": 6000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_traffic_signal",
+      "glb": "urban_traffic_signal.glb",
+      "classification": "metric",
+      "role": "curb-traffic-signal",
+      "pose": {
+        "xMm": -4500,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_pedestrian_signal",
+      "glb": "urban_pedestrian_signal.glb",
+      "classification": "metric",
+      "role": "pedestrian-signal",
+      "pose": {
+        "xMm": -3900,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_utility_cabinet",
+      "glb": "urban_utility_cabinet.glb",
+      "classification": "metric",
+      "role": "utility-service",
+      "pose": {
+        "xMm": -5200,
+        "upMm": 0,
+        "zGroundMm": 2000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_bike_rack",
+      "glb": "urban_bike_rack.glb",
+      "classification": "metric",
+      "role": "bike-parking",
+      "pose": {
+        "xMm": -4100,
+        "upMm": 0,
+        "zGroundMm": 3500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_parking_meter",
+      "glb": "urban_parking_meter.glb",
+      "classification": "metric",
+      "role": "parking-meter",
+      "pose": {
+        "xMm": -3900,
+        "upMm": 0,
+        "zGroundMm": -2000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_bollard",
+      "glb": "urban_bollard.glb",
+      "classification": "metric",
+      "role": "bollard",
+      "pose": {
+        "xMm": -3600,
+        "upMm": 0,
+        "zGroundMm": -4500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_bollard",
+      "glb": "urban_bollard.glb",
+      "classification": "metric",
+      "role": "bollard",
+      "pose": {
+        "xMm": -3600,
+        "upMm": 0,
+        "zGroundMm": -3500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "urban_waste_pair",
+      "glb": "urban_waste_pair.glb",
+      "classification": "metric",
+      "role": "waste-recycling",
+      "pose": {
+        "xMm": -4800,
+        "upMm": 0,
+        "zGroundMm": 4500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_bench",
+      "glb": "court_bench.glb",
+      "classification": "metric",
+      "role": "street-bench",
+      "pose": {
+        "xMm": -4800,
+        "upMm": 0,
+        "zGroundMm": 7000,
+        "yaw": 0
+      }
+    }
+  ]
+}

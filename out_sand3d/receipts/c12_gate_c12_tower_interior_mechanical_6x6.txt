@@ -1,0 +1,17 @@
+== c12_tower_interior_mechanical_6x6 (c12_tower_interior, out c12_tower_interior_mechanical_6x6.glb)
+   manifest: PASS
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-2900.000, -1200.000) mm -> x (-2900)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]
+     (-2900.000,  1200.000) mm -> x (-2900)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]
+     ( -700.000, -1200.000) mm -> x (-700)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]
+     ( -700.000,  1200.000) mm -> x (-700)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]
+     ( -600.000, -3000.000) mm -> x (-600)  [err 2.38e-05 mm], z (-3000)  [err 0.00e+00 mm]
+     ( -600.000,  3000.000) mm -> x (-600)  [err 2.38e-05 mm], z (3000)  [err 0.00e+00 mm]
+     (  600.000, -3000.000) mm -> x (600)  [err 2.38e-05 mm], z (-3000)  [err 0.00e+00 mm]
+     (  600.000,  3000.000) mm -> x (600)  [err 2.38e-05 mm], z (3000)  [err 0.00e+00 mm]
+     (  700.000, -1200.000) mm -> x (700)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]
+     (  700.000,  1200.000) mm -> x (700)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]
+     ( 2900.000, -1200.000) mm -> x (2900)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]
+     ( 2900.000,  1200.000) mm -> x (2900)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]
+   C12 GATE: PASS

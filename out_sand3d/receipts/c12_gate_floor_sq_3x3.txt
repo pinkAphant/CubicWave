@@ -1,0 +1,34 @@
+== floor_sq_3x3 (c12_struct, out floor_square_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 28 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -1485.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1485)  [err 1.43e-05 mm]
+     (-1500.000, -1230.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1230)  [err 1.91e-05 mm]
+     (-1500.000, -1170.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1170)  [err 4.29e-05 mm]
+     (-1500.000,  -630.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-630)  [err 4.77e-06 mm]
+     (-1500.000,  -570.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-570)  [err 7.15e-06 mm]
+     (-1500.000,   -30.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-30)  [err 6.71e-07 mm]
+     (-1500.000,    30.000) mm -> x (-1500)  [err 0.00e+00 mm], z (30)  [err 6.71e-07 mm]
+     (-1500.000,   570.000) mm -> x (-1500)  [err 0.00e+00 mm], z (570)  [err 7.15e-06 mm]
+     (-1500.000,   630.000) mm -> x (-1500)  [err 0.00e+00 mm], z (630)  [err 4.77e-06 mm]
+     (-1500.000,  1170.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1170)  [err 4.29e-05 mm]
+     (-1500.000,  1230.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1230)  [err 1.91e-05 mm]
+     (-1500.000,  1485.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1485)  [err 1.43e-05 mm]
+     (-1485.000, -1500.000) mm -> x (-1485)  [err 1.43e-05 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1485.000,  1500.000) mm -> x (-1485)  [err 1.43e-05 mm], z (1500)  [err 0.00e+00 mm]
+     ( 1485.000, -1500.000) mm -> x (1485)  [err 1.43e-05 mm], z (-1500)  [err 0.00e+00 mm]
+     ( 1485.000,  1500.000) mm -> x (1485)  [err 1.43e-05 mm], z (1500)  [err 0.00e+00 mm]
+     ( 1500.000, -1485.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1485)  [err 1.43e-05 mm]
+     ( 1500.000, -1230.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1230)  [err 1.91e-05 mm]
+     ( 1500.000, -1170.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1170)  [err 4.29e-05 mm]
+     ( 1500.000,  -630.000) mm -> x (1500)  [err 0.00e+00 mm], z (-630)  [err 4.77e-06 mm]
+     ( 1500.000,  -570.000) mm -> x (1500)  [err 0.00e+00 mm], z (-570)  [err 7.15e-06 mm]
+     ( 1500.000,   -30.000) mm -> x (1500)  [err 0.00e+00 mm], z (-30)  [err 6.71e-07 mm]
+     ( 1500.000,    30.000) mm -> x (1500)  [err 0.00e+00 mm], z (30)  [err 6.71e-07 mm]
+     ( 1500.000,   570.000) mm -> x (1500)  [err 0.00e+00 mm], z (570)  [err 7.15e-06 mm]
+     ( 1500.000,   630.000) mm -> x (1500)  [err 0.00e+00 mm], z (630)  [err 4.77e-06 mm]
+     ( 1500.000,  1170.000) mm -> x (1500)  [err 0.00e+00 mm], z (1170)  [err 4.29e-05 mm]
+     ( 1500.000,  1230.000) mm -> x (1500)  [err 0.00e+00 mm], z (1230)  [err 1.91e-05 mm]
+     ( 1500.000,  1485.000) mm -> x (1500)  [err 0.00e+00 mm], z (1485)  [err 1.43e-05 mm]
+   C12 GATE: PASS

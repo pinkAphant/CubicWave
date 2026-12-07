@@ -1,0 +1,142 @@
+{
+  "id": "c12_log_cabin_3x3_hf_v2",
+  "prompt": "c12 log cabin 3x3",
+  "model": "LoRAs/sand3d_c12_e3_stock_mlx_4bit",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1023, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 20, in <module>\n    COURSE_Z = (0, 400, 800, 1200, 1600, 2000) + ((2300 + i * 400) for i in range(5))\n               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nTypeError: can only concatenate tuple (not \"generator\") to tuple"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 2071,
+      "elapsed_sec": 64.05,
+      "tok_per_sec": 32.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 124, in build\n    return s3d.assembly(\"c12_log_cabin_3x3_hf_v2\", walls, piers, logs, roof)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/assembly.py\", line 51, in assembly\n    return Handle(group(name, *children), **anchors)\n                  ~~~~~^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/assembly.py\", line 17, in group\n    child.parent = root\n    ^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'parent' and no __dict__ for setting new attributes"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1097,
+      "elapsed_sec": 31.85,
+      "tok_per_sec": 34.4,
+      "ok": false,
+      "problems": [
+        "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py:42: MissedCut: cut: no tool cuts into 'log_band_00' \u2014 they miss it, or only touch it (its box (-450, -450, 1365) .. (450, 450, 4095); the tools' (-22, -22, 56) .. (22, 22, 62))\n  core = s3d.cut(core, ch)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 73, in build\n    band = _bark_band(f\"log_band_{i:02d}\", LOG_O, z0, h)\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 43, in _bark_band\n    ribs = [s3d.at(s3d.extrude(f\"bark_rib_{i}\", s3d.polygon(12, log_o - 30), 24),\n                                           ^\nNameError: name 'i' is not defined. Did you mean: 'id'?"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1229,
+      "elapsed_sec": 34.62,
+      "tok_per_sec": 35.5,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 80, in build\n    slab = s3d.material(s3d.at(_box(\"c12_log_cabin_slab\", W, D, SLAB_H), y=-D / 2 + 100),\n                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 26, in _box\n    return s3d.material(s3d.at(ob[0], *ob[1:]), *material, anchor=\"center\")\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: material() got an unexpected keyword argument 'anchor'"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1321,
+      "elapsed_sec": 39.12,
+      "tok_per_sec": 33.8,
+      "ok": false,
+      "problems": [
+        "world floor Y=0.2000 m (must be 0.000 m; seat base at z=0)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['brace buried inside core', 'handrail buried inside core', 'post buried inside core', 'sill buried inside core']",
+        "PIECE_META unused no_collider names: ['brace_l', 'brace_r']",
+        "Khronos gltf-validator failed: tives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 164808..164810 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/2/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 164811..164813 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/2/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 164814..164816 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/2/primitives/0/attributes/NORMAL\"}],\"truncated\":false}\n"
+      ]
+    },
+    {
+      "attempt": 5,
+      "tokens": 1119,
+      "elapsed_sec": 30.3,
+      "tok_per_sec": 36.9,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 37, in build\n    s3d.deg2rad(45 - 56.25 * i) * R() for i in range(8)\n    ^^^^^^^^^^^\nAttributeError: module 'sand3d' has no attribute 'deg2rad'"
+      ]
+    },
+    {
+      "attempt": 6,
+      "tokens": 1718,
+      "elapsed_sec": 51.45,
+      "tok_per_sec": 33.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 33, in build\n    log = s3d.material(s3d.at(s3d.box(f\"c12_log_trunk_{i}\", 220, 3500), x=600 - 1125 - 45 * i / 8,\n                              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: box() missing 1 required positional argument: 'h'"
+      ]
+    },
+    {
+      "attempt": 7,
+      "tokens": 2240,
+      "elapsed_sec": 67.14,
+      "tok_per_sec": 33.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 54\n    term_mid_r = s3d.material(_point_box(700, -500, 942, 380, 320, 216), *WORD_MAIN if (False) else *WOOD_MAIN)\n                                                                                                    ^\nSyntaxError: invalid syntax"
+      ]
+    },
+    {
+      "attempt": 8,
+      "tokens": 1691,
+      "elapsed_sec": 51.72,
+      "tok_per_sec": 32.7,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 130, in build\n    return _build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 70, in _build\n    w, d, h = trunk_dims[index]\n              ^^^^^^^^^^\nNameError: name 'trunk_dims' is not defined"
+      ]
+    },
+    {
+      "attempt": 9,
+      "tokens": 1961,
+      "elapsed_sec": 59.0,
+      "tok_per_sec": 33.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 97\n    bx = 1475 * json.loads(f'({json.dumps(round(1475 * json.loads(f\"cos({ang})\".replace(\" \", \"\\u00a0\")))}).eval())}')\n                                                                                                        ^\nSyntaxError: closing parenthesis '}' does not match opening parenthesis '('"
+      ]
+    },
+    {
+      "attempt": 10,
+      "tokens": 2398,
+      "elapsed_sec": 72.39,
+      "tok_per_sec": 33.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 91, in build\n    s3d.join(*heart, top_w, top_e, *heart + heart[4:]),\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/_guard.py\", line 181, in begin\n    raise ValueError(f\"{verb}: {name!r} is passed {seen[o.as_pointer()]} times; at moves an object, it \"\n                     f\"does not copy it: s3d.at({at}, on=s3d.ring(...)) places one copy per frame\")\nValueError: join: 'heart_beam_n' is passed 2 times; at moves an object, it does not copy it: s3d.at(heart_beam_n, on=s3d.ring(...)) places one copy per frame"
+      ]
+    },
+    {
+      "attempt": 11,
+      "tokens": 1039,
+      "elapsed_sec": 30.81,
+      "tok_per_sec": 33.7,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 78, in build\n    floor = build_floor()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 28, in build_floor\n    slab = s3d.chamfer(s3d.poly(pts), 15)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 1152, in chamfer\n    _solids(\"chamfer\", ob)\n    ~~~~~~~^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 674, in _solids\n    raise TypeError(f\"{verb}: a profile is not a solid: extrude it first, s3d.extrude(name, profile, h)\")\nTypeError: chamfer: a profile is not a solid: extrude it first, s3d.extrude(name, profile, h)"
+      ]
+    },
+    {
+      "attempt": 12,
+      "tokens": 3093,
+      "elapsed_sec": 88.2,
+      "tok_per_sec": 35.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1023, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2.py\", line 20, in <module>\n    COURSE_Z = (0, 400, 800, 1200, 1600, 2000) + ((2300 + i * 400) for i in range(5))\n               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nTypeError: can only concatenate tuple (not \"generator\") to tuple"
+      ]
+    }
+  ]
+}

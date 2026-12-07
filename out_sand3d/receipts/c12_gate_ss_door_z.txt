@@ -1,0 +1,24 @@
+== ss_door_z (station_doors, out ss_door_z_3x0.2x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 18 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 1.19e-05 mm], z (-100)  [err 1.49e-06 mm]
+     (-1500.000,   100.000) mm -> x (-1500)  [err 1.19e-05 mm], z (100)  [err 1.49e-06 mm]
+     ( -600.000,  -100.000) mm -> x (-600)  [err 1.19e-05 mm], z (-100)  [err 1.49e-06 mm]
+     ( -600.000,    50.000) mm -> x (-600)  [err 0.00e+00 mm], z (50)  [err 7.45e-07 mm]
+     ( -600.000,    90.000) mm -> x (-600)  [err 0.00e+00 mm], z (90)  [err 3.58e-06 mm]
+     ( -600.000,   100.000) mm -> x (-600)  [err 1.19e-05 mm], z (100)  [err 1.49e-06 mm]
+     (  -30.000,    50.000) mm -> x (-30)  [err 7.15e-06 mm], z (50)  [err 7.45e-07 mm]
+     (  -30.000,    90.000) mm -> x (-30)  [err 7.15e-06 mm], z (90)  [err 3.58e-06 mm]
+     (    0.000,    50.000) mm -> x (0)  [err 2.38e-05 mm], z (50)  [err 7.45e-07 mm]
+     (    0.000,    90.000) mm -> x (0)  [err 2.38e-05 mm], z (90)  [err 3.58e-06 mm]
+     (   30.000,    50.000) mm -> x (30)  [err 7.15e-06 mm], z (50)  [err 7.45e-07 mm]
+     (   30.000,    90.000) mm -> x (30)  [err 7.15e-06 mm], z (90)  [err 3.58e-06 mm]
+     (  600.000,  -100.000) mm -> x (600)  [err 1.19e-05 mm], z (-100)  [err 1.49e-06 mm]
+     (  600.000,    50.000) mm -> x (600)  [err 0.00e+00 mm], z (50)  [err 7.45e-07 mm]
+     (  600.000,    90.000) mm -> x (600)  [err 0.00e+00 mm], z (90)  [err 3.58e-06 mm]
+     (  600.000,   100.000) mm -> x (600)  [err 1.19e-05 mm], z (100)  [err 1.49e-06 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 1.19e-05 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1500.000,   100.000) mm -> x (1500)  [err 1.19e-05 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

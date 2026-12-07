@@ -1,0 +1,132 @@
+{
+  "workOrder": "WO-C12-015",
+  "queueFragment": "sand3d/queue_fragments/WO-C12-015.json",
+  "pieces": [
+    {
+      "id": "c12_stone_stair_3x6",
+      "file": "c12_stone_stair_3x6.glb",
+      "worldDimsMm": [
+        3000.0,
+        3000.0,
+        6000.0
+      ],
+      "floorYmm": -4.8e-05,
+      "triangles": 240,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 20,
+      "colliders": 20,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_stone_stair_rail",
+      "file": "c12_stone_stair_rail.glb",
+      "worldDimsMm": [
+        3200.0,
+        4060.0,
+        6080.0
+      ],
+      "floorYmm": 0.0,
+      "triangles": 144,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 12,
+      "colliders": 12,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_stone_stair_end_pad",
+      "file": "c12_stone_stair_end_pad.glb",
+      "worldDimsMm": [
+        150.0,
+        1000.0,
+        3000.0
+      ],
+      "floorYmm": -3e-06,
+      "triangles": 8,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 1,
+      "colliders": 1,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_stone_stair_footing",
+      "file": "c12_stone_stair_footing.glb",
+      "worldDimsMm": [
+        600.0,
+        1500.0,
+        1500.0
+      ],
+      "floorYmm": -1.2e-05,
+      "triangles": 36,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 1,
+      "colliders": 1,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_stone_landing_3x3",
+      "file": "c12_stone_landing_3x3.glb",
+      "worldDimsMm": [
+        600.0,
+        3000.0,
+        3000.0
+      ],
+      "floorYmm": -1.2e-05,
+      "triangles": 36,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 1,
+      "colliders": 1,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_stone_landing_rail",
+      "file": "c12_stone_landing_rail.glb",
+      "worldDimsMm": [
+        60.0,
+        1060.0,
+        3000.0
+      ],
+      "floorYmm": 0.0,
+      "triangles": 60,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 5,
+      "colliders": 5,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_stone_stair_hill_assembly",
+      "file": "c12_stone_stair_hill_assembly.glb",
+      "worldDimsMm": [
+        6200.0,
+        7060.0,
+        10040.0
+      ],
+      "floorYmm": -4.8e-05,
+      "triangles": 1856,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 115,
+      "colliders": 115,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    }
+  ]
+}

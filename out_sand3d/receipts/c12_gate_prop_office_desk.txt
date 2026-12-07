@@ -1,0 +1,22 @@
+== prop_office_desk (house_props, out prop_office_desk.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -700.000,  -655.000) mm -> x (-700)  [err 1.19e-05 mm], z (-655)  [err 7.15e-06 mm]
+     ( -700.000,   -45.000) mm -> x (-700)  [err 1.19e-05 mm], z (-45)  [err 7.15e-06 mm]
+     ( -695.000,  -660.000) mm -> x (-695)  [err 7.15e-06 mm], z (-660)  [err 2.38e-06 mm]
+     ( -695.000,   -40.000) mm -> x (-695)  [err 7.15e-06 mm], z (-40)  [err 2.38e-06 mm]
+     ( -325.000,  -660.000) mm -> x (-325)  [err 1.19e-05 mm], z (-660)  [err 2.38e-06 mm]
+     ( -325.000,   -40.000) mm -> x (-325)  [err 1.19e-05 mm], z (-40)  [err 2.38e-06 mm]
+     ( -320.000,  -655.000) mm -> x (-320)  [err 7.15e-06 mm], z (-655)  [err 7.15e-06 mm]
+     ( -320.000,   -45.000) mm -> x (-320)  [err 7.15e-06 mm], z (-45)  [err 7.15e-06 mm]
+     (  320.000,  -655.000) mm -> x (320)  [err 7.15e-06 mm], z (-655)  [err 7.15e-06 mm]
+     (  320.000,   -45.000) mm -> x (320)  [err 7.15e-06 mm], z (-45)  [err 7.15e-06 mm]
+     (  325.000,  -660.000) mm -> x (325)  [err 1.19e-05 mm], z (-660)  [err 2.38e-06 mm]
+     (  325.000,   -40.000) mm -> x (325)  [err 1.19e-05 mm], z (-40)  [err 2.38e-06 mm]
+     (  695.000,  -660.000) mm -> x (695)  [err 7.15e-06 mm], z (-660)  [err 2.38e-06 mm]
+     (  695.000,   -40.000) mm -> x (695)  [err 7.15e-06 mm], z (-40)  [err 2.38e-06 mm]
+     (  700.000,  -655.000) mm -> x (700)  [err 1.19e-05 mm], z (-655)  [err 7.15e-06 mm]
+     (  700.000,   -45.000) mm -> x (700)  [err 1.19e-05 mm], z (-45)  [err 7.15e-06 mm]
+   C12 GATE: PASS

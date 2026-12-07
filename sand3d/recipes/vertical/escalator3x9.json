@@ -1,0 +1,46 @@
+{
+  "schema": "cubicwave.c12-escalator-3x9/v1",
+  "workOrder": "WO-C12-026",
+  "units": "m",
+  "coordinateSpace": "khr-y-up-z-lower-to-upper",
+  "placementClass": "composed-c12-vertical-transport",
+  "asset": "c12_escalator_3x9",
+  "source": "sand3d/programs/c12_escalator_3x9.py",
+  "variants": [
+    "c12_escalator_3x9_landing",
+    "c12_escalator_3x9_balustrade"
+  ],
+  "geometry": {
+    "width": 3,
+    "horizontalLength": 9,
+    "floorToFloorRise": 3,
+    "angleDegrees": 30,
+    "inclineSlopeLength": 6,
+    "inclineHorizontalRunExact": "3000*sqrt(3) mm",
+    "inclineHorizontalRun": 5.196152422706632,
+    "landingLengthExact": "(9000-3000*sqrt(3))/2 mm",
+    "landingLength": 1.901923788646368,
+    "conveyorPathLength": 9.803847577292736,
+    "lowerWalkingSurfaceY": 0.22,
+    "upperWalkingSurfaceY": 3.22,
+    "controllerSupportOriginOffsetY": -0.22
+  },
+  "collision": {
+    "mode": "trimesh",
+    "support": "continuous lower landing, exact central incline, and upper landing walking surfaces",
+    "balustrades": "collidable glass side panels and handrails",
+    "stepVisuals": "24 named nodes without colliders"
+  },
+  "controller": {
+    "module": "threejs-khr-world/src/core/escalatorController.ts",
+    "stepVisualPrefix": "escalator_step_",
+    "stepVisualCount": 24,
+    "directionControls": ["escalator_direction_up", "escalator_direction_down"],
+    "riderRule": "bounded arc distance; supported analytic position; no wrapping at landings",
+    "visualRule": "wrapped synchronized tread pool with landing-clearance poses"
+  },
+  "placement": {
+    "origin": "footprint-center-at-lower-structural-underside",
+    "snap": "exact 3 m × 9 m; node scale [1,1,1]"
+  }
+}

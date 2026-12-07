@@ -1,0 +1,156 @@
+[
+  {
+    "shape_id": "shack_3x6",
+    "program": "c12_rci_shack_3x6",
+    "zone": "residential",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/residential.json"
+  },
+  {
+    "shape_id": "cottage_6x6",
+    "program": "c12_rci_cottage_6x6",
+    "zone": "residential",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/residential.json"
+  },
+  {
+    "shape_id": "loot_house_6x9",
+    "program": "c12_rci_loot_house_6x9",
+    "zone": "residential",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/residential.json"
+  },
+  {
+    "shape_id": "row_house_3x6",
+    "program": "c12_rci_row_house_3x6",
+    "zone": "residential",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/residential.json"
+  },
+  {
+    "shape_id": "apartment_core_12x12",
+    "program": "c12_rci_apartment_core_12x12",
+    "zone": "residential",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/residential.json"
+  },
+  {
+    "shape_id": "shop_6x9",
+    "program": "c12_rci_shop_6x9",
+    "zone": "commercial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/commercial.json"
+  },
+  {
+    "shape_id": "diner_9x12",
+    "program": "c12_rci_diner_9x12",
+    "zone": "commercial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/commercial.json"
+  },
+  {
+    "shape_id": "office_floor_12x12",
+    "program": "c12_rci_office_floor_12x12",
+    "zone": "commercial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/commercial.json"
+  },
+  {
+    "shape_id": "service_frontage_6x3",
+    "program": "c12_rci_service_frontage_6x3",
+    "zone": "commercial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/commercial.json"
+  },
+  {
+    "shape_id": "workshop_9x12",
+    "program": "c12_rci_workshop_9x12",
+    "zone": "industrial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/industrial.json"
+  },
+  {
+    "shape_id": "warehouse_12x18",
+    "program": "c12_rci_warehouse_12x18",
+    "zone": "industrial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/industrial.json"
+  },
+  {
+    "shape_id": "loading_dock_6x3",
+    "program": "c12_rci_loading_dock_6x3",
+    "zone": "industrial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/industrial.json"
+  },
+  {
+    "shape_id": "utility_pad_6x6",
+    "program": "c12_rci_utility_pad_6x6",
+    "zone": "industrial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/industrial.json"
+  },
+  {
+    "shape_id": "silo_service_corner_6x6",
+    "program": "c12_rci_silo_service_corner_6x6",
+    "zone": "industrial",
+    "variants": [
+      "light",
+      "medium",
+      "dense"
+    ],
+    "grammar": "sand3d/recipes/rci/industrial.json"
+  }
+]

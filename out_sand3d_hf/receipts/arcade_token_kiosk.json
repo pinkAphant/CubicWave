@@ -1,0 +1,64 @@
+{
+  "id": "arcade_token_kiosk",
+  "prompt": "Arcade brass-token and card-reload kiosk machine seated at z=0 (620x520x1680 mm): vivid purple and gold painted_metal (#5A2C8A, #F0C422) armored pedestal cabinet with glowing magenta light (#FF42A8) TOKENS marquee canopy, recessed bill acceptor, brass token dispenser cup, and a real heavy lower hinged service vault door via s3d.joint('kiosk_vault_door', ..., kind='revolute', axis='-Z', range=(0, 105)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "c12_toll_booth_3x3",
+    "door_hinged_single"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\arcade_token_kiosk.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\arcade_token_kiosk.py\", line 37, in build\n    return s3d.assembly(\"arcade_token_kiosk\", cabinet, canopy, light, cup, door)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: assembly: 'marquee_light_glow' was used up by cut(cabinet, ...) on line 30; a tool is consumed by the boolean. To keep it, pass s3d.copy(marquee_light_glow) to cut instead."
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1043,
+      "elapsed_sec": 20.46,
+      "tok_per_sec": 51.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\arcade_token_kiosk.py\", line 30, in build\n    door = s3d.cut(door, s3d.at(s3d.box(\"door_hole\", 120, 480, 1380), x=275, z=140))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'service_door' away \u2014 nothing would be left"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1149,
+      "elapsed_sec": 22.49,
+      "tok_per_sec": 51.1,
+      "ok": false,
+      "problems": [
+        "world sorted extents [620.0, 900.0, 1680.0] mm != target [520.0, 620.0, 1680.0] mm (tol 120.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: cabinet & marquee_canopy share coplanar outer plane (offset one face by >=4mm or trim cleanly); cabinet & marquee_light share coplanar outer plane (offset one face by >=4mm or trim cleanly); door_lintel & panel_left share coplanar outer plane (offset one face by >=4mm or trim cleanly); door_lintel & panel_right share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['door_lintel buried inside service_door', 'marquee_light buried inside cabinet', 'panel_left buried inside service_door', 'panel_right buried inside service_door', 'service_handle buried inside cabinet', 'vault_body buried inside service_door']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1214,
+      "elapsed_sec": 26.1,
+      "tok_per_sec": 46.5,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: cabinet & service_vault share coplanar outer plane (offset one face by >=4mm or trim cleanly); marquee_canopy & service_vault share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 964,
+      "elapsed_sec": 30.63,
+      "tok_per_sec": 31.5,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\arcade_token_kiosk.py\", line 37, in build\n    return s3d.assembly(\"arcade_token_kiosk\", cabinet, canopy, light, cup, door)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: assembly: 'marquee_light_glow' was used up by cut(cabinet, ...) on line 30; a tool is consumed by the boolean. To keep it, pass s3d.copy(marquee_light_glow) to cut instead."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+== prop_steel_barrel (house_props, out prop_steel_barrel.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -267.577,     0.000) mm -> x (-1047+450*sqrt(3))  [err 1.44e-04 mm], z (0)  [err 0.00e+00 mm]
+     ( -231.728,  -133.788) mm -> x (856-628*sqrt(3))  [err 9.53e-05 mm], z (1503-945*sqrt(3))  [err 8.64e-06 mm]
+     ( -231.728,   133.788) mm -> x (856-628*sqrt(3))  [err 9.53e-05 mm], z (-1503+945*sqrt(3))  [err 8.64e-06 mm]
+     ( -133.788,  -231.728) mm -> x (1503-945*sqrt(3))  [err 8.64e-06 mm], z (856-628*sqrt(3))  [err 9.53e-05 mm]
+     ( -133.788,   231.728) mm -> x (1503-945*sqrt(3))  [err 8.64e-06 mm], z (-856+628*sqrt(3))  [err 9.53e-05 mm]
+     (    0.000,  -267.577) mm -> x (0)  [err 0.00e+00 mm], z (-1047+450*sqrt(3))  [err 1.44e-04 mm]
+     (    0.000,   267.577) mm -> x (0)  [err 0.00e+00 mm], z (1047-450*sqrt(3))  [err 1.44e-04 mm]
+     (  133.788,  -231.728) mm -> x (-1503+945*sqrt(3))  [err 8.64e-06 mm], z (856-628*sqrt(3))  [err 9.53e-05 mm]
+     (  133.788,   231.728) mm -> x (-1503+945*sqrt(3))  [err 8.64e-06 mm], z (-856+628*sqrt(3))  [err 9.53e-05 mm]
+     (  231.728,  -133.788) mm -> x (-856+628*sqrt(3))  [err 9.53e-05 mm], z (1503-945*sqrt(3))  [err 8.64e-06 mm]
+     (  231.728,   133.788) mm -> x (-856+628*sqrt(3))  [err 9.53e-05 mm], z (-1503+945*sqrt(3))  [err 8.64e-06 mm]
+     (  267.577,     0.000) mm -> x (1047-450*sqrt(3))  [err 1.44e-04 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

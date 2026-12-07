@@ -1,0 +1,19 @@
+== fae_stalk_crown (fae, out fae_stalk_crown.glb)
+   manifest: PASS
+   footprint: 14 unique verts at y <= -0.0001 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-3173.205,   100.000) mm -> x (-6691+2031*sqrt(3))  [err 8.90e-05 mm], z (100)  [err 1.49e-06 mm]
+     (-3000.000,     0.000) mm -> x (-3000)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+     (-1673.206,  2698.076) mm -> x (-511-671*sqrt(3))  [err 1.20e-04 mm], z (3791-631*sqrt(3))  [err 6.93e-05 mm]
+     (-1500.000, -2798.076) mm -> x (-1500)  [err 0.00e+00 mm], z (-3891+631*sqrt(3))  [err 2.60e-05 mm]
+     (-1500.000, -2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     (-1500.000,  2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (1500*sqrt(3))  [err 1.06e-04 mm]
+     (-1500.000,  2798.076) mm -> x (-1500)  [err 0.00e+00 mm], z (3891-631*sqrt(3))  [err 2.60e-05 mm]
+     ( 1500.000, -2798.076) mm -> x (1500)  [err 0.00e+00 mm], z (-3891+631*sqrt(3))  [err 2.60e-05 mm]
+     ( 1500.000, -2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 1500.000,  2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 1500.000,  2798.076) mm -> x (1500)  [err 0.00e+00 mm], z (3891-631*sqrt(3))  [err 2.60e-05 mm]
+     ( 1673.205,  2698.076) mm -> x (1500+100*sqrt(3))  [err 6.27e-05 mm], z (3791-631*sqrt(3))  [err 6.93e-05 mm]
+     ( 3000.000,     0.000) mm -> x (3000)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+     ( 3173.205,   100.000) mm -> x (6691-2031*sqrt(3))  [err 8.90e-05 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

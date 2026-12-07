@@ -1,0 +1,21 @@
+== c12_tower_curtain_3x3 (c12_tower_structure, out c12_tower_curtain_3x3.glb)
+   manifest: PASS
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]
+     (-1400.000,  -100.000) mm -> x (-1400)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (-1400.000,   -50.000) mm -> x (-1400)  [err 2.38e-05 mm], z (-50)  [err 7.45e-07 mm]
+     (-1400.000,    50.000) mm -> x (-1400)  [err 2.38e-05 mm], z (50)  [err 7.45e-07 mm]
+     (-1400.000,   100.000) mm -> x (-1400)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     (  -50.000,  -100.000) mm -> x (-50)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (  -50.000,   100.000) mm -> x (-50)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     (   50.000,  -100.000) mm -> x (50)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (   50.000,   100.000) mm -> x (50)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( 1400.000,  -100.000) mm -> x (1400)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1400.000,   -50.000) mm -> x (1400)  [err 2.38e-05 mm], z (-50)  [err 7.45e-07 mm]
+     ( 1400.000,    50.000) mm -> x (1400)  [err 2.38e-05 mm], z (50)  [err 7.45e-07 mm]
+     ( 1400.000,   100.000) mm -> x (1400)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

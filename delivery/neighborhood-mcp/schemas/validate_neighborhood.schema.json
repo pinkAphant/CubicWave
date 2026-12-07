@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://khr3.local/schemas/neighborhood/validate_neighborhood.schema.json",
+  "title": "validate_neighborhood",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "operation": {
+      "const": "validate_neighborhood"
+    },
+    "operationId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+    },
+    "expectedWorldRevision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "recipe": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "const": "khr3.c12.neighborhood-recipe"
+        },
+        "version": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+        },
+        "instances": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 256
+        }
+      },
+      "required": [
+        "format",
+        "version",
+        "id",
+        "instances"
+      ]
+    }
+  },
+  "required": [
+    "operation",
+    "operationId",
+    "expectedWorldRevision",
+    "recipe"
+  ]
+}

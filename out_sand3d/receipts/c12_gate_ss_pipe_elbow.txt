@@ -1,0 +1,9 @@
+== ss_pipe_elbow (station_conduits, out ss_pipe_elbow_1x1.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 3 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -500.000,     0.000) mm -> x (-500)  [err 8.94e-07 mm], z (0)  [err 0.00e+00 mm]
+     ( -420.000,     0.000) mm -> x (-420)  [err 8.94e-07 mm], z (0)  [err 0.00e+00 mm]
+     (  402.000,     0.000) mm -> x (402)  [err 5.01e-06 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

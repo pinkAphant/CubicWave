@@ -1,0 +1,60 @@
+{
+  "id": "bath_stool_slatted_oak",
+  "prompt": "Waterproof slatted oak spa shower bench stool with lower shelf 480x320x450mm, floor z=0. Four gently splayed oak legs (40x40mm, oak #A47646) with 14mm black rubber foot pads (rubber #25282C), lower slatted soap/towel shelf at z=140mm (clear height 240mm), and softly curved slatted top seat (6 slats at z=425..450mm).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "py:25: MissedCut: cut: no tool cuts into 'leg_c' \u2014 they miss it, or only touch it (its box (162, -40, 53) .. (240, -20, 79); the tools' (234, -84, 38) .. (246, -40, 98))\n  leg = s3d.cut(leg, s3d.at(s3d.box(\"leg_chamfer\", 12, 44, 60),\nD:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py:28: UserWarning: join (line 28): 'leg_c' keeps its 'oak #a47646', and the parts joined into it lose theirs: 'rubber #25282c' on 'pad' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  leg = s3d.join(leg, s3d.material(s3d.at(s3d.box(\"pad\", 34, 34, PAD_H),\nD:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py:25: MissedCut: cut: no tool cuts into 'leg_d' \u2014 they miss it, or only touch it (its box (-318, -40, 53) .. (-240, -20, 79); the tools' (-246, -84, 38) .. (-234, -40, 98))\n  leg = s3d.cut(leg, s3d.at(s3d.box(\"leg_chamfer\", 12, 44, 60),\nD:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py:28: UserWarning: join (line 28): 'leg_d' keeps its 'oak #a47646', and the parts joined into it lose theirs: 'rubber #25282c' on 'pad' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  leg = s3d.join(leg, s3d.material(s3d.at(s3d.box(\"pad\", 34, 34, PAD_H),\nTraceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py\", line 66, in <module>\n    RETURN = s3d.group(\"bath_stool_slatted_oak\", LEG_A, LEG_B, LEG_C, LEG_D, SHELF, seat)\n                                                               ^^^^^\nNameError: name 'LEG_C' is not defined. Did you mean: 'LEG_W'?"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 2600,
+      "elapsed_sec": 47.17,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py\", line 20, in <module>\n    cx = 180 if leg.bbox().max[0] > 0 else -180\n                ^^^^^^^^\nAttributeError: 'Object' object has no attribute 'bbox'"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 853,
+      "elapsed_sec": 15.45,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [324.0, 404.0, 680.5] mm != target [320.0, 450.0, 480.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 642,
+      "elapsed_sec": 11.63,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [320.0, 700.0, 820.0] mm != target [320.0, 450.0, 480.0] mm (tol 120.0 mm)",
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-240.0..240.0, y=-160.0..160.0, z=0.0..820.0 mm; gap > 0.5mm): seat_slat_0(x=-350..-10, y=-117..-83, z=425..450), seat_slat_1(x=-170..170, y=-117..-83, z=425..450), seat_slat_2(x=10..350, y=-117..-83, z=425..450), seat_slat_3(x=-270..70, y=-57..-23, z=425..450), seat_slat_4(x=-70..270, y=-57..-23, z=425..450)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1194,
+      "elapsed_sec": 21.72,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "py:25: MissedCut: cut: no tool cuts into 'leg_c' \u2014 they miss it, or only touch it (its box (162, -40, 53) .. (240, -20, 79); the tools' (234, -84, 38) .. (246, -40, 98))\n  leg = s3d.cut(leg, s3d.at(s3d.box(\"leg_chamfer\", 12, 44, 60),\nD:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py:28: UserWarning: join (line 28): 'leg_c' keeps its 'oak #a47646', and the parts joined into it lose theirs: 'rubber #25282c' on 'pad' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  leg = s3d.join(leg, s3d.material(s3d.at(s3d.box(\"pad\", 34, 34, PAD_H),\nD:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py:25: MissedCut: cut: no tool cuts into 'leg_d' \u2014 they miss it, or only touch it (its box (-318, -40, 53) .. (-240, -20, 79); the tools' (-246, -84, 38) .. (-234, -40, 98))\n  leg = s3d.cut(leg, s3d.at(s3d.box(\"leg_chamfer\", 12, 44, 60),\nD:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py:28: UserWarning: join (line 28): 'leg_d' keeps its 'oak #a47646', and the parts joined into it lose theirs: 'rubber #25282c' on 'pad' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  leg = s3d.join(leg, s3d.material(s3d.at(s3d.box(\"pad\", 34, 34, PAD_H),\nTraceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bath_stool_slatted_oak.py\", line 66, in <module>\n    RETURN = s3d.group(\"bath_stool_slatted_oak\", LEG_A, LEG_B, LEG_C, LEG_D, SHELF, seat)\n                                                               ^^^^^\nNameError: name 'LEG_C' is not defined. Did you mean: 'LEG_W'?"
+      ]
+    }
+  ]
+}

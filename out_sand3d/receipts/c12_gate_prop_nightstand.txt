@@ -1,0 +1,18 @@
+== prop_nightstand (house_props, out prop_nightstand.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -250.000,  -445.000) mm -> x (-250)  [err 0.00e+00 mm], z (-445)  [err 1.19e-06 mm]
+     ( -250.000,    -5.000) mm -> x (-250)  [err 0.00e+00 mm], z (-5)  [err 1.19e-06 mm]
+     ( -245.000,  -450.000) mm -> x (-245)  [err 4.77e-06 mm], z (-450)  [err 5.96e-06 mm]
+     ( -245.000,    -0.000) mm -> x (-245)  [err 4.77e-06 mm], z (0)  [err 5.96e-06 mm]
+     ( -210.000,   -30.000) mm -> x (-210)  [err 6.56e-06 mm], z (-30)  [err 7.15e-06 mm]
+     ( -210.000,    -0.000) mm -> x (-210)  [err 6.56e-06 mm], z (0)  [err 5.96e-06 mm]
+     (  210.000,   -30.000) mm -> x (210)  [err 6.56e-06 mm], z (-30)  [err 7.15e-06 mm]
+     (  210.000,    -0.000) mm -> x (210)  [err 6.56e-06 mm], z (0)  [err 5.96e-06 mm]
+     (  245.000,  -450.000) mm -> x (245)  [err 4.77e-06 mm], z (-450)  [err 5.96e-06 mm]
+     (  245.000,    -0.000) mm -> x (245)  [err 4.77e-06 mm], z (0)  [err 5.96e-06 mm]
+     (  250.000,  -445.000) mm -> x (250)  [err 0.00e+00 mm], z (-445)  [err 1.19e-06 mm]
+     (  250.000,    -5.000) mm -> x (250)  [err 0.00e+00 mm], z (-5)  [err 1.19e-06 mm]
+   C12 GATE: PASS

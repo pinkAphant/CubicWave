@@ -1,0 +1,159 @@
+{
+  "id": "c12-tower-floor-meeting-service",
+  "modules": [
+    {
+      "asset": "c12_tower_interior_meeting_6x6",
+      "instanceKey": "shared:c12_tower_interior_meeting_6x6",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-office-pack"
+    },
+    {
+      "asset": "c12_tower_interior_meeting_6x6",
+      "instanceKey": "shared:c12_tower_interior_meeting_6x6",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-office-pack"
+    },
+    {
+      "asset": "c12_tower_interior_open_office_6x6",
+      "instanceKey": "shared:c12_tower_interior_open_office_6x6",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-office-pack"
+    },
+    {
+      "asset": "c12_tower_interior_restroom_3x3",
+      "instanceKey": "shared:c12_tower_interior_restroom_3x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -4500,
+        "yaw": 0,
+        "z_ground_mm": -1500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -1500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "restroom"
+    },
+    {
+      "asset": "c12_tower_interior_utility_3x3",
+      "instanceKey": "shared:c12_tower_interior_utility_3x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -1500,
+        "yaw": 0,
+        "z_ground_mm": -1500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -1500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -1500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "service"
+    }
+  ],
+  "name": "Deterministic meeting-service furnished floor",
+  "placementClass": "c12",
+  "resourcePolicy": "Reuse one loaded asset resource per instanceKey; never clone geometry per storey.",
+  "routeAudit": {
+    "furnitureSealsExit": false,
+    "minimumDoorClearMm": 900,
+    "verticalCoreReachable": true
+  },
+  "schema": "c12.composed-assembly/v1",
+  "seed": 12020,
+  "units": "mm",
+  "upAxis": "+Y",
+  "variationRule": "pack id and grid position only; no runtime random state",
+  "yawSteps": 12
+}

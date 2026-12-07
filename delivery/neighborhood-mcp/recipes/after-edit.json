@@ -1,0 +1,1189 @@
+{
+  "bounds": {
+    "maxXSteps": 160,
+    "maxZSteps": 440,
+    "minXSteps": -160,
+    "minZSteps": -40
+  },
+  "contentMode": "furnished",
+  "density": "medium",
+  "format": "khr3.c12.neighborhood-recipe",
+  "id": "wo-c12-028-sixteen",
+  "instances": [
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_diner_9x12",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2200,
+          "clearWidthMm": 1200,
+          "id": "front_door",
+          "jointId": "diner_9x12_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_service_door",
+          "jointId": "diner_9x12_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "kitchen_door",
+          "jointId": "diner_9x12_kitchen_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        9000,
+        12000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 5,
+      "id": "lot-000",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "10",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "13",
+            "0",
+            1
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_diner_9x12_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "commercial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_row_house_3x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "front_door",
+          "jointId": "row_house_3x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "rear_door",
+          "jointId": "row_house_3x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "service_door",
+          "jointId": "row_house_3x6_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "landing_door",
+          "jointId": "row_house_3x6_landing_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        3000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 4,
+      "id": "lot-001",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "29",
+            "0",
+            1
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 1,
+      "zone": "residential"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_silo_service_corner_6x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "silo_service_corner_6x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_service_door",
+          "jointId": "silo_service_corner_6x6_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "control_door",
+          "jointId": "silo_service_corner_6x6_control_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 3,
+      "id": "lot-002",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "21",
+            "0",
+            0
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "industrial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_cottage_6x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "cottage_6x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_door",
+          "jointId": "cottage_6x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "bedroom_door",
+          "jointId": "cottage_6x6_bedroom_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 4,
+      "id": "lot-003",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-edited-lot",
+      "pose": [
+        [
+          [
+            "13",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "32",
+            "0",
+            0
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "residential"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_cottage_6x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "cottage_6x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_door",
+          "jointId": "cottage_6x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "bedroom_door",
+          "jointId": "cottage_6x6_bedroom_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 4,
+      "id": "lot-004",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "43",
+            "0",
+            0
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "residential"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_silo_service_corner_6x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "silo_service_corner_6x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_service_door",
+          "jointId": "silo_service_corner_6x6_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "control_door",
+          "jointId": "silo_service_corner_6x6_control_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 3,
+      "id": "lot-005",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "51",
+            "0",
+            0
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "industrial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_silo_service_corner_6x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "silo_service_corner_6x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_service_door",
+          "jointId": "silo_service_corner_6x6_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "control_door",
+          "jointId": "silo_service_corner_6x6_control_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 3,
+      "id": "lot-006",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "59",
+            "0",
+            0
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "industrial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_shack_3x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "front_door",
+          "jointId": "shack_3x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "rear_door",
+          "jointId": "shack_3x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "sleeping_door",
+          "jointId": "shack_3x6_sleeping_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        3000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 3,
+      "id": "lot-007",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "131",
+            "0",
+            1
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_shack_3x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "residential"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_service_frontage_6x3",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "service_frontage_6x3_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_service_door",
+          "jointId": "service_frontage_6x3_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "service_inner_door",
+          "jointId": "service_frontage_6x3_service_inner_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        3000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 3,
+      "id": "lot-008",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "11",
+            "0",
+            1
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "72",
+            "0",
+            0
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_service_frontage_6x3_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "commercial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_cottage_6x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "cottage_6x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_door",
+          "jointId": "cottage_6x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "bedroom_door",
+          "jointId": "cottage_6x6_bedroom_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 4,
+      "id": "lot-009",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "80",
+            "0",
+            0
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "residential"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "left"
+      },
+      "assetId": "c12_rci_row_house_3x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "front_door",
+          "jointId": "row_house_3x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "rear_door",
+          "jointId": "row_house_3x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "service_door",
+          "jointId": "row_house_3x6_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "landing_door",
+          "jointId": "row_house_3x6_landing_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        3000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 4,
+      "id": "lot-010",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "173",
+            "0",
+            1
+          ]
+        ],
+        3
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 1,
+      "zone": "residential"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "right"
+      },
+      "assetId": "c12_rci_loading_dock_6x3",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 3000,
+          "clearWidthMm": 3600,
+          "id": "front_rollup",
+          "jointId": "loading_dock_6x3_front_rollup_raise",
+          "kind": "rollup"
+        },
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "front_door",
+          "jointId": "loading_dock_6x3_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "rear_service_door",
+          "jointId": "loading_dock_6x3_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "dock_office_door",
+          "jointId": "loading_dock_6x3_dock_office_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        3000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 2,
+      "id": "lot-011",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "-11",
+            "0",
+            1
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "5",
+            "0",
+            0
+          ]
+        ],
+        9
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_loading_dock_6x3_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "industrial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "right"
+      },
+      "assetId": "c12_rci_silo_service_corner_6x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "front_door",
+          "jointId": "silo_service_corner_6x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "rear_service_door",
+          "jointId": "silo_service_corner_6x6_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1000,
+          "id": "control_door",
+          "jointId": "silo_service_corner_6x6_control_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        6000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 3,
+      "id": "lot-012",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "-7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "13",
+            "0",
+            0
+          ]
+        ],
+        9
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "industrial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "right"
+      },
+      "assetId": "c12_rci_shack_3x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "front_door",
+          "jointId": "shack_3x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "rear_door",
+          "jointId": "shack_3x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "sleeping_door",
+          "jointId": "shack_3x6_sleeping_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        3000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 3,
+      "id": "lot-013",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "-7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "39",
+            "0",
+            1
+          ]
+        ],
+        9
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_shack_3x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "residential"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "right"
+      },
+      "assetId": "c12_rci_warehouse_12x18",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 3200,
+          "clearWidthMm": 4000,
+          "id": "front_rollup",
+          "jointId": "warehouse_12x18_front_rollup_raise",
+          "kind": "rollup"
+        },
+        {
+          "access": "front",
+          "clearHeightMm": 2200,
+          "clearWidthMm": 1100,
+          "id": "front_door",
+          "jointId": "warehouse_12x18_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "service",
+          "clearHeightMm": 2200,
+          "clearWidthMm": 1100,
+          "id": "rear_service_door",
+          "jointId": "warehouse_12x18_rear_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 1100,
+          "id": "dispatch_door",
+          "jointId": "warehouse_12x18_dispatch_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        12000,
+        18000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 5,
+      "id": "lot-014",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "-13",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "29",
+            "0",
+            0
+          ]
+        ],
+        9
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_warehouse_12x18_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 0,
+      "zone": "industrial"
+    },
+    {
+      "access": {
+        "roadEdgeId": "main-street",
+        "side": "right"
+      },
+      "assetId": "c12_rci_row_house_3x6",
+      "density": "medium",
+      "doors": [
+        {
+          "access": "front",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "front_door",
+          "jointId": "row_house_3x6_front_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "rear",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "rear_door",
+          "jointId": "row_house_3x6_rear_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "service_door",
+          "jointId": "row_house_3x6_service_door_hinge",
+          "kind": "door"
+        },
+        {
+          "access": "interior",
+          "clearHeightMm": 2100,
+          "clearWidthMm": 900,
+          "id": "landing_door",
+          "jointId": "row_house_3x6_landing_door_hinge",
+          "kind": "door"
+        }
+      ],
+      "enterable": true,
+      "footprintMm": [
+        3000,
+        6000
+      ],
+      "furnishingLevel": "full",
+      "furnitureCount": 4,
+      "id": "lot-015",
+      "includeFurniture": true,
+      "includeInteriors": true,
+      "palette": "kolmogorov-daylight",
+      "pose": [
+        [
+          [
+            "-7",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "77",
+            "0",
+            1
+          ]
+        ],
+        9
+      ],
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_medium",
+      "skinPack": "rci-kolmogorov-v1",
+      "stairCount": 1,
+      "zone": "residential"
+    }
+  ],
+  "palette": "kolmogorov-daylight",
+  "rciMix": {
+    "commercial": 1,
+    "industrial": 1,
+    "residential": 1
+  },
+  "roadGraph": {
+    "edges": [
+      {
+        "a": "south",
+        "b": "north",
+        "halfWidthSteps": 12,
+        "id": "main-street"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "south",
+        "xSteps": 0,
+        "zSteps": 0
+      },
+      {
+        "id": "north",
+        "xSteps": 0,
+        "zSteps": 384
+      }
+    ]
+  },
+  "seed": "WO-C12-028-deterministic-seed",
+  "skinPack": "rci-kolmogorov-v1",
+  "version": 1
+}

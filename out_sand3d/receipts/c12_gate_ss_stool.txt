@@ -1,0 +1,22 @@
+== ss_stool (station_props, out ss_stool_0.35x0.35x0.6.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -139.000,   -15.000) mm -> x (-139)  [err 1.43e-06 mm], z (-15)  [err 3.35e-07 mm]
+     ( -139.000,    15.000) mm -> x (-139)  [err 1.43e-06 mm], z (15)  [err 3.35e-07 mm]
+     ( -109.000,   -15.000) mm -> x (-109)  [err 2.62e-06 mm], z (-15)  [err 3.35e-07 mm]
+     ( -109.000,    15.000) mm -> x (-109)  [err 2.62e-06 mm], z (15)  [err 3.35e-07 mm]
+     (  -15.000,  -139.000) mm -> x (-15)  [err 3.35e-07 mm], z (-139)  [err 1.43e-06 mm]
+     (  -15.000,  -109.000) mm -> x (-15)  [err 3.35e-07 mm], z (-109)  [err 2.62e-06 mm]
+     (  -15.000,   109.000) mm -> x (-15)  [err 3.35e-07 mm], z (109)  [err 2.62e-06 mm]
+     (  -15.000,   139.000) mm -> x (-15)  [err 3.35e-07 mm], z (139)  [err 1.43e-06 mm]
+     (   15.000,  -139.000) mm -> x (15)  [err 3.35e-07 mm], z (-139)  [err 1.43e-06 mm]
+     (   15.000,  -109.000) mm -> x (15)  [err 3.35e-07 mm], z (-109)  [err 2.62e-06 mm]
+     (   15.000,   109.000) mm -> x (15)  [err 3.35e-07 mm], z (109)  [err 2.62e-06 mm]
+     (   15.000,   139.000) mm -> x (15)  [err 3.35e-07 mm], z (139)  [err 1.43e-06 mm]
+     (  109.000,   -15.000) mm -> x (109)  [err 2.62e-06 mm], z (-15)  [err 3.35e-07 mm]
+     (  109.000,    15.000) mm -> x (109)  [err 2.62e-06 mm], z (15)  [err 3.35e-07 mm]
+     (  139.000,   -15.000) mm -> x (139)  [err 1.43e-06 mm], z (-15)  [err 3.35e-07 mm]
+     (  139.000,    15.000) mm -> x (139)  [err 1.43e-06 mm], z (15)  [err 3.35e-07 mm]
+   C12 GATE: PASS

@@ -1,0 +1,56 @@
+{
+  "baked_features": [],
+  "generation_method": "procedural",
+  "generator": "tools/urban_skins_generate.py",
+  "lora": null,
+  "lora_generation": false,
+  "lora_status": {
+    "checks": {
+      "architecture_lora": {
+        "path": "Kolmogorov-LoRA/local/loras/kolmogorov_architecture.safetensors",
+        "ready": true
+      },
+      "base_model": {
+        "path": "Kolmogorov-LoRA/local/models/krea_2_turbo_q6p.ckpt",
+        "ready": false
+      },
+      "cli": {
+        "path": "Kolmogorov-LoRA/local/bin/draw-things-cli",
+        "ready": true
+      },
+      "text_encoder": {
+        "path": "Kolmogorov-LoRA/local/models/qwen_3_vl_4b_q8p.ckpt",
+        "ready": false
+      },
+      "vae": {
+        "path": "Kolmogorov-LoRA/local/models/qwen_image_vae_f16.ckpt",
+        "ready": false
+      }
+    },
+    "fallback": "deterministic-procedural",
+    "missing": [
+      "base_model",
+      "text_encoder",
+      "vae"
+    ],
+    "ready": false,
+    "reason": "local LoRA pipeline incomplete"
+  },
+  "material": "warm_hotel_wood",
+  "output": "renders/kolmogorov/urban-expansion/urban-hotel-tower/sources/warm_hotel_wood__weathered.png",
+  "pack": "urban-hotel-tower",
+  "prompt": null,
+  "recipe": "hotel_wood",
+  "sampler": "nearest",
+  "schema": 1,
+  "seed": 2367042660,
+  "sha256": "3981648cb20fb2b620160375af86374a7fe2450a55d72ed92dc2ec2adf39ff7e",
+  "size": 512,
+  "surface_only": true,
+  "texel_density": "512 px per metre",
+  "uv_metres_per_repeat": 1.0,
+  "variant": "weathered",
+  "wear": 0.55,
+  "work_order": "WO-C12-012",
+  "wrap": "REPEAT"
+}

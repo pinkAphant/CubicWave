@@ -1,0 +1,40 @@
+{
+  "id": "ind_loading_dock_bumper",
+  "prompt": "Matched pair of heavy laminated rubber warehouse loading-dock impact bumpers (1200x140x520 mm): two thick ribbed matte-black rubber (#1C1E22) compression bumper blocks (280x120x500 mm each, spaced 640 mm apart) sandwiched between bolted galvanized steel (#8C949C) angle-iron backing plates with hexagonal anchor bolt heads.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\ind_loading_dock_bumper.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\ind_loading_dock_bumper.glb",
+  "glb_sha256": "c387423f0a1bafcceaaab99488efb168e5dc9aa9eb82371bf9b02533555651fc",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      537.32,
+      1300.0
+    ],
+    "world_xyz_mm": [
+      1300.0,
+      537.32,
+      210.0
+    ],
+    "tris": 88,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\ind_loading_dock_bumper.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 651,
+      "elapsed_sec": 11.78,
+      "tok_per_sec": 55.3,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

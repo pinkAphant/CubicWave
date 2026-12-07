@@ -1,0 +1,40 @@
+{
+  "id": "pillow_bolster_cylindrical",
+  "prompt": "Separate cylindrical neck-roll bolster pillow 620x190x190mm, axis along X, resting flat at z=0. 12-facet horizontal cylinder (d=190mm L=600mm, s3d.facets(12), velvet #3E586B) with flat-settled bottom contact facet, raised end-piping rings (d=194mm, 14mm wide, velvet #D6B97A), and tufted center button dimples on +/-X end faces.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\pillow_bolster_cylindrical.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\pillow_bolster_cylindrical.glb",
+  "glb_sha256": "ed177d85b89949258f56d601a068611badb740255ba64967aee27a8610f2a37a",
+  "check": {
+    "world_dims_sorted_mm": [
+      194.0,
+      194.0,
+      600.0
+    ],
+    "world_xyz_mm": [
+      600.0,
+      194.0,
+      194.0
+    ],
+    "tris": 138,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pillow_bolster_cylindrical.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 499,
+      "elapsed_sec": 9.03,
+      "tok_per_sec": 55.3,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

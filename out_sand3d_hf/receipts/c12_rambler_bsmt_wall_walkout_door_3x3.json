@@ -1,0 +1,83 @@
+{
+  "id": "c12_rambler_bsmt_wall_walkout_door_3x3",
+  "prompt": "C12 3000x250x3000 mm rear walk-out basement exterior wall seated at z=0: poured `concrete` (#848582) lower retaining piers, `pine` (#d9d3c4) upper lap siding over `concrete` lintel, clear 950x2100 mm walkthrough opening built from separate jamb/lintel members, `aluminium` (#b8bec4) threshold sill, and a real insulated `painted_metal` (#384858) 6-panel steel door leaf with upper `glass` (#9fd2ee) lite and `brushed_steel` lever handle hinged via `s3d.joint('bsmt_walkout_door_hinge', leaf, kind='revolute', axis='Z', range=(0, 105))`.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_walkout_door_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      220.0
+    ],
+    "tris": 180,
+    "nodes": 8,
+    "joints": [
+      "bsmt_walkout_door_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": null,
+    "problems": [
+      "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_walkout_door_glass buried inside bsmt_walkout_door_panel_2', 'bsmt_walkout_door_handle_bar buried inside bsmt_walkout_door_lintel', 'bsmt_walkout_door_header buried inside bsmt_walkout_door_lintel', 'bsmt_walkout_door_panel_5 buried inside bsmt_walkout_door_jamb_r']",
+      "PIECE_META unused no_collider names: ['bsmt_walkout_door_leaf']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1844,
+      "elapsed_sec": 33.16,
+      "tok_per_sec": 55.6,
+      "ok": false,
+      "problems": [
+        "world sorted extents [250.0, 2200.0, 3000.0] mm != target [250.0, 3000.0, 3000.0] mm (tol 120.0 mm)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_walkout_door_handle_bar buried inside bsmt_walkout_door_lintel']",
+        "PIECE_META unused no_collider names: ['bsmt_walkout_door_leaf']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1844,
+      "elapsed_sec": 33.78,
+      "tok_per_sec": 54.6,
+      "ok": false,
+      "problems": [
+        "world sorted extents [250.0, 2200.0, 3000.0] mm != target [250.0, 3000.0, 3000.0] mm (tol 120.0 mm)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_walkout_door_handle_bar buried inside bsmt_walkout_door_lintel']",
+        "PIECE_META unused no_collider names: ['bsmt_walkout_door_leaf']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1503,
+      "elapsed_sec": 27.14,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_walkout_door_glass buried inside bsmt_walkout_door_panel_2', 'bsmt_walkout_door_handle_bar buried inside bsmt_walkout_door_lintel', 'bsmt_walkout_door_header buried inside bsmt_walkout_door_lintel', 'bsmt_walkout_door_panel_5 buried inside bsmt_walkout_door_jamb_r']",
+        "PIECE_META unused no_collider names: ['bsmt_walkout_door_leaf']"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1500,
+      "elapsed_sec": 27.87,
+      "tok_per_sec": 53.8,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_walkout_door_glass buried inside bsmt_walkout_door_panel_2', 'bsmt_walkout_door_handle_bar buried inside bsmt_walkout_door_lintel', 'bsmt_walkout_door_header buried inside bsmt_walkout_door_lintel', 'bsmt_walkout_door_panel_5 buried inside bsmt_walkout_door_jamb_r']",
+        "PIECE_META unused no_collider names: ['bsmt_walkout_door_leaf']"
+      ]
+    }
+  ]
+}

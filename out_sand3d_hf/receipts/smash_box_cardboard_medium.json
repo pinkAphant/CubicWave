@@ -1,0 +1,70 @@
+{
+  "id": "smash_box_cardboard_medium",
+  "prompt": "Smashable taped corrugated cardboard moving box at z=0 (480x380x380mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 3 kg). Crisp chamfered kraft-tan birch/pine-toned cardboard carton box with a proud center packing-tape seam strip (60x12mm) running across top & down both ends, plus a crisp white ceramic/plastic shipping label block on the +Y face. Materials: birch, plastic, ceramic.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\smash_box_cardboard_medium.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\smash_box_cardboard_medium.glb",
+  "glb_sha256": "b07f606d68e8869fdd1ea8e652ad260462dfee35d3f6f3df7c84ee6edf65e093",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      380.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      380.0,
+      380.0
+    ],
+    "tris": 192,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_box_cardboard_medium.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 542,
+      "elapsed_sec": 9.79,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: body & label_block share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & seam_strip share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 467,
+      "elapsed_sec": 8.46,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['label_block buried inside body']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 2600,
+      "elapsed_sec": 47.23,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\smash_box_cardboard_medium.py\", line 80\n    body = s3d.cut(body, s3d.at(s3d.box(\"seam_cut\", 440\n                                       ^\nSyntaxError: '(' was never closed"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1655,
+      "elapsed_sec": 30.11,
+      "tok_per_sec": 55.0,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

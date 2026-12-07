@@ -1,0 +1,14 @@
+== prop_skateboard (c12_skatepark, out prop_skateboard.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -220.000,  -105.000) mm -> x (-220)  [err 1.19e-06 mm], z (-105)  [err 3.28e-06 mm]
+     ( -220.000,   -69.000) mm -> x (-220)  [err 1.19e-06 mm], z (-69)  [err 1.73e-06 mm]
+     ( -220.000,    69.000) mm -> x (-220)  [err 1.19e-06 mm], z (69)  [err 1.73e-06 mm]
+     ( -220.000,   105.000) mm -> x (-220)  [err 1.19e-06 mm], z (105)  [err 3.28e-06 mm]
+     (  220.000,  -105.000) mm -> x (220)  [err 1.19e-06 mm], z (-105)  [err 3.28e-06 mm]
+     (  220.000,   -69.000) mm -> x (220)  [err 1.19e-06 mm], z (-69)  [err 1.73e-06 mm]
+     (  220.000,    69.000) mm -> x (220)  [err 1.19e-06 mm], z (69)  [err 1.73e-06 mm]
+     (  220.000,   105.000) mm -> x (220)  [err 1.19e-06 mm], z (105)  [err 3.28e-06 mm]
+   C12 GATE: PASS

@@ -1,0 +1,45 @@
+{
+  "id": "garage_bench_vise",
+  "prompt": "Heavy cast mechanic swivel bench vise seated at z=0 (200x420x220 mm): bolted circular swivel base flange and chunky rear fixed jaw body in hammered blue painted_metal (#2A5684) with flat brushed_steel rear anvil horn and serrated steel jaw plate, plus a mating sliding front jaw with chrome T-bar leadscrew handle translating smoothly via s3d.joint('vise_jaw_slide', ..., kind='prismatic', axis='-Y', range=(0, 140)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "gadget_lightbar_siren",
+    "prop_vending_cooler"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\garage_bench_vise.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\garage_bench_vise.glb",
+  "glb_sha256": "e48bb69046ced5f2525d5052b7f74ebe3bd457998274c26f2097ba99ac456a1d",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      208.0,
+      490.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      208.0,
+      490.0
+    ],
+    "tris": 224,
+    "nodes": 3,
+    "joints": [
+      "vise_jaw_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_bench_vise.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1165,
+      "elapsed_sec": 22.05,
+      "tok_per_sec": 52.8,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

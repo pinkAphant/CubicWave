@@ -1,0 +1,69 @@
+{
+  "id": "garage_floor_jack",
+  "prompt": "Low-profile rolling 3-ton hydraulic garage floor jack seated at z=0 (380x740x1180 mm): twin thick crimson painted_metal (#C82A24) side chassis plates on 2 broad front steel rollers and 2 rear swivel casters, long angled brushed_steel pump handle rising to z=1180 with black rubber grip sleeve, and a real pivoting steel hydraulic lifting arm topped by a circular rubber-padded saddle dish hinged via s3d.joint('jack_arm_hinge', ..., kind='revolute', axis='X', range=(0, 48)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "prop_vending_cooler",
+    "ss_locker"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\garage_floor_jack.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      680.0,
+      750.0,
+      2100.0
+    ],
+    "world_xyz_mm": [
+      680.0,
+      2100.0,
+      750.0
+    ],
+    "tris": 354,
+    "nodes": 3,
+    "joints": [
+      "jack_arm_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": null,
+    "problems": [
+      "world sorted extents [680.0, 750.0, 2100.0] mm != target [380.0, 740.0, 1180.0] mm (tol 120.0 mm)"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 2600,
+      "elapsed_sec": 48.75,
+      "tok_per_sec": 53.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\garage_floor_jack.py\", line 67\n    handle = s3d.join(handle, s3d.material(s3d.at(s3d.box(\"handle_arm\", 40, 40, 400), x\n                                                 ^\nSyntaxError: '(' was never closed"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1821,
+      "elapsed_sec": 33.82,
+      "tok_per_sec": 53.8,
+      "ok": false,
+      "problems": [
+        "world sorted extents [400.0, 590.0, 1440.0] mm != target [380.0, 740.0, 1180.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1609,
+      "elapsed_sec": 29.9,
+      "tok_per_sec": 53.8,
+      "ok": false,
+      "problems": [
+        "world sorted extents [680.0, 750.0, 2100.0] mm != target [380.0, 740.0, 1180.0] mm (tol 120.0 mm)"
+      ]
+    }
+  ]
+}

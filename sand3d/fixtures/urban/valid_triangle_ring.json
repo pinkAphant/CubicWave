@@ -1,0 +1,369 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [
+    {
+      "kind": "walk",
+      "landings": [
+        {
+          "instance": "tri0",
+          "room": "room0",
+          "socket": "left"
+        },
+        {
+          "instance": "tri1",
+          "room": "room1",
+          "socket": "right"
+        }
+      ]
+    },
+    {
+      "kind": "walk",
+      "landings": [
+        {
+          "instance": "tri1",
+          "room": "room1",
+          "socket": "left"
+        },
+        {
+          "instance": "tri2",
+          "room": "room2",
+          "socket": "right"
+        }
+      ]
+    },
+    {
+      "kind": "walk",
+      "landings": [
+        {
+          "instance": "tri2",
+          "room": "room2",
+          "socket": "left"
+        },
+        {
+          "instance": "tri3",
+          "room": "room3",
+          "socket": "right"
+        }
+      ]
+    },
+    {
+      "kind": "walk",
+      "landings": [
+        {
+          "instance": "tri3",
+          "room": "room3",
+          "socket": "left"
+        },
+        {
+          "instance": "tri4",
+          "room": "room4",
+          "socket": "right"
+        }
+      ]
+    },
+    {
+      "kind": "walk",
+      "landings": [
+        {
+          "instance": "tri4",
+          "room": "room4",
+          "socket": "left"
+        },
+        {
+          "instance": "tri5",
+          "room": "room5",
+          "socket": "right"
+        }
+      ]
+    },
+    {
+      "kind": "walk",
+      "landings": [
+        {
+          "instance": "tri5",
+          "room": "room5",
+          "socket": "left"
+        },
+        {
+          "instance": "tri0",
+          "room": "room0",
+          "socket": "right"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "a": {
+        "instance": "tri0",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri1",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri1",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri2",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri2",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri3",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri3",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri4",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri4",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri5",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri5",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri0",
+        "socket": "right"
+      },
+      "kind": "edge"
+    }
+  ],
+  "expect": {
+    "ok": true
+  },
+  "id": "valid_triangle_ring",
+  "instances": [
+    {
+      "id": "tri0",
+      "piece": "triangle",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 1000,
+            "k": 0
+          }
+        },
+        "yaw": 6
+      }
+    },
+    {
+      "id": "tri1",
+      "piece": "triangle",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 1500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 500,
+            "k": 0
+          }
+        },
+        "yaw": 4
+      }
+    },
+    {
+      "id": "tri2",
+      "piece": "triangle",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 1500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -500,
+            "k": 0
+          }
+        },
+        "yaw": 2
+      }
+    },
+    {
+      "id": "tri3",
+      "piece": "triangle",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -1000,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "tri4",
+      "piece": "triangle",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -1500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -500,
+            "k": 0
+          }
+        },
+        "yaw": 10
+      }
+    },
+    {
+      "id": "tri5",
+      "piece": "triangle",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -1500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 500,
+            "k": 0
+          }
+        },
+        "yaw": 8
+      }
+    }
+  ],
+  "placement_class": "c12",
+  "rooms": [
+    {
+      "id": "room0",
+      "instances": [
+        "tri0"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "room1",
+      "instances": [
+        "tri1"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "room2",
+      "instances": [
+        "tri2"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "room3",
+      "instances": [
+        "tri3"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "room4",
+      "instances": [
+        "tri4"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "room5",
+      "instances": [
+        "tri5"
+      ],
+      "storey": "ground"
+    }
+  ],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 200,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    }
+  ]
+}

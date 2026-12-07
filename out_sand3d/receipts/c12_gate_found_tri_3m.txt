@@ -1,0 +1,12 @@
+== found_tri_3m (c12_struct, out foundation_triangle_3m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 6 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  1285.182) mm -> x (-1500)  [err 0.00e+00 mm], z (1351-38*sqrt(3))  [err 7.01e-05 mm]
+     (-1492.000,  1299.038) mm -> x (-1492)  [err 1.62e-05 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     (   -8.000, -1299.038) mm -> x (-8)  [err 3.80e-07 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     (    8.000, -1299.038) mm -> x (8)  [err 3.80e-07 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     ( 1492.000,  1299.038) mm -> x (1492)  [err 1.62e-05 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     ( 1500.000,  1285.182) mm -> x (1500)  [err 0.00e+00 mm], z (1351-38*sqrt(3))  [err 7.01e-05 mm]
+   C12 GATE: PASS

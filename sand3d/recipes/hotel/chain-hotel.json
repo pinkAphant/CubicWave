@@ -1,0 +1,941 @@
+{
+  "doorAudit": {
+    "automaticLeavesUsePhysicsMotors": true,
+    "fakeDoors": 0,
+    "serviceDoorsArticulated": true
+  },
+  "entranceController": {
+    "leftJoint": "hotel_entry_left",
+    "rightJoint": "hotel_entry_right",
+    "source": "threejs-khr-world/src/core/hotelEntranceController.ts",
+    "travelMm": 1150
+  },
+  "guestFloorOriginMm": [
+    0,
+    0,
+    3000
+  ],
+  "guestFloorRecipe": "sand3d/recipes/hotel/guest-floor.json",
+  "guestFloorRepeatMm": 3000,
+  "guestStoreys": 4,
+  "id": "c12-chain-hotel",
+  "identityVariants": [
+    "a",
+    "b"
+  ],
+  "modules": [
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "ground-floor",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "ground-floor",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "ground-floor",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "ground-floor",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "ground-floor",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "ground-floor",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_window_6x3",
+      "instanceKey": "shared:c12_hotel_window_6x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": -9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "glazed-lobby",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_window_6x3",
+      "instanceKey": "shared:c12_hotel_window_6x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": 9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "glazed-rear",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_window_6x3",
+      "instanceKey": "shared:c12_hotel_window_6x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": -9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "glazed-lobby",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_window_6x3",
+      "instanceKey": "shared:c12_hotel_window_6x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": 9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "glazed-rear",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_entrance_auto_6x3",
+      "instanceKey": "shared:c12_hotel_entrance_auto_6x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": -9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "automatic-lobby-entrance",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_porte_cochere_9x9",
+      "instanceKey": "shared:c12_hotel_porte_cochere_9x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": -13500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -13500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "drive-under-arrival",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_fascia_identity_a_9m",
+      "instanceKey": "shared:c12_hotel_fascia_identity_a_9m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": -17850
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -17850,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "chain-identity",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_reception_6x3",
+      "instanceKey": "shared:c12_hotel_reception_6x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": -3300
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3300,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reception",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_lounge_6x6",
+      "instanceKey": "shared:c12_hotel_lounge_6x6",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": -4000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "lounge",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_restroom_3x3",
+      "instanceKey": "shared:c12_hotel_restroom_3x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -7500,
+        "yaw": 0,
+        "z_ground_mm": -6700
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -7500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -6700,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "lobby-restroom",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_luggage_cart",
+      "instanceKey": "shared:c12_hotel_luggage_cart",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 2500,
+        "yaw": 0,
+        "z_ground_mm": -7500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 2500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -7500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "luggage-route-prop",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_luggage_cart",
+      "instanceKey": "shared:c12_hotel_luggage_cart",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -3500,
+        "yaw": 0,
+        "z_ground_mm": 7500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 7500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "luggage-storage",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_service_door_3x3",
+      "instanceKey": "shared:c12_hotel_service_door_3x3",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": 9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "service-entrance",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_corridor_3x9",
+      "instanceKey": "shared:c12_hotel_corridor_3x9",
+      "pose_mm": {
+        "up_mm": 180,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 180,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "flush-corridor-finish",
+      "storey": 0
+    },
+    {
+      "asset": "c12_hotel_corridor_3x9",
+      "instanceKey": "shared:c12_hotel_corridor_3x9",
+      "pose_mm": {
+        "up_mm": 180,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 180,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "flush-corridor-finish",
+      "storey": 0
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-elevator-void",
+      "storey": 0
+    },
+    {
+      "asset": "c12_tower_floor_3x3",
+      "instanceKey": "shared:c12_tower_floor_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "lift-service-landing",
+      "storey": 0
+    },
+    {
+      "asset": "c12_tower_floor_3x3",
+      "instanceKey": "shared:c12_tower_floor_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": 6000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "lift-service-landing",
+      "storey": 0
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": -9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-escalator-void",
+      "storey": 0
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": -6000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-escalator-void",
+      "storey": 0
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-escalator-void",
+      "storey": 0
+    }
+  ],
+  "name": "Chain hotel with drive-under arrival and furnished lobby",
+  "placementClass": "c12",
+  "reservedShafts": [
+    {
+      "cellCenterMm": [
+        10500,
+        0
+      ],
+      "footprintMm": [
+        3000,
+        3000
+      ],
+      "geometrySuppliedHere": false,
+      "id": "hotel-elevator",
+      "ownerWorkOrder": "WO-C12-025"
+    },
+    {
+      "cellCenterMm": [
+        10500,
+        -6000
+      ],
+      "cellCentersMm": [
+        [
+          10500,
+          -9000
+        ],
+        [
+          10500,
+          -6000
+        ],
+        [
+          10500,
+          -3000
+        ]
+      ],
+      "footprintMm": [
+        3000,
+        9000
+      ],
+      "geometrySuppliedHere": false,
+      "id": "hotel-escalator",
+      "ownerWorkOrder": "WO-C12-026",
+      "riseMm": 3000
+    }
+  ],
+  "resourcePolicy": "Reuse one loaded asset resource per instanceKey; never clone geometry per storey.",
+  "routes": [
+    {
+      "covered": true,
+      "id": "covered-guest-arrival",
+      "points_mm": [
+        [
+          3500,
+          150,
+          -16500
+        ],
+        [
+          3500,
+          150,
+          -9500
+        ],
+        [
+          0,
+          200,
+          -9500
+        ],
+        [
+          0,
+          200,
+          0
+        ],
+        [
+          9000,
+          200,
+          0
+        ],
+        [
+          10500,
+          200,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "luggage-service",
+      "minimumClearWidthMm": 1200,
+      "points_mm": [
+        [
+          2500,
+          200,
+          -7500
+        ],
+        [
+          0,
+          200,
+          -7500
+        ],
+        [
+          0,
+          200,
+          0
+        ],
+        [
+          -3500,
+          200,
+          0
+        ],
+        [
+          -3500,
+          200,
+          7500
+        ]
+      ]
+    },
+    {
+      "clearHeightMm": 4000,
+      "envelopeMm": [
+        2500,
+        2200,
+        5500
+      ],
+      "id": "vehicle",
+      "lane": "X=0, travel along Z"
+    }
+  ],
+  "schema": "c12.composed-assembly/v1",
+  "selectedIdentity": "a",
+  "units": "mm",
+  "upAxis": "+Y",
+  "yawSteps": 12
+}

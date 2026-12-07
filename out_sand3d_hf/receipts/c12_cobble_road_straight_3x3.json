@@ -1,0 +1,63 @@
+{
+  "id": "c12_cobble_road_straight_3x3",
+  "prompt": "C12 3000x3000x100 mm compact square single-lane cobble connector road tile seated at z=0: 100 mm flush/gently crowned `concrete` (#585754) bed with grid-staggered chamfered `rock` (#716e68, #807b73) cobble strips snapping cleanly onto 3 m alleys and courtyards.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_road_straight_3x3.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_road_straight_3x3.glb",
+  "glb_sha256": "76682c42c9f170a54e7a446100e74b294bf3f8953ae4c9f396b3f97a34dcb3c9",
+  "check": {
+    "world_dims_sorted_mm": [
+      100.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      100.0,
+      3000.0
+    ],
+    "tris": 1236,
+    "nodes": 101,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_road_straight_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 823,
+      "elapsed_sec": 14.84,
+      "tok_per_sec": 55.5,
+      "ok": false,
+      "problems": [
+        "world sorted extents [100.0, 4000.0, 4000.0] mm != target [100.0, 3000.0, 3000.0] mm (tol 150.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: cobble_strip_0 & cobble_strip_0_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_strip_0 & road_bed share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_strip_0_0 & road_bed share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_strip_0_1 & road_bed share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['cobble_strip_0_0 buried inside road_bed', 'cobble_strip_0_1 buried inside road_bed', 'cobble_strip_0_2 buried inside road_bed', 'cobble_strip_1_0 buried inside road_bed', 'cobble_strip_1_1 buried inside road_bed', 'cobble_strip_1_2 buried inside road_bed', 'cobble_strip_2_0 buried inside road_bed', 'cobble_strip_2_1 buried inside road_bed', 'cobble_strip_2_2 buried inside road_bed']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1092,
+      "elapsed_sec": 19.81,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: cobble_strip_0 & cobble_strip_0.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_strip_0 & cobble_strip_0_4 share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_strip_0.001 & cobble_strip_0_4 share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_strip_0.003 & cobble_strip_0_2 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['cobble_strip_0 buried inside cobble_strip_0.001', 'cobble_strip_0.001 buried inside cobble_strip_0', 'cobble_strip_0.002 buried inside road_bed', 'cobble_strip_0.003 buried inside cobble_strip_0_2', 'cobble_strip_0.004 buried inside road_bed', 'cobble_strip_0.005 buried inside road_bed', 'cobble_strip_0.006 buried inside cobble_strip_0_1', 'cobble_strip_0.007 buried inside cobble_strip_0_0', 'cobble_strip_0.008 buried inside road_bed', 'cobble_strip_0.009 buried inside cobble_strip_0_3', 'cobble_strip_0_0 buried inside cobble_strip_0.007', 'cobble_strip_0_1 buried inside cobble_strip_0.006', 'cobble_strip_0_2 buried inside cobble_strip_0.003', 'cobble_strip_0_3 buried inside cobble_strip_0.009', 'cobble_strip_0_4 buried inside cobble_strip_0', 'cobble_strip_0_5 buried inside cobble_strip_0.007', 'cobble_strip_0_6 buried inside cobble_strip_0.006', 'cobble_strip_0_7 buried inside cobble_strip_0.003', 'cobble_strip_0_8 buried inside cobble_strip_0.009']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 685,
+      "elapsed_sec": 12.45,
+      "tok_per_sec": 55.0,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

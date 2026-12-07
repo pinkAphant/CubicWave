@@ -1,0 +1,326 @@
+[
+ {
+  "id": "c12_stone_stair_3x6",
+  "family": "c12_beach_stairs",
+  "out": "c12_stone_stair_3x6.glb",
+  "dims_mm": [
+   3000,
+   6000,
+   3000
+  ],
+  "joints": [],
+  "tri_budget": 400,
+  "sockets": [
+   {
+    "kind": "edge",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 3000,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "bottom circulation, authored (0,-3000,0)"
+   },
+   {
+    "kind": "edge",
+    "yaw": 6,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 3000,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": -3000,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "top circulation, authored (0,3000,3000)"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_stone_stair_rail",
+  "family": "c12_beach_stairs",
+  "out": "c12_stone_stair_rail.glb",
+  "dims_mm": [
+   3200,
+   6080,
+   4060
+  ],
+  "joints": [],
+  "colliderMode": "trimesh",
+  "tri_budget": 300,
+  "ok": true
+ },
+ {
+  "id": "c12_stone_stair_end_pad",
+  "family": "c12_beach_stairs",
+  "out": "c12_stone_stair_end_pad.glb",
+  "dims_mm": [
+   3000,
+   1000,
+   150
+  ],
+  "joints": [],
+  "colliderMode": "trimesh",
+  "tri_budget": 100,
+  "sockets": [
+   {
+    "kind": "edge",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 1000,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "ground end, zero lip"
+   },
+   {
+    "kind": "edge",
+    "yaw": 6,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 150,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "first tread end, 150 mm"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_stone_stair_footing",
+  "family": "c12_beach_stairs",
+  "out": "c12_stone_stair_footing.glb",
+  "dims_mm": [
+   1500,
+   1500,
+   600
+  ],
+  "joints": [],
+  "tri_budget": 100,
+  "sockets": [
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "stack bottom"
+   },
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 600,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "stack top"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_stone_landing_3x3",
+  "family": "c12_beach_stairs",
+  "out": "c12_stone_landing_3x3.glb",
+  "dims_mm": [
+   3000,
+   3000,
+   600
+  ],
+  "joints": [],
+  "tri_budget": 100,
+  "sockets": [
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "landing underside"
+   },
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 600,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "landing walking surface"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_stone_landing_rail",
+  "family": "c12_beach_stairs",
+  "out": "c12_stone_landing_rail.glb",
+  "dims_mm": [
+   3000,
+   60,
+   1060
+  ],
+  "joints": [],
+  "tri_budget": 150,
+  "ok": true
+ },
+ {
+  "id": "c12_stone_stair_hill_assembly",
+  "family": "c12_beach_stairs",
+  "out": "c12_stone_stair_hill_assembly.glb",
+  "dims_mm": [
+   6200,
+   10040,
+   7060
+  ],
+  "joints": [],
+  "colliderMode": "trimesh",
+  "tri_budget": 3000,
+  "sockets": [
+   {
+    "kind": "edge",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 4000,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "parking-lot ground entry"
+   },
+   {
+    "kind": "edge",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 3000,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 6000,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 3000,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "beach landing exit, 6 m rise"
+   }
+  ],
+  "ok": true
+ }
+]

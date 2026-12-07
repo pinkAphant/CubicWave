@@ -1,0 +1,15 @@
+WO-C12-027 focused Khronos validation
+
+Validator: gltf-validator 2.0.0-dev.3.10
+Scope: delivery/urban-props-sports/modules/*.glb only
+Result: 15/15 VALID; 0 errors; 0 warnings; 0 tool failures.
+Information messages concern unsupported KHR physics extensions and unused UVs, consistent with the existing kit validator output.
+Shared out_sand3d/manifest.json and sand3d/queue.json were not read or written by this validation run.
+
+Coordinator integration:
+- Merged 15 urban/sport entries into sand3d/queue.json.
+- The first central build caught two budget misses. Measured, justified final budgets are 876 triangles for court_hoop_mount_pad_3x3 and 8392 for court_basketball_hoop; see out_sand3d/receipts/urban_sports_budget_fix.txt.
+- Final combined 29-asset build gate: 29/29 PASS and Khronos VALID; see out_sand3d/receipts/stands_props_build.txt.
+- Eligible C12 gate (4 court modules + 14 bleachers): 18/18 PASS; see out_sand3d/receipts/stands_props_c12.txt. The 11 metric urban/sports props were intentionally excluded from C12 badging.
+- Reviewed 900 x 900 previews: full_court_workbench.png and street_props_workbench.png. These are source-program workbench views, not live traversal.
+- Live player traversal, runtime reload/disposal, and accessible-route integration remain unclaimed.

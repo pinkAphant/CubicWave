@@ -1,0 +1,17 @@
+== c12_fae_collar (fae, out c12_fae_collar.glb)
+   manifest: PASS
+   footprint: 12 unique verts at y <= -0.0001 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-3000.000,     0.000) mm -> x (-3000)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+     (-2800.000,     0.000) mm -> x (-2800)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+     (-1500.000, -2598.076) mm -> x (-1500)  [err 1.19e-05 mm], z (-3691+631*sqrt(3))  [err 5.84e-05 mm]
+     (-1500.000,  2598.076) mm -> x (-1500)  [err 1.19e-05 mm], z (3691-631*sqrt(3))  [err 5.84e-05 mm]
+     (-1400.000, -2424.871) mm -> x (-1400)  [err 1.19e-05 mm], z (-3691+731*sqrt(3))  [err 1.21e-04 mm]
+     (-1400.000,  2424.871) mm -> x (-1400)  [err 1.19e-05 mm], z (3691-731*sqrt(3))  [err 1.21e-04 mm]
+     ( 1400.000, -2424.871) mm -> x (1400)  [err 1.19e-05 mm], z (-3691+731*sqrt(3))  [err 1.21e-04 mm]
+     ( 1400.000,  2424.871) mm -> x (1400)  [err 1.19e-05 mm], z (3691-731*sqrt(3))  [err 1.21e-04 mm]
+     ( 1500.000, -2598.076) mm -> x (1500)  [err 1.19e-05 mm], z (-3691+631*sqrt(3))  [err 5.84e-05 mm]
+     ( 1500.000,  2598.076) mm -> x (1500)  [err 1.19e-05 mm], z (3691-631*sqrt(3))  [err 5.84e-05 mm]
+     ( 2800.000,     0.000) mm -> x (2800)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+     ( 3000.000,     0.000) mm -> x (3000)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

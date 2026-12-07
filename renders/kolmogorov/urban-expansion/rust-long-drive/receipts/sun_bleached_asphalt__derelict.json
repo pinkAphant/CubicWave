@@ -1,0 +1,56 @@
+{
+  "baked_features": [],
+  "generation_method": "procedural",
+  "generator": "tools/urban_skins_generate.py",
+  "lora": null,
+  "lora_generation": false,
+  "lora_status": {
+    "checks": {
+      "architecture_lora": {
+        "path": "Kolmogorov-LoRA/local/loras/kolmogorov_architecture.safetensors",
+        "ready": true
+      },
+      "base_model": {
+        "path": "Kolmogorov-LoRA/local/models/krea_2_turbo_q6p.ckpt",
+        "ready": false
+      },
+      "cli": {
+        "path": "Kolmogorov-LoRA/local/bin/draw-things-cli",
+        "ready": true
+      },
+      "text_encoder": {
+        "path": "Kolmogorov-LoRA/local/models/qwen_3_vl_4b_q8p.ckpt",
+        "ready": false
+      },
+      "vae": {
+        "path": "Kolmogorov-LoRA/local/models/qwen_image_vae_f16.ckpt",
+        "ready": false
+      }
+    },
+    "fallback": "deterministic-procedural",
+    "missing": [
+      "base_model",
+      "text_encoder",
+      "vae"
+    ],
+    "ready": false,
+    "reason": "local LoRA pipeline incomplete"
+  },
+  "material": "sun_bleached_asphalt",
+  "output": "renders/kolmogorov/urban-expansion/rust-long-drive/sources/sun_bleached_asphalt__derelict.png",
+  "pack": "rust-long-drive",
+  "prompt": null,
+  "recipe": "asphalt",
+  "sampler": "nearest",
+  "schema": 1,
+  "seed": 2316681209,
+  "sha256": "3442a3d7041f0bc1383bd7d50f925ebdeda2aed1fa85f3f259071849ee8ebb9a",
+  "size": 512,
+  "surface_only": true,
+  "texel_density": "512 px per metre",
+  "uv_metres_per_repeat": 1.0,
+  "variant": "derelict",
+  "wear": 0.9,
+  "work_order": "WO-C12-012",
+  "wrap": "REPEAT"
+}

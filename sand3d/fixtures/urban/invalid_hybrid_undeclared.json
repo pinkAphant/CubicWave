@@ -1,0 +1,80 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [],
+  "connections": [
+    {
+      "a": {
+        "instance": "shore",
+        "socket": "northeast"
+      },
+      "b": {
+        "instance": "water",
+        "socket": "shore"
+      },
+      "kind": "cell"
+    }
+  ],
+  "expect": {
+    "codes": [
+      "SO3_BOUNDARY_UNDECLARED"
+    ],
+    "ok": false
+  },
+  "id": "invalid_hybrid_undeclared",
+  "instances": [
+    {
+      "id": "shore",
+      "piece": "hybrid_root",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "water",
+      "piece": "water_deck",
+      "pose": {
+        "rotation_quat_xyzw": [
+          0.0,
+          0.14780941112961063,
+          0.0,
+          0.9890158633619168
+        ],
+        "translation_mm": [
+          3811.572248112763,
+          0.0,
+          3930.356710805001
+        ]
+      }
+    }
+  ],
+  "placement_class": "c12-hybrid",
+  "rooms": [],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 200,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    }
+  ]
+}

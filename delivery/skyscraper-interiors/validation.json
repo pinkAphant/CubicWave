@@ -1,0 +1,513 @@
+{
+  "c12": {
+    "c12_tower_interior_cellular_office_6x6": {
+      "lines": [
+        "== c12_tower_interior_cellular_office_6x6 (c12_tower_interior, out c12_tower_interior_cellular_office_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 68 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-2760.000, -2110.000) mm -> x (-2760)  [err 8.94e-07 mm], z (-2110)  [err 2.38e-06 mm]",
+        "     (-2760.000, -1490.000) mm -> x (-2760)  [err 8.94e-07 mm], z (-1490)  [err 2.38e-06 mm]",
+        "     (-2760.000,  1490.000) mm -> x (-2760)  [err 8.94e-07 mm], z (1490)  [err 2.38e-06 mm]",
+        "     (-2760.000,  2110.000) mm -> x (-2760)  [err 8.94e-07 mm], z (2110)  [err 2.38e-06 mm]",
+        "     (-2680.000, -2110.000) mm -> x (-2680)  [err 8.94e-07 mm], z (-2110)  [err 2.38e-06 mm]",
+        "     (-2680.000, -1490.000) mm -> x (-2680)  [err 8.94e-07 mm], z (-1490)  [err 2.38e-06 mm]",
+        "     (-2680.000,  1490.000) mm -> x (-2680)  [err 8.94e-07 mm], z (1490)  [err 2.38e-06 mm]",
+        "     (-2680.000,  2110.000) mm -> x (-2680)  [err 8.94e-07 mm], z (2110)  [err 2.38e-06 mm]",
+        "     (-2140.000, -1190.000) mm -> x (-2140)  [err 8.94e-07 mm], z (-1190)  [err 8.94e-07 mm]",
+        "     (-2140.000, -1110.000) mm -> x (-2140)  [err 8.94e-07 mm], z (-1110)  [err 8.94e-07 mm]",
+        "     (-2140.000,  2410.000) mm -> x (-2140)  [err 8.94e-07 mm], z (2410)  [err 8.94e-07 mm]",
+        "     (-2140.000,  2490.000) mm -> x (-2140)  [err 8.94e-07 mm], z (2490)  [err 8.94e-07 mm]",
+        "     (-2060.000, -1190.000) mm -> x (-2060)  [err 8.94e-07 mm], z (-1190)  [err 8.94e-07 mm]",
+        "     (-2060.000, -1110.000) mm -> x (-2060)  [err 8.94e-07 mm], z (-1110)  [err 8.94e-07 mm]",
+        "     (-2060.000,  2410.000) mm -> x (-2060)  [err 8.94e-07 mm], z (2410)  [err 8.94e-07 mm]",
+        "     (-2060.000,  2490.000) mm -> x (-2060)  [err 8.94e-07 mm], z (2490)  [err 8.94e-07 mm]",
+        "     (-1795.000, -2100.000) mm -> x (-1795)  [err 2.98e-06 mm], z (-2100)  [err 1.19e-05 mm]",
+        "     (-1795.000, -1500.000) mm -> x (-1795)  [err 2.98e-06 mm], z (-1500)  [err 1.19e-05 mm]",
+        "     (-1795.000,  1500.000) mm -> x (-1795)  [err 2.98e-06 mm], z (1500)  [err 1.19e-05 mm]",
+        "     (-1795.000,  2100.000) mm -> x (-1795)  [err 2.98e-06 mm], z (2100)  [err 1.19e-05 mm]",
+        "     (-1500.000, -1550.000) mm -> x (-1500)  [err 2.38e-05 mm], z (-1550)  [err 7.45e-07 mm]",
+        "     (-1500.000, -1450.000) mm -> x (-1500)  [err 2.38e-05 mm], z (-1450)  [err 7.45e-07 mm]",
+        "     (-1500.000,  1450.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1450)  [err 7.45e-07 mm]",
+        "     (-1500.000,  1550.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1550)  [err 7.45e-07 mm]",
+        "     (-1445.000, -2100.000) mm -> x (-1445)  [err 2.98e-06 mm], z (-2100)  [err 1.19e-05 mm]",
+        "     (-1445.000, -1500.000) mm -> x (-1445)  [err 2.98e-06 mm], z (-1500)  [err 1.19e-05 mm]",
+        "     (-1445.000,  1500.000) mm -> x (-1445)  [err 2.98e-06 mm], z (1500)  [err 1.19e-05 mm]",
+        "     (-1445.000,  2100.000) mm -> x (-1445)  [err 2.98e-06 mm], z (2100)  [err 1.19e-05 mm]",
+        "     ( -600.000, -2825.000) mm -> x (-600)  [err 2.38e-05 mm], z (-2825)  [err 5.96e-06 mm]",
+        "     ( -600.000, -2375.000) mm -> x (-600)  [err 2.38e-05 mm], z (-2375)  [err 5.96e-06 mm]",
+        "     ( -450.000, -1550.000) mm -> x (-450)  [err 2.38e-05 mm], z (-1550)  [err 7.45e-07 mm]",
+        "     ( -450.000, -1450.000) mm -> x (-450)  [err 2.38e-05 mm], z (-1450)  [err 7.45e-07 mm]",
+        "     ( -450.000,  1450.000) mm -> x (-450)  [err 2.38e-05 mm], z (1450)  [err 7.45e-07 mm]",
+        "     ( -450.000,  1550.000) mm -> x (-450)  [err 2.38e-05 mm], z (1550)  [err 7.45e-07 mm]",
+        "     (  450.000, -1550.000) mm -> x (450)  [err 2.38e-05 mm], z (-1550)  [err 7.45e-07 mm]",
+        "     (  450.000, -1450.000) mm -> x (450)  [err 2.38e-05 mm], z (-1450)  [err 7.45e-07 mm]",
+        "     (  450.000,  1450.000) mm -> x (450)  [err 2.38e-05 mm], z (1450)  [err 7.45e-07 mm]",
+        "     (  450.000,  1550.000) mm -> x (450)  [err 2.38e-05 mm], z (1550)  [err 7.45e-07 mm]",
+        "     (  600.000, -2825.000) mm -> x (600)  [err 2.38e-05 mm], z (-2825)  [err 5.96e-06 mm]",
+        "     (  600.000, -2375.000) mm -> x (600)  [err 2.38e-05 mm], z (-2375)  [err 5.96e-06 mm]",
+        "     ( 1440.000, -2110.000) mm -> x (1440)  [err 8.94e-07 mm], z (-2110)  [err 2.38e-06 mm]",
+        "     ( 1440.000, -1490.000) mm -> x (1440)  [err 8.94e-07 mm], z (-1490)  [err 2.38e-06 mm]",
+        "     ( 1440.000,  1490.000) mm -> x (1440)  [err 8.94e-07 mm], z (1490)  [err 2.38e-06 mm]",
+        "     ( 1440.000,  2110.000) mm -> x (1440)  [err 8.94e-07 mm], z (2110)  [err 2.38e-06 mm]",
+        "     ( 1500.000, -1550.000) mm -> x (1500)  [err 2.38e-05 mm], z (-1550)  [err 7.45e-07 mm]",
+        "     ( 1500.000, -1450.000) mm -> x (1500)  [err 2.38e-05 mm], z (-1450)  [err 7.45e-07 mm]",
+        "     ( 1500.000,  1450.000) mm -> x (1500)  [err 2.38e-05 mm], z (1450)  [err 7.45e-07 mm]",
+        "     ( 1500.000,  1550.000) mm -> x (1500)  [err 2.38e-05 mm], z (1550)  [err 7.45e-07 mm]",
+        "     ( 1520.000, -2110.000) mm -> x (1520)  [err 8.94e-07 mm], z (-2110)  [err 2.38e-06 mm]",
+        "     ( 1520.000, -1490.000) mm -> x (1520)  [err 8.94e-07 mm], z (-1490)  [err 2.38e-06 mm]",
+        "     ( 1520.000,  1490.000) mm -> x (1520)  [err 8.94e-07 mm], z (1490)  [err 2.38e-06 mm]",
+        "     ( 1520.000,  2110.000) mm -> x (1520)  [err 8.94e-07 mm], z (2110)  [err 2.38e-06 mm]",
+        "     ( 2060.000, -1190.000) mm -> x (2060)  [err 8.94e-07 mm], z (-1190)  [err 8.94e-07 mm]",
+        "     ( 2060.000, -1110.000) mm -> x (2060)  [err 8.94e-07 mm], z (-1110)  [err 8.94e-07 mm]",
+        "     ( 2060.000,  2410.000) mm -> x (2060)  [err 8.94e-07 mm], z (2410)  [err 8.94e-07 mm]",
+        "     ( 2060.000,  2490.000) mm -> x (2060)  [err 8.94e-07 mm], z (2490)  [err 8.94e-07 mm]",
+        "     ( 2140.000, -1190.000) mm -> x (2140)  [err 8.94e-07 mm], z (-1190)  [err 8.94e-07 mm]",
+        "     ( 2140.000, -1110.000) mm -> x (2140)  [err 8.94e-07 mm], z (-1110)  [err 8.94e-07 mm]",
+        "     ( 2140.000,  2410.000) mm -> x (2140)  [err 8.94e-07 mm], z (2410)  [err 8.94e-07 mm]",
+        "     ( 2140.000,  2490.000) mm -> x (2140)  [err 8.94e-07 mm], z (2490)  [err 8.94e-07 mm]",
+        "     ( 2405.000, -2100.000) mm -> x (2405)  [err 2.98e-06 mm], z (-2100)  [err 1.19e-05 mm]",
+        "     ( 2405.000, -1500.000) mm -> x (2405)  [err 2.98e-06 mm], z (-1500)  [err 1.19e-05 mm]",
+        "     ( 2405.000,  1500.000) mm -> x (2405)  [err 2.98e-06 mm], z (1500)  [err 1.19e-05 mm]",
+        "     ( 2405.000,  2100.000) mm -> x (2405)  [err 2.98e-06 mm], z (2100)  [err 1.19e-05 mm]",
+        "     ( 2755.000, -2100.000) mm -> x (2755)  [err 2.98e-06 mm], z (-2100)  [err 1.19e-05 mm]",
+        "     ( 2755.000, -1500.000) mm -> x (2755)  [err 2.98e-06 mm], z (-1500)  [err 1.19e-05 mm]",
+        "     ( 2755.000,  1500.000) mm -> x (2755)  [err 2.98e-06 mm], z (1500)  [err 1.19e-05 mm]",
+        "     ( 2755.000,  2100.000) mm -> x (2755)  [err 2.98e-06 mm], z (2100)  [err 1.19e-05 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_interior_lobby_6x6": {
+      "lines": [
+        "== c12_tower_interior_lobby_6x6 (c12_tower_interior, out c12_tower_interior_lobby_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 20 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-2200.000,   450.000) mm -> x (-2200)  [err 1.19e-05 mm], z (450)  [err 5.96e-06 mm]",
+        "     (-2200.000,  1150.000) mm -> x (-2200)  [err 1.19e-05 mm], z (1150)  [err 5.96e-06 mm]",
+        "     (-2000.000,  -450.000) mm -> x (-2000)  [err 0.00e+00 mm], z (-450)  [err 5.68e-14 mm]",
+        "     (-2000.000,  2050.000) mm -> x (-2000)  [err 0.00e+00 mm], z (2050)  [err 0.00e+00 mm]",
+        "     (-1800.000, -2200.000) mm -> x (-1800)  [err 4.77e-05 mm], z (-2200)  [err 5.96e-06 mm]",
+        "     (-1800.000, -1400.000) mm -> x (-1800)  [err 4.77e-05 mm], z (-1400)  [err 5.96e-06 mm]",
+        "     ( -800.000,   450.000) mm -> x (-800)  [err 1.19e-05 mm], z (450)  [err 5.96e-06 mm]",
+        "     ( -800.000,  1150.000) mm -> x (-800)  [err 1.19e-05 mm], z (1150)  [err 5.96e-06 mm]",
+        "     ( -500.000,   450.000) mm -> x (-500)  [err 0.00e+00 mm], z (450)  [err 5.96e-06 mm]",
+        "     ( -500.000,  1150.000) mm -> x (-500)  [err 0.00e+00 mm], z (1150)  [err 5.96e-06 mm]",
+        "     (  500.000,   450.000) mm -> x (500)  [err 0.00e+00 mm], z (450)  [err 5.96e-06 mm]",
+        "     (  500.000,  1150.000) mm -> x (500)  [err 0.00e+00 mm], z (1150)  [err 5.96e-06 mm]",
+        "     (  800.000,   450.000) mm -> x (800)  [err 1.19e-05 mm], z (450)  [err 5.96e-06 mm]",
+        "     (  800.000,  1150.000) mm -> x (800)  [err 1.19e-05 mm], z (1150)  [err 5.96e-06 mm]",
+        "     ( 1800.000, -2200.000) mm -> x (1800)  [err 4.77e-05 mm], z (-2200)  [err 5.96e-06 mm]",
+        "     ( 1800.000, -1400.000) mm -> x (1800)  [err 4.77e-05 mm], z (-1400)  [err 5.96e-06 mm]",
+        "     ( 2000.000,  -450.000) mm -> x (2000)  [err 0.00e+00 mm], z (-450)  [err 5.68e-14 mm]",
+        "     ( 2000.000,  2050.000) mm -> x (2000)  [err 0.00e+00 mm], z (2050)  [err 0.00e+00 mm]",
+        "     ( 2200.000,   450.000) mm -> x (2200)  [err 1.19e-05 mm], z (450)  [err 5.96e-06 mm]",
+        "     ( 2200.000,  1150.000) mm -> x (2200)  [err 1.19e-05 mm], z (1150)  [err 5.96e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_interior_mechanical_6x6": {
+      "lines": [
+        "== c12_tower_interior_mechanical_6x6 (c12_tower_interior, out c12_tower_interior_mechanical_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 12 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-2900.000, -1200.000) mm -> x (-2900)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]",
+        "     (-2900.000,  1200.000) mm -> x (-2900)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]",
+        "     ( -700.000, -1200.000) mm -> x (-700)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]",
+        "     ( -700.000,  1200.000) mm -> x (-700)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]",
+        "     ( -600.000, -3000.000) mm -> x (-600)  [err 2.38e-05 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     ( -600.000,  3000.000) mm -> x (-600)  [err 2.38e-05 mm], z (3000)  [err 0.00e+00 mm]",
+        "     (  600.000, -3000.000) mm -> x (600)  [err 2.38e-05 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     (  600.000,  3000.000) mm -> x (600)  [err 2.38e-05 mm], z (3000)  [err 0.00e+00 mm]",
+        "     (  700.000, -1200.000) mm -> x (700)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]",
+        "     (  700.000,  1200.000) mm -> x (700)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]",
+        "     ( 2900.000, -1200.000) mm -> x (2900)  [err 2.38e-05 mm], z (-1200)  [err 4.77e-05 mm]",
+        "     ( 2900.000,  1200.000) mm -> x (2900)  [err 2.38e-05 mm], z (1200)  [err 4.77e-05 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_interior_meeting_6x6": {
+      "lines": [
+        "== c12_tower_interior_meeting_6x6 (c12_tower_interior, out c12_tower_interior_meeting_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     ( -400.000,  -400.000) mm -> x (-400)  [err 5.96e-06 mm], z (-400)  [err 5.96e-06 mm]",
+        "     ( -400.000,   400.000) mm -> x (-400)  [err 5.96e-06 mm], z (400)  [err 5.96e-06 mm]",
+        "     (  400.000,  -400.000) mm -> x (400)  [err 5.96e-06 mm], z (-400)  [err 5.96e-06 mm]",
+        "     (  400.000,   400.000) mm -> x (400)  [err 5.96e-06 mm], z (400)  [err 5.96e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_interior_open_office_6x6": {
+      "lines": [
+        "== c12_tower_interior_open_office_6x6 (c12_tower_interior, out c12_tower_interior_open_office_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 76 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-2760.000, -1310.000) mm -> x (-2760)  [err 8.94e-07 mm], z (-1310)  [err 2.38e-06 mm]",
+        "     (-2760.000,  -690.000) mm -> x (-2760)  [err 8.94e-07 mm], z (-690)  [err 2.38e-06 mm]",
+        "     (-2760.000,  1390.000) mm -> x (-2760)  [err 8.94e-07 mm], z (1390)  [err 2.38e-06 mm]",
+        "     (-2760.000,  2010.000) mm -> x (-2760)  [err 8.94e-07 mm], z (2010)  [err 2.38e-06 mm]",
+        "     (-2680.000, -1310.000) mm -> x (-2680)  [err 8.94e-07 mm], z (-1310)  [err 2.38e-06 mm]",
+        "     (-2680.000,  -690.000) mm -> x (-2680)  [err 8.94e-07 mm], z (-690)  [err 2.38e-06 mm]",
+        "     (-2680.000,  1390.000) mm -> x (-2680)  [err 8.94e-07 mm], z (1390)  [err 2.38e-06 mm]",
+        "     (-2680.000,  2010.000) mm -> x (-2680)  [err 8.94e-07 mm], z (2010)  [err 2.38e-06 mm]",
+        "     (-2140.000,  -390.000) mm -> x (-2140)  [err 8.94e-07 mm], z (-390)  [err 8.94e-07 mm]",
+        "     (-2140.000,  -310.000) mm -> x (-2140)  [err 8.94e-07 mm], z (-310)  [err 8.94e-07 mm]",
+        "     (-2140.000,  2310.000) mm -> x (-2140)  [err 8.94e-07 mm], z (2310)  [err 8.94e-07 mm]",
+        "     (-2140.000,  2390.000) mm -> x (-2140)  [err 8.94e-07 mm], z (2390)  [err 8.94e-07 mm]",
+        "     (-2060.000,  -390.000) mm -> x (-2060)  [err 8.94e-07 mm], z (-390)  [err 8.94e-07 mm]",
+        "     (-2060.000,  -310.000) mm -> x (-2060)  [err 8.94e-07 mm], z (-310)  [err 8.94e-07 mm]",
+        "     (-2060.000,  2310.000) mm -> x (-2060)  [err 8.94e-07 mm], z (2310)  [err 8.94e-07 mm]",
+        "     (-2060.000,  2390.000) mm -> x (-2060)  [err 8.94e-07 mm], z (2390)  [err 8.94e-07 mm]",
+        "     (-1795.000, -1300.000) mm -> x (-1795)  [err 2.98e-06 mm], z (-1300)  [err 1.19e-05 mm]",
+        "     (-1795.000,  -700.000) mm -> x (-1795)  [err 2.98e-06 mm], z (-700)  [err 1.19e-05 mm]",
+        "     (-1795.000,  1400.000) mm -> x (-1795)  [err 2.98e-06 mm], z (1400)  [err 1.19e-05 mm]",
+        "     (-1795.000,  2000.000) mm -> x (-1795)  [err 2.98e-06 mm], z (2000)  [err 1.19e-05 mm]",
+        "     (-1445.000, -1300.000) mm -> x (-1445)  [err 2.98e-06 mm], z (-1300)  [err 1.19e-05 mm]",
+        "     (-1445.000,  -700.000) mm -> x (-1445)  [err 2.98e-06 mm], z (-700)  [err 1.19e-05 mm]",
+        "     (-1445.000,  1400.000) mm -> x (-1445)  [err 2.98e-06 mm], z (1400)  [err 1.19e-05 mm]",
+        "     (-1445.000,  2000.000) mm -> x (-1445)  [err 2.98e-06 mm], z (2000)  [err 1.19e-05 mm]",
+        "     (-1200.000, -2850.000) mm -> x (-1200)  [err 4.77e-05 mm], z (-2850)  [err 0.00e+00 mm]",
+        "     (-1200.000, -2350.000) mm -> x (-1200)  [err 4.77e-05 mm], z (-2350)  [err 0.00e+00 mm]",
+        "     ( -660.000, -1310.000) mm -> x (-660)  [err 8.94e-07 mm], z (-1310)  [err 2.38e-06 mm]",
+        "     ( -660.000,  -690.000) mm -> x (-660)  [err 8.94e-07 mm], z (-690)  [err 2.38e-06 mm]",
+        "     ( -660.000,  1390.000) mm -> x (-660)  [err 8.94e-07 mm], z (1390)  [err 2.38e-06 mm]",
+        "     ( -660.000,  2010.000) mm -> x (-660)  [err 8.94e-07 mm], z (2010)  [err 2.38e-06 mm]",
+        "     ( -580.000, -1310.000) mm -> x (-580)  [err 8.94e-07 mm], z (-1310)  [err 2.38e-06 mm]",
+        "     ( -580.000,  -690.000) mm -> x (-580)  [err 8.94e-07 mm], z (-690)  [err 2.38e-06 mm]",
+        "     ( -580.000,  1390.000) mm -> x (-580)  [err 8.94e-07 mm], z (1390)  [err 2.38e-06 mm]",
+        "     ( -580.000,  2010.000) mm -> x (-580)  [err 8.94e-07 mm], z (2010)  [err 2.38e-06 mm]",
+        "     (  -40.000,  -390.000) mm -> x (-40)  [err 8.94e-07 mm], z (-390)  [err 8.94e-07 mm]",
+        "     (  -40.000,  -310.000) mm -> x (-40)  [err 8.94e-07 mm], z (-310)  [err 8.94e-07 mm]",
+        "     (  -40.000,  2310.000) mm -> x (-40)  [err 8.94e-07 mm], z (2310)  [err 8.94e-07 mm]",
+        "     (  -40.000,  2390.000) mm -> x (-40)  [err 8.94e-07 mm], z (2390)  [err 8.94e-07 mm]",
+        "     (   40.000,  -390.000) mm -> x (40)  [err 8.94e-07 mm], z (-390)  [err 8.94e-07 mm]",
+        "     (   40.000,  -310.000) mm -> x (40)  [err 8.94e-07 mm], z (-310)  [err 8.94e-07 mm]",
+        "     (   40.000,  2310.000) mm -> x (40)  [err 8.94e-07 mm], z (2310)  [err 8.94e-07 mm]",
+        "     (   40.000,  2390.000) mm -> x (40)  [err 8.94e-07 mm], z (2390)  [err 8.94e-07 mm]",
+        "     (  305.000, -1300.000) mm -> x (305)  [err 2.98e-06 mm], z (-1300)  [err 1.19e-05 mm]",
+        "     (  305.000,  -700.000) mm -> x (305)  [err 2.98e-06 mm], z (-700)  [err 1.19e-05 mm]",
+        "     (  305.000,  1400.000) mm -> x (305)  [err 2.98e-06 mm], z (1400)  [err 1.19e-05 mm]",
+        "     (  305.000,  2000.000) mm -> x (305)  [err 2.98e-06 mm], z (2000)  [err 1.19e-05 mm]",
+        "     (  655.000, -1300.000) mm -> x (655)  [err 2.98e-06 mm], z (-1300)  [err 1.19e-05 mm]",
+        "     (  655.000,  -700.000) mm -> x (655)  [err 2.98e-06 mm], z (-700)  [err 1.19e-05 mm]",
+        "     (  655.000,  1400.000) mm -> x (655)  [err 2.98e-06 mm], z (1400)  [err 1.19e-05 mm]",
+        "     (  655.000,  2000.000) mm -> x (655)  [err 2.98e-06 mm], z (2000)  [err 1.19e-05 mm]",
+        "     ( 1200.000, -2850.000) mm -> x (1200)  [err 4.77e-05 mm], z (-2850)  [err 0.00e+00 mm]",
+        "     ( 1200.000, -2350.000) mm -> x (1200)  [err 4.77e-05 mm], z (-2350)  [err 0.00e+00 mm]",
+        "     ( 1440.000, -1310.000) mm -> x (1440)  [err 8.94e-07 mm], z (-1310)  [err 2.38e-06 mm]",
+        "     ( 1440.000,  -690.000) mm -> x (1440)  [err 8.94e-07 mm], z (-690)  [err 2.38e-06 mm]",
+        "     ( 1440.000,  1390.000) mm -> x (1440)  [err 8.94e-07 mm], z (1390)  [err 2.38e-06 mm]",
+        "     ( 1440.000,  2010.000) mm -> x (1440)  [err 8.94e-07 mm], z (2010)  [err 2.38e-06 mm]",
+        "     ( 1520.000, -1310.000) mm -> x (1520)  [err 8.94e-07 mm], z (-1310)  [err 2.38e-06 mm]",
+        "     ( 1520.000,  -690.000) mm -> x (1520)  [err 8.94e-07 mm], z (-690)  [err 2.38e-06 mm]",
+        "     ( 1520.000,  1390.000) mm -> x (1520)  [err 8.94e-07 mm], z (1390)  [err 2.38e-06 mm]",
+        "     ( 1520.000,  2010.000) mm -> x (1520)  [err 8.94e-07 mm], z (2010)  [err 2.38e-06 mm]",
+        "     ( 2060.000,  -390.000) mm -> x (2060)  [err 8.94e-07 mm], z (-390)  [err 8.94e-07 mm]",
+        "     ( 2060.000,  -310.000) mm -> x (2060)  [err 8.94e-07 mm], z (-310)  [err 8.94e-07 mm]",
+        "     ( 2060.000,  2310.000) mm -> x (2060)  [err 8.94e-07 mm], z (2310)  [err 8.94e-07 mm]",
+        "     ( 2060.000,  2390.000) mm -> x (2060)  [err 8.94e-07 mm], z (2390)  [err 8.94e-07 mm]",
+        "     ( 2140.000,  -390.000) mm -> x (2140)  [err 8.94e-07 mm], z (-390)  [err 8.94e-07 mm]",
+        "     ( 2140.000,  -310.000) mm -> x (2140)  [err 8.94e-07 mm], z (-310)  [err 8.94e-07 mm]",
+        "     ( 2140.000,  2310.000) mm -> x (2140)  [err 8.94e-07 mm], z (2310)  [err 8.94e-07 mm]",
+        "     ( 2140.000,  2390.000) mm -> x (2140)  [err 8.94e-07 mm], z (2390)  [err 8.94e-07 mm]",
+        "     ( 2405.000, -1300.000) mm -> x (2405)  [err 2.98e-06 mm], z (-1300)  [err 1.19e-05 mm]",
+        "     ( 2405.000,  -700.000) mm -> x (2405)  [err 2.98e-06 mm], z (-700)  [err 1.19e-05 mm]",
+        "     ( 2405.000,  1400.000) mm -> x (2405)  [err 2.98e-06 mm], z (1400)  [err 1.19e-05 mm]",
+        "     ( 2405.000,  2000.000) mm -> x (2405)  [err 2.98e-06 mm], z (2000)  [err 1.19e-05 mm]",
+        "     ( 2755.000, -1300.000) mm -> x (2755)  [err 2.98e-06 mm], z (-1300)  [err 1.19e-05 mm]",
+        "     ( 2755.000,  -700.000) mm -> x (2755)  [err 2.98e-06 mm], z (-700)  [err 1.19e-05 mm]",
+        "     ( 2755.000,  1400.000) mm -> x (2755)  [err 2.98e-06 mm], z (1400)  [err 1.19e-05 mm]",
+        "     ( 2755.000,  2000.000) mm -> x (2755)  [err 2.98e-06 mm], z (2000)  [err 1.19e-05 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_interior_restroom_3x3": {
+      "lines": [
+        "== c12_tower_interior_restroom_3x3 (c12_tower_interior, out c12_tower_interior_restroom_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 16 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000,  1400.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     (-1500.000,  1500.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (-1050.000,  -925.000) mm -> x (-1050)  [err 0.00e+00 mm], z (-925)  [err 1.19e-05 mm]",
+        "     (-1050.000,  -275.000) mm -> x (-1050)  [err 0.00e+00 mm], z (-275)  [err 1.19e-05 mm]",
+        "     ( -550.000,  -925.000) mm -> x (-550)  [err 0.00e+00 mm], z (-925)  [err 1.19e-05 mm]",
+        "     ( -550.000,  -275.000) mm -> x (-550)  [err 0.00e+00 mm], z (-275)  [err 1.19e-05 mm]",
+        "     ( -450.000,  1400.000) mm -> x (-450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     ( -450.000,  1500.000) mm -> x (-450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (  450.000,  1400.000) mm -> x (450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     (  450.000,  1500.000) mm -> x (450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (  675.000,  -775.000) mm -> x (675)  [err 1.14e-13 mm], z (-775)  [err 1.14e-13 mm]",
+        "     (  675.000,  -525.000) mm -> x (675)  [err 1.14e-13 mm], z (-525)  [err 1.14e-13 mm]",
+        "     (  925.000,  -775.000) mm -> x (925)  [err 1.14e-13 mm], z (-775)  [err 1.14e-13 mm]",
+        "     (  925.000,  -525.000) mm -> x (925)  [err 1.14e-13 mm], z (-525)  [err 1.14e-13 mm]",
+        "     ( 1500.000,  1400.000) mm -> x (1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     ( 1500.000,  1500.000) mm -> x (1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_interior_utility_3x3": {
+      "lines": [
+        "== c12_tower_interior_utility_3x3 (c12_tower_interior, out c12_tower_interior_utility_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 20 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000,  1400.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     (-1500.000,  1500.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (-1250.000, -1200.000) mm -> x (-1250)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]",
+        "     (-1250.000,  -600.000) mm -> x (-1250)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]",
+        "     ( -550.000, -1200.000) mm -> x (-550)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]",
+        "     ( -550.000,  -600.000) mm -> x (-550)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]",
+        "     ( -450.000,  1400.000) mm -> x (-450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     ( -450.000,  1500.000) mm -> x (-450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     ( -350.000, -1200.000) mm -> x (-350)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]",
+        "     ( -350.000,  -600.000) mm -> x (-350)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]",
+        "     (  350.000, -1200.000) mm -> x (350)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]",
+        "     (  350.000,  -600.000) mm -> x (350)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]",
+        "     (  450.000,  1400.000) mm -> x (450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     (  450.000,  1500.000) mm -> x (450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (  550.000, -1200.000) mm -> x (550)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]",
+        "     (  550.000,  -600.000) mm -> x (550)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]",
+        "     ( 1250.000, -1200.000) mm -> x (1250)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]",
+        "     ( 1250.000,  -600.000) mm -> x (1250)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]",
+        "     ( 1500.000,  1400.000) mm -> x (1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     ( 1500.000,  1500.000) mm -> x (1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    }
+  },
+  "ok": true,
+  "pieces": [
+    {
+      "authored_dims_mm": [
+        5600,
+        5450,
+        2760
+      ],
+      "colliders": 44,
+      "family": "c12_tower_interior",
+      "file": "c12_tower_interior_open_office_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 44,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_interior_open_office_6x6.py",
+      "target_mm": [
+        5600,
+        5450,
+        2760
+      ],
+      "tri_budget": 2000,
+      "tris": 528,
+      "world_dims_mm": [
+        2760.0,
+        5450.0,
+        5600.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        5600,
+        5525,
+        3000
+      ],
+      "colliders": 38,
+      "family": "c12_tower_interior",
+      "file": "c12_tower_interior_cellular_office_6x6.glb",
+      "joints": [
+        "cell_door_south",
+        "cell_door_north"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "cell_door_north": 58.77,
+        "cell_door_south": 58.77
+      },
+      "nodes": 38,
+      "ok": true,
+      "physics_joints": 2,
+      "program": "sand3d/programs/c12_tower_interior_cellular_office_6x6.py",
+      "target_mm": [
+        5600,
+        5525,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 480,
+      "world_dims_mm": [
+        3000.0,
+        5525.0,
+        5600.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3600,
+        4300,
+        2760
+      ],
+      "colliders": 16,
+      "family": "c12_tower_interior",
+      "file": "c12_tower_interior_meeting_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 16,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_interior_meeting_6x6.py",
+      "target_mm": [
+        3600,
+        4300,
+        2760
+      ],
+      "tri_budget": 2000,
+      "tris": 192,
+      "world_dims_mm": [
+        2760.0,
+        3600.0,
+        4300.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        4400,
+        4300,
+        2760
+      ],
+      "colliders": 9,
+      "family": "c12_tower_interior",
+      "file": "c12_tower_interior_lobby_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 9,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_interior_lobby_6x6.py",
+      "target_mm": [
+        4400,
+        4300,
+        2760
+      ],
+      "tri_budget": 2000,
+      "tris": 108,
+      "world_dims_mm": [
+        2760.0,
+        4300.0,
+        4400.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        2500,
+        3000
+      ],
+      "colliders": 9,
+      "family": "c12_tower_interior",
+      "file": "c12_tower_interior_restroom_3x3.glb",
+      "joints": [
+        "restroom_door"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "restroom_door": 58.77
+      },
+      "nodes": 9,
+      "ok": true,
+      "physics_joints": 1,
+      "program": "sand3d/programs/c12_tower_interior_restroom_3x3.py",
+      "target_mm": [
+        3000,
+        2500,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 120,
+      "world_dims_mm": [
+        2500.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        2750,
+        3000
+      ],
+      "colliders": 9,
+      "family": "c12_tower_interior",
+      "file": "c12_tower_interior_utility_3x3.glb",
+      "joints": [
+        "utility_door"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "utility_door": 58.77
+      },
+      "nodes": 9,
+      "ok": true,
+      "physics_joints": 1,
+      "program": "sand3d/programs/c12_tower_interior_utility_3x3.py",
+      "target_mm": [
+        3000,
+        2750,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 120,
+      "world_dims_mm": [
+        2750.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        5800,
+        6000,
+        2760
+      ],
+      "colliders": 6,
+      "family": "c12_tower_interior",
+      "file": "c12_tower_interior_mechanical_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 6,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_interior_mechanical_6x6.py",
+      "target_mm": [
+        5800,
+        6000,
+        2760
+      ],
+      "tri_budget": 2000,
+      "tris": 72,
+      "world_dims_mm": [
+        2760.0,
+        5800.0,
+        6000.0
+      ]
+    }
+  ],
+  "sharedManifestModified": false,
+  "sharedQueueModified": false,
+  "workOrder": "WO-C12-022"
+}

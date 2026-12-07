@@ -1,0 +1,994 @@
+{
+  "request": {
+    "neighborhoodId": "wo-c12-028-sixteen",
+    "seed": "WO-C12-028-deterministic-seed",
+    "bounds": {
+      "minXSteps": -160,
+      "maxXSteps": 160,
+      "minZSteps": -40,
+      "maxZSteps": 440
+    },
+    "roadGraph": {
+      "nodes": [
+        {
+          "id": "south",
+          "xSteps": 0,
+          "zSteps": 0
+        },
+        {
+          "id": "north",
+          "xSteps": 0,
+          "zSteps": 384
+        }
+      ],
+      "edges": [
+        {
+          "id": "main-street",
+          "a": "south",
+          "b": "north",
+          "halfWidthSteps": 12
+        }
+      ]
+    },
+    "rciMix": {
+      "residential": 1,
+      "commercial": 1,
+      "industrial": 1
+    },
+    "density": "medium",
+    "furnishingLevel": "full",
+    "palette": "kolmogorov-daylight",
+    "skinPack": "rci-kolmogorov-v1",
+    "buildingCount": 16,
+    "operation": "scaffold_neighborhood",
+    "operationId": "example-scaffold_neighborhood",
+    "expectedWorldRevision": 41
+  },
+  "response": {
+    "operation": "scaffold_neighborhood",
+    "operationId": "example-scaffold_neighborhood",
+    "ok": true,
+    "worldRevision": 42,
+    "committed": true,
+    "recipe": {
+      "format": "khr3.c12.neighborhood-recipe",
+      "version": 1,
+      "id": "wo-c12-028-sixteen",
+      "seed": "WO-C12-028-deterministic-seed",
+      "bounds": {
+        "minXSteps": -160,
+        "maxXSteps": 160,
+        "minZSteps": -40,
+        "maxZSteps": 440
+      },
+      "roadGraph": {
+        "nodes": [
+          {
+            "id": "south",
+            "xSteps": 0,
+            "zSteps": 0
+          },
+          {
+            "id": "north",
+            "xSteps": 0,
+            "zSteps": 384
+          }
+        ],
+        "edges": [
+          {
+            "id": "main-street",
+            "a": "south",
+            "b": "north",
+            "halfWidthSteps": 12
+          }
+        ]
+      },
+      "rciMix": {
+        "residential": 1,
+        "commercial": 1,
+        "industrial": 1
+      },
+      "density": "medium",
+      "palette": "kolmogorov-daylight",
+      "skinPack": "rci-kolmogorov-v1",
+      "contentMode": "structure",
+      "instances": [
+        {
+          "id": "lot-000",
+          "assetId": "c12_rci_diner_9x12",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_diner_9x12_medium",
+          "zone": "commercial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "10",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "13",
+                "0",
+                1
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            9000,
+            12000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-001",
+          "assetId": "c12_rci_row_house_3x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_medium",
+          "zone": "residential",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "29",
+                "0",
+                1
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            3000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-002",
+          "assetId": "c12_rci_silo_service_corner_6x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+          "zone": "industrial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "21",
+                "0",
+                0
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            6000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-003",
+          "assetId": "c12_rci_warehouse_12x18",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_warehouse_12x18_medium",
+          "zone": "industrial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "13",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "32",
+                "0",
+                0
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            12000,
+            18000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-004",
+          "assetId": "c12_rci_cottage_6x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_medium",
+          "zone": "residential",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "43",
+                "0",
+                0
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            6000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-005",
+          "assetId": "c12_rci_silo_service_corner_6x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+          "zone": "industrial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "51",
+                "0",
+                0
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            6000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-006",
+          "assetId": "c12_rci_silo_service_corner_6x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+          "zone": "industrial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "59",
+                "0",
+                0
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            6000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-007",
+          "assetId": "c12_rci_shack_3x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_shack_3x6_medium",
+          "zone": "residential",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "131",
+                "0",
+                1
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            3000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-008",
+          "assetId": "c12_rci_service_frontage_6x3",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_service_frontage_6x3_medium",
+          "zone": "commercial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "11",
+                "0",
+                1
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "72",
+                "0",
+                0
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            6000,
+            3000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-009",
+          "assetId": "c12_rci_cottage_6x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_medium",
+          "zone": "residential",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "80",
+                "0",
+                0
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            6000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-010",
+          "assetId": "c12_rci_row_house_3x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_medium",
+          "zone": "residential",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "173",
+                "0",
+                1
+              ]
+            ],
+            3
+          ],
+          "footprintMm": [
+            3000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "left"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-011",
+          "assetId": "c12_rci_loading_dock_6x3",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_loading_dock_6x3_medium",
+          "zone": "industrial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "-11",
+                "0",
+                1
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "5",
+                "0",
+                0
+              ]
+            ],
+            9
+          ],
+          "footprintMm": [
+            6000,
+            3000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "right"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-012",
+          "assetId": "c12_rci_silo_service_corner_6x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+          "zone": "industrial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "-7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "13",
+                "0",
+                0
+              ]
+            ],
+            9
+          ],
+          "footprintMm": [
+            6000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "right"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-013",
+          "assetId": "c12_rci_shack_3x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_shack_3x6_medium",
+          "zone": "residential",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "-7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "39",
+                "0",
+                1
+              ]
+            ],
+            9
+          ],
+          "footprintMm": [
+            3000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "right"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-014",
+          "assetId": "c12_rci_warehouse_12x18",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_warehouse_12x18_medium",
+          "zone": "industrial",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "-13",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "29",
+                "0",
+                0
+              ]
+            ],
+            9
+          ],
+          "footprintMm": [
+            12000,
+            18000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "right"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        },
+        {
+          "id": "lot-015",
+          "assetId": "c12_rci_row_house_3x6",
+          "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_medium",
+          "zone": "residential",
+          "density": "medium",
+          "furnishingLevel": "none",
+          "palette": "kolmogorov-daylight",
+          "skinPack": "rci-kolmogorov-v1",
+          "pose": [
+            [
+              [
+                "-7",
+                "0",
+                0
+              ],
+              [
+                "0",
+                "0",
+                0
+              ],
+              [
+                "77",
+                "0",
+                1
+              ]
+            ],
+            9
+          ],
+          "footprintMm": [
+            3000,
+            6000
+          ],
+          "access": {
+            "roadEdgeId": "main-street",
+            "side": "right"
+          },
+          "enterable": false,
+          "includeInteriors": false,
+          "includeFurniture": false,
+          "furnitureCount": 0,
+          "stairCount": 0,
+          "doors": []
+        }
+      ]
+    },
+    "assetRefs": [
+      {
+        "id": "c12_rci_diner_9x12",
+        "program": "sand3d/programs/c12_rci_diner_9x12.py",
+        "glb": "out_sand3d/c12_rci_diner_9x12.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/commercial.json#diner_9x12",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_diner_9x12_light",
+          "medium": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_diner_9x12_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_diner_9x12_dense"
+        },
+        "triangleBudget": 2000,
+        "availability": "authored-source-not-runtime-reloaded"
+      },
+      {
+        "id": "c12_rci_row_house_3x6",
+        "program": "sand3d/programs/c12_rci_row_house_3x6.py",
+        "glb": "out_sand3d/c12_rci_row_house_3x6.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/residential.json#row_house_3x6",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_light",
+          "medium": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_row_house_3x6_dense"
+        },
+        "triangleBudget": 2200,
+        "availability": "authored-source-not-runtime-reloaded"
+      },
+      {
+        "id": "c12_rci_silo_service_corner_6x6",
+        "program": "sand3d/programs/c12_rci_silo_service_corner_6x6.py",
+        "glb": "out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/industrial.json#silo_service_corner_6x6",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_light",
+          "medium": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_silo_service_corner_6x6_dense"
+        },
+        "triangleBudget": 2700,
+        "availability": "authored-source-not-runtime-reloaded"
+      },
+      {
+        "id": "c12_rci_warehouse_12x18",
+        "program": "sand3d/programs/c12_rci_warehouse_12x18.py",
+        "glb": "out_sand3d/c12_rci_warehouse_12x18.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/industrial.json#warehouse_12x18",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_warehouse_12x18_light",
+          "medium": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_warehouse_12x18_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_warehouse_12x18_dense"
+        },
+        "triangleBudget": 2400,
+        "availability": "authored-source-not-runtime-reloaded"
+      },
+      {
+        "id": "c12_rci_cottage_6x6",
+        "program": "sand3d/programs/c12_rci_cottage_6x6.py",
+        "glb": "out_sand3d/c12_rci_cottage_6x6.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/residential.json#cottage_6x6",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_light",
+          "medium": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_cottage_6x6_dense"
+        },
+        "triangleBudget": 1200,
+        "availability": "authored-source-not-runtime-reloaded"
+      },
+      {
+        "id": "c12_rci_shack_3x6",
+        "program": "sand3d/programs/c12_rci_shack_3x6.py",
+        "glb": "out_sand3d/c12_rci_shack_3x6.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/residential.json#shack_3x6",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_shack_3x6_light",
+          "medium": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_shack_3x6_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_shack_3x6_dense"
+        },
+        "triangleBudget": 1100,
+        "availability": "authored-source-not-runtime-reloaded"
+      },
+      {
+        "id": "c12_rci_service_frontage_6x3",
+        "program": "sand3d/programs/c12_rci_service_frontage_6x3.py",
+        "glb": "out_sand3d/c12_rci_service_frontage_6x3.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/commercial.json#service_frontage_6x3",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_service_frontage_6x3_light",
+          "medium": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_service_frontage_6x3_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_service_frontage_6x3_dense"
+        },
+        "triangleBudget": 1100,
+        "availability": "authored-source-not-runtime-reloaded"
+      },
+      {
+        "id": "c12_rci_loading_dock_6x3",
+        "program": "sand3d/programs/c12_rci_loading_dock_6x3.py",
+        "glb": "out_sand3d/c12_rci_loading_dock_6x3.glb",
+        "queueFragment": "sand3d/queue_fragments/WO-C12-011.json",
+        "grammarRef": "sand3d/recipes/rci/industrial.json#loading_dock_6x3",
+        "expandedRecipes": {
+          "light": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_loading_dock_6x3_light",
+          "medium": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_loading_dock_6x3_medium",
+          "dense": "delivery/rci-shape-grammar/recipes/industrial-expanded.json#c12_rci_loading_dock_6x3_dense"
+        },
+        "triangleBudget": 1100,
+        "availability": "authored-source-not-runtime-reloaded"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "SOURCE_ASSETS_NOT_RELOADED",
+        "message": "References resolve to authored RCI source recipes; shipped GLB reload was not run by this module."
+      },
+      {
+        "code": "STATIC_TRAVERSAL_CONTRACT",
+        "message": "Door and route checks are static contracts, not runtime physics or live traversal proof."
+      }
+    ],
+    "validationReceipts": [
+      {
+        "code": "ASSET_REF_INVALID",
+        "status": "pass",
+        "message": "All lot asset IDs and expanded recipe references resolve."
+      },
+      {
+        "code": "EXACT_POSE_ROUND_TRIP",
+        "status": "pass",
+        "message": "Every lot pose round-trips through @khr3/c12 exact serialization."
+      },
+      {
+        "code": "DUPLICATE_LOT",
+        "status": "pass",
+        "message": "Every lot ID is unique."
+      },
+      {
+        "code": "BOUNDS",
+        "status": "pass",
+        "message": "Every exact footprint is inside the requested bounds."
+      },
+      {
+        "code": "ROAD_CLEARANCE",
+        "status": "pass",
+        "message": "No building footprint intersects a declared road prism."
+      },
+      {
+        "code": "LOT_OVERLAP",
+        "status": "pass",
+        "message": "No pair of exact building footprints overlaps."
+      },
+      {
+        "code": "ROAD_ACCESS",
+        "status": "pass",
+        "message": "Every lot has a road-edge reference and generated lots have front access."
+      },
+      {
+        "code": "SERVICE_ACCESS",
+        "status": "pass",
+        "message": "Every generated lot has rear or service access."
+      },
+      {
+        "code": "FUNCTIONAL_DOORS",
+        "status": "pass",
+        "message": "Generated doors have authored joint IDs and clear apertures; scaffold has no door claim."
+      },
+      {
+        "code": "FURNISHING_CONTRACT",
+        "status": "pass",
+        "message": "Content mode, interiors, furniture, and stair metadata agree."
+      },
+      {
+        "code": "TRAVERSAL_CONTRACT",
+        "status": "pass",
+        "message": "Static front/rear/service door and route metadata passes; this is not runtime physics or live traversal."
+      }
+    ],
+    "resourceCounts": {
+      "lots": 16,
+      "uniqueAssetRefs": 8,
+      "functionalDoors": 0,
+      "furnitureItems": 0,
+      "stairs": 0,
+      "triangleBudget": 31000
+    },
+    "liveTraversalProven": false,
+    "glbReloadProven": false
+  }
+}

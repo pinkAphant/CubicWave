@@ -1,0 +1,183 @@
+{
+  "workOrder": "WO-C12-016",
+  "pass": true,
+  "errors": [],
+  "moduleCount": 14,
+  "modules": [
+    {
+      "id": "c12_bleacher_bench_3x3",
+      "dimsMm": [
+        3000.0,
+        3000.0,
+        2130.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_seat_3x3",
+      "dimsMm": [
+        3000.0,
+        3000.0,
+        2200.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_aisle_3x3",
+      "dimsMm": [
+        3000.0,
+        3000.0,
+        1350.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_accessible_deck_3x3",
+      "dimsMm": [
+        3000.0,
+        3000.0,
+        452.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_frame_3x3",
+      "dimsMm": [
+        2960.0,
+        2800.0,
+        1230.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_triangle_infill_3m",
+      "dimsMm": [
+        3000.0,
+        2598.076,
+        450.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_rail_3m",
+      "dimsMm": [
+        3000.0,
+        80.0,
+        1100.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_rail_side_3m",
+      "dimsMm": [
+        70.0,
+        3000.0,
+        2450.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_wedge_inner_30",
+      "dimsMm": [
+        3120.0,
+        3401.924,
+        2110.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_wedge_inner_aisle_30",
+      "dimsMm": [
+        3120.0,
+        3401.924,
+        1350.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_wedge_outer_30",
+      "dimsMm": [
+        4620.0,
+        3803.848,
+        2110.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_wedge_outer_aisle_30",
+      "dimsMm": [
+        4620.0,
+        3803.848,
+        1350.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_rail_wedge_inner_30",
+      "dimsMm": [
+        1580.0,
+        481.924,
+        1100.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    },
+    {
+      "id": "c12_bleacher_rail_wedge_outer_30",
+      "dimsMm": [
+        4580.0,
+        1285.771,
+        1100.0
+      ],
+      "floorMm": 0.0,
+      "classification": "C12"
+    }
+  ],
+  "closedBend": {
+    "pass": true,
+    "errors": [],
+    "sectorSeamsChecked": 36,
+    "maxSeamErrorMm": 0,
+    "tierElevationsMm": [
+      450,
+      900,
+      1350
+    ],
+    "aisleIntermediateElevationsMm": [
+      225,
+      675,
+      1125
+    ],
+    "exposedRailCount": 24,
+    "seatCollidersInAisles": 0
+  },
+  "rectangularGrandstand": {
+    "pass": true,
+    "errors": [],
+    "baySeamDeltaMm": 0,
+    "tierElevationsMm": [
+      450,
+      900,
+      1350
+    ],
+    "exposedRailCount": 7,
+    "internalRailCount": 0,
+    "seatCollidersInAisles": 0,
+    "stockModuleVertexEdits": 0
+  },
+  "centralIntegration": "not run; shared queue/manifest integration remains a later gate",
+  "officialKhronosValidator": "PASS: all 14 owned module GLBs VALID, zero errors/warnings",
+  "visualAndRuntimeReceipts": "not claimed: renders, physics traversal, and reload tests remain"
+}

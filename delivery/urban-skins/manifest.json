@@ -1,0 +1,103 @@
+{
+  "baked_features": [],
+  "binding_count": 18,
+  "compatibility_matrix": "delivery/urban-skins/compatibility-matrix.json",
+  "compatibility_matrix_csv": "delivery/urban-skins/compatibility-matrix.csv",
+  "generation_method": "procedural",
+  "lora_generation": false,
+  "lora_status": {
+    "checks": {
+      "architecture_lora": {
+        "path": "Kolmogorov-LoRA/local/loras/kolmogorov_architecture.safetensors",
+        "ready": true
+      },
+      "base_model": {
+        "path": "Kolmogorov-LoRA/local/models/krea_2_turbo_q6p.ckpt",
+        "ready": false
+      },
+      "cli": {
+        "path": "Kolmogorov-LoRA/local/bin/draw-things-cli",
+        "ready": true
+      },
+      "text_encoder": {
+        "path": "Kolmogorov-LoRA/local/models/qwen_3_vl_4b_q8p.ckpt",
+        "ready": false
+      },
+      "vae": {
+        "path": "Kolmogorov-LoRA/local/models/qwen_image_vae_f16.ckpt",
+        "ready": false
+      }
+    },
+    "fallback": "deterministic-procedural",
+    "missing": [
+      "base_model",
+      "text_encoder",
+      "vae"
+    ],
+    "ready": false,
+    "reason": "local LoRA pipeline incomplete"
+  },
+  "material_only_gate": "delivery/urban-skins/material-only-gate.json",
+  "material_only_status": "PASS",
+  "pack_swatches": [
+    "delivery/urban-skins/swatches/rust-long-drive.png",
+    "delivery/urban-skins/swatches/urban-hotel-tower.png",
+    "delivery/urban-skins/swatches/cold-marine-civic.png"
+  ],
+  "packs": [
+    {
+      "manifest": "out/textures/kolmogorov/urban-expansion/rust-long-drive/manifest.json",
+      "pack": "rust-long-drive",
+      "texture_count": 21
+    },
+    {
+      "manifest": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/manifest.json",
+      "pack": "urban-hotel-tower",
+      "texture_count": 21
+    },
+    {
+      "manifest": "out/textures/kolmogorov/urban-expansion/cold-marine-civic/manifest.json",
+      "pack": "cold-marine-civic",
+      "texture_count": 21
+    }
+  ],
+  "sampler": "nearest",
+  "schema": 1,
+  "seam_renders": [
+    "delivery/urban-skins/seams/rust-long-drive/weathered_clapboard.png",
+    "delivery/urban-skins/seams/rust-long-drive/plywood.png",
+    "delivery/urban-skins/seams/rust-long-drive/rusted_corrugated_steel.png",
+    "delivery/urban-skins/seams/rust-long-drive/rough_fieldstone.png",
+    "delivery/urban-skins/seams/rust-long-drive/cracked_stucco.png",
+    "delivery/urban-skins/seams/rust-long-drive/sun_bleached_asphalt.png",
+    "delivery/urban-skins/seams/rust-long-drive/worn_diner_enamel.png",
+    "delivery/urban-skins/seams/urban-hotel-tower/pale_precast.png",
+    "delivery/urban-skins/seams/urban-hotel-tower/dark_brick.png",
+    "delivery/urban-skins/seams/urban-hotel-tower/brushed_aluminum.png",
+    "delivery/urban-skins/seams/urban-hotel-tower/blue_green_glazing.png",
+    "delivery/urban-skins/seams/urban-hotel-tower/stone_lobby_tile.png",
+    "delivery/urban-skins/seams/urban-hotel-tower/warm_hotel_wood.png",
+    "delivery/urban-skins/seams/urban-hotel-tower/chain_hotel_accent.png",
+    "delivery/urban-skins/seams/cold-marine-civic/layered_ice_blocks.png",
+    "delivery/urban-skins/seams/cold-marine-civic/packed_snow.png",
+    "delivery/urban-skins/seams/cold-marine-civic/wet_dock_timber.png",
+    "delivery/urban-skins/seams/cold-marine-civic/galvanized_steel.png",
+    "delivery/urban-skins/seams/cold-marine-civic/bridge_concrete.png",
+    "delivery/urban-skins/seams/cold-marine-civic/bleacher_aluminum.png",
+    "delivery/urban-skins/seams/cold-marine-civic/court_paint.png"
+  ],
+  "seam_repeat": "3 x 3 repeats of the weathered variant; nearest sampling; 1 m per source tile",
+  "surface_only": true,
+  "swatch_contact_sheet": "delivery/urban-skins/swatch-contact-sheet.png",
+  "texel_density": "512 px per metre",
+  "texel_density_px_per_m": 512,
+  "texture_count": 63,
+  "uv_metres_per_repeat": 1.0,
+  "validation": {
+    "maximum_opposite_edge_channel_delta": 0,
+    "report": "delivery/urban-skins/validation.json",
+    "status": "PASS"
+  },
+  "work_order": "WO-C12-012",
+  "wrap": "REPEAT"
+}

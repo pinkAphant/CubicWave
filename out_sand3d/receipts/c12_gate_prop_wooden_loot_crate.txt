@@ -1,0 +1,10 @@
+== prop_wooden_loot_crate (house_props, out prop_wooden_loot_crate.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 4 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -392.000,  -792.000) mm -> x (-392)  [err 1.03e-05 mm], z (-792)  [err 1.03e-05 mm]
+     ( -392.000,    -8.000) mm -> x (-392)  [err 1.03e-05 mm], z (-8)  [err 1.03e-05 mm]
+     (  392.000,  -792.000) mm -> x (392)  [err 1.03e-05 mm], z (-792)  [err 1.03e-05 mm]
+     (  392.000,    -8.000) mm -> x (392)  [err 1.03e-05 mm], z (-8)  [err 1.03e-05 mm]
+   C12 GATE: PASS

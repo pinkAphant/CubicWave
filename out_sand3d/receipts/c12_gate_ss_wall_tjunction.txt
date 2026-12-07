@@ -1,0 +1,14 @@
+== ss_wall_tjunction (station_structure, out ss_wall_tjunction_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]
+     ( -100.000, -2900.000) mm -> x (-100)  [err 1.49e-06 mm], z (-2900)  [err 2.38e-05 mm]
+     ( -100.000,  -100.000) mm -> x (-100)  [err 1.49e-06 mm], z (-100)  [err 2.38e-05 mm]
+     (  100.000, -2900.000) mm -> x (100)  [err 1.49e-06 mm], z (-2900)  [err 2.38e-05 mm]
+     (  100.000,  -100.000) mm -> x (100)  [err 1.49e-06 mm], z (-100)  [err 2.38e-05 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

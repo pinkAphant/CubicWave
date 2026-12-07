@@ -1,0 +1,14 @@
+== veh_derby_racer_2p (c12_derby, out veh_derby_racer_2p.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -596.000, -1020.000) mm -> x (-596)  [err 1.57e-05 mm], z (-1020)  [err 1.91e-05 mm]
+     ( -596.000,  1020.000) mm -> x (-596)  [err 1.57e-05 mm], z (1020)  [err 1.91e-05 mm]
+     ( -516.000, -1020.000) mm -> x (-516)  [err 2.72e-05 mm], z (-1020)  [err 1.91e-05 mm]
+     ( -516.000,  1020.000) mm -> x (-516)  [err 2.72e-05 mm], z (1020)  [err 1.91e-05 mm]
+     (  516.000, -1020.000) mm -> x (516)  [err 2.72e-05 mm], z (-1020)  [err 1.91e-05 mm]
+     (  516.000,  1020.000) mm -> x (516)  [err 2.72e-05 mm], z (1020)  [err 1.91e-05 mm]
+     (  596.000, -1020.000) mm -> x (596)  [err 1.57e-05 mm], z (-1020)  [err 1.91e-05 mm]
+     (  596.000,  1020.000) mm -> x (596)  [err 1.57e-05 mm], z (1020)  [err 1.91e-05 mm]
+   C12 GATE: PASS

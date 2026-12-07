@@ -1,0 +1,71 @@
+{
+  "id": "kit_toaster_2slice",
+  "prompt": "Classic 1950s chrome (#D7DCE2) 2-slice countertop toaster on four rubber (#242629) feet (280 x 180 x 200 mm): filleted rounded rectangular metal shell with two deeply cut top bread slots (each 140 x 32 x 110 mm via s3d.cut), black plastic (#26292E) end cheeks and browning dial knob, plus a side carriage handle on prismatic joint `lever_slide` (axis='Z', range=(-70, 0)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "ss_door_double",
+    "prop_dresser"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_toaster_2slice.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      155.0,
+      200.0,
+      230.0
+    ],
+    "world_xyz_mm": [
+      230.0,
+      200.0,
+      155.0
+    ],
+    "tris": 172,
+    "nodes": 5,
+    "joints": [
+      "lever_slide"
+    ],
+    "physics_joints": 1,
+    "preview_png": null,
+    "problems": [
+      "coplanar overlapping faces causing Z-fighting: body & handle share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & knob share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+      "enclosed mesh(es) require placement on the outer surface of host volume: ['handle buried inside body', 'knob buried inside body']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 761,
+      "elapsed_sec": 14.57,
+      "tok_per_sec": 52.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\kit_toaster_2slice.py\", line 35, in build\n    s3d.joint(\"lever_slide\", lever, kind=\"prismatic\", axis=\"Z\", range=(0, 70))\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: joint() missing 1 required positional argument: 'on'"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 2600,
+      "elapsed_sec": 48.9,
+      "tok_per_sec": 53.2,
+      "ok": false,
+      "problems": [
+        "primitive names ['body'] do not reflect prompt keywords ['110', '140', '180', '1950s', '200', '242629', '26292e', '280', 'axis', 'black', 'bread', 'browning', 'carriage', 'cheeks', 'chrome', 'classic', 'countertop', 'cut', 'd7dce2', 'deeply', 'dial', 'each', 'end', 'feet', 'filleted', 'four', 'handle', 'joint', 'knob', 'lever', 'metal', 'plastic', 'plus', 'prismatic', 'range', 'rectangular', 'rounded', 'rubber', 's3d', 'shell', 'side', 'slice', 'slide', 'slots', 'toaster', 'two', 'via'] (possible copied example instead of requested object)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 897,
+      "elapsed_sec": 16.88,
+      "tok_per_sec": 53.1,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: body & handle share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & knob share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['handle buried inside body', 'knob buried inside body']"
+      ]
+    }
+  ]
+}

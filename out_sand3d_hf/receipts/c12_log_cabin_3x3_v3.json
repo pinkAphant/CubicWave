@@ -1,0 +1,90 @@
+{
+  "id": "c12_log_cabin_3x3_v3",
+  "prompt": "c12 log cabin 3x3",
+  "model": "LoRAs/sand3d_c12_e3_v3_mlx_4bit",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py",
+  "glb_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.glb",
+  "glb_sha256": "bb67ffbd530ffc74ac2eb59741736f84d7c16f7ff4d399a7521f569e529e1e23",
+  "check": {
+    "world_dims_sorted_mm": [
+      2820.0,
+      3768.75,
+      4028.0
+    ],
+    "world_xyz_mm": [
+      3768.75,
+      2820.0,
+      4028.0
+    ],
+    "tris": 364,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1318,
+      "elapsed_sec": 26.78,
+      "tok_per_sec": 49.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 32, in build\n    logs.append(s3d.tag(log, \"c12_log_cabin\", f\"log_{s}_c{k}\", tag=tag))\n                ^^^^^^^\nAttributeError: module 'sand3d' has no attribute 'tag'"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 2473,
+      "elapsed_sec": 50.07,
+      "tok_per_sec": 49.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 126, in build\n    body = cut_door()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 61, in cut_door\n    return s3d.intersect(log_x(\"cabin_body\"), log_y(\"foundation\"), *tools)\n                         ~~~~~^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 32, in log_x\n    s3d.intersect(part, log_bark, core)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/_guard.py\", line 181, in begin\n    raise ValueError(f\"{verb}: {name!r} is passed {seen[o.as_pointer()]} times; at moves an object, it \"\n                     f\"does not copy it: s3d.at({at}, on=s3d.ring(...)) places one copy per frame\")\nValueError: intersect: 'bark_00' is passed 2 times; at moves an object, it does not copy it: s3d.at(bark_00, on=s3d.ring(...)) places one copy per frame"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 840,
+      "elapsed_sec": 17.82,
+      "tok_per_sec": 47.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 38, in build\n    parts.append(log_y(f\"courses_log_y_{k:02d}\", LONG if odd else LOG_D))\n                                                         ^^^\nNameError: name 'odd' is not defined. Did you mean: 'ord'?"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1136,
+      "elapsed_sec": 23.36,
+      "tok_per_sec": 48.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 29\n    \"\"\"60-degree log notches: 4 bevel planes + a 90 deg wedge (log_x, 4x log_y) leaving an octagon.\u201d\u201d\u201d)\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 60)"
+      ]
+    },
+    {
+      "attempt": 5,
+      "tokens": 2095,
+      "elapsed_sec": 44.87,
+      "tok_per_sec": 46.7,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 54, in build\n    logs = [log_x(f\"front_log_{c}\", LONG - 2 * NOTCH + CURL) if c == 0 else log_x(f\"log_{c}\", CELL)\n            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_v3.py\", line 46, in log_x\n    return s3d.material(s3d.join(s, stick), \"pine\")\n                        ~~~~~~~~^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/_guard.py\", line 181, in begin\n    raise ValueError(f\"{verb}: {name!r} is passed {seen[o.as_pointer()]} times; at moves an object, it \"\n                     f\"does not copy it: s3d.at({at}, on=s3d.ring(...)) places one copy per frame\")\nValueError: join: 'front_log_0_sill' is passed 2 times; at moves an object, it does not copy it: s3d.at(front_log_0_sill, on=s3d.ring(...)) places one copy per frame"
+      ]
+    },
+    {
+      "attempt": 6,
+      "tokens": 2495,
+      "elapsed_sec": 53.5,
+      "tok_per_sec": 46.6,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

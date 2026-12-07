@@ -1,0 +1,54 @@
+{
+  "id": "c12_rambler_part_cased_arch_3x3",
+  "prompt": "C12 3000x140x3000 mm interior cased wide pass-through partition seated at z=0: separate 600 mm `ceramic` (#f0ede5) drywall piers and upper beam (z=2250..3000) framing a clear 1800x2250 mm open archway aperture (explicitly open pass-through, no door leaf) trimmed with wide `birch` (#f7f5f0) jamb casing, baseboards, and top entablature.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "skate_rollin_channel_3x3",
+    "floor_sq_3x3"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_cased_arch_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_cased_arch_3x3.py\", line 24, in build\n    arch_open = _arch_open()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_cased_arch_3x3.py\", line 15, in _arch_open\n    return s3d.cut(arch,\n           ~~~~~~~^^^^^^\n                   s3d.at(s3d.box(\"arch_cut\", ARCH_W + 40, 440, ARCH_H + 40), z=-20))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'arch_open' away \u2014 nothing would be left"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 741,
+      "elapsed_sec": 14.45,
+      "tok_per_sec": 51.3,
+      "ok": false,
+      "problems": [
+        "thin sub-8mm part(s) require >=10mm thickness: base_l(0.0mm), base_r(0.0mm)",
+        "coplanar overlapping faces causing Z-fighting: arch_beam & entablature share coplanar outer plane (offset one face by >=4mm or trim cleanly); arch_beam & base_l share coplanar outer plane (offset one face by >=4mm or trim cleanly); arch_beam & base_r share coplanar outer plane (offset one face by >=4mm or trim cleanly); base_l & casing_l share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['base_l buried inside casing_l', 'base_r buried inside casing_r', 'casing_l buried inside pier_l', 'casing_r buried inside pier_r']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 838,
+      "elapsed_sec": 15.97,
+      "tok_per_sec": 52.5,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_cased_arch_3x3.py\", line 35, in build\n    arch = s3d.cut(arch, s3d.at(s3d.box(\"arch_cut\", OW + 40, 240, OH + 40), z=220))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'arch_open' away \u2014 nothing would be left"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 769,
+      "elapsed_sec": 14.49,
+      "tok_per_sec": 53.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_cased_arch_3x3.py\", line 24, in build\n    arch_open = _arch_open()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_cased_arch_3x3.py\", line 15, in _arch_open\n    return s3d.cut(arch,\n           ~~~~~~~^^^^^^\n                   s3d.at(s3d.box(\"arch_cut\", ARCH_W + 40, 440, ARCH_H + 40), z=-20))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'arch_open' away \u2014 nothing would be left"
+      ]
+    }
+  ]
+}

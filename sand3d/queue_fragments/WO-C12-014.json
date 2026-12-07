@@ -1,0 +1,17 @@
+[
+  {"id":"dock_foundation_3x3","family":"marine_docks","out":"dock_foundation_3x3.glb","dims_mm":[3000,3000,2800],"joints":[],"colliderMode":"convexHull","socketType":"dock","tri_budget":1800,"placementClass":"c12-hybrid","structuralPileCount":4,"ok":true},
+  {"id":"dock_foundation_3x6","family":"marine_docks","out":"dock_foundation_3x6.glb","dims_mm":[3000,6000,2800],"joints":[],"colliderMode":"convexHull","socketType":"dock","tri_budget":2200,"placementClass":"c12-hybrid","structuralPileCount":4,"ok":true},
+  {"id":"dock_deck_3x3","family":"marine_docks","out":"dock_deck_3x3.glb","dims_mm":[3000,3000,200],"joints":[],"socketType":"dock","tri_budget":500,"placementClass":"c12-hybrid","ok":true},
+  {"id":"dock_deck_3x6","family":"marine_docks","out":"dock_deck_3x6.glb","dims_mm":[3000,6000,200],"joints":[],"socketType":"dock","tri_budget":700,"placementClass":"c12-hybrid","ok":true},
+  {"id":"dock_end_3x3","family":"marine_docks","out":"dock_end_3x3.glb","dims_mm":[3000,3000,3100],"joints":[],"colliderMode":"convexHull","socketType":"dock","tri_budget":2600,"placementClass":"c12-hybrid","structuralPileCount":4,"ok":true},
+  {"id":"dock_finger_3x6","family":"marine_docks","out":"dock_finger_3x6.glb","dims_mm":[3000,6000,3000],"joints":[],"colliderMode":"convexHull","socketType":"dock","tri_budget":3200,"placementClass":"c12-hybrid","structuralPileCount":4,"ok":true},
+  {"id":"dock_t_junction_6x3","family":"marine_docks","out":"dock_t_junction_6x3.glb","dims_mm":[6000,3000,3000],"joints":[],"colliderMode":"convexHull","socketType":"dock","tri_budget":3200,"placementClass":"c12-hybrid","structuralPileCount":4,"ok":true},
+  {"id":"dock_shore_root","family":"marine_docks","out":"dock_shore_root.glb","dims_mm":[3000,3000,200],"joints":[],"socketType":"dock_root","tri_budget":300,"placementClass":"c12-hybrid","c12Scope":"landward-root-only","sockets":[
+    {"kind":"edge","yaw":6,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":200,"b":0,"k":0},"z_ground":{"a":-1500,"b":0,"k":0}}},
+    {"kind":"edge","yaw":0,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":200,"b":0,"k":0},"z_ground":{"a":1500,"b":0,"k":0}}}
+  ],"ok":true},
+  {"id":"dock_gangway_1500x3000","family":"marine_docks","out":"dock_gangway_1500x3000.glb","dims_mm":[1500,3019.612,1700],"joints":[],"colliderMode":"convexHull","socketType":"dock_transition","tri_budget":600,"placementClass":"metric-transition","endpointTopsMm":[200,800],"ok":true},
+  {"id":"dock_cleat","family":"marine_docks","out":"dock_cleat.glb","dims_mm":[420,140,190],"joints":[],"colliderMode":"box","socketType":"dock_hardware","tri_budget":100,"placementClass":"metric","ok":true},
+  {"id":"dock_ladder","family":"marine_docks","out":"dock_ladder.glb","dims_mm":[670,420,2400],"joints":[],"colliderMode":"box","socketType":"dock_hardware","tri_budget":400,"placementClass":"metric","ok":true},
+  {"id":"dock_bumper","family":"marine_docks","out":"dock_bumper.glb","dims_mm":[260,200,800],"joints":[],"colliderMode":"box","socketType":"dock_hardware","tri_budget":150,"placementClass":"metric","ok":true}
+]

@@ -1,0 +1,10 @@
+== low_wall_3x900 (c12_struct, out wall_low_3x900x200mm.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 4 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1488.000,   -78.000) mm -> x (-1488)  [err 3.53e-05 mm], z (-78)  [err 1.61e-06 mm]
+     (-1488.000,    78.000) mm -> x (-1488)  [err 3.53e-05 mm], z (78)  [err 1.61e-06 mm]
+     ( 1488.000,   -78.000) mm -> x (1488)  [err 3.53e-05 mm], z (-78)  [err 1.61e-06 mm]
+     ( 1488.000,    78.000) mm -> x (1488)  [err 3.53e-05 mm], z (78)  [err 1.61e-06 mm]
+   C12 GATE: PASS

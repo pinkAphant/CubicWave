@@ -1,0 +1,30 @@
+{
+  "schema": "cubicwave.c12-drawbridge-crossing/v1",
+  "units": "mm",
+  "coordinateSpace": "c12-x-up-z_ground",
+  "placementClass": "composed-c12-assembly",
+  "source": "sand3d/programs/c12_drawbridge_crossing.py",
+  "monolithicBridgeAsset": false,
+  "lengthMm": 48000,
+  "fixedSpanCentresMm": [-15000, -9010, 9010, 15000],
+  "innerFixedFenceCentreXmm": [-2500, 2500],
+  "approachCentresMm": [-21000, 21000],
+  "supportStationsMm": [-12000, -6000, 6000, 12000],
+  "roadCenterline": { "consumer": "@khr3/roads", "pointsMm": [[0, 400, -24000], [0, 400, 24000]], "tangentClosed": [0, 0, 1] },
+  "mechanisms": [
+    { "instance": "leaf-south", "asset": "c12_drawbridge_leaf_3x6", "positionMm": [0, 0, -3500], "yaw": 0, "jointNode": "drawbridge_leaf_hinge", "controllerJoint": "south", "kind": "revolute", "axis": [1, 0, 0], "closedTargetRad": 0.0, "openTargetRad": 1.308996939 },
+    { "instance": "leaf-north", "asset": "c12_drawbridge_leaf_3x6", "positionMm": [0, 0, 3500], "yaw": 6, "jointNode": "drawbridge_leaf_hinge", "controllerJoint": "north", "kind": "revolute", "axis": [1, 0, 0], "closedTargetRad": 0.0, "openTargetRad": 1.308996939 },
+    { "instance": "lock-south", "asset": "c12_drawbridge_locking_rest", "positionMm": [-1000, -680, 0], "yaw": 0, "jointNode": "drawbridge_lock_bolt", "controllerJoint": "south", "kind": "prismatic", "unlockedTargetM": 0.0, "lockedTargetM": 0.2 },
+    { "instance": "lock-north", "asset": "c12_drawbridge_locking_rest", "positionMm": [1000, -680, 0], "yaw": 6, "jointNode": "drawbridge_lock_bolt", "controllerJoint": "north", "kind": "prismatic", "unlockedTargetM": 0.0, "lockedTargetM": 0.2 },
+    { "instance": "lane-barrier", "asset": "c12_toll_lane_barrier_6m", "positionMm": [0, 400, -18000], "yaw": 0, "jointNode": "toll_barrier_hinge", "controllerJoint": "lane", "kind": "revolute", "closedTargetRad": 0.0, "openTargetRad": 1.570796327 }
+  ],
+  "pylons": { "stationsMm": [-6000, 6000], "braceCourseElevationsMm": [0, 3000, 6000], "capElevationMm": 9000, "sheaveElevationMm": 9800 },
+  "tollBooth": { "asset": "c12_toll_booth_3x3", "positionMm": [-3750, 200, -21000], "yaw": 6, "doorJoint": "toll_door_hinge", "serviceWindowJoint": "toll_window_slide", "enterable": true, "doorApertureMm": [900, 2100], "serviceApertureMm": [1400, 900] },
+  "controller": {
+    "module": "threejs-khr-world/src/core/drawbridgeController.ts",
+    "trafficRule": "lane barrier remains physically closed unless both leaves are seated and both lock bolts are engaged",
+    "deckRule": "deckTraversable is true only in the closed and locked state",
+    "openingSequence": ["close-barrier", "unlock-bolts", "open-leaves"],
+    "closingSequence": ["close-leaves", "engage-bolts", "open-barrier"]
+  }
+}

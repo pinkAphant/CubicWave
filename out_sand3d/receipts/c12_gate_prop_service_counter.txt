@@ -1,0 +1,19 @@
+== prop_service_counter (vice_pack, out prop_service_counter.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 13 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -750.000,  -350.000) mm -> x (-750)  [err 0.00e+00 mm], z (-350)  [err 5.96e-06 mm]
+     ( -750.000,   250.000) mm -> x (-750)  [err 0.00e+00 mm], z (250)  [err 0.00e+00 mm]
+     ( -690.000,  -290.000) mm -> x (-690)  [err 2.38e-06 mm], z (-290)  [err 8.34e-06 mm]
+     ( -690.000,   263.475) mm -> x (-690)  [err 2.38e-06 mm], z (-1886+1241*sqrt(3))  [err 5.13e-05 mm]
+     ( -318.855,   330.000) mm -> x (57-217*sqrt(3))  [err 3.76e-05 mm], z (330)  [err 1.31e-05 mm]
+     ( -252.623,   338.831) mm -> x (-554+174*sqrt(3))  [err 1.68e-04 mm], z (1191-492*sqrt(3))  [err 4.80e-06 mm]
+     (    0.000,   350.000) mm -> x (0)  [err 0.00e+00 mm], z (350)  [err 5.96e-06 mm]
+     (  252.623,   338.831) mm -> x (554-174*sqrt(3))  [err 1.68e-04 mm], z (1191-492*sqrt(3))  [err 4.80e-06 mm]
+     (  318.855,   330.000) mm -> x (-57+217*sqrt(3))  [err 3.76e-05 mm], z (330)  [err 1.31e-05 mm]
+     (  690.000,  -290.000) mm -> x (690)  [err 2.38e-06 mm], z (-290)  [err 8.34e-06 mm]
+     (  690.000,   263.475) mm -> x (690)  [err 2.38e-06 mm], z (-1886+1241*sqrt(3))  [err 5.13e-05 mm]
+     (  750.000,  -350.000) mm -> x (750)  [err 0.00e+00 mm], z (-350)  [err 5.96e-06 mm]
+     (  750.000,   250.000) mm -> x (750)  [err 0.00e+00 mm], z (250)  [err 0.00e+00 mm]
+   C12 GATE: PASS

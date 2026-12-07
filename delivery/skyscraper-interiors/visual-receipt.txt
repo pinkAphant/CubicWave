@@ -1,0 +1,14 @@
+WO-C12-022 static visual receipt
+
+Source: sand3d/recipes/skyscraper/tower-12-storey.json via c12_tower_review_scene.py.
+Interior views isolate storeys 0 and 3 and omit exterior-aperture modules; the full cutaway uses the same visibility rule.
+The corrected upper-storey packs and podium furniture stay inside their usable floor cells and out of reserved shafts; no upper-storey furniture crosses the setback.
+
+Proof images:
+- c12_tower_cutaway.png
+- c12_tower_lobby.png
+- c12_tower_office.png
+
+All images are static Sand3D source-assembly renders, 1200 px or larger on both axes.
+Review visibility changes do not alter shipped asset geometry or physics.
+Not live traversal, animated physics sweeps, runtime integration, or central gate evidence.

@@ -1,0 +1,154 @@
+{
+  "id": "c12_timber_cabin_6x3_porch_v3",
+  "prompt": "c12 timber cabin 6x3 with porch",
+  "model": "LoRAs/sand3d_c12_e3_v3_mlx_4bit",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      4290.0,
+      6000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      4290.0,
+      6000.0
+    ],
+    "tris": 156,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "completely occluded/buried mesh(es) (place outside host volume): ['gable_board_0 buried inside gable_board_2', 'gable_board_1 buried inside gable_board_3', 'gable_board_2 buried inside gable_board_0', 'gable_board_3 buried inside gable_board_1', 'gable_board_4 buried inside gable_board_0', 'gable_board_5 buried inside gable_board_1', 'gable_board_6 buried inside gable_board_0', 'gable_board_7 buried inside gable_board_1', 'ridge_trim_0 buried inside ridge_trim_2', 'ridge_trim_1 buried inside ridge_trim_3', 'ridge_trim_2 buried inside ridge_trim_0', 'ridge_trim_3 buried inside ridge_trim_1']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1545,
+      "elapsed_sec": 33.57,
+      "tok_per_sec": 46.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 36, in build\n    with s3d.facet(\"bottom\", 12):\n         ^^^^^^^^^\nAttributeError: module 'sand3d' has no attribute 'facet'. Did you mean: 'facets'?"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1780,
+      "elapsed_sec": 39.78,
+      "tok_per_sec": 44.8,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 59\n    roof = s3d.join(roof, s3d.material(\n                   ^\nSyntaxError: '(' was never closed"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 743,
+      "elapsed_sec": 17.03,
+      "tok_per_sec": 43.6,
+      "ok": false,
+      "problems": [
+        "Khronos gltf-validator failed: /primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 72252..72254 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 72255..72257 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 72258..72260 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"}],\"truncated\":false}\n"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 2075,
+      "elapsed_sec": 47.16,
+      "tok_per_sec": 44.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 16\n    ROOF\u659c A = 3000\n          ^\nSyntaxError: invalid syntax"
+      ]
+    },
+    {
+      "attempt": 5,
+      "tokens": 1474,
+      "elapsed_sec": 37.68,
+      "tok_per_sec": 39.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 52, in build\n    parts[12] = s3d.cut(parts[12], door_tool)\n                        ~~~~~^^^^\nIndexError: list index out of range"
+      ]
+    },
+    {
+      "attempt": 6,
+      "tokens": 1314,
+      "elapsed_sec": 33.46,
+      "tok_per_sec": 39.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 35, in build\n    s3d.material(s3d.box(\"door_l\", 60, 60, 2500), *DOOR_FRAME, x=-1480),\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: material() got an unexpected keyword argument 'x'"
+      ]
+    },
+    {
+      "attempt": 7,
+      "tokens": 1264,
+      "elapsed_sec": 31.8,
+      "tok_per_sec": 39.8,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 62, in build\n    parts.append(_log_x(name, CELL - 120, 640))\n                 ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 35, in _log_x\n    x=xwall - half, z=SLAB_H), x=x0, y=-CELL / 2)\n      ^^^^^\nNameError: name 'xwall' is not defined"
+      ]
+    },
+    {
+      "attempt": 8,
+      "tokens": 1144,
+      "elapsed_sec": 26.27,
+      "tok_per_sec": 43.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 21, in build\n    with s3d.facet_(\"slab_top\", 8):\n         ^^^^^^^^^^\nAttributeError: module 'sand3d' has no attribute 'facet_'. Did you mean: 'facets'?"
+      ]
+    },
+    {
+      "attempt": 9,
+      "tokens": 1707,
+      "elapsed_sec": 49.86,
+      "tok_per_sec": 34.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 69\n    wall = s3d.join(*s3d.at(s3d.box(f\"upper_wall_{tag}_{b}, {a})\", 580, 2520, 2560),\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+      ]
+    },
+    {
+      "attempt": 10,
+      "tokens": 3359,
+      "elapsed_sec": 71.73,
+      "tok_per_sec": 46.8,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 59, in build\n    log = s3d.material(log_x(name, 5600, LOG_D, 0, y, z0), *LOG_MAT)\n                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 31, in log_x\n    rx=90, x=x - w / 2, y=y, z=z)\n                               ^\nNameError: name 'z' is not defined"
+      ]
+    },
+    {
+      "attempt": 11,
+      "tokens": 1172,
+      "elapsed_sec": 28.99,
+      "tok_per_sec": 40.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_timber_cabin_6x3_porch_v3.py\", line 32\n    log = s3d.join(log, s3d.material(s3d.extrude(\"counterfort\", s3d.polygon(12, LOG_D), LONG), \"pine\")\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+      ]
+    },
+    {
+      "attempt": 12,
+      "tokens": 597,
+      "elapsed_sec": 16.15,
+      "tok_per_sec": 37.0,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['gable_board_0 buried inside gable_board_2', 'gable_board_1 buried inside gable_board_3', 'gable_board_2 buried inside gable_board_0', 'gable_board_3 buried inside gable_board_1', 'gable_board_4 buried inside gable_board_0', 'gable_board_5 buried inside gable_board_1', 'gable_board_6 buried inside gable_board_0', 'gable_board_7 buried inside gable_board_1', 'ridge_trim_0 buried inside ridge_trim_2', 'ridge_trim_1 buried inside ridge_trim_3', 'ridge_trim_2 buried inside ridge_trim_0', 'ridge_trim_3 buried inside ridge_trim_1']"
+      ]
+    }
+  ]
+}

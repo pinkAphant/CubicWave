@@ -1,0 +1,94 @@
+test_c12_pose_cannot_smuggle_in_so3 (test_c12_assembly_gate.AssemblyGateTests.test_c12_pose_cannot_smuggle_in_so3) ... ok
+test_exact_surd_sign_and_rectangle_rotation (test_c12_assembly_gate.AssemblyGateTests.test_exact_surd_sign_and_rectangle_rotation) ... ok
+test_fixture_matrix (test_c12_assembly_gate.AssemblyGateTests.test_fixture_matrix) ... ok
+test_functional_joint_must_belong_to_named_instance (test_c12_assembly_gate.AssemblyGateTests.test_functional_joint_must_belong_to_named_instance) ... ok
+test_hybrid_requires_unit_quaternion (test_c12_assembly_gate.AssemblyGateTests.test_hybrid_requires_unit_quaternion) ... ok
+test_numeric_sat_handles_arbitrary_rotation_and_touching (test_c12_assembly_gate.AssemblyGateTests.test_numeric_sat_handles_arbitrary_rotation_and_touching) ... ok
+test_shipped_glb_position_mismatch_is_direct (test_c12_assembly_gate.AssemblyGateTests.test_shipped_glb_position_mismatch_is_direct) ... ok
+test_triangle_ring_closes_with_opposed_exact_sockets (test_c12_assembly_gate.AssemblyGateTests.test_triangle_ring_closes_with_opposed_exact_sockets) ... ok
+test_vertical_failures_name_height_and_aperture (test_c12_assembly_gate.AssemblyGateTests.test_vertical_failures_name_height_and_aperture) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.075s
+
+OK
+test_catalog_covers_three_packs_and_deterministic_variants (tools.test_urban_skins_generate.UrbanSkinCatalogTests.test_catalog_covers_three_packs_and_deterministic_variants) ... ok
+test_procedural_tiles_are_repeatable_seamless_and_distinct (tools.test_urban_skins_generate.UrbanSkinCatalogTests.test_procedural_tiles_are_repeatable_seamless_and_distinct) ... ok
+test_validate_tile_rejects_wrong_dimensions_and_seams (tools.test_urban_skins_generate.UrbanSkinCatalogTests.test_validate_tile_rejects_wrong_dimensions_and_seams) ... ok
+test_all_shipped_sources_tiles_and_receipts_have_procedural_provenance (tools.test_urban_skins_generate.UrbanSkinDeliveryTests.test_all_shipped_sources_tiles_and_receipts_have_procedural_provenance) ... ok
+test_material_bindings_preserve_position_bytes_bounds_and_sockets (tools.test_urban_skins_generate.UrbanSkinDeliveryTests.test_material_bindings_preserve_position_bytes_bounds_and_sockets) ... ok
+test_receipt_reports_no_real_lora_generation (tools.test_urban_skins_generate.UrbanSkinDeliveryTests.test_receipt_reports_no_real_lora_generation) ... ok
+test_command_forces_local_krea_turbo_and_custom_lora (tools.test_kolmogorov_generate.KolmogorovGenerateTests.test_command_forces_local_krea_turbo_and_custom_lora) ... ok
+test_doctor_reports_required_companion_models (tools.test_kolmogorov_generate.KolmogorovGenerateTests.test_doctor_reports_required_companion_models) ... ok
+test_lora_links_point_at_the_paid_weights (tools.test_kolmogorov_generate.KolmogorovGenerateTests.test_lora_links_point_at_the_paid_weights) ... ok
+test_prompt_override_replaces_the_preset_prompt (tools.test_kolmogorov_generate.KolmogorovGenerateTests.test_prompt_override_replaces_the_preset_prompt) ... ok
+test_sha256_receipt_hash_is_stable (tools.test_kolmogorov_generate.KolmogorovGenerateTests.test_sha256_receipt_hash_is_stable) ... ok
+test_subject_decks_route_to_their_paid_loras (tools.test_kolmogorov_generate.KolmogorovGenerateTests.test_subject_decks_route_to_their_paid_loras) ... ok
+test_unknown_preset_lists_available_choices (tools.test_kolmogorov_generate.KolmogorovGenerateTests.test_unknown_preset_lists_available_choices) ... ok
+test_make_tile_outputs_square_seamless_point_sampled_material (tools.test_kolmogorov_texture.KolmogorovTextureTests.test_make_tile_outputs_square_seamless_point_sampled_material) ... ok
+test_make_tile_rejects_empty_provenance_source (tools.test_kolmogorov_texture.KolmogorovTextureTests.test_make_tile_rejects_empty_provenance_source) ... ok
+test_make_tile_rejects_invalid_dimensions (tools.test_kolmogorov_texture.KolmogorovTextureTests.test_make_tile_rejects_invalid_dimensions) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.864s
+
+OK
+test_shack_builds_real_geometry_at_declared_scale (delivery.rci-shape-grammar.test_rci_shape_grammar.GeometrySmokeTests.test_shack_builds_real_geometry_at_declared_scale) ... /Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py:234: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+ok
+test_upper_partition_door_has_real_leaf_geometry (delivery.rci-shape-grammar.test_rci_shape_grammar.GeometrySmokeTests.test_upper_partition_door_has_real_leaf_geometry) ... ok
+test_workshop_and_row_house_build (delivery.rci-shape-grammar.test_rci_shape_grammar.GeometrySmokeTests.test_workshop_and_row_house_build) ... ok
+test_every_personnel_door_has_real_articulated_leaf (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_every_personnel_door_has_real_articulated_leaf) ... ok
+test_expansion_is_deterministic_and_does_not_mutate_source (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_expansion_is_deterministic_and_does_not_mutate_source) ... ok
+test_furniture_preserves_door_swings_and_routes (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_furniture_preserves_door_swings_and_routes) ... ok
+test_furniture_stays_inside_the_declared_plan (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_furniture_stays_inside_the_declared_plan) ... ok
+test_industrial_vehicle_approaches_are_clear (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_industrial_vehicle_approaches_are_clear) ... ok
+test_queue_fragment_contains_normal_entries_for_every_shape (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_queue_fragment_contains_normal_entries_for_every_shape) ... ok
+test_required_shape_coverage (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_required_shape_coverage) ... ok
+test_row_house_party_walls_close_at_exact_three_metre_pitch (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_row_house_party_walls_close_at_exact_three_metre_pitch) ... ok
+test_stairs_and_landings_stay_inside_plan (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_stairs_and_landings_stay_inside_plan) ... ok
+test_stairs_reach_matching_uncapped_landings (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_stairs_reach_matching_uncapped_landings) ... ok
+test_variants_change_plan_and_height (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_variants_change_plan_and_height) ... ok
+test_windows_are_apertures_not_facade_decals (delivery.rci-shape-grammar.test_rci_shape_grammar.RecipeTests.test_windows_are_apertures_not_facade_decals) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.159s
+
+OK
+test_base_has_exact_twelve_sector_lattice_and_shared_seams (__main__.IglooSourceTests.test_base_has_exact_twelve_sector_lattice_and_shared_seams) ... ok
+test_courses_stack_without_gaps_and_keep_nine_metre_clear_base (__main__.IglooSourceTests.test_courses_stack_without_gaps_and_keep_nine_metre_clear_base) ... ok
+test_furniture_leaves_entry_corridor_clear_and_storage_is_open (__main__.IglooSourceTests.test_furniture_leaves_entry_corridor_clear_and_storage_is_open) ... ok
+test_inner_door_and_tunnel_are_standing_usable (__main__.IglooSourceTests.test_inner_door_and_tunnel_are_standing_usable) ... /Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py:234: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+ok
+test_shell_entry_and_vent_are_real_apertures_crown_elsewhere_closed (__main__.IglooSourceTests.test_shell_entry_and_vent_are_real_apertures_crown_elsewhere_closed) ... ok
+test_shell_export_normals_survive_exact_rebasing (__main__.IglooSourceTests.test_shell_export_normals_survive_exact_rebasing) ... ok
+test_storage_variant_reuses_course_language (__main__.IglooSourceTests.test_storage_variant_reuses_course_language) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.838s
+
+OK
+test_door_opens_the_actual_traversal_path (__main__.IglooAssemblyTests.test_door_opens_the_actual_traversal_path) ... /Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py:234: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+ok
+test_recipe_and_queue_fragment (__main__.IglooAssemblyTests.test_recipe_and_queue_fragment) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.793s
+
+OK
+test_each_visible_tread_is_a_separate_matching_mesh (__main__.BeachStairSourceTests.test_each_visible_tread_is_a_separate_matching_mesh) ... /Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py:234: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+ok
+test_footings_stack_by_exact_height (__main__.BeachStairSourceTests.test_footings_stack_by_exact_height) ... ok
+test_rails_stay_outside_clear_width_and_meet_landing_height (__main__.BeachStairSourceTests.test_rails_stay_outside_clear_width_and_meet_landing_height) ... ok
+test_recipe_is_exact_and_queue_fragment_is_an_array (__main__.BeachStairSourceTests.test_recipe_is_exact_and_queue_fragment_is_an_array) ... ok
+test_switchback_has_two_flights_three_metres_each_and_supported_landings (__main__.BeachStairSourceTests.test_switchback_has_two_flights_three_metres_each_and_supported_landings) ... ok
+test_top_bottom_sockets_and_end_pad_share_circulation_datums (__main__.BeachStairSourceTests.test_top_bottom_sockets_and_end_pad_share_circulation_datums) ... ok
+test_twenty_exact_risers_and_goings_reach_three_metres (__main__.BeachStairSourceTests.test_twenty_exact_risers_and_goings_reach_three_metres) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.560s
+
+OK

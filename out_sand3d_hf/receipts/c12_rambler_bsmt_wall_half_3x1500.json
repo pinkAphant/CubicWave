@@ -1,0 +1,43 @@
+{
+  "id": "c12_rambler_bsmt_wall_half_3x1500",
+  "prompt": "C12 3000x250x1500 mm split-level half-storey foundation stem wall seated at z=0 (bridges ySteps 0..6): 1380 mm poured `concrete` (#848582) wall with beveled exterior frost-line water-table drip cap at z=1320..1380 mm and 120 mm `pine` (#c89d66) pressure-treated sill plate on top.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "half_wall_3x1500",
+    "found_sq_3x3"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_half_3x1500.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_half_3x1500.glb",
+  "glb_sha256": "fd075c5207ee1117dadbcf2a76aaf53fff5b1fecd5a35837a16b2fbc87e7a0dd",
+  "check": {
+    "world_dims_sorted_mm": [
+      250.0,
+      1500.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1500.0,
+      250.0
+    ],
+    "tris": 84,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_half_3x1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 392,
+      "elapsed_sec": 7.36,
+      "tok_per_sec": 53.2,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

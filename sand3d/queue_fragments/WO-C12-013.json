@@ -1,0 +1,296 @@
+[
+ {
+  "id": "c12_igloo_shell_9m",
+  "family": "c12_igloo",
+  "out": "c12_igloo_shell_9m.glb",
+  "dims_mm": [
+   10000,
+   10000,
+   5700
+  ],
+  "joints": [],
+  "colliderMode": "trimesh",
+  "tri_budget": 4000,
+  "sockets": [
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+   },
+   {
+    "kind": "edge",
+    "yaw": 1,
+    "mid_mm_exact": {
+     "x": {
+      "a": 2500,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 2500,
+      "k": 0
+     }
+    },
+    "frame": "entry aperture, 1800 x 2400 mm"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_igloo_tunnel",
+  "family": "c12_igloo",
+  "out": "c12_igloo_tunnel.glb",
+  "dims_mm": [
+   2400,
+   1700,
+   2500
+  ],
+  "joints": [],
+  "tri_budget": 200,
+  "sockets": [
+   {
+    "kind": "edge",
+    "yaw": 6,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "inner connection; local +Y"
+   },
+   {
+    "kind": "edge",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 1700,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "outer connection; local -Y"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_igloo_door",
+  "family": "c12_igloo",
+  "out": "c12_igloo_door.glb",
+  "dims_mm": [
+   2000,
+   202.5,
+   2300
+  ],
+  "joints": [
+   "inner_door_hinge"
+  ],
+  "tri_budget": 500,
+  "doorframe": true,
+  "sockets": [
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "door origin at aperture centre"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_igloo_furniture",
+  "family": "c12_igloo",
+  "out": "c12_igloo_furniture.glb",
+  "dims_mm": [
+   5700,
+   2500,
+   1500
+  ],
+  "joints": [],
+  "tri_budget": 300,
+  "ok": true
+ },
+ {
+  "id": "c12_igloo_storage_dome",
+  "family": "c12_igloo",
+  "out": "c12_igloo_storage_dome.glb",
+  "dims_mm": [
+   5000,
+   5000,
+   2650
+  ],
+  "joints": [],
+  "colliderMode": "trimesh",
+  "tri_budget": 2500,
+  "sockets": [
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "c12 storage-dome origin"
+   },
+   {
+    "kind": "edge",
+    "yaw": 1,
+    "mid_mm_exact": {
+     "x": {
+      "a": 1250,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 1250,
+      "k": 0
+     }
+    },
+    "frame": "open entry, 1400 x 2100 mm"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "id": "c12_igloo_9m",
+  "family": "c12_igloo",
+  "out": "c12_igloo_9m.glb",
+  "dims_mm": [
+   10000,
+   10882.755,
+   5700
+  ],
+  "joints": [
+   "inner_door_hinge"
+  ],
+  "colliderMode": "trimesh",
+  "tri_budget": 5000,
+  "sockets": [
+   {
+    "kind": "cell",
+    "yaw": 0,
+    "mid_mm_exact": {
+     "x": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     }
+    },
+    "frame": "c12 igloo_9m chamber origin"
+   },
+   {
+    "kind": "edge",
+    "yaw": 1,
+    "mid_mm_exact": {
+     "x": {
+      "a": 3050,
+      "b": 0,
+      "k": 0
+     },
+     "up": {
+      "a": 0,
+      "b": 0,
+      "k": 0
+     },
+     "z_ground": {
+      "a": 0,
+      "b": 3050,
+      "k": 0
+     }
+    },
+    "frame": "outer tunnel entry; 1800 x 2200 mm clear"
+   }
+  ],
+  "ok": true
+ }
+]

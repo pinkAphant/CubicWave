@@ -1,0 +1,22 @@
+== ss_ceiling_hatch (station_rooms, out ss_ceiling_hatch_3x3x0.2.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1500.000,  1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+     ( -400.000,  -400.000) mm -> x (-400)  [err 5.96e-06 mm], z (-400)  [err 5.96e-06 mm]
+     ( -400.000,  -360.000) mm -> x (-400)  [err 5.96e-06 mm], z (-360)  [err 1.43e-05 mm]
+     ( -400.000,   360.000) mm -> x (-400)  [err 5.96e-06 mm], z (360)  [err 1.43e-05 mm]
+     ( -400.000,   400.000) mm -> x (-400)  [err 5.96e-06 mm], z (400)  [err 5.96e-06 mm]
+     ( -360.000,  -360.000) mm -> x (-360)  [err 1.43e-05 mm], z (-360)  [err 1.43e-05 mm]
+     ( -360.000,   360.000) mm -> x (-360)  [err 1.43e-05 mm], z (360)  [err 1.43e-05 mm]
+     (  360.000,  -360.000) mm -> x (360)  [err 1.43e-05 mm], z (-360)  [err 1.43e-05 mm]
+     (  360.000,   360.000) mm -> x (360)  [err 1.43e-05 mm], z (360)  [err 1.43e-05 mm]
+     (  400.000,  -400.000) mm -> x (400)  [err 5.96e-06 mm], z (-400)  [err 5.96e-06 mm]
+     (  400.000,  -360.000) mm -> x (400)  [err 5.96e-06 mm], z (-360)  [err 1.43e-05 mm]
+     (  400.000,   360.000) mm -> x (400)  [err 5.96e-06 mm], z (360)  [err 1.43e-05 mm]
+     (  400.000,   400.000) mm -> x (400)  [err 5.96e-06 mm], z (400)  [err 5.96e-06 mm]
+     ( 1500.000, -1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     ( 1500.000,  1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+   C12 GATE: PASS

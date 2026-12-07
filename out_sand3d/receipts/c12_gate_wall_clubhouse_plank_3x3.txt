@@ -1,0 +1,24 @@
+== wall_clubhouse_plank_3x3 (c12_treefort, out wall_clubhouse_plank_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 18 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 4.47e-07 mm]
+     (-1500.000,   140.000) mm -> x (-1500)  [err 0.00e+00 mm], z (140)  [err 4.47e-07 mm]
+     (-1360.000,   100.000) mm -> x (-1360)  [err 1.43e-05 mm], z (100)  [err 4.47e-07 mm]
+     (-1360.000,   140.000) mm -> x (-1360)  [err 1.43e-05 mm], z (140)  [err 4.47e-07 mm]
+     (-1356.000,   100.000) mm -> x (-1356)  [err 5.34e-05 mm], z (100)  [err 4.47e-07 mm]
+     (-1356.000,   130.000) mm -> x (-1356)  [err 5.34e-05 mm], z (130)  [err 2.24e-07 mm]
+     ( -124.000,   100.000) mm -> x (-124)  [err 2.03e-06 mm], z (100)  [err 4.47e-07 mm]
+     ( -124.000,   130.000) mm -> x (-124)  [err 2.03e-06 mm], z (130)  [err 2.24e-07 mm]
+     ( -116.000,   100.000) mm -> x (-116)  [err 3.34e-06 mm], z (100)  [err 4.47e-07 mm]
+     ( -116.000,   124.000) mm -> x (-116)  [err 3.34e-06 mm], z (124)  [err 1.90e-07 mm]
+     ( 1356.000,   100.000) mm -> x (1356)  [err 5.34e-05 mm], z (100)  [err 4.47e-07 mm]
+     ( 1356.000,   124.000) mm -> x (1356)  [err 5.34e-05 mm], z (124)  [err 1.90e-07 mm]
+     ( 1360.000,   100.000) mm -> x (1360)  [err 1.43e-05 mm], z (100)  [err 4.47e-07 mm]
+     ( 1360.000,   140.000) mm -> x (1360)  [err 1.43e-05 mm], z (140)  [err 4.47e-07 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 4.47e-07 mm]
+     ( 1500.000,   140.000) mm -> x (1500)  [err 0.00e+00 mm], z (140)  [err 4.47e-07 mm]
+   C12 GATE: PASS

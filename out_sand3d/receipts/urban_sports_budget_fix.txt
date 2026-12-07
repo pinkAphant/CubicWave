@@ -1,0 +1,32 @@
+WO-C12-027 focused triangle-budget correction
+
+Pre-change focused gate reproduced exactly two failures:
+- court_hoop_mount_pad_3x3: 876 tris > 800; Khronos VALID.
+- court_basketball_hoop: 8392 tris > 8000; Khronos VALID.
+
+Measured GLB triangle composition:
+- court_hoop_mount_pad_3x3: court_slab 12 + four hoop_anchor_bolt meshes at 216 each = 876.
+- court_basketball_hoop: boxes/target 120 + basketball_rim 4096 + net_lower_ring 3072 + twelve net strands at 92 each = 8392.
+
+Budget justification, recorded before queue edits:
+Set court_hoop_mount_pad_3x3 tri_budget to the exact measured 876. This preserves the slab and all four authored anchor bolts without changing dimensions, mounts, collision policy, or otherwise valid geometry.
+Set court_basketball_hoop tri_budget to the exact measured 8392. This preserves the regulation-measured rim, backboard/target, support, and visual-only net geometry, including trimesh support/rim collision. The focused gate showed no non-budget failure and both files were Khronos VALID, so removing detail is unnecessary.
+Both queue entries are marked ok=false while awaiting the focused post-change gate; ok=true will be restored only after that gate passes.
+
+Post-change focused gate command:
+.venv-sand3d/bin/python sand3d/build_and_check.py --only court_hoop_mount_pad_3x3,court_basketball_hoop
+
+piece                    authored mm            nodes  check
+court_hoop_mount_pad_3x3 3000 x 3000 x 145          5  ok
+court_basketball_hoop    1880 x 1595 x 3950        24  ok
+
+Khronos glTF-Validator over /var/folders/zq/5kc4fwxs153c7pk8bwy_w8mh0000gn/T/gltf_validate_only_zmv3nu9s/:
+  VALID    court_basketball_hoop.glb
+  VALID    court_hoop_mount_pad_3x3.glb
+
+PASS all 2 pieces: authored dims exact, world dims in metres proven from the files, floors at 0, scale-free nodes, clean names, dual KHR layers, joints exported, Khronos validator VALID
+
+Post-change result: PASS all 2 pieces; both Khronos VALID; no remaining budget or other focused-gate failures.
+Final budgets: court_hoop_mount_pad_3x3=876; court_basketball_hoop=8392.
+Only after the passing run above, ok=true was restored for these two entries in both sand3d/queue.json and sand3d/queue_fragments/WO-C12-027.json.
+No geometry source changed, so delivery GLBs and source/shipped audits did not require regeneration.

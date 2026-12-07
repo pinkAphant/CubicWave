@@ -1,0 +1,43 @@
+{
+  "id": "hf_fae_acorn_lantern_v2",
+  "prompt": "Fae glade acorn street lantern: square dark walnut plinth (240x240x60 at z=0), 8-facet walnut post (d=110, h=1100 at z=60), horizontal brass arm box (60x260x50 centered at x=0, y=100, base at z=1160), brass acorn cap cone (d=180, h=70, centered y=200, base at z=1090 so its top touches the arm underside at z=1160), and glowing amber acorn sphere (d=140, centered y=200, center z=1020 so its top touches the cap base at z=1090)",
+  "model": "mlx-community/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated-4bit",
+  "adapter": "/Users/nate/Documents/GitHub/CubicWave/LoRAs/sand3d_mlx/adapters",
+  "few_shot_ids": [
+    "wall_stucco_pastel",
+    "ss_wall_straight"
+  ],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_fae_acorn_lantern_v2.py",
+  "glb_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_fae_acorn_lantern_v2.glb",
+  "glb_sha256": "188d43f45dc3bfb44158d7b29c465916296fc0a8be7ccd9e865d4bdbbbfc92c8",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      410.0,
+      1210.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      1210.0,
+      410.0
+    ],
+    "tris": 4148,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_fae_acorn_lantern_v2.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1280,
+      "elapsed_sec": 39.15,
+      "tok_per_sec": 32.7,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

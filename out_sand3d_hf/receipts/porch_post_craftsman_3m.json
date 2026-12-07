@@ -1,0 +1,40 @@
+{
+  "id": "porch_post_craftsman_3m",
+  "prompt": "Metric 400x400x2400 mm standalone Craftsman tapered porch support column seated at z=0: 840 mm tall battered lower pier clad in grey-brown `rock` (#79756d), 60 mm overhanging chamfered `concrete` (#b8b5ac) cap at z=840..900 mm, tapered square white `birch` (#f3f0e8) upper shaft (260 mm base to 200 mm top), and molded top capital.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\porch_post_craftsman_3m.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\porch_post_craftsman_3m.glb",
+  "glb_sha256": "ddaf8cd37ce208654c7639c3f90c17afd536f0af4dd2f9565c3faf07d7691a08",
+  "check": {
+    "world_dims_sorted_mm": [
+      400.0,
+      400.0,
+      2440.0
+    ],
+    "world_xyz_mm": [
+      400.0,
+      2440.0,
+      400.0
+    ],
+    "tris": 48,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\porch_post_craftsman_3m.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 595,
+      "elapsed_sec": 10.76,
+      "tok_per_sec": 55.3,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

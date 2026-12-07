@@ -1,0 +1,22 @@
+== prop_fruit_crate_stand (vice_pack, out prop_fruit_crate_stand.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -520.000,  -290.000) mm -> x (-520)  [err 1.91e-05 mm], z (-290)  [err 8.34e-06 mm]
+     ( -520.000,  -230.000) mm -> x (-520)  [err 1.91e-05 mm], z (-230)  [err 4.17e-06 mm]
+     ( -520.000,   210.000) mm -> x (-520)  [err 1.91e-05 mm], z (210)  [err 6.56e-06 mm]
+     ( -520.000,   270.000) mm -> x (-520)  [err 1.91e-05 mm], z (270)  [err 1.07e-05 mm]
+     ( -460.000,  -290.000) mm -> x (-460)  [err 8.34e-06 mm], z (-290)  [err 8.34e-06 mm]
+     ( -460.000,  -230.000) mm -> x (-460)  [err 8.34e-06 mm], z (-230)  [err 4.17e-06 mm]
+     ( -460.000,   210.000) mm -> x (-460)  [err 8.34e-06 mm], z (210)  [err 6.56e-06 mm]
+     ( -460.000,   270.000) mm -> x (-460)  [err 8.34e-06 mm], z (270)  [err 1.07e-05 mm]
+     (  460.000,  -290.000) mm -> x (460)  [err 8.34e-06 mm], z (-290)  [err 8.34e-06 mm]
+     (  460.000,  -230.000) mm -> x (460)  [err 8.34e-06 mm], z (-230)  [err 4.17e-06 mm]
+     (  460.000,   210.000) mm -> x (460)  [err 8.34e-06 mm], z (210)  [err 6.56e-06 mm]
+     (  460.000,   270.000) mm -> x (460)  [err 8.34e-06 mm], z (270)  [err 1.07e-05 mm]
+     (  520.000,  -290.000) mm -> x (520)  [err 1.91e-05 mm], z (-290)  [err 8.34e-06 mm]
+     (  520.000,  -230.000) mm -> x (520)  [err 1.91e-05 mm], z (-230)  [err 4.17e-06 mm]
+     (  520.000,   210.000) mm -> x (520)  [err 1.91e-05 mm], z (210)  [err 6.56e-06 mm]
+     (  520.000,   270.000) mm -> x (520)  [err 1.91e-05 mm], z (270)  [err 1.07e-05 mm]
+   C12 GATE: PASS

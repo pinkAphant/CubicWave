@@ -1,0 +1,33 @@
+{
+  "schema": "cubicwave.c12-river-crossing/v1",
+  "units": "mm",
+  "coordinateSpace": "c12-x-up-z_ground",
+  "placementClass": "c12",
+  "spanCount": 5,
+  "spanLengthMm": 6000,
+  "road": { "consumer": "@khr3/roads", "centerlineMm": [[0, 400, -21000], [0, 400, 21000]], "tangent": [0, 0, 1] },
+  "spanCentresMm": [-12000, -6000, 0, 6000, 12000],
+  "instances": [
+    { "id": "south-approach", "asset": "c12_bridge_river_approach_6x6", "positionMm": [0, 0, -18000], "yaw": 0 },
+    { "id": "north-approach", "asset": "c12_bridge_river_approach_6x6", "positionMm": [0, 0, 18000], "yaw": 6 },
+    { "id": "south-abutment", "asset": "c12_bridge_abutment_6x3", "positionMm": [0, -3000, -15000], "yaw": 0 },
+    { "id": "north-abutment", "asset": "c12_bridge_abutment_6x3", "positionMm": [0, -3000, 15000], "yaw": 0 }
+  ],
+  "repeatPerSpan": [
+    { "asset": "c12_bridge_deck_3x6", "positionMm": [0, 0, "$spanCentre"], "yaw": 0 },
+    { "asset": "c12_bridge_sidewalk_750x6000", "positionMm": [-1875, 0, "$spanCentre"], "yaw": 6 },
+    { "asset": "c12_bridge_sidewalk_750x6000", "positionMm": [1875, 0, "$spanCentre"], "yaw": 0 },
+    { "asset": "c12_bridge_fence_6m", "positionMm": [-2300, 400, "$spanCentre"], "yaw": 0 },
+    { "asset": "c12_bridge_fence_6m", "positionMm": [2300, 400, "$spanCentre"], "yaw": 0 }
+  ],
+  "supportStationsMm": [-9000, -3000, 3000, 9000],
+  "repeatPerSupport": [
+    { "asset": "c12_bridge_pile_cap_6x3", "positionMm": [0, -800, "$supportStation"], "yaw": 0 },
+    { "asset": "c12_bridge_pier_3x3", "positionMm": [0, -3800, "$supportStation"], "yaw": 0 },
+    { "asset": "c12_bridge_pier_3x3", "positionMm": [0, -6800, "$supportStation"], "yaw": 0 },
+    { "asset": "c12_bridge_bearing_750", "positionMm": [-1500, -200, "$supportStation"], "yaw": 0 },
+    { "asset": "c12_bridge_bearing_750", "positionMm": [1500, -200, "$supportStation"], "yaw": 0 }
+  ],
+  "waterClearanceBelowDeckMm": 6000,
+  "traversal": { "roadStepMm": 0, "sidewalkStepMm": 0, "bidirectional": true, "declaredSupportForEverySpan": true }
+}

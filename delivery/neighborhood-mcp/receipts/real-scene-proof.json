@@ -1,0 +1,329 @@
+{
+  "workOrder": "WO-C12-028",
+  "proof": "real-isolated-three-scene",
+  "measuredAt": "2026-12-01T05:38:21.462Z",
+  "machine": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpuModel": "Apple M1 Pro",
+    "logicalCpuCount": 8,
+    "totalMemoryBytes": 34359738368,
+    "nodeVersion": "v26.5.1"
+  },
+  "loader": {
+    "package": "@khr3/core",
+    "entryPoints": [
+      "ensureHeadlessFileReader",
+      "loadKhrGlb",
+      "cloneKhrBundle",
+      "disposeKhrBundle"
+    ],
+    "byteReader": "node:fs/promises.readFile",
+    "assetRoot": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d",
+    "coldDefinition": "First adapter and GLB reads in this proof process; OS file-cache temperature is not claimed",
+    "reloadDefinition": "New adapter and fresh real GLB reads in the same process after complete disposal"
+  },
+  "before": {
+    "recipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7",
+    "endToEndMs": 88.293958,
+    "metrics": {
+      "operationId": "real-scene-proof-cold-generate",
+      "kind": "generate",
+      "fileReadMs": 8.241376,
+      "khrParseMs": 43.956628,
+      "cloneAttachMs": 10.582662,
+      "bytesRead": 1929860,
+      "fileCount": 8,
+      "parsedGlbCount": 8,
+      "cloneCount": 16,
+      "totalSceneReadyMs": 67.733208,
+      "attachedLotCount": 16,
+      "replacedLotCount": 0
+    },
+    "resources": {
+      "templateCount": 8,
+      "lotBundleCount": 16,
+      "sceneLotCount": 16,
+      "uniqueGeometryCount": 778,
+      "uniqueMaterialCount": 101,
+      "uniqueTextureObjectCount": 0
+    },
+    "inspection": {
+      "neighborhoodId": "wo-c12-028-sixteen",
+      "ok": true,
+      "problems": [],
+      "lotCount": 16,
+      "articulatedJointCount": 54,
+      "revoluteJointCount": 51,
+      "prismaticJointCount": 3,
+      "furnitureMeshCount": 312,
+      "structuralMeshCount": 1270,
+      "physicsJointSweepProven": false,
+      "playerTraversalProven": false
+    }
+  },
+  "edit": {
+    "lotId": "lot-003",
+    "previousAssetId": "c12_rci_warehouse_12x18",
+    "replacementAssetId": "c12_rci_cottage_6x6",
+    "endToEndMs": 10.794583,
+    "metrics": {
+      "operationId": "real-scene-proof-one-lot-edit",
+      "kind": "edit",
+      "fileReadMs": 0,
+      "khrParseMs": 0,
+      "cloneAttachMs": 0.609917,
+      "bytesRead": 0,
+      "fileCount": 0,
+      "parsedGlbCount": 0,
+      "cloneCount": 1,
+      "totalSceneReadyMs": 4.437,
+      "attachedLotCount": 1,
+      "replacedLotCount": 1
+    },
+    "preservedRootIds": [
+      "lot-000",
+      "lot-001",
+      "lot-002",
+      "lot-004",
+      "lot-005",
+      "lot-006",
+      "lot-007",
+      "lot-008",
+      "lot-009",
+      "lot-010",
+      "lot-011",
+      "lot-012",
+      "lot-013",
+      "lot-014",
+      "lot-015"
+    ],
+    "preservedRootCount": 15,
+    "replacedRootCount": 1,
+    "afterRecipeSha256": "ae555972f12277ac9fbd2d4c248fa5d2661bc82c6b6d0ca3a52b43ac818ec77f",
+    "afterResources": {
+      "templateCount": 8,
+      "lotBundleCount": 16,
+      "sceneLotCount": 16,
+      "uniqueGeometryCount": 778,
+      "uniqueMaterialCount": 101,
+      "uniqueTextureObjectCount": 0
+    },
+    "afterInspection": {
+      "neighborhoodId": "wo-c12-028-sixteen",
+      "ok": true,
+      "problems": [],
+      "lotCount": 16,
+      "articulatedJointCount": 53,
+      "revoluteJointCount": 51,
+      "prismaticJointCount": 2,
+      "furnitureMeshCount": 300,
+      "structuralMeshCount": 1205,
+      "physicsJointSweepProven": false,
+      "playerTraversalProven": false
+    },
+    "validateOnlyCommitted": false
+  },
+  "reloads": [
+    {
+      "cycle": 1,
+      "endToEndMs": 42.346541,
+      "metrics": {
+        "operationId": "real-scene-proof-reload-1",
+        "kind": "generate",
+        "fileReadMs": 3.09204,
+        "khrParseMs": 22.387626,
+        "cloneAttachMs": 6.672252,
+        "bytesRead": 1929860,
+        "fileCount": 8,
+        "parsedGlbCount": 8,
+        "cloneCount": 16,
+        "totalSceneReadyMs": 35.2045,
+        "attachedLotCount": 16,
+        "replacedLotCount": 0
+      },
+      "resources": {
+        "templateCount": 8,
+        "lotBundleCount": 16,
+        "sceneLotCount": 16,
+        "uniqueGeometryCount": 778,
+        "uniqueMaterialCount": 101,
+        "uniqueTextureObjectCount": 0
+      },
+      "afterDispose": {
+        "templateCount": 0,
+        "lotBundleCount": 0,
+        "sceneLotCount": 0,
+        "uniqueGeometryCount": 0,
+        "uniqueMaterialCount": 0,
+        "uniqueTextureObjectCount": 0
+      },
+      "recipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7"
+    },
+    {
+      "cycle": 2,
+      "endToEndMs": 41.955625,
+      "metrics": {
+        "operationId": "real-scene-proof-reload-2",
+        "kind": "generate",
+        "fileReadMs": 2.929458,
+        "khrParseMs": 20.830209,
+        "cloneAttachMs": 6.18929,
+        "bytesRead": 1929860,
+        "fileCount": 8,
+        "parsedGlbCount": 8,
+        "cloneCount": 16,
+        "totalSceneReadyMs": 34.773542,
+        "attachedLotCount": 16,
+        "replacedLotCount": 0
+      },
+      "resources": {
+        "templateCount": 8,
+        "lotBundleCount": 16,
+        "sceneLotCount": 16,
+        "uniqueGeometryCount": 778,
+        "uniqueMaterialCount": 101,
+        "uniqueTextureObjectCount": 0
+      },
+      "afterDispose": {
+        "templateCount": 0,
+        "lotBundleCount": 0,
+        "sceneLotCount": 0,
+        "uniqueGeometryCount": 0,
+        "uniqueMaterialCount": 0,
+        "uniqueTextureObjectCount": 0
+      },
+      "recipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7"
+    },
+    {
+      "cycle": 3,
+      "endToEndMs": 36.597208,
+      "metrics": {
+        "operationId": "real-scene-proof-reload-3",
+        "kind": "generate",
+        "fileReadMs": 4.128207,
+        "khrParseMs": 20.0145,
+        "cloneAttachMs": 6.249666,
+        "bytesRead": 1929860,
+        "fileCount": 8,
+        "parsedGlbCount": 8,
+        "cloneCount": 16,
+        "totalSceneReadyMs": 33.560458,
+        "attachedLotCount": 16,
+        "replacedLotCount": 0
+      },
+      "resources": {
+        "templateCount": 8,
+        "lotBundleCount": 16,
+        "sceneLotCount": 16,
+        "uniqueGeometryCount": 778,
+        "uniqueMaterialCount": 101,
+        "uniqueTextureObjectCount": 0
+      },
+      "afterDispose": {
+        "templateCount": 0,
+        "lotBundleCount": 0,
+        "sceneLotCount": 0,
+        "uniqueGeometryCount": 0,
+        "uniqueMaterialCount": 0,
+        "uniqueTextureObjectCount": 0
+      },
+      "recipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7"
+    }
+  ],
+  "timingSummary": {
+    "actualSceneReadyMs": {
+      "samples": 4,
+      "minMs": 33.560458,
+      "meanMs": 42.817927,
+      "maxMs": 67.733208
+    },
+    "actualFileReadMs": {
+      "samples": 4,
+      "minMs": 2.929458,
+      "meanMs": 4.59777,
+      "maxMs": 8.241376
+    },
+    "actualKhrParseMs": {
+      "samples": 4,
+      "minMs": 20.0145,
+      "meanMs": 26.797241,
+      "maxMs": 43.956628
+    },
+    "actualCloneAttachMs": {
+      "samples": 4,
+      "minMs": 6.18929,
+      "meanMs": 7.423468,
+      "maxMs": 10.582662
+    },
+    "actualEndToEndMs": {
+      "samples": 4,
+      "minMs": 36.597208,
+      "meanMs": 52.298333,
+      "maxMs": 88.293958
+    },
+    "separateFromPriorInMemoryPlanBenchmark": true
+  },
+  "assetFiles": [
+    {
+      "assetId": "c12_rci_cottage_6x6",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_cottage_6x6.glb",
+      "bytes": 176220
+    },
+    {
+      "assetId": "c12_rci_diner_9x12",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_diner_9x12.glb",
+      "bytes": 289792
+    },
+    {
+      "assetId": "c12_rci_loading_dock_6x3",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_loading_dock_6x3.glb",
+      "bytes": 161460
+    },
+    {
+      "assetId": "c12_rci_row_house_3x6",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_row_house_3x6.glb",
+      "bytes": 321700
+    },
+    {
+      "assetId": "c12_rci_service_frontage_6x3",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_service_frontage_6x3.glb",
+      "bytes": 170140
+    },
+    {
+      "assetId": "c12_rci_shack_3x6",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_shack_3x6.glb",
+      "bytes": 158300
+    },
+    {
+      "assetId": "c12_rci_silo_service_corner_6x6",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+      "bytes": 296300
+    },
+    {
+      "assetId": "c12_rci_warehouse_12x18",
+      "filename": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_warehouse_12x18.glb",
+      "bytes": 355948
+    }
+  ],
+  "afterDispose": {
+    "templateCount": 0,
+    "lotBundleCount": 0,
+    "sceneLotCount": 0,
+    "uniqueGeometryCount": 0,
+    "uniqueMaterialCount": 0,
+    "uniqueTextureObjectCount": 0
+  },
+  "textureCountSemantics": "Unique Three.js texture objects only. These used GLBs may produce zero; no decoded-image or GPU-upload claim is made.",
+  "scope": {
+    "realThreeScene": true,
+    "realShippedGlbLoading": true,
+    "exactC12PosesChecked": true,
+    "jointMetadataAndAxesLimitsChecked": true,
+    "atomicRollbackCheckedByTests": true,
+    "protectedEcsIntegrationProven": false,
+    "gpuUploadProven": false,
+    "physicsJointSweepProven": false,
+    "playerTraversalProven": false
+  }
+}

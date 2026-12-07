@@ -1,0 +1,52 @@
+{
+  "id": "kit_saucepan_lidded",
+  "prompt": "Brushed_steel (#C8CDD3) 2-quart saucepan (200 mm dia x 116 mm hollowed pot, 16-gon, >=10 mm walls) with angled black plastic (#242629) grip handle (+160 mm) and a separate domed glass (#CFE4EA) lid rimmed in steel with a chunky black plastic top knob grouped under prismatic joint `lid_lift` (axis='Z', range=(0, 120)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "wall_glass_partition_door",
+    "ss_door_double"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_saucepan_lidded.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\kit_saucepan_lidded.py\", line 31, in build\n    s3d.joint(\"lid_lift\", lid, on=s3d.bbox(lid, \"-Y-Z\"), axis=\"Z\", range=(0, 120))\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\joints.py\", line 312, in joint\n    raise ValueError(f\"{verb}: on is read on {where}: read it on the part {_name(ob)!r} moves on\")\nValueError: joint 'lid_lift': on is read on the child itself: read it on the part 'lid_group' moves on"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 696,
+      "elapsed_sec": 13.54,
+      "tok_per_sec": 51.4,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: lid_rim & saucepan_pot share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 764,
+      "elapsed_sec": 14.4,
+      "tok_per_sec": 53.1,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: lid_rim & saucepan_pot share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 690,
+      "elapsed_sec": 12.92,
+      "tok_per_sec": 53.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\kit_saucepan_lidded.py\", line 31, in build\n    s3d.joint(\"lid_lift\", lid, on=s3d.bbox(lid, \"-Y-Z\"), axis=\"Z\", range=(0, 120))\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\joints.py\", line 312, in joint\n    raise ValueError(f\"{verb}: on is read on {where}: read it on the part {_name(ob)!r} moves on\")\nValueError: joint 'lid_lift': on is read on the child itself: read it on the part 'lid_group' moves on"
+      ]
+    }
+  ]
+}

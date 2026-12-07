@@ -1,0 +1,22 @@
+== obs_shopping_cart_rogue (c12_obstacles, out obs_shopping_cart_rogue.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -301.000,  -435.000) mm -> x (-301)  [err 9.54e-07 mm], z (-435)  [err 8.34e-06 mm]
+     ( -301.000,  -325.000) mm -> x (-301)  [err 9.54e-07 mm], z (-325)  [err 5.96e-06 mm]
+     ( -286.000,   375.000) mm -> x (-286)  [err 1.34e-05 mm], z (375)  [err 5.96e-06 mm]
+     ( -286.000,   485.000) mm -> x (-286)  [err 1.34e-05 mm], z (485)  [err 8.34e-06 mm]
+     ( -259.000,  -435.000) mm -> x (-259)  [err 3.34e-06 mm], z (-435)  [err 8.34e-06 mm]
+     ( -259.000,  -325.000) mm -> x (-259)  [err 3.34e-06 mm], z (-325)  [err 5.96e-06 mm]
+     ( -244.000,   375.000) mm -> x (-244)  [err 2.74e-06 mm], z (375)  [err 5.96e-06 mm]
+     ( -244.000,   485.000) mm -> x (-244)  [err 2.74e-06 mm], z (485)  [err 8.34e-06 mm]
+     (  244.000,   375.000) mm -> x (244)  [err 2.74e-06 mm], z (375)  [err 5.96e-06 mm]
+     (  244.000,   485.000) mm -> x (244)  [err 2.74e-06 mm], z (485)  [err 8.34e-06 mm]
+     (  259.000,  -435.000) mm -> x (259)  [err 3.34e-06 mm], z (-435)  [err 8.34e-06 mm]
+     (  259.000,  -325.000) mm -> x (259)  [err 3.34e-06 mm], z (-325)  [err 5.96e-06 mm]
+     (  286.000,   375.000) mm -> x (286)  [err 1.34e-05 mm], z (375)  [err 5.96e-06 mm]
+     (  286.000,   485.000) mm -> x (286)  [err 1.34e-05 mm], z (485)  [err 8.34e-06 mm]
+     (  301.000,  -435.000) mm -> x (301)  [err 9.54e-07 mm], z (-435)  [err 8.34e-06 mm]
+     (  301.000,  -325.000) mm -> x (301)  [err 9.54e-07 mm], z (-325)  [err 5.96e-06 mm]
+   C12 GATE: PASS

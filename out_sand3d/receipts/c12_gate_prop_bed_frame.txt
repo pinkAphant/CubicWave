@@ -1,0 +1,14 @@
+== prop_bed_frame (house_props, out prop_bed_frame.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -750.000, -1990.000) mm -> x (-750)  [err 0.00e+00 mm], z (-1990)  [err 9.54e-06 mm]
+     ( -750.000,   -10.000) mm -> x (-750)  [err 0.00e+00 mm], z (-10)  [err 9.54e-06 mm]
+     ( -740.000, -2000.000) mm -> x (-740)  [err 9.54e-06 mm], z (-2000)  [err 0.00e+00 mm]
+     ( -740.000,     0.000) mm -> x (-740)  [err 9.54e-06 mm], z (0)  [err 0.00e+00 mm]
+     (  740.000, -2000.000) mm -> x (740)  [err 9.54e-06 mm], z (-2000)  [err 0.00e+00 mm]
+     (  740.000,     0.000) mm -> x (740)  [err 9.54e-06 mm], z (0)  [err 0.00e+00 mm]
+     (  750.000, -1990.000) mm -> x (750)  [err 0.00e+00 mm], z (-1990)  [err 9.54e-06 mm]
+     (  750.000,   -10.000) mm -> x (750)  [err 0.00e+00 mm], z (-10)  [err 9.54e-06 mm]
+   C12 GATE: PASS

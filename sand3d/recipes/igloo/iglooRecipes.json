@@ -1,0 +1,45 @@
+{
+  "schema": "c12-assembly-recipe-v1",
+  "frame": "C12 socket mm: +Y up, +Z ground-forward; yaw is integer 30-degree steps",
+  "assemblies": [
+    {
+      "id": "igloo_9m",
+      "placementClass": "c12",
+      "source": "sand3d/programs/c12_igloo_9m.py",
+      "clearInteriorMm": 9000,
+      "sectorCount": 12,
+      "courseCount": 12,
+      "entry": {
+        "angleDeg": 300,
+        "yaw": 1,
+        "clearWidthMm": 1800,
+        "clearHeightMm": 2400,
+        "doorJoint": "inner_door_hinge",
+        "doorRangeDeg": [0, 95],
+        "swing": "inward, clear of furniture and tunnel walls"
+      },
+      "vent": {"centerMmExact": {"x": {"a": 0, "b": 0, "k": 0}, "up": {"a": 5400, "b": 0, "k": 0}, "z_ground": {"a": 0, "b": 0, "k": 0}}, "diameterMm": 300},
+      "pieces": [
+        {"id": "c12_igloo_shell_9m", "positionMmExact": {"x": {"a": 0, "b": 0, "k": 0}, "up": {"a": 0, "b": 0, "k": 0}, "z_ground": {"a": 0, "b": 0, "k": 0}}, "yaw": 0},
+        {"id": "c12_igloo_tunnel", "positionMmExact": {"x": {"a": 2200, "b": 0, "k": 0}, "up": {"a": 0, "b": 0, "k": 0}, "z_ground": {"a": 0, "b": 2200, "k": 0}}, "yaw": 1},
+        {"id": "c12_igloo_door", "positionMmExact": {"x": {"a": 2150, "b": 0, "k": 0}, "up": {"a": 0, "b": 0, "k": 0}, "z_ground": {"a": 0, "b": 2150, "k": 0}}, "yaw": 1},
+        {"id": "c12_igloo_furniture", "positionMmExact": {"x": {"a": 0, "b": 0, "k": 0}, "up": {"a": 0, "b": 0, "k": 0}, "z_ground": {"a": 0, "b": 0, "k": 0}}, "yaw": 0}
+      ],
+      "circulation": [
+        {"from": "exterior", "to": "tunnel", "clearWidthMm": 1800, "clearHeightMm": 2200},
+        {"from": "tunnel", "to": "main_chamber", "clearWidthMm": 1800, "clearHeightMm": 2200, "requiresJoint": "inner_door_hinge"},
+        {"from": "main_chamber", "to": "sleeping_platform_step", "riseMm": 225},
+        {"from": "sleeping_platform_step", "to": "sleeping_platform", "riseMm": 225}
+      ]
+    },
+    {
+      "id": "igloo_storage_with_tunnel",
+      "placementClass": "c12",
+      "source": "sand3d/programs/c12_igloo_storage_dome.py",
+      "pieces": [
+        {"id": "c12_igloo_storage_dome", "positionMmExact": {"x": {"a": 0, "b": 0, "k": 0}, "up": {"a": 0, "b": 0, "k": 0}, "z_ground": {"a": 0, "b": 0, "k": 0}}, "yaw": 0},
+        {"id": "c12_igloo_tunnel", "positionMmExact": {"x": {"a": 1100, "b": 0, "k": 0}, "up": {"a": 0, "b": 0, "k": 0}, "z_ground": {"a": 0, "b": 1100, "k": 0}}, "yaw": 1}
+      ]
+    }
+  ]
+}

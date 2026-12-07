@@ -1,0 +1,51 @@
+{
+  "id": "diner_stainless_prep_table",
+  "prompt": "Commercial 1.8 m stainless kitchen prep table seated at z=0 (1800x760x960 mm): four tubular aluminium (#BAC2CA) cylindrical legs (d=44 mm, facets(10)) with adjustable bullet feet, galvanized steel (#9DA5AD) open undershelf at z=240..280, thick rolled-edge brushed_steel (#CDD4DC) worktop at z=840..880, and an 80 mm-tall rear backsplash lip rising to z=960.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\diner_stainless_prep_table.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\diner_stainless_prep_table.glb",
+  "glb_sha256": "cf37e90633fb63ede4cf104056600107e30b1d833dd4c24a5a7acc5aa39b26de",
+  "check": {
+    "world_dims_sorted_mm": [
+      760.0,
+      960.0,
+      1800.0
+    ],
+    "world_xyz_mm": [
+      1800.0,
+      960.0,
+      760.0
+    ],
+    "tris": 168,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\diner_stainless_prep_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 971,
+      "elapsed_sec": 17.53,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: backsplash & top_edge share coplanar outer plane (offset one face by >=4mm or trim cleanly); backsplash.001 & top_edge share coplanar outer plane (offset one face by >=4mm or trim cleanly); backsplash.001 & top.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly); foot_-0.760_0.000 & foot_-0.760_0.240 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "duplicate .NNN node names (give each primitive a unique name): ['foot_-0.760_0.000', 'foot_-0.760_0.240', 'foot_0.760_0.000', 'foot_0.760_0.240']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1102,
+      "elapsed_sec": 19.89,
+      "tok_per_sec": 55.4,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

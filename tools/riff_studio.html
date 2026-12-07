@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kolmogorov Riff Studio — 4-Grid + --sref + Round-2 Builder</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08090c;
+      --panel: #111319;
+      --panel-2: #181c24;
+      --panel-3: #222834;
+      --border: rgba(255, 255, 255, 0.11);
+      --border-hi: rgba(255, 255, 255, 0.28);
+      --text: #f3f5f8;
+      --muted: #949db2;
+      --cars: #38bdf8;
+      --people: #c084fc;
+      --world: #34d399;
+      --keep: #22c55e;
+      --super: #f59e0b;
+      --drop: #ef4444;
+      --magic: #f472b6;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 13px;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(8, 9, 12, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    button, select, input[type="text"], textarea {
+      font: inherit;
+      color: var(--text);
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      outline: none;
+    }
+    button, select {
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.12s ease;
+    }
+    button:hover:not(:disabled), select:hover { border-color: var(--border-hi); background: var(--panel-3); }
+    button:disabled { opacity: 0.45; cursor: wait; }
+    button.primary { background: #f3f5f8; color: #08090c; border-color: #fff; font-weight: 700; }
+    button.primary:hover:not(:disabled) { background: #fff; }
+    button.emerald { background: rgba(34, 197, 94, 0.18); border-color: var(--keep); color: #86efac; }
+    button.super { background: rgba(245, 158, 11, 0.2); border-color: var(--super); color: #fde68a; }
+    button.drop { background: rgba(239, 68, 68, 0.15); border-color: var(--drop); color: #fca5a5; }
+    button.magic { background: rgba(244, 114, 182, 0.16); border-color: var(--magic); color: #f9a8d4; }
+    button.active-pill { border-color: #38bdf8; background: rgba(56, 189, 248, 0.16); color: #bae6fd; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      min-height: calc(100dvh - 54px);
+    }
+    @media (max-width: 980px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+
+    /* Left --sref & Eigenfruit Drawer */
+    aside {
+      border-right: 1px solid var(--border);
+      background: var(--panel);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: calc(100dvh - 54px);
+      position: sticky;
+      top: 54px;
+      overflow-y: auto;
+    }
+    .sref-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .sref-tile {
+      position: relative;
+      border: 2px solid var(--border);
+      border-radius: 7px;
+      overflow: hidden;
+      cursor: pointer;
+      aspect-ratio: 1 / 1;
+      background: #050608;
+    }
+    .sref-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      image-rendering: pixelated;
+      display: block;
+    }
+    .sref-tile.selected {
+      border-color: var(--super);
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.45);
+    }
+    .sref-tile .tag {
+      position: absolute;
+      bottom: 2px;
+      left: 2px;
+      right: 2px;
+      background: rgba(0, 0, 0, 0.72);
+      font-size: 9.5px;
+      padding: 1px 4px;
+      border-radius: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Main /imagine Bar + 4-Grid Feed */
+    main {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .imagine-dock {
+      background: var(--panel);
+      border: 1px solid var(--border-hi);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+    .prompt-box {
+      width: 100%;
+      min-height: 68px;
+      padding: 10px 12px;
+      font-size: 14px;
+      line-height: 1.45;
+      background: #090b0f;
+      resize: vertical;
+    }
+    .prompt-box:focus { border-color: #38bdf8; }
+
+    .prime-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: rgba(244, 114, 182, 0.06);
+      border: 1px dashed rgba(244, 114, 182, 0.3);
+    }
+
+    .batch-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .quad-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 12px;
+    }
+    .tile-card {
+      background: var(--panel-2);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.12s ease;
+    }
+    .tile-card.v-keep { border-color: var(--keep); }
+    .tile-card.v-superlike { border-color: var(--super); box-shadow: 0 0 0 1px var(--super); }
+    .tile-card.v-drop { opacity: 0.35; }
+    .tile-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #050608;
+      border-radius: 6px;
+      image-rendering: pixelated;
+      cursor: zoom-in;
+      display: block;
+    }
+    .tile-actions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+    }
+    .tile-actions button {
+      justify-content: center;
+      padding: 5px 4px;
+      font-size: 11px;
+    }
+
+    .dropzone {
+      border: 1.5px dashed var(--border-hi);
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+    .dropzone.dragover { border-color: var(--super); color: #fff; background: rgba(245, 158, 11, 0.1); }
+
+    dialog {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border-hi);
+      border-radius: 12px;
+      padding: 16px;
+      max-width: min(94vw, 860px);
+      width: 100%;
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.82); backdrop-filter: blur(4px); }
+
+    #toast {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      background: #0284c7;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-weight: 700;
+      display: none;
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="row">
+    <strong style="font-size:15px;">⚡ Kolmogorov Riff Studio</strong>
+    <span class="mono" style="color:var(--muted);" id="statPill">Loading…</span>
+  </div>
+  <div class="row">
+    <span class="mono" id="deckTally" style="padding:5px 9px;background:var(--panel-2);border-radius:6px;border:1px solid var(--border);"></span>
+    <label class="mono" style="display:inline-flex;align-items:center;gap:5px;cursor:pointer;" title="Removes duplicate raw+rgb555 twins of the exact same seed from last night's Arena votes while keeping your higher-voted pick!">
+      <input type="checkbox" id="chkDedupeArena" checked /> Smart-dedupe Arena twins
+    </label>
+    <button type="button" class="emerald" onclick="exportMergedRound2()">📦 Merge &amp; Export Round-2 Zips</button>
+  </div>
+</header>
+
+<div class="layout">
+  <!-- LEFT SIDEBAR: --sref Style Anchors & Direct Image Drop -->
+  <aside>
+    <div class="row" style="justify-content:space-between;">
+      <strong>🎨 <code>--sref</code> Style Anchors</strong>
+      <button type="button" onclick="clearSrefs()" style="padding:3px 7px;font-size:11px;">Clear (<span id="srefCount">0</span>)</button>
+    </div>
+    <div style="font-size:11.5px;color:var(--muted);line-height:1.35;">
+      Click 1–4 golden pics below to lock polygon + pixel-texel style WITHOUT copying the subject (just like Midjourney <code>--sref</code>!).
+    </div>
+
+    <div class="row">
+      <select id="srefFilter" onchange="renderAnchors()" style="flex:1;">
+        <option value="all">All Anchors (R1 + ★ Superlikes)</option>
+        <option value="cars">Cars Anchors</option>
+        <option value="people">People Anchors</option>
+        <option value="world">World Anchors</option>
+        <option value="upload">Uploaded / Dropped</option>
+      </select>
+      <button type="button" onclick="pickRandomSrefs(2)" title="Pick 2 random anchors matching your current deck">🎲 2</button>
+    </div>
+
+    <div class="dropzone" id="dropzone" onclick="document.getElementById('fileInput').click()">
+      📥 Drop any image here (use as <code>--sref</code> OR auto-add 1024px to Round-2 deck!)
+      <input type="file" id="fileInput" accept="image/*" multiple style="display:none" onchange="handleFiles(this.files)" />
+    </div>
+    <label class="mono" style="font-size:11px;color:var(--muted);display:flex;gap:6px;align-items:center;">
+      <input type="checkbox" id="chkDirectImport" /> Also add dropped images straight to current LoRA deck
+    </label>
+
+    <div class="sref-grid" id="srefGrid"></div>
+  </aside>
+
+  <!-- MAIN WORKSPACE: /imagine + 4-Grid Stream -->
+  <main>
+    <section class="imagine-dock">
+      <div class="row" style="justify-content:space-between;">
+        <div class="row">
+          <label class="mono">Deck:</label>
+          <select id="selDeck" onchange="onDeckChange()">
+            <option value="cars">🚗 Cars / Vehicles LoRA</option>
+            <option value="people">🧍 People / Chimeras / Crowds LoRA</option>
+            <option value="world" selected>🏙️ World / Interiors / Places LoRA</option>
+          </select>
+
+          <label class="mono">Engine:</label>
+          <select id="selEngine">
+            <option value="banana_hq">🍌 Nano Banana 2.1 (1024px · GCP Credits · $0.033)</option>
+            <option value="banana_fast">⚡ Flash Lite Image (1024px · Ultra Fast · GCP Credits)</option>
+            <option value="fal_krea2">🎯 Krea-2 + Round-1 LoRA (Explore w=0.65 · fal.ai)</option>
+          </select>
+
+          <select id="selCount" title="Tiles per riff">
+            <option value="4" selected>4-Grid (MJ Quad)</option>
+            <option value="2">2-Pair</option>
+            <option value="1">1 Single</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <button type="button" onclick="rollSpark()" title="Insert a fresh non-boring subject spark you can edit">🎲 Fresh Subject Spark</button>
+        </div>
+      </div>
+
+      <!-- Parent Remix Banner -->
+      <div id="remixBanner" class="row" style="display:none;padding:6px 10px;background:rgba(56,189,248,0.12);border:1px solid #38bdf8;border-radius:8px;justify-content:space-between;">
+        <span class="mono" id="remixText"></span>
+        <button type="button" onclick="clearRemixParent()" style="padding:2px 8px;">✕ Cancel Remix</button>
+      </div>
+
+      <div class="row" style="gap:8px;align-items:center;">
+        <span class="mono" style="color:var(--muted);white-space:nowrap;">Stage / Instruction:</span>
+        <input type="text" id="inpInstruction" style="flex:1;min-width:240px;padding:6px 9px;font-size:12px;" placeholder="Optional raw instruction to Gemini (never saved in .txt captions) — e.g. oh no! nano banana! you fell into a time warp and can only generate for Bob in a Radio Shack in 1997" />
+        <button type="button" onclick="document.getElementById('inpInstruction').value=''">Clear</button>
+      </div>
+
+      <textarea id="inpPrompt" class="prompt-box" placeholder="/imagine anything — type your wild idea, interior, car angle, turnaround, or chimera… (Cmd/Ctrl + Enter to fire 4-Grid!)"></textarea>
+
+      <details>
+        <summary class="mono" style="color:var(--muted);cursor:pointer;">Kolmogorov Style Tail (appended cleanly to prompt &amp; .txt caption)</summary>
+        <input type="text" id="inpStyleTail" style="width:100%;margin-top:6px;padding:6px 9px;" />
+      </details>
+
+      <div class="row" style="justify-content:space-between;">
+        <span class="mono" style="color:var(--muted);" id="activeSrefSummary">No --sref selected (pure prompt mode — click 1–3 anchors on the left to lock style!)</span>
+        <button type="button" id="btnImagine" class="primary" onclick="fireImagine()" style="padding:9px 20px;font-size:13.5px;">
+          🚀 Riff 4-Grid <span class="mono" style="opacity:0.7;">[⌘↵]</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="exportBanner" class="batch-card" style="display:none;border-color:var(--keep);"></div>
+
+    <div id="feed" style="display:flex;flex-direction:column;gap:16px;"></div>
+  </main>
+</div>
+
+<dialog id="zoomDialog">
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <div class="row" style="justify-content:space-between;">
+      <strong class="mono" id="zoomTitle"></strong>
+      <button type="button" onclick="document.getElementById('zoomDialog').close()">Close [Esc]</button>
+    </div>
+    <img id="zoomImg" src="" alt="1024x1024 preview" style="width:100%;max-height:68vh;object-fit:contain;background:#050608;image-rendering:pixelated;border-radius:8px;" />
+    <label class="mono" style="color:var(--muted);">Training Caption (.txt saved into Round-2 zip):</label>
+    <textarea id="zoomCaption" style="width:100%;min-height:64px;padding:8px;"></textarea>
+    <div class="row" style="justify-content:space-between;">
+      <div class="row">
+        <button type="button" class="drop" onclick="voteZoom('drop')">✕ Drop</button>
+        <button type="button" class="emerald" onclick="voteZoom('keep')">✓ Keep for Round-2</button>
+        <button type="button" class="super" onclick="voteZoom('superlike')">★ Superlike</button>
+        <button type="button" onclick="crunchFromZoom()">🎛️ Make RGB555 Crunch Twin</button>
+      </div>
+      <button type="button" class="primary" onclick="saveZoomCaption()">Save Caption</button>
+    </div>
+  </div>
+</dialog>
+
+<div id="toast"></div>
+
+<script>
+let STATE = { batches: [], items: {}, anchors: [], stats: {}, fresh_kept_by_deck: {} };
+let SELECTED_SREFS = [];
+let REMIX_PARENT = null; // { id, mode, label }
+let ZOOM_ID = null;
+let IN_FLIGHT = 0;
+
+const SUBJECT_SPARKS = {
+  cars: [
+    "Rear three-quarter driving-game chase camera view of a battered 1991 Bosozoku micro-van with external oil cooler hoses, mismatched steelies, and rooftop rack turning hard across sunlit asphalt",
+    "A stubby rusted harbor tugboat with black rubber tire fenders hung on chains, bright red deck, and white angled pilothouse windows in crisp morning port light",
+    "First-person driver cockpit view inside a boxy 1989 cab-over truck: molded plastic steering wheel, glowing green digital clock, toggle switches, cracked windshield looking onto an empty highway",
+    "A boxy 1987 pop-up-headlight wedge turbo coupe raised up on a hydraulic garage lift with its hood wide open showing a pixel-textured engine block under bright shop fluorescents",
+    "A yellow municipal streetcar tram with overhead pantograph arm on steel cobble tracks, folding accordion doors open showing interior seats, crisp daylight",
+    "A snow-crusted orange tracked alpine snowcat groomer vehicle with wide steel tracks, rooftop amber beacons, and front hydraulic blade in bright clear mountain light",
+  ],
+  people: [
+    "A teleporter splice chimera caught mid-leap between glossy spotted black-and-yellow salamander and velvet-antlered deer woman, uncanny sculptural faceted low-poly silhouette frozen mid-air in a glowing chamber",
+    "Full-body head-to-toe BACK VIEW rigging turnaround of a stocky late-90s rave DJ in an oversized reflective silver puffer vest, wide baggy nylon pants, and headphones slung on neck, clean A-pose on bright concrete",
+    "A wide-eyed late-night convenience-store regular in a faded maroon bathrobe over sweatpants and flip-flops holding a giant neon blue slushie and beef jerky under bright aisle fluorescents, full body",
+    "Full-body SIDE PROFILE rigging turnaround of a grizzled harbor fisherman in heavy yellow oilskin bib overalls, rubber boots, and knit cap, arms clear of torso on clean grey floor",
+    "A chaotic late-night public-access TV inventor with wild hair, lab coat over Hawaiian shirt, holding a buzzing homemade gadget behind a plywood desk with CRT monitors",
+    "A street basketball player frozen mid-jump-shot above a chain-link urban court rim, baggy mesh jersey, high-top sneakers, crisp daylight",
+  ],
+  world: [
+    "Playable interior view down a cramped 24-hour corner bodega aisle packed with pixel-textured cereal boxes, humming glass drink coolers at the back, convex security mirror, and scuffed linoleum floor",
+    "Playable interior of a cluttered 2001 basement bedroom with glowing beige CRT monitor desk, tangled controller cords, wood-panel walls, unmade futon, and small high basement window",
+    "A roadside neon cannabis dispensary and glass shop storefront in bright late-afternoon sun, painted green cinderblock, real recessed open doorway showing glass display counters inside",
+    "Interior of an underground tiled subway car with orange molded plastic bench seats, metal grab poles, route map decals, and warm tunnel lights blurring past the end door window",
+    "A gritty self-serve 24-hour coin car wash with open concrete drive-through bays, hanging blue foam brushes, wet puddles, vending machine island, and real open equipment room doorway",
+    "Interior behind the counter of a late-night greasy-spoon diner: stainless pie display case, flat-top grill hood, red vinyl stools, coffee pots, and checkered floor in crisp light",
+  ],
+};
+
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.display = "block";
+  clearTimeout(window._t);
+  window._t = setTimeout(() => { el.style.display = "none"; }, 2800);
+}
+
+async function api(url, body) {
+  const res = await fetch(url, body ? {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  } : {});
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || "Request failed");
+  return data;
+}
+
+async function loadState() {
+  const data = await api("/api/state");
+  STATE = data;
+  const tailEl = document.getElementById("inpStyleTail");
+  if (!tailEl.value) tailEl.value = data.default_style_tail || "";
+  renderHeader();
+  renderAnchors();
+  renderFeed();
+}
+
+function renderHeader() {
+  const st = STATE.stats || {};
+  const fk = STATE.fresh_kept_by_deck || {};
+  document.getElementById("statPill").textContent =
+    `GCP imgs: ${st.gcp_images || 0} (~$${(st.est_gcp_usd || 0).toFixed(2)} credits) · fal imgs: ${st.fal_images || 0}` +
+    (IN_FLIGHT > 0 ? ` · ⚡ ${IN_FLIGHT} riff(s) cooking…` : "");
+  document.getElementById("deckTally").textContent =
+    `Fresh Added -> cars: +${fk.cars || 0} · people: +${fk.people || 0} · world: +${fk.world || 0}`;
+}
+
+function renderAnchors() {
+  const filter = document.getElementById("srefFilter").value;
+  const anchors = (STATE.anchors || []).filter(a => {
+    if (filter === "all") return true;
+    if (filter === "upload") return a.source === "upload";
+    return a.deck === filter;
+  });
+  document.getElementById("srefCount").textContent = String(SELECTED_SREFS.length);
+  document.getElementById("activeSrefSummary").textContent = SELECTED_SREFS.length
+    ? `🎨 Using ${SELECTED_SREFS.length} --sref style anchor(s): ${SELECTED_SREFS.join(", ")}`
+    : "No --sref selected (click 1–3 golden tiles on the left to lock your style!)";
+
+  document.getElementById("srefGrid").innerHTML = anchors.map(a => {
+    const sel = SELECTED_SREFS.includes(a.id) ? "selected" : "";
+    return `
+      <div class="sref-tile ${sel}" onclick="toggleSref('${a.id}')" title="${a.label}">
+        <img src="${a.url}" loading="lazy" alt="${a.label}" />
+        <div class="tag mono">${a.label}</div>
+      </div>
+    `;
+  }).join("");
+}
+
+function toggleSref(id) {
+  const idx = SELECTED_SREFS.indexOf(id);
+  if (idx >= 0) SELECTED_SREFS.splice(idx, 1);
+  else {
+    if (SELECTED_SREFS.length >= 4) SELECTED_SREFS.shift();
+    SELECTED_SREFS.push(id);
+  }
+  renderAnchors();
+}
+
+function clearSrefs() {
+  SELECTED_SREFS = [];
+  renderAnchors();
+}
+
+function pickRandomSrefs(n) {
+  const deck = document.getElementById("selDeck").value;
+  const pool = (STATE.anchors || []).filter(a => a.deck === deck || a.deck === "all");
+  if (!pool.length) return;
+  const shuffled = [...pool].sort(() => Math.random() - 0.5);
+  SELECTED_SREFS = shuffled.slice(0, n).map(a => a.id);
+  renderAnchors();
+  toast(`Locked ${SELECTED_SREFS.length} random ${deck} --sref anchors!`);
+}
+
+function onDeckChange() {
+  const deck = document.getElementById("selDeck").value;
+  document.getElementById("srefFilter").value = deck;
+  renderAnchors();
+}
+
+function rollSpark() {
+  const deck = document.getElementById("selDeck").value;
+  const arr = SUBJECT_SPARKS[deck] || SUBJECT_SPARKS.world;
+  document.getElementById("inpPrompt").value = arr[Math.floor(Math.random() * arr.length)];
+  document.getElementById("inpPrompt").focus();
+}
+
+function startVary(itemId, mode) {
+  const it = STATE.items[itemId];
+  if (!it) return;
+  document.getElementById("selDeck").value = it.deck;
+  document.getElementById("inpPrompt").value = it.prompt_core || it.caption;
+  if (mode === "remix") {
+    REMIX_PARENT = { id: itemId, mode: "remix", label: `Remix ${itemId} — edit prompt & hit Riff!` };
+    document.getElementById("remixBanner").style.display = "flex";
+    document.getElementById("remixText").textContent = REMIX_PARENT.label;
+    document.getElementById("inpPrompt").focus();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    return;
+  }
+  fireImagine({ parent_item_id: itemId, vary_mode: mode, prompt_override: it.prompt_core || it.caption, deck_override: it.deck });
+}
+
+function clearRemixParent() {
+  REMIX_PARENT = null;
+  document.getElementById("remixBanner").style.display = "none";
+}
+
+function useItemAsSref(itemId) {
+  const ref = `item:${itemId}`;
+  if (!SELECTED_SREFS.includes(ref)) {
+    if (SELECTED_SREFS.length >= 4) SELECTED_SREFS.shift();
+    SELECTED_SREFS.push(ref);
+  }
+  renderAnchors();
+  toast(`Pinned ${itemId} as --sref!`);
+}
+
+async function fireImagine(opts = {}) {
+  const prompt = (opts.prompt_override ?? document.getElementById("inpPrompt").value).trim();
+  if (!prompt) return toast("Type a prompt or hit 🎲 Fresh Subject Spark first!");
+
+  const deck = opts.deck_override ?? document.getElementById("selDeck").value;
+  const engine = document.getElementById("selEngine").value;
+  const count = Number(document.getElementById("selCount").value);
+  const style_tail = document.getElementById("inpStyleTail").value.trim();
+  const custom_instruction = document.getElementById("inpInstruction").value.trim();
+  const parent_item_id = opts.parent_item_id ?? (REMIX_PARENT ? REMIX_PARENT.id : null);
+  const vary_mode = opts.vary_mode ?? (REMIX_PARENT ? REMIX_PARENT.mode : null);
+
+  if (REMIX_PARENT && !opts.parent_item_id) clearRemixParent();
+
+  IN_FLIGHT++;
+  renderHeader();
+  toast(`Cooking ${count}-tile ${vary_mode || 'riff'} on ${engine}…`);
+
+  try {
+    const res = await api("/api/imagine", {
+      deck,
+      engine,
+      count,
+      prompt,
+      style_tail,
+      custom_instruction,
+      sref_ids: SELECTED_SREFS,
+      parent_item_id,
+      vary_mode,
+    });
+    for (const it of res.items) STATE.items[it.id] = it;
+    STATE.batches.unshift(res.batch);
+    await loadState();
+    toast(`✓ ${res.items.length} fresh 1024×1024 tiles ready (${res.batch.elapsed_sec}s)!`);
+  } catch (err) {
+    toast(`Error: ${err.message}`);
+  } finally {
+    IN_FLIGHT = Math.max(0, IN_FLIGHT - 1);
+    renderHeader();
+  }
+}
+
+async function setVote(id, vote) {
+  const it = STATE.items[id];
+  if (!it) return;
+  const nextVote = it.vote === vote ? "unvoted" : vote;
+  it.vote = nextVote;
+  renderFeed();
+  await api("/api/vote", { id, vote: nextVote });
+  await loadState();
+}
+
+function renderFeed() {
+  const feed = document.getElementById("feed");
+  if (!STATE.batches.length) {
+    feed.innerHTML = `
+      <div class="batch-card" style="text-align:center;padding:36px;color:var(--muted);">
+        Pick 1–3 <code>--sref</code> golden anchors on the left (or hit <b>🎲 2</b>), type any wild prompt above, and hit <b>🚀 Riff 4-Grid</b>!
+      </div>
+    `;
+    return;
+  }
+
+  feed.innerHTML = STATE.batches.map(b => {
+    const tiles = (b.item_ids || []).map(id => STATE.items[id]).filter(Boolean);
+    if (!tiles.length) return "";
+    const modeTag = b.vary_mode ? `<span class="mono" style="color:#f9a8d4;">[${b.vary_mode}]</span>` : "";
+    const srefTag = (b.sref_ids && b.sref_ids.length) ? `<span class="mono" style="color:#fcd34d;">--sref(${b.sref_ids.length})</span>` : "";
+    return `
+      <section class="batch-card">
+        <div class="row" style="justify-content:space-between;">
+          <div style="max-width:82%;">
+            <span class="mono" style="color:var(--${b.deck});font-weight:700;text-transform:uppercase;">[${b.deck}]</span>
+            ${modeTag} ${srefTag}
+            <span style="margin-left:6px;">${escapeHtml(b.prompt_core || "")}</span>
+          </div>
+          <div class="row">
+            <span class="mono" style="color:var(--muted);">${b.elapsed_sec ? b.elapsed_sec + 's' : ''}</span>
+            <button type="button" onclick="rerunBatch('${b.id}')" title="Re-roll 4 new tiles of this prompt">🔄 Re-roll</button>
+          </div>
+        </div>
+        <div class="quad-grid">
+          ${tiles.map(it => `
+            <div class="tile-card v-${it.vote}">
+              <img src="/media/images/${encodeURI(it.filename)}" loading="lazy" alt="${it.id}" onclick="openZoom('${it.id}')" />
+              <div class="tile-actions">
+                <button type="button" class="${it.vote === 'keep' ? 'emerald' : ''}" onclick="setVote('${it.id}','keep')" title="Keep in Round-2 LoRA zip">✓ Keep</button>
+                <button type="button" class="${it.vote === 'superlike' ? 'super' : ''}" onclick="setVote('${it.id}','superlike')" title="Superlike ★">★ Super</button>
+                <button type="button" onclick="startVary('${it.id}','subtle')" title="4 Subtle Variations of this tile">V-Subtle</button>
+                <button type="button" onclick="startVary('${it.id}','strong')" title="4 Strong Wild Riffs of this tile">V-Strong</button>
+              </div>
+              <div class="tile-actions">
+                <button type="button" onclick="startVary('${it.id}','remix')" title="Remix this tile with a new prompt">✏️ Remix</button>
+                <button type="button" onclick="useItemAsSref('${it.id}')" title="Pin this tile as a --sref style reference">+sref</button>
+                <button type="button" onclick="makeCrunch('${it.id}')" title="Create an RGB555 Bayer dithered twin">🎛️ Crunch</button>
+                <button type="button" class="${it.vote === 'drop' ? 'drop' : ''}" onclick="setVote('${it.id}','drop')" title="Hide / Drop">✕</button>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      </section>
+    `;
+  }).join("");
+}
+
+function rerunBatch(batchId) {
+  const b = STATE.batches.find(x => x.id === batchId);
+  if (!b) return;
+  document.getElementById("selDeck").value = b.deck;
+  document.getElementById("inpPrompt").value = b.prompt_core;
+  document.getElementById("inpInstruction").value = b.custom_instruction || "";
+  fireImagine();
+}
+
+async function makeCrunch(id) {
+  toast("Generating RGB555 Bayer crunch twin…");
+  try {
+    await api("/api/crunch", { id, pixel_step: 1, crush: 6.0 });
+    await loadState();
+    toast("Added RGB555 crunch twin (auto-marked Keep)!");
+  } catch (err) {
+    toast(err.message);
+  }
+}
+
+function openZoom(id) {
+  const it = STATE.items[id];
+  if (!it) return;
+  ZOOM_ID = id;
+  document.getElementById("zoomTitle").textContent = `${it.id} · [${it.deck}] · ${it.width || 1024}×${it.height || 1024} · ${it.engine}`;
+  document.getElementById("zoomImg").src = `/media/images/${encodeURI(it.filename)}`;
+  document.getElementById("zoomCaption").value = it.caption || "";
+  document.getElementById("zoomDialog").showModal();
+}
+
+async function voteZoom(vote) {
+  if (!ZOOM_ID) return;
+  const caption = document.getElementById("zoomCaption").value.trim();
+  await api("/api/vote", { id: ZOOM_ID, vote, caption });
+  document.getElementById("zoomDialog").close();
+  await loadState();
+}
+
+async function saveZoomCaption() {
+  if (!ZOOM_ID) return;
+  const caption = document.getElementById("zoomCaption").value.trim();
+  await api("/api/vote", { id: ZOOM_ID, caption });
+  toast("Saved .txt caption!");
+  document.getElementById("zoomDialog").close();
+  await loadState();
+}
+
+async function crunchFromZoom() {
+  if (!ZOOM_ID) return;
+  document.getElementById("zoomDialog").close();
+  await makeCrunch(ZOOM_ID);
+}
+
+async function handleFiles(fileList) {
+  const deck = document.getElementById("selDeck").value;
+  const direct_import = document.getElementById("chkDirectImport").checked;
+  for (const file of Array.from(fileList)) {
+    const data_url = await new Promise((resolve) => {
+      const r = new FileReader();
+      r.onload = () => resolve(r.result);
+      r.readAsDataURL(file);
+    });
+    const res = await api("/api/upload-sref", {
+      name: file.name.replace(/\.[^.]+$/, ""),
+      data_url,
+      deck,
+      direct_import,
+    });
+    if (!SELECTED_SREFS.includes(res.anchor_id) && SELECTED_SREFS.length < 4) {
+      SELECTED_SREFS.push(res.anchor_id);
+    }
+  }
+  await loadState();
+  toast(direct_import ? "Imported 1024×1024 into deck + pinned as --sref!" : "Uploaded & pinned as --sref!");
+}
+
+const dz = document.getElementById("dropzone");
+dz.addEventListener("dragover", e => { e.preventDefault(); dz.classList.add("dragover"); });
+dz.addEventListener("dragleave", () => dz.classList.remove("dragover"));
+dz.addEventListener("drop", e => {
+  e.preventDefault();
+  dz.classList.remove("dragover");
+  if (e.dataTransfer.files.length) handleFiles(e.dataTransfer.files);
+});
+
+async function exportMergedRound2() {
+  const dedupe_arena_pairs = document.getElementById("chkDedupeArena").checked;
+  toast("Merging R1 + Curated Arena + Fresh Riff Studio winners…");
+  try {
+    const res = await api("/api/export-round2", { dedupe_arena_pairs, reveal: true });
+    const d = res.decks;
+    const banner = document.getElementById("exportBanner");
+    banner.style.display = "block";
+    banner.innerHTML = `
+      <div class="mono">
+        <strong>✅ Exported Clean Merged Round-2 Zips to <code>LoRAs/round2/</code>!</strong><br/>
+        🚗 <b>vehicle:</b> ${d.cars.total_pairs} pairs (${d.cars.round1_anchors} R1 + ${d.cars.arena_curated} Arena + <b>${d.cars.fresh_riff_added} Fresh Riff</b>)<br/>
+        🧍 <b>person:</b> ${d.people.total_pairs} pairs (${d.people.round1_anchors} R1 + ${d.people.arena_curated} Arena + <b>${d.people.fresh_riff_added} Fresh Riff</b>)<br/>
+        🏙️ <b>landscape:</b> ${d.world.total_pairs} pairs (${d.world.round1_anchors} R1 + ${d.world.arena_curated} Arena + <b>${d.world.fresh_riff_added} Fresh Riff</b>)
+      </div>
+    `;
+    toast("Round-2 zips merged & opened in Finder!");
+  } catch (err) {
+    toast(err.message);
+  }
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+document.getElementById("inpPrompt").addEventListener("keydown", e => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "Enter") {
+    e.preventDefault();
+    fireImagine();
+  }
+});
+
+loadState();
+</script>
+</body>
+</html>

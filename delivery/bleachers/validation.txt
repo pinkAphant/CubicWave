@@ -1,0 +1,14 @@
+WO-C12-016 focused Khronos validation
+
+Validator: gltf-validator 2.0.0-dev.3.10
+Scope: delivery/bleachers/modules/*.glb only
+Result: 14/14 VALID; 0 errors; 0 warnings; 0 tool failures.
+Information messages concern unsupported KHR physics extensions and unused UVs, consistent with the existing kit validator output.
+Shared out_sand3d/manifest.json and sand3d/queue.json were not read or written by this validation run.
+
+Coordinator integration:
+- Merged 14 bleacher entries into sand3d/queue.json.
+- Combined 29-asset build gate (14 bleachers + 15 urban/sports): 29/29 PASS and Khronos VALID; see out_sand3d/receipts/stands_props_build.txt.
+- Eligible C12 gate (14 bleachers + 4 court modules): 18/18 PASS; see out_sand3d/receipts/stands_props_c12.txt. Metric props were not given a C12 badge.
+- Reviewed 900 x 900 previews: closed_bend_workbench.png and rectangular_workbench.png. These are source-program workbench views, not live traversal.
+- Live player traversal, runtime reload/disposal, accessible-route integration, and secondary-layout visual/traversal checks remain unclaimed.

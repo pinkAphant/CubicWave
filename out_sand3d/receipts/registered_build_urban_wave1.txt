@@ -1,0 +1,805 @@
+piece                    authored mm            nodes  check
+wall_paper               3000 x 4 x 3000            1  ok
+wall_solid               3000 x 200 x 3000          1  ok
+wall_cobble              3000 x 300 x 3000          1  ok
+wall_ashlar              3000 x 270 x 3000          1  ok
+frame_single             3000 x 200 x 3000          3  ok
+frame_double             3000 x 200 x 3000          3  ok
+door_hinged_single       3000 x 200 x 3000          4  ok
+door_hinged_double       3000 x 200 x 3000          5  ok
+gate_portcullis          1100 x 200 x 2250          5  ok
+gate_arch                1900 x 150 x 2100          5  ok
+window_casement          3000 x 200 x 3000          9  ok
+window_sash              3000 x 200 x 3000         14  ok
+window_bars              3000 x 200 x 3000          9  ok
+window_fixed             3000 x 200 x 3000         11  ok
+skirt_wood               3000 x 160 x 900           1  ok
+skirt_stone              3000 x 300 x 900           1  ok
+skirt_metal              3000 x 100 x 900           1  ok
+wall_battlement          3000 x 340 x 3000          2  ok
+tower_corner             1500 x 1500 x 4500         2  ok
+facade_deco              3000 x 300 x 3000          6  ok
+facade_shopfront         3000 x 500 x 3000         10  ok
+post_c12_r265            512 x 512 x 3002           1  ok
+found_sq_3x3             3000 x 3000 x 200          1  ok
+found_tri_3m             3000 x 2598 x 200          1  ok
+floor_sq_3x3             3000 x 3000 x 200          1  ok
+floor_tri_3m             3000 x 2598 x 200          1  ok
+floor_frame_hatch        3000 x 3000 x 200          6  ok
+half_wall_3x1500         3000 x 200 x 1500          2  ok
+low_wall_3x900           3000 x 200 x 900           2  ok
+stairs_l_3x3             3000 x 3000 x 3000        16  ok
+roof_flat_3x3            3000 x 3000 x 300          5  ok
+roof_gable_3x3           3000 x 3000 x 1500         1  ok
+roof_tri_3m              3000 x 2598 x 1500         1  ok
+roof_ridge_3m            3000 x 400 x 300           1  ok
+road_straight_6x6        6000 x 6000 x 100          5  ok
+road_crosswalk_6x6       6000 x 6000 x 100          7  ok
+road_intersect_6x6       6000 x 6000 x 100          7  ok
+sidewalk_3x6             3000 x 6000 x 150          2  ok
+sidewalk_ramp_3x6        3000 x 6000 x 150          2  ok
+sidewalk_corner_r3       3000 x 3000 x 150          2  ok
+prop_sofa_3seat          1800 x 800 x 850           1  ok
+prop_coffee_table        1100 x 600 x 450           1  ok
+prop_bookshelf           1000 x 400 x 2000          1  ok
+prop_bed_frame           1500 x 2000 x 750          1  ok
+prop_nightstand          500 x 450 x 650            2  ok
+prop_dresser             1100 x 500 x 950           3  ok
+prop_counter_sink        1500 x 650 x 900           3  ok
+prop_fridge              800 x 750 x 1900           3  ok
+prop_dining_table        1200 x 900 x 750           1  ok
+prop_chair_wood          480 x 500 x 880            1  ok
+prop_office_desk         1400 x 700 x 750           1  ok
+prop_office_chair        560 x 560 x 960            1  ok
+prop_filing_cabinet      460 x 620 x 1320           2  ok
+prop_workbench_tier2     1500 x 700 x 1100          1  ok
+prop_tool_cupboard       1000 x 600 x 1800          3  ok
+prop_wooden_loot_crate   800 x 800 x 800            2  ok
+prop_steel_barrel        580 x 580 x 880            1  ok
+prop_heavy_steel_crate   1000 x 1000 x 1000         1  ok
+prop_arcade_cabinet      720 x 880 x 1920           4  ok
+prop_vending_snack       950 x 850 x 1950           5  ok
+prop_vending_soda        950 x 850 x 1950           4  ok
+prop_checkout_counter    1500 x 700 x 950           4  ok
+prop_display_rack        1200 x 500 x 1500          2  ok
+prop_vending_cooler      900 x 750 x 2000           4  ok
+prop_diner_booth         1500 x 950 x 1000          2  ok
+prop_cafe_table          900 x 900 x 750            2  ok
+prop_service_counter     1500 x 700 x 1050          2  ok
+vice_jukebox_neon        900 x 650 x 1520           4  ok
+vice_palm_planter        1000 x 1000 x 3800         4  ok
+vice_neon_blade_sign     200 x 1200 x 1600          3  ok
+vice_awning_striped      3000 x 950 x 700           3  ok
+vice_dumpster_hinged     1600 x 1100 x 1250         3  ok
+vice_payphone_booth      700 x 700 x 2150           4  ok
+vice_streetlamp_deco     450 x 450 x 4000           2  ok
+vice_ceiling_fan         1200 x 1200 x 450          2  ok
+wall_shoji_lattice       3000 x 200 x 3000          7  ok
+wall_shoji_sliding_door  3000 x 260 x 3000          7  ok
+wall_shrine_lacquer      3000 x 260 x 3000          8  ok
+wall_obsidian_steel      3000 x 220 x 3000          7  ok
+wall_ceramic_subway      3000 x 200 x 3000          5  ok
+wall_shinobi_balcony     3000 x 700 x 3000         11  ok
+wall_curved_eave_parapet 3000 x 600 x 3000          8  ok
+wall_neon_shrine_gate    3000 x 300 x 3000         10  ok
+wall_curtain_azure       3000 x 200 x 3000          3  ok
+wall_brutalist_ribbed    3000 x 260 x 3000          4  ok
+wall_tower_ribbon_win    3000 x 220 x 3000          6  ok
+wall_tower_pilaster      3000 x 280 x 3000          7  ok
+wall_skywalk_glass       3000 x 200 x 3000          7  ok
+wall_civic_brick_red     3000 x 220 x 3000          4  ok
+wall_hospital_clean      3000 x 200 x 3000          5  ok
+wall_marquee_lobby       3000 x 700 x 3000          7  ok
+wall_clapboard_cream     3000 x 220 x 3000          6  ok
+wall_clapboard_window    3000 x 240 x 3000          4  ok
+wall_clapboard_doorframe 3000 x 240 x 3000          6  ok
+wall_stucco_pastel       3000 x 200 x 3000          4  ok
+wall_barn_board_red      3000 x 220 x 3000          6  ok
+wall_interior_wainscot   3000 x 200 x 3000          4  ok
+wall_interior_doorframe  3000 x 200 x 3000          5  ok
+wall_breeze_block        3000 x 200 x 3000          2  ok
+wall_corrugated_steel    3000 x 220 x 3000          5  ok
+wall_garage_rollup       3000 x 240 x 3000          5  ok
+wall_diner_chrome        3000 x 240 x 3000          7  ok
+wall_shopfront_open      3000 x 300 x 3000          5  ok
+wall_alley_service       3000 x 300 x 3000          4  ok
+wall_chainlink_security  3000 x 200 x 3000          8  ok
+wall_gas_station_bay     3000 x 220 x 3000          6  ok
+wall_glass_partition_door 3000 x 200 x 3000          5  ok
+ss_floor_tile            3000 x 3000 x 200          3  ok
+ss_ceiling_tile          3000 x 3000 x 200          2  ok
+ss_floor_tri             3000 x 2598 x 200          4  ok
+ss_ceiling_tri           3000 x 2598 x 200          7  ok
+ss_wall_straight         3000 x 200 x 3000          4  ok
+ss_wall_door             3000 x 200 x 3000          6  ok
+ss_wall_window           3000 x 200 x 3000          4  ok
+ss_wall_corner           3000 x 3000 x 3000         3  ok
+ss_wall_tjunction        3000 x 3000 x 3000         4  ok
+ss_hatch_airlock         1400 x 300 x 2400          4  ok
+ss_pipe_straight         3000 x 200 x 200           3  ok
+ss_pipe_elbow            1000 x 200 x 1000          5  ok
+ss_pipe_tee              1000 x 200 x 1000          6  ok
+ss_tube_glass            3000 x 800 x 800           3  ok
+ss_vent_grille           1000 x 200 x 1000          3  ok
+ss_crate_small           1000 x 1000 x 1000         3  ok
+ss_crate_large           1500 x 1500 x 1500         4  ok
+ss_container_half        3000 x 1500 x 1500         4  ok
+ss_canister_fuel         500 x 500 x 1000           3  ok
+ss_tank_oxygen           400 x 400 x 1200           4  ok
+ss_jetpack               500 x 300 x 700            4  ok
+ss_console_terminal      1400 x 700 x 1200          4  ok
+ss_locker                600 x 500 x 2000           4  ok
+ss_ladder                600 x 100 x 3000           2  ok
+ss_light_fixture         800 x 200 x 200            2  ok
+ss_solar_panel           3000 x 100 x 1500          4  ok
+ss_corridor_straight     3000 x 3000 x 3000         6  ok
+ss_corridor_end          3000 x 3000 x 3000         9  ok
+ss_corridor_l            3000 x 3000 x 3000         5  ok
+ss_corridor_t            3000 x 3000 x 3000         5  ok
+ss_corridor_cross        3000 x 3000 x 3000         6  ok
+ss_corridor_door         3000 x 3000 x 3000         9  ok
+ss_corridor_window       3000 x 3000 x 3000         8  ok
+ss_corridor_cab          3000 x 3000 x 3000        11  ok
+ss_corridor_service      3000 x 3000 x 3000         9  ok
+ss_floor_ramp            3000 x 3000 x 300          6  ok
+ss_stairs                3000 x 3000 x 3000        13  ok
+ss_room_cell             3000 x 3000 x 3000         6  ok
+ss_room_cell_door        3000 x 3000 x 3000        11  ok
+ss_room_cell_window      3000 x 3000 x 3000        10  ok
+ss_room_open             3000 x 3000 x 3000         4  ok
+ss_room_open_corner      3000 x 3000 x 3000         5  ok
+ss_wall_pillar           400 x 400 x 3000           3  ok
+ss_wall_rail             3000 x 200 x 1000          4  ok
+ss_wall_glass            3000 x 200 x 3000          4  ok
+ss_floor_grate           3000 x 3000 x 200          7  ok
+ss_ceiling_light_grid    3000 x 3000 x 200          2  ok
+ss_ceiling_hatch         3000 x 3000 x 200          3  ok
+ss_ceiling_duct          3000 x 3000 x 200          4  ok
+ss_wall_recess           3000 x 200 x 3000          3  ok
+ss_bed_bunk_lower        900 x 2000 x 450           3  ok
+ss_bed_bunk_frame        900 x 2000 x 1800          4  ok
+ss_bed_medic             800 x 2000 x 600           4  ok
+ss_bed_single            900 x 2000 x 500           3  ok
+ss_table_mess            1500 x 900 x 750           3  ok
+ss_table_lab             1200 x 700 x 900           3  ok
+ss_table_standup         700 x 700 x 1100           3  ok
+ss_table_coffee          600 x 400 x 400            2  ok
+ss_desk_work             1200 x 600 x 750           3  ok
+ss_bench                 1200 x 400 x 450           2  ok
+ss_console_diag          600 x 500 x 1100           4  ok
+ss_console_bedside       400 x 300 x 500            3  ok
+ss_monitor_panel         500 x 80 x 400             2  ok
+ss_console_wall          600 x 150 x 900            4  ok
+ss_console_holo          500 x 500 x 1200           4  ok
+ss_rack_cargo            1000 x 600 x 2000          3  ok
+ss_rack_food             600 x 400 x 1800           2  ok
+ss_rack_tool             800 x 150 x 1200           3  ok
+ss_rack_weapon           600 x 150 x 1500           3  ok
+ss_rack_pipe             1500 x 300 x 500           2  ok
+ss_rack_drawer           500 x 600 x 900            3  ok
+ss_chair                 450 x 450 x 900            4  ok
+ss_stool                 350 x 350 x 600            2  ok
+ss_plant_hydro           400 x 400 x 800            5  ok
+skate_qp_3x3             3000 x 3000 x 1500         3  ok
+skate_qp_tall_3x3        3000 x 3000 x 3000         3  ok
+skate_bank_3x3           3000 x 3000 x 1500         4  ok
+skate_spine_3x3          3000 x 3000 x 1500         4  ok
+skate_bowl_corner_sq_3x3 3000 x 3000 x 1500         5  ok
+skate_bowl_corner_tri_3m 3000 x 2598 x 1500         3  ok
+skate_funbox_ledge_3x3   3000 x 3000 x 950          6  ok
+skate_rail_flat_3x3      3000 x 3000 x 680          6  ok
+prop_skateboard          800 x 210 x 130            4  ok
+prop_scooter             700 x 360 x 860            4  ok
+sidewalk_driveway_3x6    3000 x 6000 x 150          2  ok
+light_pole_12gon         600 x 1400 x 5400          2  ok
+gas_canopy_roof          6000 x 3000 x 4200         8  ok
+gas_pump_twin            1200 x 650 x 2100          4  ok
+neon_petro_sign          1800 x 600 x 4500          4  ok
+skate_bowl_hip_sq_3x3    3000 x 3000 x 1500         5  ok
+skate_volcano_tri_3m     3000 x 2598 x 1500         4  ok
+skate_stairs_hubba_rail_3x3 3000 x 3000 x 1500         6  ok
+skate_rollin_channel_3x3 3000 x 3000 x 3000         6  ok
+skate_kinked_rail_table_3x3 3000 x 3000 x 850          9  ok
+skate_halfpipe_channel_6x3 6000 x 3000 x 1500         5  ok
+prop_thps_secret_tape    900 x 300 x 2400           3  ok
+tree_trunk_pillar_3x3    3000 x 3000 x 3000         8  ok
+found_treehouse_deck_3x3 3000 x 3000 x 400          7  ok
+wall_clubhouse_plank_3x3 3000 x 240 x 3000          6  ok
+wall_clubhouse_door_3x3  3000 x 240 x 3000          9  ok
+wall_clubhouse_shutter_3x3 3000 x 240 x 3000          7  ok
+bridge_rope_plank_3x3    3000 x 3000 x 1100         8  ok
+tree_pine_umbrella_3x3   3000 x 3000 x 6000         5  ok
+tree_canopy_umbrella_cap_3x3 3000 x 3000 x 1800         3  ok
+ladder_rope_3m           800 x 200 x 3000           4  ok
+prop_log_chassis_3m      3000 x 560 x 560           3  ok
+prop_tree_stump_table    1100 x 1100 x 750          4  ok
+veh_derby_racer_1p       1100 x 2200 x 950          7  ok
+veh_derby_racer_2p       1200 x 3000 x 1150         8  ok
+derby_start_ramp_3x6     3000 x 6000 x 1500         3  ok
+road_hill_slope_6x6      6000 x 6000 x 1600         6  ok
+road_hill_crest_6x6      6000 x 6000 x 1600         6  ok
+road_hill_toe_6x6        6000 x 6000 x 1600         6  ok
+sidewalk_hill_slope_3x6  3000 x 6000 x 1650         3  ok
+derby_finish_arch_6x6    6000 x 1200 x 4200         5  ok
+veh_derby_bathtub_1p     1150 x 2300 x 980          7  ok
+veh_derby_crate_rod_1p   1100 x 2400 x 1050         7  ok
+veh_derby_firetruck_2p   1250 x 3000 x 1250         8  ok
+gadget_pinwheel_spinner  500 x 240 x 800            3  ok
+gadget_kite_ribbon_tail  800 x 1400 x 1200          3  ok
+gadget_exhaust_bubbles   360 x 520 x 780            5  ok
+gadget_exhaust_smokestack 320 x 440 x 1100           4  ok
+gadget_lightbar_siren    960 x 280 x 320            4  ok
+gadget_party_disco_neon  480 x 480 x 720            4  ok
+gadget_wheel_spike_hub   380 x 320 x 320            4  ok
+derby_winners_podium_3x3 3000 x 1500 x 1200        11  ok
+launcher_potato_cannon   180 x 960 x 320            8  ok
+launcher_paintball_marker 140 x 680 x 380            9  ok
+launcher_water_balloon_slingshot 280 x 540 x 360            5  ok
+obs_banana_crate_spill   1400 x 1200 x 520          6  ok
+obs_fire_hydrant_geyser  520 x 520 x 920            6  ok
+obs_lemonade_stand_destructible 1800 x 900 x 1950          7  ok
+obs_shopping_cart_rogue  620 x 1050 x 960           8  ok
+obs_manhole_pop_hazard   1100 x 1100 x 880          7  ok
+obs_roadwork_sawhorse_barricade 2200 x 700 x 1050          6  ok
+veh_derby_radio_wagon_1p 960 x 1800 x 880           7  ok
+veh_derby_cardboard_rocket_1p 1180 x 2500 x 1100         7  ok
+veh_derby_viking_keg_1p  1320 x 2600 x 1180         7  ok
+veh_derby_shopping_trolley_2p 1220 x 2800 x 1200         8  ok
+ss_door_hobbit           3000 x 200 x 3000          8  ok
+ss_door_z                3000 x 200 x 3000          5  ok
+ss_door_double           3000 x 200 x 3000          5  ok
+sidewalk_storm_drain_3x6 3000 x 6000 x 150         15  ok
+sidewalk_corner_3x3      3000 x 3000 x 150          2  ok
+road_manhole_6x6         6000 x 6000 x 100          7  ok
+road_overpass_rail_6x3   6000 x 300 x 1200          9  ok
+prop_bus_shelter         3000 x 1500 x 2400         8  ok
+prop_park_bench_wood     1600 x 650 x 820           2  ok
+prop_trash_can_mesh      550 x 550 x 950            2  ok
+prop_newspaper_bundle    420 x 340 x 240            2  ok
+facade_bodega_3x3        3000 x 300 x 3000          7  ok
+facade_used_books_3x3    3000 x 300 x 3000         11  ok
+prop_fruit_crate_stand   1100 x 650 x 950           4  ok
+prop_water_tower_3x3     3000 x 3000 x 6000         4  ok
+prop_skate_floodlight    600 x 600 x 4800           3  ok
+skyline_tower_6x6        6000 x 6000 x 18000        3  ok
+c12_fae_stalk_crown      6346 x 5596 x 2598         1  ok
+c12_fae_cap              6000 x 5286 x 2500        14  ok
+c12_fae_door             1400 x 200 x 1750         14  ok
+c12_fae_window           560 x 200 x 660            4  ok
+c12_fae_collar           6000 x 5196 x 2598        12  ok
+fae_prop_snail_mailbox   866 x 412 x 1585          15  ok
+dock_foundation_3x3      3000 x 3000 x 2800        22  ok
+dock_foundation_3x6      3000 x 6000 x 2800        22  ok
+dock_deck_3x3            3000 x 3000 x 200         16  ok
+dock_deck_3x6            3000 x 6000 x 200         28  ok
+dock_end_3x3             3000 x 3000 x 3100        39  ok
+dock_finger_3x6          3000 x 6000 x 3000        50  ok
+dock_t_junction_6x3      6000 x 3000 x 3000        38  ok
+dock_shore_root          3000 x 3000 x 200          4  ok
+dock_gangway_1500x3000   1500 x 3020 x 1700         8  ok
+dock_cleat               420 x 140 x 190            3  ok
+dock_ladder              670 x 420 x 2400          12  ok
+dock_bumper              260 x 200 x 800            3  ok
+c12_bridge_deck_3x6      3000 x 6000 x 400         10  ok
+c12_bridge_sidewalk_750x6000 750 x 6000 x 520           3  ok
+c12_bridge_fence_6m      150 x 6000 x 1200          8  ok
+c12_bridge_curb_transition_750x1500 750 x 1500 x 520           4  ok
+c12_bridge_pier_3x3      1600 x 1600 x 3000         3  ok
+c12_bridge_pile_cap_6x3  6000 x 3000 x 600          4  ok
+c12_bridge_bearing_750   750 x 750 x 200            3  ok
+c12_bridge_pylon_leg_3x3 1400 x 1400 x 3000         3  ok
+c12_bridge_pylon_brace_6x3 6000 x 400 x 3000          4  ok
+c12_bridge_pylon_cap_6x3 6000 x 3000 x 800          4  ok
+c12_bridge_abutment_6x3  6000 x 3000 x 3000         4  ok
+c12_bridge_foot_deck_1500x6000 1500 x 6000 x 400          7  ok
+c12_bridge_creek_abutment_6x3 6000 x 3000 x 3000         4  ok
+c12_bridge_creek_approach_6x1500 4500 x 1500 x 520         14  ok
+c12_bridge_river_approach_6x6 4500 x 6000 x 520         16  ok
+c12_drawbridge_leaf_3x6  4750 x 7000 x 2400         2  ok
+c12_drawbridge_locking_rest 750 x 1000 x 1000          5  ok
+c12_drawbridge_pylon_sheave 1500 x 400 x 1600          2  ok
+c12_toll_booth_3x3       3000 x 3000 x 3000        14  ok
+c12_toll_lane_barrier_6m 6000 x 400 x 1600          2  ok
+c12_toll_lane_island_1500x6000 1500 x 6000 x 200          4  ok
+c12_elevator_3x3         3000 x 3000 x 9000        44  ok
+c12_elevator_6x6         6000 x 6000 x 9000        44  ok
+c12_escalator_3x9        3000 x 9000 x 4340        45  ok
+c12_escalator_3x9_landing 3000 x 1902 x 1340         7  ok
+c12_escalator_3x9_balustrade 3000 x 5196 x 4340         5  ok
+c12_rci_shack_3x6        3000 x 6000 x 3900        65  ok
+c12_rci_cottage_6x6      6000 x 6600 x 4200        73  ok
+c12_rci_loot_house_6x9   6000 x 9000 x 4350        89  ok
+c12_rci_row_house_3x6    3000 x 6000 x 6650       137  ok
+c12_rci_apartment_core_12x12 12000 x 12000 x 7325     249  ok
+c12_rci_shop_6x9         6000 x 9750 x 3700        97  ok
+c12_rci_diner_9x12       9000 x 12900 x 4325      124  ok
+c12_rci_office_floor_12x12 12000 x 12000 x 7425     257  ok
+c12_rci_service_frontage_6x3 6000 x 3200 x 3600        70  ok
+c12_rci_workshop_9x12    9000 x 12200 x 5620      117  ok
+c12_rci_warehouse_12x18  12000 x 18180 x 5725     149  ok
+c12_rci_loading_dock_6x3 9000 x 9000 x 5000        61  ok
+c12_rci_utility_pad_6x6  6000 x 6960 x 3550        75  ok
+c12_rci_silo_service_corner_6x6 6000 x 6000 x 7300        72  ok
+c12_rci_residential      30000 x 27000 x 7325     750  ok
+c12_rci_commercial       28500 x 25950 x 7425     548  ok
+c12_rci_industrial       33000 x 32070 x 7300     474  ok
+c12_bleacher_bench_3x3   3000 x 3000 x 2130        32  ok
+c12_bleacher_seat_3x3    3000 x 3000 x 2200        65  ok
+c12_bleacher_aisle_3x3   3000 x 3000 x 1350        23  ok
+c12_bleacher_accessible_deck_3x3 3000 x 3000 x 452         10  ok
+c12_bleacher_frame_3x3   2960 x 2800 x 1230        17  ok
+c12_bleacher_triangle_infill_3m 3000 x 2598 x 450          1  ok
+c12_bleacher_rail_3m     3000 x 80 x 1100           4  ok
+c12_bleacher_rail_side_3m 70 x 3000 x 2450          10  ok
+c12_bleacher_wedge_inner_30 3120 x 3402 x 2110        24  ok
+c12_bleacher_wedge_inner_aisle_30 3120 x 3402 x 1350        21  ok
+c12_bleacher_wedge_outer_30 4620 x 3804 x 2110        24  ok
+c12_bleacher_wedge_outer_aisle_30 4620 x 3804 x 1350        21  ok
+c12_bleacher_rail_wedge_inner_30 1580 x 482 x 1100          4  ok
+c12_bleacher_rail_wedge_outer_30 4580 x 1286 x 1100         4  ok
+urban_light_pole         1750 x 600 x 5800          5  ok
+urban_traffic_signal     1975 x 450 x 5400          7  ok
+urban_pedestrian_signal  480 x 400 x 3200           5  ok
+urban_utility_cabinet    1000 x 600 x 1450          8  ok
+urban_bike_rack          1380 x 780 x 800          15  ok
+urban_parking_meter      300 x 260 x 1290           5  ok
+urban_bollard            260 x 260 x 900            3  ok
+urban_waste_pair         1210 x 630 x 1000          6  ok
+court_strip_3x3          3000 x 3000 x 122          2  ok
+court_strip_3x9          3000 x 9000 x 122          2  ok
+court_hoop_mount_pad_3x3 3000 x 3000 x 145          5  ok
+court_basketball_hoop    1880 x 1595 x 3950        24  ok
+court_scoreboard         2400 x 248 x 2550          6  ok
+court_bench              1800 x 585 x 900           6  ok
+court_fence_3m           3000 x 90 x 2400          13  ok
+c12_igloo_shell_9m       10000 x 10000 x 5700     145  ok
+c12_igloo_tunnel         2400 x 1700 x 2500         3  ok
+c12_igloo_door           2000 x 202 x 2300          4  ok
+c12_igloo_furniture      5700 x 2500 x 1500         8  ok
+c12_igloo_storage_dome   5000 x 5000 x 2650        73  ok
+c12_igloo_9m             10000 x 10883 x 5700     160  ok
+c12_stone_stair_3x6      3000 x 6000 x 3000        20  ok
+c12_stone_stair_rail     3200 x 6080 x 4060        12  ok
+c12_stone_stair_end_pad  3000 x 1000 x 150          1  ok
+c12_stone_stair_footing  1500 x 1500 x 600          1  ok
+c12_stone_landing_3x3    3000 x 3000 x 600          1  ok
+c12_stone_landing_rail   3000 x 60 x 1060           5  ok
+c12_stone_stair_hill_assembly 6200 x 10040 x 7060      115  ok
+
+Khronos glTF-Validator over /Users/nate/Documents/GitHub/CubicWave/out_sand3d/:
+  VALID    L_LightPole_12gon.glb
+  VALID    R_Crosswalk_6x6.glb
+  VALID    R_HillCrest_6x6.glb
+  VALID    R_HillSlope_6x6.glb
+  VALID    R_HillToe_6x6.glb
+  VALID    R_Intersection_6x6.glb
+  VALID    R_Manhole_6x6.glb
+  VALID    R_OverpassRail_6x3.glb
+  VALID    R_Straight_6x6.glb
+  VALID    S_AccessibleRamp_3x6.glb
+  VALID    S_Corner_12gon_R3.glb
+  VALID    S_Corner_3x3.glb
+  VALID    S_Driveway_3x6.glb
+  VALID    S_HillSlope_3x6.glb
+  VALID    S_StormDrain_3x6.glb
+  VALID    S_Straight_3x6.glb
+  VALID    bridge_rope_plank_3x3.glb
+  VALID    c12_bleacher_accessible_deck_3x3.glb
+  VALID    c12_bleacher_aisle_3x3.glb
+  VALID    c12_bleacher_bench_3x3.glb
+  VALID    c12_bleacher_frame_3x3.glb
+  VALID    c12_bleacher_rail_3m.glb
+  VALID    c12_bleacher_rail_side_3m.glb
+  VALID    c12_bleacher_rail_wedge_inner_30.glb
+  VALID    c12_bleacher_rail_wedge_outer_30.glb
+  VALID    c12_bleacher_seat_3x3.glb
+  VALID    c12_bleacher_triangle_infill_3m.glb
+  VALID    c12_bleacher_wedge_inner_30.glb
+  VALID    c12_bleacher_wedge_inner_aisle_30.glb
+  VALID    c12_bleacher_wedge_outer_30.glb
+  VALID    c12_bleacher_wedge_outer_aisle_30.glb
+  VALID    c12_bridge_abutment_6x3.glb
+  VALID    c12_bridge_bearing_750.glb
+  VALID    c12_bridge_creek_abutment_6x3.glb
+  VALID    c12_bridge_creek_approach_6x1500.glb
+  VALID    c12_bridge_curb_transition_750x1500.glb
+  VALID    c12_bridge_deck_3x6.glb
+  VALID    c12_bridge_fence_6m.glb
+  VALID    c12_bridge_foot_deck_1500x6000.glb
+  VALID    c12_bridge_pier_3x3.glb
+  VALID    c12_bridge_pile_cap_6x3.glb
+  VALID    c12_bridge_pylon_brace_6x3.glb
+  VALID    c12_bridge_pylon_cap_6x3.glb
+  VALID    c12_bridge_pylon_leg_3x3.glb
+  VALID    c12_bridge_river_approach_6x6.glb
+  VALID    c12_bridge_sidewalk_750x6000.glb
+  VALID    c12_curtain_blackout_3m.glb
+  VALID    c12_curtain_sheer_3m.glb
+  VALID    c12_drawbridge_leaf_3x6.glb
+  VALID    c12_drawbridge_locking_rest.glb
+  VALID    c12_drawbridge_pylon_sheave.glb
+  VALID    c12_elevator_3x3.glb
+  VALID    c12_elevator_6x6.glb
+  VALID    c12_escalator_3x9.glb
+  VALID    c12_escalator_3x9_balustrade.glb
+  VALID    c12_escalator_3x9_landing.glb
+  VALID    c12_fae_cap.glb
+  VALID    c12_fae_collar.glb
+  VALID    c12_fae_door.glb
+  VALID    c12_fae_stalk_crown.glb
+  VALID    c12_fae_window.glb
+  VALID    c12_hotel_corridor_3x9.glb
+  VALID    c12_hotel_entrance_auto_6x3.glb
+  VALID    c12_hotel_fascia_identity_a_9m.glb
+  VALID    c12_hotel_fascia_identity_b_9m.glb
+  VALID    c12_hotel_floor_6x9.glb
+  VALID    c12_hotel_lounge_6x6.glb
+  VALID    c12_hotel_luggage_cart.glb
+  VALID    c12_hotel_porte_cochere_9x9.glb
+  VALID    c12_hotel_reception_6x3.glb
+  VALID    c12_hotel_restroom_3x3.glb
+  VALID    c12_hotel_room_accessible_6x9.glb
+  VALID    c12_hotel_room_adjoining_6x9.glb
+  VALID    c12_hotel_room_standard_6x9.glb
+  VALID    c12_hotel_service_door_3x3.glb
+  VALID    c12_hotel_window_6x3.glb
+  VALID    c12_igloo_9m.glb
+  VALID    c12_igloo_door.glb
+  VALID    c12_igloo_furniture.glb
+  VALID    c12_igloo_shell_9m.glb
+  VALID    c12_igloo_storage_dome.glb
+  VALID    c12_igloo_tunnel.glb
+  VALID    c12_rci_apartment_core_12x12.glb
+  VALID    c12_rci_commercial.glb
+  VALID    c12_rci_cottage_6x6.glb
+  VALID    c12_rci_diner_9x12.glb
+  VALID    c12_rci_industrial.glb
+  VALID    c12_rci_loading_dock_6x3.glb
+  VALID    c12_rci_loot_house_6x9.glb
+  VALID    c12_rci_office_floor_12x12.glb
+  VALID    c12_rci_residential.glb
+  VALID    c12_rci_row_house_3x6.glb
+  VALID    c12_rci_service_frontage_6x3.glb
+  VALID    c12_rci_shack_3x6.glb
+  VALID    c12_rci_shop_6x9.glb
+  VALID    c12_rci_silo_service_corner_6x6.glb
+  VALID    c12_rci_utility_pad_6x6.glb
+  VALID    c12_rci_warehouse_12x18.glb
+  VALID    c12_rci_workshop_9x12.glb
+  VALID    c12_ring_town.glb
+  VALID    c12_roof_urban_access_3x3.glb
+  VALID    c12_roof_urban_coping_3m.glb
+  VALID    c12_roof_urban_drain.glb
+  VALID    c12_roof_urban_hatch_3x3.glb
+  VALID    c12_roof_urban_hvac_3x3.glb
+  VALID    c12_roof_urban_hvac_curb_3x3.glb
+  VALID    c12_roof_urban_parapet_3m.glb
+  VALID    c12_roof_urban_skylight_3x3.glb
+  VALID    c12_roof_urban_square_3x3.glb
+  VALID    c12_roof_urban_triangle_3m.glb
+  VALID    c12_roof_urban_walkway_3x1.glb
+  VALID    c12_scene_city.glb
+  VALID    c12_scene_skatepark.glb
+  VALID    c12_scene_treehouse_derby.glb
+  VALID    c12_stone_landing_3x3.glb
+  VALID    c12_stone_landing_rail.glb
+  VALID    c12_stone_stair_3x6.glb
+  VALID    c12_stone_stair_end_pad.glb
+  VALID    c12_stone_stair_footing.glb
+  VALID    c12_stone_stair_hill_assembly.glb
+  VALID    c12_stone_stair_rail.glb
+  VALID    c12_toll_booth_3x3.glb
+  VALID    c12_toll_lane_barrier_6m.glb
+  VALID    c12_toll_lane_island_1500x6000.glb
+  VALID    c12_tower_column_3m.glb
+  VALID    c12_tower_crown_3x3.glb
+  VALID    c12_tower_curtain_3x3.glb
+  VALID    c12_tower_curtain_door_3x3.glb
+  VALID    c12_tower_floor_3x3.glb
+  VALID    c12_tower_floor_6x6.glb
+  VALID    c12_tower_floor_9x9.glb
+  VALID    c12_tower_floor_stair_3x3.glb
+  VALID    c12_tower_floor_void_3x3.glb
+  VALID    c12_tower_foundation_6x6.glb
+  VALID    c12_tower_interior_cellular_office_6x6.glb
+  VALID    c12_tower_interior_lobby_6x6.glb
+  VALID    c12_tower_interior_mechanical_6x6.glb
+  VALID    c12_tower_interior_meeting_6x6.glb
+  VALID    c12_tower_interior_open_office_6x6.glb
+  VALID    c12_tower_interior_restroom_3x3.glb
+  VALID    c12_tower_interior_utility_3x3.glb
+  VALID    c12_tower_service_door_3x3.glb
+  VALID    c12_tower_setback_6x6.glb
+  VALID    c12_tower_stair_3x3.glb
+  VALID    c12_tower_transfer_6x6.glb
+  VALID    court_basketball_hoop.glb
+  VALID    court_bench.glb
+  VALID    court_fence_3m.glb
+  VALID    court_hoop_mount_pad_3x3.glb
+  VALID    court_scoreboard.glb
+  VALID    court_strip_3x3.glb
+  VALID    court_strip_3x9.glb
+  VALID    derby_finish_arch_6x6.glb
+  VALID    derby_start_ramp_3x6.glb
+  VALID    derby_winners_podium_3x3.glb
+  VALID    dock_bumper.glb
+  VALID    dock_cleat.glb
+  VALID    dock_deck_3x3.glb
+  VALID    dock_deck_3x6.glb
+  VALID    dock_end_3x3.glb
+  VALID    dock_finger_3x6.glb
+  VALID    dock_foundation_3x3.glb
+  VALID    dock_foundation_3x6.glb
+  VALID    dock_gangway_1500x3000.glb
+  VALID    dock_ladder.glb
+  VALID    dock_shore_root.glb
+  VALID    dock_t_junction_6x3.glb
+  VALID    door_hinged_double_1800x2100.glb
+  VALID    door_hinged_single_900x2100.glb
+  VALID    facade_bodega_3x3.glb
+  VALID    facade_deco_3x3.glb
+  VALID    facade_shopfront_3x3.glb
+  VALID    facade_used_books_3x3.glb
+  VALID    fae_cap.glb
+  VALID    fae_door.glb
+  VALID    fae_prop_snail_mailbox.glb
+  VALID    fae_scene.glb
+  VALID    fae_stalk_crown.glb
+  VALID    fae_window.glb
+  VALID    fence_chainlink_3m.glb
+  VALID    floor_hatch_3x3.glb
+  VALID    floor_square_3x3.glb
+  VALID    floor_triangle_3m.glb
+  VALID    found_treehouse_deck_3x3.glb
+  VALID    foundation_square_3x3.glb
+  VALID    foundation_triangle_3m.glb
+  VALID    frame_double_1800x2100.glb
+  VALID    frame_single_900x2100.glb
+  VALID    gadget_exhaust_bubbles.glb
+  VALID    gadget_exhaust_smokestack.glb
+  VALID    gadget_kite_ribbon_tail.glb
+  VALID    gadget_lightbar_siren.glb
+  VALID    gadget_party_disco_neon.glb
+  VALID    gadget_pinwheel_spinner.glb
+  VALID    gadget_wheel_spike_hub.glb
+  VALID    gas-canopy-roof.glb
+  VALID    gas-pump-twin.glb
+  VALID    gate_arch_1900x2100.glb
+  VALID    gate_portcullis_900x2100.glb
+  VALID    ladder_rope_3m.glb
+  VALID    launcher_paintball_marker.glb
+  VALID    launcher_potato_cannon.glb
+  VALID    launcher_water_balloon_slingshot.glb
+  VALID    neon-petro-sign.glb
+  VALID    obs_banana_crate_spill.glb
+  VALID    obs_fire_hydrant_geyser.glb
+  VALID    obs_lemonade_stand_destructible.glb
+  VALID    obs_manhole_pop_hazard.glb
+  VALID    obs_roadwork_sawhorse_barricade.glb
+  VALID    obs_shopping_cart_rogue.glb
+  VALID    post_c12_r265.glb
+  VALID    prop_arcade_cabinet.glb
+  VALID    prop_bed_frame.glb
+  VALID    prop_bookshelf.glb
+  VALID    prop_bus_shelter.glb
+  VALID    prop_cafe_table.glb
+  VALID    prop_chair_wood.glb
+  VALID    prop_checkout_counter.glb
+  VALID    prop_coffee_table.glb
+  VALID    prop_counter_sink.glb
+  VALID    prop_crate_breakaway.glb
+  VALID    prop_diner_booth.glb
+  VALID    prop_dining_table.glb
+  VALID    prop_display_rack.glb
+  VALID    prop_dresser.glb
+  VALID    prop_filing_cabinet.glb
+  VALID    prop_fridge.glb
+  VALID    prop_fruit_crate_stand.glb
+  VALID    prop_heavy_steel_crate.glb
+  VALID    prop_log_chassis_3m.glb
+  VALID    prop_newspaper_bundle.glb
+  VALID    prop_nightstand.glb
+  VALID    prop_office_chair.glb
+  VALID    prop_office_desk.glb
+  VALID    prop_park_bench_wood.glb
+  VALID    prop_scooter.glb
+  VALID    prop_service_counter.glb
+  VALID    prop_skate_floodlight.glb
+  VALID    prop_skateboard.glb
+  VALID    prop_sofa_3seat.glb
+  VALID    prop_steel_barrel.glb
+  VALID    prop_thps_secret_tape.glb
+  VALID    prop_tool_cupboard.glb
+  VALID    prop_trash_can_mesh.glb
+  VALID    prop_treasure_chest.glb
+  VALID    prop_tree_stump_table.glb
+  VALID    prop_vending_cooler.glb
+  VALID    prop_vending_snack.glb
+  VALID    prop_vending_soda.glb
+  VALID    prop_water_tower_3x3.glb
+  VALID    prop_wooden_loot_crate.glb
+  VALID    prop_workbench_tier2.glb
+  VALID    roof_flat_3x3.glb
+  VALID    roof_gable_3x3.glb
+  VALID    roof_ridge_3m.glb
+  VALID    roof_triangle_3m.glb
+  VALID    skate_bank_3x3.glb
+  VALID    skate_bowl_corner_sq_3x3.glb
+  VALID    skate_bowl_corner_tri_3m.glb
+  VALID    skate_bowl_hip_sq_3x3.glb
+  VALID    skate_funbox_ledge_3x3.glb
+  VALID    skate_halfpipe_channel_6x3.glb
+  VALID    skate_kinked_rail_table_3x3.glb
+  VALID    skate_qp_3x3.glb
+  VALID    skate_qp_tall_3x3.glb
+  VALID    skate_rail_flat_3x3.glb
+  VALID    skate_rollin_channel_3x3.glb
+  VALID    skate_spine_3x3.glb
+  VALID    skate_stairs_hubba_rail_3x3.glb
+  VALID    skate_volcano_tri_3m.glb
+  VALID    skirt_metal_3000x900.glb
+  VALID    skirt_stone_3000x900.glb
+  VALID    skirt_wood_3000x900.glb
+  VALID    skyline_tower_6x6.glb
+  VALID    ss_bed_bunk_frame_0.9x2x1.8.glb
+  VALID    ss_bed_bunk_lower_0.9x2x0.45.glb
+  VALID    ss_bed_medic_0.8x2x0.6.glb
+  VALID    ss_bed_single_0.9x2x0.5.glb
+  VALID    ss_bench_1.2x0.4x0.45.glb
+  VALID    ss_canister_fuel_1m.glb
+  VALID    ss_ceiling_duct_3x3x0.2.glb
+  VALID    ss_ceiling_hatch_3x3x0.2.glb
+  VALID    ss_ceiling_light_grid_3x3x0.2.glb
+  VALID    ss_ceiling_tile_3x3.glb
+  VALID    ss_ceiling_tri_3m.glb
+  VALID    ss_chair_0.45x0.45x0.9.glb
+  VALID    ss_console_bedside_0.4x0.3x0.5.glb
+  VALID    ss_console_diag_0.6x0.5x1.1.glb
+  VALID    ss_console_holo_0.5x0.5x1.2.glb
+  VALID    ss_console_terminal.glb
+  VALID    ss_console_wall_0.6x0.15x0.9.glb
+  VALID    ss_container_half_3x1.5.glb
+  VALID    ss_corridor_cab_3x3x3.glb
+  VALID    ss_corridor_cross_3x3x3.glb
+  VALID    ss_corridor_door_3x3x3.glb
+  VALID    ss_corridor_end_3x3x3.glb
+  VALID    ss_corridor_l_3x3x3.glb
+  VALID    ss_corridor_service_3x3x3.glb
+  VALID    ss_corridor_straight_3x3x3.glb
+  VALID    ss_corridor_t_3x3x3.glb
+  VALID    ss_corridor_window_3x3x3.glb
+  VALID    ss_crate_large_1.5m.glb
+  VALID    ss_crate_small_1m.glb
+  VALID    ss_desk_work_1.2x0.6x0.75.glb
+  VALID    ss_door_double_3x0.2x3.glb
+  VALID    ss_door_hobbit_3x0.2x3.glb
+  VALID    ss_door_z_3x0.2x3.glb
+  VALID    ss_floor_grate_3x3x0.2.glb
+  VALID    ss_floor_ramp_3x3x0.3.glb
+  VALID    ss_floor_tile_3x3.glb
+  VALID    ss_floor_tri_3m.glb
+  VALID    ss_hatch_airlock.glb
+  VALID    ss_jetpack.glb
+  VALID    ss_ladder_3m.glb
+  VALID    ss_light_fixture.glb
+  VALID    ss_locker_2m.glb
+  VALID    ss_monitor_panel_0.5x0.08x0.4.glb
+  VALID    ss_pipe_elbow_1x1.glb
+  VALID    ss_pipe_straight_3m.glb
+  VALID    ss_pipe_tee_1x1.glb
+  VALID    ss_plant_hydro_0.4x0.4x0.8.glb
+  VALID    ss_rack_cargo_1x0.6x2.glb
+  VALID    ss_rack_drawer_0.5x0.6x0.9.glb
+  VALID    ss_rack_food_0.6x0.4x1.8.glb
+  VALID    ss_rack_pipe_1.5x0.3x0.5.glb
+  VALID    ss_rack_tool_0.8x0.15x1.2.glb
+  VALID    ss_rack_weapon_0.6x0.15x1.5.glb
+  VALID    ss_room_cell_3x3x3.glb
+  VALID    ss_room_cell_door_3x3x3.glb
+  VALID    ss_room_cell_window_3x3x3.glb
+  VALID    ss_room_open_3x3x3.glb
+  VALID    ss_room_open_corner_3x3x3.glb
+  VALID    ss_scene_deck3.glb
+  VALID    ss_scene_decks.glb
+  VALID    ss_solar_panel_3m.glb
+  VALID    ss_stairs_3x3x3.glb
+  VALID    ss_stool_0.35x0.35x0.6.glb
+  VALID    ss_table_coffee_0.6x0.4x0.4.glb
+  VALID    ss_table_lab_1.2x0.7x0.9.glb
+  VALID    ss_table_mess_1.5x0.9x0.75.glb
+  VALID    ss_table_standup_0.7x0.7x1.1.glb
+  VALID    ss_tank_oxygen_1.2m.glb
+  VALID    ss_tube_glass_3m.glb
+  VALID    ss_vent_grille_1x1.glb
+  VALID    ss_wall_corner_3x3.glb
+  VALID    ss_wall_door_3x3.glb
+  VALID    ss_wall_glass_3x0.2x3.glb
+  VALID    ss_wall_pillar_0.4x0.4x3.glb
+  VALID    ss_wall_rail_3x0.2x1.glb
+  VALID    ss_wall_recess_3x0.2x3.glb
+  VALID    ss_wall_straight_3x3.glb
+  VALID    ss_wall_tjunction_3x3.glb
+  VALID    ss_wall_window_3x3.glb
+  VALID    stairs_3x3.glb
+  VALID    tower_corner_1500x4500.glb
+  VALID    tree_canopy_umbrella_cap_3x3.glb
+  VALID    tree_pine_umbrella_3x3.glb
+  VALID    tree_trunk_pillar_3x3.glb
+  VALID    urban_bike_rack.glb
+  VALID    urban_bollard.glb
+  VALID    urban_light_pole.glb
+  VALID    urban_parking_meter.glb
+  VALID    urban_pedestrian_signal.glb
+  VALID    urban_traffic_signal.glb
+  VALID    urban_utility_cabinet.glb
+  VALID    urban_waste_pair.glb
+  VALID    veh_derby_bathtub_1p.glb
+  VALID    veh_derby_cardboard_rocket_1p.glb
+  VALID    veh_derby_crate_rod_1p.glb
+  VALID    veh_derby_firetruck_2p.glb
+  VALID    veh_derby_racer_1p.glb
+  VALID    veh_derby_racer_2p.glb
+  VALID    veh_derby_radio_wagon_1p.glb
+  VALID    veh_derby_shopping_trolley_2p.glb
+  VALID    veh_derby_viking_keg_1p.glb
+  VALID    vice_awning_striped.glb
+  VALID    vice_ceiling_fan.glb
+  VALID    vice_dumpster_hinged.glb
+  VALID    vice_jukebox_neon.glb
+  VALID    vice_neon_blade_sign.glb
+  VALID    vice_palm_planter.glb
+  VALID    vice_payphone_booth.glb
+  VALID    vice_streetlamp_deco.glb
+  VALID    wall_alley_service_3x3.glb
+  VALID    wall_apartment_brick_3x3.glb
+  VALID    wall_ashlar_3x3_var.glb
+  VALID    wall_barn_board_red_3x3.glb
+  VALID    wall_battlement_3x3.glb
+  VALID    wall_breeze_block_3x3.glb
+  VALID    wall_brutalist_ribbed_3x3.glb
+  VALID    wall_ceramic_subway_3x3.glb
+  VALID    wall_chainlink_security_3x3.glb
+  VALID    wall_civic_brick_red_3x3.glb
+  VALID    wall_clapboard_cream_3x3.glb
+  VALID    wall_clapboard_doorframe_3x3.glb
+  VALID    wall_clapboard_window_3x3.glb
+  VALID    wall_clubhouse_door_3x3.glb
+  VALID    wall_clubhouse_plank_3x3.glb
+  VALID    wall_clubhouse_shutter_3x3.glb
+  VALID    wall_cobble_3x3_var.glb
+  VALID    wall_corrugated_steel_3x3.glb
+  VALID    wall_curtain_azure_3x3.glb
+  VALID    wall_curved_eave_parapet_3x3.glb
+  VALID    wall_diner_chrome_3x3.glb
+  VALID    wall_fire_escape_3x3.glb
+  VALID    wall_garage_rollup_3x3.glb
+  VALID    wall_gas_station_bay_3x3.glb
+  VALID    wall_glass_partition_door_3x3.glb
+  VALID    wall_half_3x1500x200mm.glb
+  VALID    wall_hospital_clean_3x3.glb
+  VALID    wall_interior_doorframe_3x3.glb
+  VALID    wall_interior_wainscot_3x3.glb
+  VALID    wall_low_3x900x200mm.glb
+  VALID    wall_marquee_lobby_3x3.glb
+  VALID    wall_neon_shrine_gate_3x3.glb
+  VALID    wall_noodle_bar_3x3.glb
+  VALID    wall_obsidian_steel_3x3.glb
+  VALID    wall_paper_3x3x4mm.glb
+  VALID    wall_school_brick_3x3.glb
+  VALID    wall_school_door_3x3.glb
+  VALID    wall_shinobi_balcony_3x3.glb
+  VALID    wall_shoji_lattice_3x3.glb
+  VALID    wall_shoji_sliding_door_3x3.glb
+  VALID    wall_shopfront_open_3x3.glb
+  VALID    wall_shrine_lacquer_3x3.glb
+  VALID    wall_skywalk_glass_3x3.glb
+  VALID    wall_solid_3x3x200mm.glb
+  VALID    wall_stucco_pastel_3x3.glb
+  VALID    wall_tower_pilaster_3x3.glb
+  VALID    wall_tower_ribbon_win_3x3.glb
+  VALID    window_bars_900x900.glb
+  VALID    window_casement_900x1200.glb
+  VALID    window_fixed_1800x1200.glb
+  VALID    window_sash_900x1500.glb
+
+PASS all 366 pieces: authored dims exact, world dims in metres proven from the files, floors at 0, scale-free nodes, clean names, dual KHR layers, joints exported, Khronos validator VALID

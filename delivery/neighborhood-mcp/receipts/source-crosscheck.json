@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "standaloneAssetCount": 14,
+  "expandedRecipeCount": 42,
+  "doorContractCount": 141,
+  "queueReadOnly": true,
+  "recipesReadOnly": true,
+  "problems": []
+}

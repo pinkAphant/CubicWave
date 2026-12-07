@@ -1,0 +1,1077 @@
+{
+  "schema": "cubicwave.visual-assembly-evidence/v1",
+  "workOrder": "WO-C12-019",
+  "recipe": "sand3d/recipes/bridge/drawbridgeCrossing.json",
+  "sceneInput": "rebuilt out_sand3d module GLBs composed from the current delivery recipes",
+  "instanceCoordinateSpace": "Sand3D/Blender Z-up [x,y,z] mm; C12 recipe [x,up,z_ground] converted by c12_position",
+  "sceneBoundsSand3dMm": {
+    "min": [
+      -5250.0,
+      -24000.002,
+      -6600.0
+    ],
+    "max": [
+      3000.0,
+      24000.002,
+      11400.0
+    ]
+  },
+  "centralIntegration": {
+    "status": "reported by central integration for the merged 33 marine/bridge assets",
+    "buildAndKhronos": "PASS 33/33; Khronos VALID 33/33",
+    "c12Gate": "PASS 33/33"
+  },
+  "assemblyGlb": "delivery/drawbridge-crossing/drawbridge_seated.glb",
+  "instanceCount": 50,
+  "instances": [
+    {
+      "id": "fixed-span-0",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        -15000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-left-0",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        -15000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "fixed-fence-left-0",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        -15000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-right-0",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        -15000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-fence-right-0",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        -15000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-span-1",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        -9010,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-left-1",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        -9010,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "fixed-fence-left-1",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2500,
+        -9010,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-right-1",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        -9010,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-fence-right-1",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2500,
+        -9010,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-span-2",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        9010,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-left-2",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        9010,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "fixed-fence-left-2",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2500,
+        9010,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-right-2",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        9010,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-fence-right-2",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2500,
+        9010,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-span-3",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        15000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-left-3",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        15000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "fixed-fence-left-3",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        15000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-walk-right-3",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        15000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fixed-fence-right-3",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        15000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "approach-0",
+      "asset": "c12_bridge_river_approach_6x6",
+      "positionSand3dMm": [
+        0,
+        -21000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "approach-1",
+      "asset": "c12_bridge_river_approach_6x6",
+      "positionSand3dMm": [
+        0,
+        21000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "leaf-south",
+      "asset": "c12_drawbridge_leaf_3x6",
+      "positionSand3dMm": [
+        0,
+        -3500,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "leaf-north",
+      "asset": "c12_drawbridge_leaf_3x6",
+      "positionSand3dMm": [
+        0,
+        3500,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "lock-south",
+      "asset": "c12_drawbridge_locking_rest",
+      "positionSand3dMm": [
+        -1000,
+        0,
+        -680
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "lock-north",
+      "asset": "c12_drawbridge_locking_rest",
+      "positionSand3dMm": [
+        1000,
+        0,
+        -680
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "lane-barrier",
+      "asset": "c12_toll_lane_barrier_6m",
+      "positionSand3dMm": [
+        0,
+        -18000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "cap--12000",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        -12000,
+        -600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier--12000-0",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -12000,
+        -3600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier--12000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -12000,
+        -6600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "cap--6000",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        -600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier--6000-0",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        -3600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier--6000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        -6600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "cap-6000",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        6000,
+        -600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier-6000-0",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        6000,
+        -3600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier-6000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        6000,
+        -6600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "cap-12000",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        12000,
+        -600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier-12000-0",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        12000,
+        -3600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pier-12000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        12000,
+        -6600
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-brace--6000-0",
+      "asset": "c12_bridge_pylon_brace_6x3",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-brace--6000-1",
+      "asset": "c12_bridge_pylon_brace_6x3",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        3000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-brace--6000-2",
+      "asset": "c12_bridge_pylon_brace_6x3",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        6000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-cap--6000",
+      "asset": "c12_bridge_pylon_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        9000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "sheave--6000",
+      "asset": "c12_drawbridge_pylon_sheave",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        9800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-brace-6000-0",
+      "asset": "c12_bridge_pylon_brace_6x3",
+      "positionSand3dMm": [
+        0,
+        6000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-brace-6000-1",
+      "asset": "c12_bridge_pylon_brace_6x3",
+      "positionSand3dMm": [
+        0,
+        6000,
+        3000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-brace-6000-2",
+      "asset": "c12_bridge_pylon_brace_6x3",
+      "positionSand3dMm": [
+        0,
+        6000,
+        6000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "pylon-cap-6000",
+      "asset": "c12_bridge_pylon_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        6000,
+        9000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "sheave-6000",
+      "asset": "c12_drawbridge_pylon_sheave",
+      "positionSand3dMm": [
+        0,
+        6000,
+        9800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "toll-booth",
+      "asset": "c12_toll_booth_3x3",
+      "positionSand3dMm": [
+        -3750,
+        -21000,
+        200
+      ],
+      "yawDeg": 180
+    }
+  ],
+  "previews": [
+    "drawbridge_seated.png",
+    "drawbridge_open_75deg.png",
+    "toll_door_closeup.png",
+    "toll_barrier_closeup.png",
+    "drawbridge_south_hinge.png",
+    "drawbridge_clearance_state_overlay.png"
+  ],
+  "runtimeGaps": [
+    "No live car or player traversal is claimed; traversal rows are analytic source/geometry checks.",
+    "No KHR3 runtime reload, joint-drive, collision, resource-stability, or controller interlock test is claimed.",
+    "Assembly GLBs are visual compositions of shipped modules, not replacements for the bounded module GLBs."
+  ],
+  "jointDumps": [
+    {
+      "asset": "c12_drawbridge_leaf_3x6",
+      "definitions": [],
+      "nodes": [
+        {
+          "nodeIndex": 1,
+          "name": "drawbridge_leaf_hinge",
+          "translationM": [
+            0.0,
+            0.4,
+            2.5
+          ],
+          "joint": {
+            "connectedNode": 0,
+            "enableCollision": false,
+            "joint": 0
+          },
+          "massKg": 24000.0,
+          "extras": {
+            "buildingRole": "drawbridge_leaf",
+            "closedTargetRad": 0.0,
+            "counterweightIncludedInMass": true,
+            "defaultOpenTargetRad": 1.308996939
+          }
+        }
+      ]
+    },
+    {
+      "asset": "c12_drawbridge_locking_rest",
+      "definitions": [],
+      "nodes": [
+        {
+          "nodeIndex": 4,
+          "name": "drawbridge_lock_bolt",
+          "translationM": [
+            -0.255,
+            0.8,
+            -0.0
+          ],
+          "joint": {
+            "connectedNode": 0,
+            "enableCollision": false,
+            "joint": 0
+          },
+          "massKg": 12.0,
+          "extras": {
+            "buildingRole": "drawbridge_lock",
+            "lockedTargetM": 0.2,
+            "unlockedTargetM": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "asset": "c12_drawbridge_pylon_sheave",
+      "definitions": [],
+      "nodes": [
+        {
+          "nodeIndex": 1,
+          "name": "drawbridge_sheave_spin",
+          "translationM": [
+            0.0,
+            1.2,
+            -0.0
+          ],
+          "joint": {
+            "connectedNode": 0,
+            "enableCollision": false,
+            "joint": 0
+          },
+          "massKg": 85.0,
+          "extras": {
+            "buildingRole": "drawbridge_sheave"
+          }
+        }
+      ]
+    },
+    {
+      "asset": "c12_toll_booth_3x3",
+      "definitions": [],
+      "nodes": [
+        {
+          "nodeIndex": 12,
+          "name": "toll_door_hinge",
+          "translationM": [
+            -0.45,
+            0.2,
+            1.4
+          ],
+          "joint": {
+            "connectedNode": 0,
+            "enableCollision": false,
+            "joint": 0
+          },
+          "massKg": 32.0,
+          "extras": {
+            "buildingRole": "toll_door"
+          }
+        },
+        {
+          "nodeIndex": 13,
+          "name": "toll_window_slide",
+          "translationM": [
+            -1.4,
+            1.55,
+            -1.5
+          ],
+          "joint": {
+            "connectedNode": 0,
+            "enableCollision": false,
+            "joint": 1
+          },
+          "massKg": 18.0,
+          "extras": {
+            "buildingRole": "toll_service_window"
+          }
+        }
+      ]
+    },
+    {
+      "asset": "c12_toll_lane_barrier_6m",
+      "definitions": [],
+      "nodes": [
+        {
+          "nodeIndex": 1,
+          "name": "toll_barrier_hinge",
+          "translationM": [
+            -2.8,
+            1.4,
+            -0.0
+          ],
+          "joint": {
+            "connectedNode": 0,
+            "enableCollision": false,
+            "joint": 0
+          },
+          "massKg": 48.0,
+          "extras": {
+            "buildingRole": "toll_lane_barrier",
+            "closedTargetRad": 0.0,
+            "openTargetRad": 1.570796327
+          }
+        }
+      ]
+    }
+  ],
+  "sourceAudit": {
+    "declaredLengthMm": 48000,
+    "fixedSpanCount": 4,
+    "movingLeafCount": 2,
+    "approachCount": 2,
+    "internalSupportStationCount": 4,
+    "pylonStationCount": 2,
+    "pylonBraceCourseCount": 6,
+    "closedRoadAndSidewalkTopMm": 400,
+    "closedRoadEndpointsYmm": [
+      -24000,
+      24000
+    ],
+    "fixedSpanCentresMm": [
+      -15000,
+      -9010,
+      9010,
+      15000
+    ],
+    "innerFixedSpanExpansionGapMm": 10,
+    "innerFixedFenceCentreXmm": [
+      -2500,
+      2500
+    ],
+    "fixedFenceToLeafEnvelopeClearanceMm": 50,
+    "leafDeckAndSidewalkUndersideReliefMm": 10,
+    "leafHingePivotsMm": {
+      "south": [
+        0.0,
+        -6000.0,
+        400.0
+      ],
+      "north": [
+        -0.0,
+        6000.0,
+        400.0
+      ]
+    },
+    "leafRangeDeg": [
+      0,
+      75
+    ],
+    "lockTravelMm": [
+      0,
+      200
+    ],
+    "barrierRangeDeg": [
+      0,
+      90
+    ],
+    "southLeafRoadTipSweepMm": [
+      {
+        "angleDeg": 0,
+        "Ymm": 0.0,
+        "Zmm": 400.0
+      },
+      {
+        "angleDeg": 15,
+        "Ymm": -204.445,
+        "Zmm": 1952.914
+      },
+      {
+        "angleDeg": 30,
+        "Ymm": -803.848,
+        "Zmm": 3400.0
+      },
+      {
+        "angleDeg": 45,
+        "Ymm": -1757.36,
+        "Zmm": 4642.641
+      },
+      {
+        "angleDeg": 60,
+        "Ymm": -3000.0,
+        "Zmm": 5596.152
+      },
+      {
+        "angleDeg": 75,
+        "Ymm": -4447.086,
+        "Zmm": 6195.555
+      }
+    ],
+    "leafSweepMeasurements": {
+      "leaf-south": {
+        "axis": "local X; north instance yaw 180 reverses world axis",
+        "againstFixedAndApproaches": [
+          {
+            "pose": 0,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-1::bridge_slab"
+          },
+          {
+            "pose": 15,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-1::road_crown"
+          },
+          {
+            "pose": 30,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-1::road_crown"
+          },
+          {
+            "pose": 45,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-1::road_crown"
+          },
+          {
+            "pose": 60,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-1::road_crown"
+          },
+          {
+            "pose": 75,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-1::road_crown"
+          }
+        ],
+        "againstPylons": [
+          {
+            "pose": 0,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace--6000-0::brace_column_left_north"
+          },
+          {
+            "pose": 15,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace--6000-0::brace_column_left_north"
+          },
+          {
+            "pose": 30,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace--6000-0::brace_column_left_north"
+          },
+          {
+            "pose": 45,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace--6000-0::brace_column_left_north"
+          },
+          {
+            "pose": 60,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace--6000-0::brace_column_left_north"
+          },
+          {
+            "pose": 75,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace--6000-0::brace_column_left_south"
+          }
+        ],
+        "againstSupports": [
+          {
+            "pose": 0,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.00002,
+            "nearestObject": "cap--6000::pile_cap"
+          },
+          {
+            "pose": 15,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 23.288965,
+            "nearestObject": "cap--6000::pile_cap"
+          },
+          {
+            "pose": 30,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 62.250108,
+            "nearestObject": "cap--6000::pile_cap"
+          },
+          {
+            "pose": 45,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 124.228388,
+            "nearestObject": "cap--6000::pile_cap"
+          },
+          {
+            "pose": 60,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 205.000028,
+            "nearestObject": "cap--6000::pile_cap"
+          },
+          {
+            "pose": 75,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 299.060583,
+            "nearestObject": "cap--6000::pile_cap"
+          }
+        ]
+      },
+      "leaf-north": {
+        "axis": "local X; north instance yaw 180 reverses world axis",
+        "againstFixedAndApproaches": [
+          {
+            "pose": 0,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-2::bridge_slab"
+          },
+          {
+            "pose": 15,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-2::road_crown"
+          },
+          {
+            "pose": 30,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-2::road_crown"
+          },
+          {
+            "pose": 45,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-2::road_crown"
+          },
+          {
+            "pose": 60,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-2::road_crown"
+          },
+          {
+            "pose": 75,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.000229,
+            "nearestObject": "fixed-span-2::road_crown"
+          }
+        ],
+        "againstPylons": [
+          {
+            "pose": 0,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace-6000-0::brace_column_left_south"
+          },
+          {
+            "pose": 15,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999666,
+            "nearestObject": "pylon-brace-6000-0::brace_column_left_south"
+          },
+          {
+            "pose": 30,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace-6000-0::brace_column_left_south"
+          },
+          {
+            "pose": 45,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999666,
+            "nearestObject": "pylon-brace-6000-0::brace_column_left_south"
+          },
+          {
+            "pose": 60,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999905,
+            "nearestObject": "pylon-brace-6000-0::brace_column_left_south"
+          },
+          {
+            "pose": 75,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 224.999666,
+            "nearestObject": "pylon-brace-6000-0::brace_column_left_north"
+          }
+        ],
+        "againstSupports": [
+          {
+            "pose": 0,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 10.00002,
+            "nearestObject": "cap-6000::pile_cap"
+          },
+          {
+            "pose": 15,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 23.288965,
+            "nearestObject": "cap-6000::pile_cap"
+          },
+          {
+            "pose": 30,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 62.250108,
+            "nearestObject": "cap-6000::pile_cap"
+          },
+          {
+            "pose": 45,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 124.228388,
+            "nearestObject": "cap-6000::pile_cap"
+          },
+          {
+            "pose": 60,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 205.000028,
+            "nearestObject": "cap-6000::pile_cap"
+          },
+          {
+            "pose": 75,
+            "triangleOverlapPairs": 0,
+            "minimumVertexToSurfaceMm": 299.060583,
+            "nearestObject": "cap-6000::pile_cap"
+          }
+        ]
+      }
+    },
+    "barrierSweepAgainstBooth": [
+      {
+        "pose": 0,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 1300.001144,
+        "nearestObject": "toll-booth::door_panel_left"
+      },
+      {
+        "pose": 30,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 1300.001144,
+        "nearestObject": "toll-booth::door_panel_left"
+      },
+      {
+        "pose": 60,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 1300.001144,
+        "nearestObject": "toll-booth::door_panel_left"
+      },
+      {
+        "pose": 90,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 1300.001144,
+        "nearestObject": "toll-booth::door_panel_left"
+      }
+    ],
+    "doorSweepAgainstBoothNonJambMembers": [
+      {
+        "pose": 0,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 19.999981,
+        "nearestObject": "toll-booth::door_panel_right"
+      },
+      {
+        "pose": 30,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 19.999981,
+        "nearestObject": "toll-booth::door_lintel"
+      },
+      {
+        "pose": 60,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 19.999981,
+        "nearestObject": "toll-booth::door_lintel"
+      },
+      {
+        "pose": 95,
+        "triangleOverlapPairs": 0,
+        "minimumVertexToSurfaceMm": 19.999981,
+        "nearestObject": "toll-booth::door_lintel"
+      }
+    ],
+    "barrierAndDoorSweepPass": true,
+    "geometricSweepOverlapSampleCount": 0,
+    "geometricSweepTriangleOverlapPairCount": 0,
+    "minimumLeafVertexToSurfaceMm": 10.00002,
+    "assemblyDefects": [],
+    "boothApertureMm": [
+      900,
+      2100
+    ],
+    "serviceApertureMm": [
+      1400,
+      900
+    ],
+    "boothInteriorClearWidthMm": 2600,
+    "method": "Shipped-mesh BVH triangle overlaps and minimum vertex-to-surface distances at actual joint-node poses; not a physics collision sweep",
+    "analyticTraversal": "Closed/seated source state has a continuous 400 mm road/sidewalk datum with 10 mm inner fixed-span expansion gaps; no live car/player or interlock claim",
+    "pass": true
+  },
+  "openAssemblyGlb": "delivery/drawbridge-crossing/drawbridge_open_75deg.glb"
+}

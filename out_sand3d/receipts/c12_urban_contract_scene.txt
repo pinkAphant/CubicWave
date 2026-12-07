@@ -1,0 +1,97 @@
+WO-C12-010 URBAN ASSEMBLY CONTRACT
+FINAL RECEIPT
+
+Status: COMPLETE
+Production recipe result: 1/1 PASS
+Asset: c12_urban_contract_scene
+GLB: delivery/urban-assembly-contract/c12_urban_contract_scene.glb
+Recipe: sand3d/recipes/urban/c12_urban_contract_scene.json
+Generator: sand3d/programs/c12_urban_contract_scene.py
+
+SCENE
+Instances: 17
+Rooms: 2
+SO(3) boundaries: 1 (shore_to_water)
+Square-region instances: 3, including the articulated door
+Triangle instances: 6
+Native 3 m x 9 m rectangle instances: 2
+Vertical-core instances: 4
+Dock instances: 2
+Visible core columns: 4
+Lower platform walking surface: 200 mm
+Upper platform underside: 2800 mm
+Stair: 14 distinct 200 mm risers to the 3000 mm upper walking surface
+Door: one reused articulated door_hinged_single.py door, 900 x 2100 mm
+Exported door rest pose: closed, 0 degrees
+
+ASSEMBLY GATE
+Command:
+python3 sand3d/c12_assembly_gate.py sand3d/recipes/urban/c12_urban_contract_scene.json --json | tee out_sand3d/receipts/c12_urban_contract_scene_assembly.json
+
+Verdict: PASS
+Instances: 17
+Rooms: 2
+Boundaries: 1
+Errors: 0
+Error codes: 0
+Scope: recipe/interface validation only; not a mesh-boolean or traversal test.
+
+MEASURED EXPORT
+Command:
+env -u C12_URBAN_DOOR_PREVIEW_ANGLE PYTHONDONTWRITEBYTECODE=1 .venv-sand3d/bin/python sand3d/programs/c12_urban_contract_scene.py --export
+
+Result: PASS
+Bytes: 764648
+SHA-256: 2856ce05472780f71ce07e12c28712f7ef2d85f0ee58f33da89b6c7efac6afba
+Nodes: 46
+Meshes: 46
+Colliders: 46
+Triangles: 7020
+Physics joints: 1
+Animations: 2
+leaf_hinge nodes: 1
+Leaf mass: 81.81 kg
+Hinge angular axis: +Y
+Hinge angular limits: 0 to 1.5707963267948966 radians
+Finite transforms: true
+Numeric .NNN node names: 0
+Non-unit node scales: 0
+Extents min (m): [-19.5, -1.4901161138336505e-09, -9.0]
+Extents max (m): [19.5, 3.2, 19.237827990585327]
+Size (m): [39.0, 3.200000001490116, 28.237827990585327]
+Export errors: 0
+
+KHRONOS GLTF VALIDATION
+Command:
+tmp="delivery/urban-assembly-contract/.khronos-input"
+trap 'rm -rf "$tmp"' EXIT
+mkdir -p "$tmp"
+ln -sfn "$PWD/delivery/urban-assembly-contract/c12_urban_contract_scene.glb" "$tmp/c12_urban_contract_scene.glb"
+GLTF_DIR="$tmp" REPORT_OUT=out_sand3d/receipts/c12_urban_contract_scene_khronos.txt bash tools/validate_external.sh
+
+Validator: 2.0.0-dev.3.10
+Files: 1
+Verdict: VALID
+Errors: 0
+Warnings: 0
+Information: 50
+Hints: 0
+Tool failures: 0
+Information detail: 4 unsupported-extension notices and 46 unused TEXCOORD_0 notices.
+
+PREVIEWS
+Command:
+.venv-sand3d/bin/python sand3d/programs/c12_urban_contract_scene.py --previews
+
+Rendered and visually inspected at 900 x 900:
+- delivery/urban-assembly-contract/perspective.png
+- delivery/urban-assembly-contract/top.png
+- delivery/urban-assembly-contract/door_detail.png
+- delivery/urban-assembly-contract/vertical_detail.png
+- delivery/urban-assembly-contract/dock_detail.png
+
+door_detail.png is a static, preview-only 70 degree authoring pose used to reveal the opening. It is not a sweep simulation. The exported GLB remains closed at 0 degrees. Recipe apertures and joint metadata were checked. No character-clearance or runtime-traversal claim is made.
+
+LIMITATIONS
+Live character traversal: NOT RUN
+Door sweep simulation: NOT RUN

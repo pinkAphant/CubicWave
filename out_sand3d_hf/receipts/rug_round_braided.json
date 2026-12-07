@@ -1,0 +1,60 @@
+{
+  "id": "rug_round_braided",
+  "prompt": "Round farmhouse concentric braided rug 1500x1500x16mm, floor z=0. 16-facet concentric ring construction (s3d.facets(16), 16mm thick total): center circle (d=500mm, fabric #9C5A3C), middle tube ring (d_out=1000mm d_in=500mm, fabric #D6C7AE), and outer braided border ring (d_out=1500mm d_in=1000mm, fabric #4F5D4E), all bevel-chamfered 4mm on top.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\rug_round_braided.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\rug_round_braided.glb",
+  "glb_sha256": "ed0ce6bdbd71901c58648aba6796214135c7623d6417301c36af4e6d529c0829",
+  "check": {
+    "world_dims_sorted_mm": [
+      48.0,
+      1498.44,
+      1498.44
+    ],
+    "world_xyz_mm": [
+      1498.44,
+      48.0,
+      1498.44
+    ],
+    "tris": 468,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\rug_round_braided.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 456,
+      "elapsed_sec": 8.26,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\rug_round_braided.py\", line 19, in build\n    s3d.facets(\"fabric_center\", [(0, 0), (500, 0), (500, 16)], 16),\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: facets() takes from 0 to 2 positional arguments but 3 were given"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 454,
+      "elapsed_sec": 8.24,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\rug_round_braided.py\", line 19, in build\n    s3d.at(s3d.facets(16, 500), z=0), *FABRIC_CENTER\n           ~~~~~~~~~~^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\assembly.py\", line 302, in facets\n    raise ValueError(f\"facets: smooth={smooth!r} is neither True nor False\")\nValueError: facets: smooth=500 is neither True nor False"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 418,
+      "elapsed_sec": 7.59,
+      "tok_per_sec": 55.1,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

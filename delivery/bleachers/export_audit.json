@@ -1,0 +1,162 @@
+{
+  "workOrder": "WO-C12-016",
+  "pass": true,
+  "errors": [],
+  "modules": [
+    {
+      "id": "c12_bleacher_bench_3x3",
+      "file": "c12_bleacher_bench_3x3.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 32,
+      "colliders": 32,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_seat_3x3",
+      "file": "c12_bleacher_seat_3x3.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 65,
+      "colliders": 65,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_aisle_3x3",
+      "file": "c12_bleacher_aisle_3x3.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 23,
+      "colliders": 23,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_accessible_deck_3x3",
+      "file": "c12_bleacher_accessible_deck_3x3.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 10,
+      "colliders": 9,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_frame_3x3",
+      "file": "c12_bleacher_frame_3x3.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 17,
+      "colliders": 17,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_triangle_infill_3m",
+      "file": "c12_bleacher_triangle_infill_3m.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 1,
+      "colliders": 1,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_rail_3m",
+      "file": "c12_bleacher_rail_3m.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 4,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_rail_side_3m",
+      "file": "c12_bleacher_rail_side_3m.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 10,
+      "colliders": 10,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_wedge_inner_30",
+      "file": "c12_bleacher_wedge_inner_30.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 24,
+      "colliders": 24,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_wedge_inner_aisle_30",
+      "file": "c12_bleacher_wedge_inner_aisle_30.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 21,
+      "colliders": 21,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_wedge_outer_30",
+      "file": "c12_bleacher_wedge_outer_30.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 24,
+      "colliders": 24,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_wedge_outer_aisle_30",
+      "file": "c12_bleacher_wedge_outer_aisle_30.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 21,
+      "colliders": 21,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_rail_wedge_inner_30",
+      "file": "c12_bleacher_rail_wedge_inner_30.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 4,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_bleacher_rail_wedge_outer_30",
+      "file": "c12_bleacher_rail_wedge_outer_30.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 4,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    }
+  ],
+  "officialKhronosValidator": "PASS: 14/14 VALID, zero errors and zero warnings"
+}

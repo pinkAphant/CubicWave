@@ -1,0 +1,77 @@
+{
+  "id": "hf_fae_acorn_lantern",
+  "prompt": "Fae glade acorn street lantern: square dark walnut plinth (240x240x60 at z=0), 8-facet walnut post (d=110, h=1100 at z=60), horizontal brass arm box (60x260x50 centered at x=0, y=100, z=1160), brass acorn cap cone (d=180, h=70 at y=200, z=1090), and glowing amber acorn sphere (d=140 at y=200, z=970) touching beneath the cap",
+  "model": "mlx-community/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated-4bit",
+  "adapter": "/Users/nate/Documents/GitHub/CubicWave/LoRAs/sand3d_mlx/adapters",
+  "few_shot_ids": [
+    "wall_stucco_pastel",
+    "ss_wall_straight"
+  ],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_fae_acorn_lantern.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      410.0,
+      1190.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      1190.0,
+      410.0
+    ],
+    "tris": 4372,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "disconnected floating mesh(es) not touching main structure (connected AABB x=-120.0..120.0, y=-120.0..230.0, z=0.0..1190.0 mm; gap > 0.5mm): cap(x=-90..90, y=110..290, z=1040..1110), globe(x=-70..70, y=130..270, z=970..1110)"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1053,
+      "elapsed_sec": 38.76,
+      "tok_per_sec": 27.2,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-120.0..120.0, y=-120.0..230.0, z=0.0..1190.0 mm; gap > 0.5mm): cap(x=-90..90, y=110..290, z=1040..1110), globe(x=-70..70, y=130..270, z=970..1110)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1390,
+      "elapsed_sec": 44.58,
+      "tok_per_sec": 31.2,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-120.0..120.0, y=-120.0..230.0, z=0.0..1190.0 mm; gap > 0.5mm): cap(x=-90..90, y=110..290, z=1040..1110), globe(x=-70..70, y=130..270, z=970..1110)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1237,
+      "elapsed_sec": 40.82,
+      "tok_per_sec": 30.3,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-120.0..120.0, y=-120.0..230.0, z=0.0..1190.0 mm; gap > 0.5mm): cap(x=-90..90, y=110..290, z=1040..1110), globe(x=-70..70, y=130..270, z=970..1110)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1175,
+      "elapsed_sec": 40.06,
+      "tok_per_sec": 29.3,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-120.0..120.0, y=-120.0..230.0, z=0.0..1190.0 mm; gap > 0.5mm): cap(x=-90..90, y=110..290, z=1040..1110), globe(x=-70..70, y=130..270, z=970..1110)"
+      ]
+    }
+  ]
+}

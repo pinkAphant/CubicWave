@@ -1,0 +1,79 @@
+{
+  "id": "bank_stanchion_rope_pair",
+  "prompt": "Matched pair of heavy brass bank queue stanchion posts linked by a draped velvet rope seated at z=0 (1600x320x960 mm): two weighted dome-base brass (#D8A84A) stanchion posts (base d=320, post d=50, h=960 mm, facets(12)) with spherical ball finials, linked by a faceted drooping catenary crimson velvet (#8E1C26) rope tube (d=34 mm, facets(8)) with brass end clips.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "ss_bench",
+    "ss_table_standup"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bank_stanchion_rope_pair.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      860.0,
+      1920.0
+    ],
+    "world_xyz_mm": [
+      1920.0,
+      320.0,
+      860.0
+    ],
+    "tris": 202,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "world sorted extents [320.0, 860.0, 1920.0] mm != target [320.0, 960.0, 1600.0] mm (tol 120.0 mm)"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1002,
+      "elapsed_sec": 18.93,
+      "tok_per_sec": 52.9,
+      "ok": false,
+      "problems": [
+        "world sorted extents [364.0, 364.0, 1020.0] mm != target [320.0, 960.0, 1600.0] mm (tol 120.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: stanchion_post & stanchion_post_image share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 2600,
+      "elapsed_sec": 48.98,
+      "tok_per_sec": 53.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 27, in <module>\n    s3d.at(obj, z=0)\n    ~~~~~~^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\frames.py\", line 607, in at\n    return _posed(ob, frame, given, anchor)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\frames.py\", line 618, in _posed\n    kept_frame, values, kept_anchor, point = _recalled(ob)\n                                             ~~~~~~~~~^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\frames.py\", line 750, in _recalled\n    kept = ob.get(PLACE)\n           ^^^^^^\nAttributeError: 'NoneType' object has no attribute 'get'"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1186,
+      "elapsed_sec": 23.01,
+      "tok_per_sec": 51.5,
+      "ok": false,
+      "problems": [
+        "world sorted extents [320.0, 580.0, 1010.0] mm != target [320.0, 960.0, 1600.0] mm (tol 120.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: stanchion_post & stanchion_post_image share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 853,
+      "elapsed_sec": 16.5,
+      "tok_per_sec": 51.7,
+      "ok": false,
+      "problems": [
+        "world sorted extents [320.0, 860.0, 1920.0] mm != target [320.0, 960.0, 1600.0] mm (tol 120.0 mm)"
+      ]
+    }
+  ]
+}

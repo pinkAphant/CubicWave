@@ -1,0 +1,524 @@
+[
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      9000,
+      9000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_9x9",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_9x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_stair_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_stair_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_void_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_void_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      600,
+      600,
+      2850
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_column_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_column_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      600
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_transfer_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_transfer_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      600
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_foundation_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_foundation_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      1280,
+      3000,
+      4100
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_stair_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_stair_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_curtain_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_curtain_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      210,
+      3000
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_service_door_3x3",
+    "joints": [
+      "tower_service_door"
+    ],
+    "ok": true,
+    "out": "c12_tower_service_door_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      210,
+      3000
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_curtain_door_3x3",
+    "joints": [
+      "tower_lobby_door"
+    ],
+    "ok": true,
+    "out": "c12_tower_curtain_door_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      800
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_setback_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_setback_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_crown_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_crown_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  }
+]

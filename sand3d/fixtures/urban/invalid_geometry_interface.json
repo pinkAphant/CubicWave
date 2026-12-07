@@ -1,0 +1,51 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [],
+  "connections": [],
+  "expect": {
+    "codes": [
+      "GEOMETRY_INTERFACE_MISMATCH"
+    ],
+    "ok": false
+  },
+  "id": "invalid_geometry_interface",
+  "instances": [
+    {
+      "id": "bad",
+      "piece": "bad_geometry_square",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    }
+  ],
+  "placement_class": "c12",
+  "rooms": [],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 200,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    }
+  ]
+}

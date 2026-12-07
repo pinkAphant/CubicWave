@@ -1,0 +1,88 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [
+    {
+      "joint": {
+        "instance": "door",
+        "name": "leaf_hinge"
+      },
+      "kind": "door",
+      "landings": [
+        {
+          "aperture": "walkthrough",
+          "instance": "door",
+          "room": "inside",
+          "socket": "door"
+        },
+        {
+          "aperture": "walkthrough",
+          "instance": "door",
+          "room": "outside",
+          "socket": "door"
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "expect": {
+    "ok": true
+  },
+  "id": "valid_door",
+  "instances": [
+    {
+      "functional_joints": [
+        "leaf_hinge"
+      ],
+      "id": "door",
+      "piece": "door",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    }
+  ],
+  "placement_class": "c12",
+  "rooms": [
+    {
+      "id": "inside",
+      "instances": [
+        "door"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "outside",
+      "instances": [
+        "door"
+      ],
+      "storey": "ground"
+    }
+  ],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 0,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    }
+  ]
+}

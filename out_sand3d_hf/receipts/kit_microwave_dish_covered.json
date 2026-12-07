@@ -1,0 +1,55 @@
+{
+  "id": "kit_microwave_dish_covered",
+  "prompt": "Round microwave-safe ceramic (#E6EFEA pale sage) casserole dish (210 mm dia x 74 mm hollowed bowl, >=12 mm wall) with twin flat side grip ears (240 mm wide) and a clear domed glass (#D5EBF0) vented lid with chunky top knob on prismatic joint `lid_lift` (axis='Z', range=(0, 100)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "wall_shoji_sliding_door",
+    "wall_garage_rollup"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_microwave_dish_covered.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\kit_microwave_dish_covered.glb",
+  "glb_sha256": "fd6a72766a20d4844a84c2617d4062f252e6c7c2726095ad080238d5fd89fc0e",
+  "check": {
+    "world_dims_sorted_mm": [
+      90.0,
+      210.0,
+      224.0
+    ],
+    "world_xyz_mm": [
+      224.0,
+      90.0,
+      210.0
+    ],
+    "tris": 194,
+    "nodes": 4,
+    "joints": [
+      "lid_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_microwave_dish_covered.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 849,
+      "elapsed_sec": 16.59,
+      "tok_per_sec": 51.2,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: grip_ear_l & grip_ear_r share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 616,
+      "elapsed_sec": 11.59,
+      "tok_per_sec": 53.1,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

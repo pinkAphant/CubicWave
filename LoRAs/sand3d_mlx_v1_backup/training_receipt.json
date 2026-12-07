@@ -1,0 +1,9 @@
+{
+  "base_model": "mlx-community/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated-4bit",
+  "adapter_path": "/Users/nate/Documents/GitHub/CubicWave/LoRAs/sand3d_mlx/adapters/adapters.safetensors",
+  "adapter_sha256": "ca25feb99fc56a3ece550e24438d797c1fa983daea4e10dde1958f88f23a05be",
+  "iters": 40,
+  "rank": 8,
+  "num_layers": 4,
+  "elapsed_sec": 934.59
+}

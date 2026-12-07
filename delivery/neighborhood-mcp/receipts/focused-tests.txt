@@ -1,0 +1,35 @@
+✔ generate is deterministic, exact, furnished, enterable, and mixed-use (72.563125ms)
+✔ scaffold preserves the plan but emits structure only (17.698666ms)
+✔ editing one lot preserves every unrelated lot byte-for-byte (30.690125ms)
+✔ generate commits once and an exact operation replay is idempotent (19.519ms)
+✔ reusing an operation ID for different input is rejected without mutation (29.643334ms)
+✔ stale edits cannot overwrite newer work (9.642625ms)
+✔ invalid asset references fail before scene mutation (6.81925ms)
+✔ overlapping lot edits fail before scene mutation (24.614791ms)
+✔ a no-op edit returns the current recipe without another commit (19.903125ms)
+✔ validate_neighborhood reports access and traversal-contract failures (14.258667ms)
+✔ validate_neighborhood rejects invalid references and duplicate poses (17.308375ms)
+✔ invalid road graph references fail before generation or mutation (0.219958ms)
+✔ exactly requested building count is bounded and a full plan fails cleanly (0.639875ms)
+✔ validation never upgrades static access checks to live traversal proof (6.543375ms)
+✔ recipe parsing rejects a non-C12 yaw instead of silently rotating it (0.510541ms)
+✔ road clearance uses the declared segment rather than twice its length (0.206084ms)
+✔ exact road-node positions support 30-degree frontage without approximate snapping (7.344833ms)
+✔ JSON schemas expose exactly the four explicit neighborhood operations (1.129708ms)
+✔ generation schemas require every planning input and validation requires a recipe (0.333416ms)
+✔ real GLBs create a 16-lot Three scene with eight templates and exact joints (244.411709ms)
+✔ one-lot edit replaces one root and preserves the other fifteen identities (472.344583ms)
+✔ stale, unknown-asset, and overlapping edits preserve the actual scene (339.272542ms)
+✔ a GLB read failure during preparation leaves roots and recipes untouched (27.120042ms)
+✔ scaffold commits real structure without furniture or articulated groups (340.841459ms)
+✔ validate_neighborhood never commits or loads scene assets (6.592458ms)
+✔ dispose and reload cycles keep unique resource counts bounded and empty the registry (800.915459ms)
+✔ the deterministic scaffold plan remains independent from scene loading (9.462ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3293.879459

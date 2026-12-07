@@ -1,0 +1,14 @@
+== prop_display_rack (vice_pack, out prop_display_rack.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -600.000,  -250.000) mm -> x (-600)  [err 2.38e-05 mm], z (-250)  [err 0.00e+00 mm]
+     ( -600.000,   250.000) mm -> x (-600)  [err 2.38e-05 mm], z (250)  [err 0.00e+00 mm]
+     ( -540.000,  -210.000) mm -> x (-540)  [err 2.15e-05 mm], z (-210)  [err 6.56e-06 mm]
+     ( -540.000,   210.000) mm -> x (-540)  [err 2.15e-05 mm], z (210)  [err 6.56e-06 mm]
+     (  540.000,  -210.000) mm -> x (540)  [err 2.15e-05 mm], z (-210)  [err 6.56e-06 mm]
+     (  540.000,   210.000) mm -> x (540)  [err 2.15e-05 mm], z (210)  [err 6.56e-06 mm]
+     (  600.000,  -250.000) mm -> x (600)  [err 2.38e-05 mm], z (-250)  [err 0.00e+00 mm]
+     (  600.000,   250.000) mm -> x (600)  [err 2.38e-05 mm], z (250)  [err 0.00e+00 mm]
+   C12 GATE: PASS

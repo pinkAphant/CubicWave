@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960.0" height="1020.0" viewBox="0 0 960.0 1020.0">
+<rect width="100%" height="100%" fill="#f7f5ef"/>
+<text x="100" y="35" font-family="sans-serif" font-size="22" font-weight="700">c12_rci_silo_service_corner_6x6_medium</text>
+<text x="100" y="58" font-family="sans-serif" font-size="13">Exact source plan · dimensions in mm · not a GLB render</text>
+<g transform="translate(480.000,480.000) scale(0.126667)">
+<rect x="-3000.0" y="-3000.0" width="6000.0" height="6000.0" fill="#e4e0d7" stroke="#17242b" stroke-width="45"/>
+<rect x="-2250.0" y="0" width="900.0" height="3000.0" fill="#5ca9d6" stroke="none" opacity="0.18"/>
+<rect x="-2250.0" y="-3000.0" width="900.0" height="3000.0" fill="#5ca9d6" stroke="none" opacity="0.18"/>
+<rect x="-3000.0" y="-800.0" width="6000.0" height="100.0" fill="#4c5154" stroke="none" />
+<rect x="-1350.0" y="1150.0" width="1800.0" height="700.0" fill="#b87c4d" stroke="#263238" opacity="0.82" stroke-width="15"/>
+<text x="-450.0" y="1500.0" text-anchor="middle" font-family="sans-serif" font-size="150" fill="#fff">workbench</text>
+<rect x="-1100.0" y="-2400.0" width="1000.0" height="500.0" fill="#b87c4d" stroke="#263238" opacity="0.82" stroke-width="15"/>
+<text x="-600.0" y="-2150.0" text-anchor="middle" font-family="sans-serif" font-size="150" fill="#fff">cabinet</text>
+<rect x="1400.0" y="1550.0" width="800.0" height="500.0" fill="#b87c4d" stroke="#263238" opacity="0.82" stroke-width="15"/>
+<text x="1800.0" y="1800.0" text-anchor="middle" font-family="sans-serif" font-size="150" fill="#fff">locker</text>
+<circle cx="-1800" cy="3000.0" r="130" fill="#2c8b62" stroke="#fff" stroke-width="35"/>
+<text x="-1620" y="2820.0" font-family="sans-serif" font-size="150" fill="#174b37">front_door</text>
+<circle cx="-1800" cy="-3000.0" r="130" fill="#2c8b62" stroke="#fff" stroke-width="35"/>
+<text x="-1620" y="-3180.0" font-family="sans-serif" font-size="150" fill="#174b37">rear_service_door</text>
+</g>
+<text x="100" y="995.0000000000001" font-family="sans-serif" font-size="13">Blue: pedestrian routes · orange: vehicle approach · purple: stair · green circles: articulated access</text>
+</svg>

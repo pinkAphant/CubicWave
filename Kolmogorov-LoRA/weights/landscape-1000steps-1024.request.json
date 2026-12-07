@@ -1,0 +1,13 @@
+{
+  "name": "landscape",
+  "request_id": "01a22d91-8ae1-7082-986f-81c25630aff2",
+  "endpoint": "fal-ai/krea-2-trainer",
+  "arguments": {
+    "images_data_url": "https://v3b.fal.media/files/b/0ab467e4/RNs7HFawHzMK9Gylx0L99_kolmogorov-landscape.zip",
+    "steps": 1000,
+    "resolution": 1024,
+    "learning_rate": 0.0005,
+    "auto_captioning": "Off",
+    "trigger_phrase": ""
+  }
+}

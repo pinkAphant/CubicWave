@@ -1,0 +1,547 @@
+{
+  "workOrder": "WO-C12-029",
+  "blenderVersion": "5.2.5 LTS",
+  "recipePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/vertical-city.json",
+  "recipeSha256": "7ea4418a9ceec30fb30de5f0546787477b4a5cea539a18fde2052caa3184ce6a",
+  "renderEngine": "BLENDER_EEVEE",
+  "totalSeconds": 44.33249524992425,
+  "authoredModuleInstances": 621,
+  "rciLotInstances": 4,
+  "collectionInstances": 625,
+  "uniqueImportedGlbs": 54,
+  "assets": [
+    {
+      "glb": "c12_curtain_blackout_3m.glb",
+      "importedObjects": 5,
+      "meshObjects": 5
+    },
+    {
+      "glb": "c12_curtain_sheer_3m.glb",
+      "importedObjects": 5,
+      "meshObjects": 5
+    },
+    {
+      "glb": "c12_elevator_3x3.glb",
+      "importedObjects": 44,
+      "meshObjects": 44
+    },
+    {
+      "glb": "c12_escalator_3x9.glb",
+      "importedObjects": 45,
+      "meshObjects": 45
+    },
+    {
+      "glb": "c12_hotel_corridor_3x9.glb",
+      "importedObjects": 4,
+      "meshObjects": 4
+    },
+    {
+      "glb": "c12_hotel_entrance_auto_6x3.glb",
+      "importedObjects": 7,
+      "meshObjects": 7
+    },
+    {
+      "glb": "c12_hotel_fascia_identity_a_9m.glb",
+      "importedObjects": 7,
+      "meshObjects": 7
+    },
+    {
+      "glb": "c12_hotel_floor_6x9.glb",
+      "importedObjects": 1,
+      "meshObjects": 1
+    },
+    {
+      "glb": "c12_hotel_lounge_6x6.glb",
+      "importedObjects": 11,
+      "meshObjects": 11
+    },
+    {
+      "glb": "c12_hotel_luggage_cart.glb",
+      "importedObjects": 9,
+      "meshObjects": 9
+    },
+    {
+      "glb": "c12_hotel_porte_cochere_9x9.glb",
+      "importedObjects": 14,
+      "meshObjects": 14
+    },
+    {
+      "glb": "c12_hotel_reception_6x3.glb",
+      "importedObjects": 10,
+      "meshObjects": 10
+    },
+    {
+      "glb": "c12_hotel_restroom_3x3.glb",
+      "importedObjects": 9,
+      "meshObjects": 9
+    },
+    {
+      "glb": "c12_hotel_room_accessible_6x9.glb",
+      "importedObjects": 34,
+      "meshObjects": 34
+    },
+    {
+      "glb": "c12_hotel_room_adjoining_6x9.glb",
+      "importedObjects": 40,
+      "meshObjects": 40
+    },
+    {
+      "glb": "c12_hotel_room_standard_6x9.glb",
+      "importedObjects": 34,
+      "meshObjects": 34
+    },
+    {
+      "glb": "c12_hotel_service_door_3x3.glb",
+      "importedObjects": 4,
+      "meshObjects": 4
+    },
+    {
+      "glb": "c12_hotel_window_6x3.glb",
+      "importedObjects": 8,
+      "meshObjects": 8
+    },
+    {
+      "glb": "c12_rci_loot_house_6x9.glb",
+      "importedObjects": 89,
+      "meshObjects": 89
+    },
+    {
+      "glb": "c12_rci_office_floor_12x12.glb",
+      "importedObjects": 257,
+      "meshObjects": 257
+    },
+    {
+      "glb": "c12_rci_service_frontage_6x3.glb",
+      "importedObjects": 70,
+      "meshObjects": 70
+    },
+    {
+      "glb": "c12_roof_urban_access_3x3.glb",
+      "importedObjects": 20,
+      "meshObjects": 20
+    },
+    {
+      "glb": "c12_roof_urban_square_3x3.glb",
+      "importedObjects": 3,
+      "meshObjects": 3
+    },
+    {
+      "glb": "c12_tower_column_3m.glb",
+      "importedObjects": 3,
+      "meshObjects": 3
+    },
+    {
+      "glb": "c12_tower_crown_3x3.glb",
+      "importedObjects": 8,
+      "meshObjects": 8
+    },
+    {
+      "glb": "c12_tower_curtain_3x3.glb",
+      "importedObjects": 8,
+      "meshObjects": 8
+    },
+    {
+      "glb": "c12_tower_curtain_door_3x3.glb",
+      "importedObjects": 4,
+      "meshObjects": 4
+    },
+    {
+      "glb": "c12_tower_floor_3x3.glb",
+      "importedObjects": 1,
+      "meshObjects": 1
+    },
+    {
+      "glb": "c12_tower_floor_stair_3x3.glb",
+      "importedObjects": 2,
+      "meshObjects": 2
+    },
+    {
+      "glb": "c12_tower_floor_void_3x3.glb",
+      "importedObjects": 4,
+      "meshObjects": 4
+    },
+    {
+      "glb": "c12_tower_foundation_6x6.glb",
+      "importedObjects": 2,
+      "meshObjects": 2
+    },
+    {
+      "glb": "c12_tower_interior_cellular_office_6x6.glb",
+      "importedObjects": 38,
+      "meshObjects": 38
+    },
+    {
+      "glb": "c12_tower_interior_lobby_6x6.glb",
+      "importedObjects": 9,
+      "meshObjects": 9
+    },
+    {
+      "glb": "c12_tower_interior_mechanical_6x6.glb",
+      "importedObjects": 6,
+      "meshObjects": 6
+    },
+    {
+      "glb": "c12_tower_interior_meeting_6x6.glb",
+      "importedObjects": 16,
+      "meshObjects": 16
+    },
+    {
+      "glb": "c12_tower_interior_open_office_6x6.glb",
+      "importedObjects": 44,
+      "meshObjects": 44
+    },
+    {
+      "glb": "c12_tower_interior_restroom_3x3.glb",
+      "importedObjects": 9,
+      "meshObjects": 9
+    },
+    {
+      "glb": "c12_tower_interior_utility_3x3.glb",
+      "importedObjects": 9,
+      "meshObjects": 9
+    },
+    {
+      "glb": "c12_tower_stair_3x3.glb",
+      "importedObjects": 12,
+      "meshObjects": 12
+    },
+    {
+      "glb": "court_basketball_hoop.glb",
+      "importedObjects": 24,
+      "meshObjects": 24
+    },
+    {
+      "glb": "court_bench.glb",
+      "importedObjects": 6,
+      "meshObjects": 6
+    },
+    {
+      "glb": "court_fence_3m.glb",
+      "importedObjects": 13,
+      "meshObjects": 13
+    },
+    {
+      "glb": "court_hoop_mount_pad_3x3.glb",
+      "importedObjects": 5,
+      "meshObjects": 5
+    },
+    {
+      "glb": "court_scoreboard.glb",
+      "importedObjects": 6,
+      "meshObjects": 6
+    },
+    {
+      "glb": "court_strip_3x3.glb",
+      "importedObjects": 2,
+      "meshObjects": 2
+    },
+    {
+      "glb": "court_strip_3x9.glb",
+      "importedObjects": 2,
+      "meshObjects": 2
+    },
+    {
+      "glb": "urban_bike_rack.glb",
+      "importedObjects": 15,
+      "meshObjects": 15
+    },
+    {
+      "glb": "urban_bollard.glb",
+      "importedObjects": 3,
+      "meshObjects": 3
+    },
+    {
+      "glb": "urban_light_pole.glb",
+      "importedObjects": 5,
+      "meshObjects": 5
+    },
+    {
+      "glb": "urban_parking_meter.glb",
+      "importedObjects": 5,
+      "meshObjects": 5
+    },
+    {
+      "glb": "urban_pedestrian_signal.glb",
+      "importedObjects": 5,
+      "meshObjects": 5
+    },
+    {
+      "glb": "urban_traffic_signal.glb",
+      "importedObjects": 7,
+      "meshObjects": 7
+    },
+    {
+      "glb": "urban_utility_cabinet.glb",
+      "importedObjects": 8,
+      "meshObjects": 8
+    },
+    {
+      "glb": "urban_waste_pair.glb",
+      "importedObjects": 6,
+      "meshObjects": 6
+    }
+  ],
+  "renders": [
+    {
+      "view": "street",
+      "status": "rendered",
+      "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/s3d_c12_scene_vertical_city_street.png",
+      "imageBytes": 1406018,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "seconds": 3.36511158302892,
+      "camera": {
+        "runtimeCameraM": [
+          -85,
+          75,
+          105
+        ],
+        "runtimeTargetM": [
+          -5,
+          10,
+          0
+        ],
+        "blenderLocationM": [
+          -85.0,
+          -105.0,
+          75.0
+        ],
+        "blenderTargetM": [
+          -5.0,
+          0.0,
+          10.0
+        ],
+        "lensMm": 45,
+        "rotationEulerRadians": [
+          1.1132391691207886,
+          -2.9209115126604956e-08,
+          -0.6510767936706543
+        ]
+      },
+      "hiddenAuthoredModules": []
+    },
+    {
+      "view": "lobby",
+      "status": "rendered",
+      "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/s3d_c12_scene_vertical_city_lobby.png",
+      "imageBytes": 1471208,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "seconds": 10.234189791954122,
+      "camera": {
+        "runtimeCameraM": [
+          18,
+          1.65,
+          11.2
+        ],
+        "runtimeTargetM": [
+          12.5,
+          1.3,
+          14.7
+        ],
+        "blenderLocationM": [
+          18.0,
+          -11.199999809265137,
+          1.649999976158142
+        ],
+        "blenderTargetM": [
+          12.5,
+          -14.699999809265137,
+          1.2999999523162842
+        ],
+        "lensMm": 22,
+        "rotationEulerRadians": [
+          1.5171602964401245,
+          3.2538665095671604e-09,
+          2.1375255584716797
+        ]
+      },
+      "hiddenAuthoredModules": []
+    },
+    {
+      "view": "guest_room",
+      "status": "rendered",
+      "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/s3d_c12_scene_vertical_city_guest_room.png",
+      "imageBytes": 1474923,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "seconds": 5.140771791920997,
+      "camera": {
+        "runtimeCameraM": [
+          12,
+          4.85,
+          26.1
+        ],
+        "runtimeTargetM": [
+          12,
+          3.85,
+          20.7
+        ],
+        "blenderLocationM": [
+          12.0,
+          -26.100000381469727,
+          4.849999904632568
+        ],
+        "blenderTargetM": [
+          12.0,
+          -20.700000762939453,
+          3.8499999046325684
+        ],
+        "lensMm": 22,
+        "rotationEulerRadians": [
+          1.3876855373382568,
+          -0.0,
+          0.0
+        ]
+      },
+      "hiddenAuthoredModules": []
+    },
+    {
+      "view": "elevator",
+      "status": "rendered",
+      "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/s3d_c12_scene_vertical_city_elevator.png",
+      "imageBytes": 1800009,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "seconds": 14.822569374926388,
+      "camera": {
+        "runtimeCameraM": [
+          -16.5,
+          3.3,
+          17.4
+        ],
+        "runtimeTargetM": [
+          -16.5,
+          3.2,
+          13.5
+        ],
+        "blenderLocationM": [
+          -16.5,
+          -17.399999618530273,
+          3.299999952316284
+        ],
+        "blenderTargetM": [
+          -16.5,
+          -13.5,
+          3.200000047683716
+        ],
+        "lensMm": 24,
+        "rotationEulerRadians": [
+          1.5451610088348389,
+          -0.0,
+          0.0
+        ]
+      },
+      "hiddenAuthoredModules": []
+    },
+    {
+      "view": "roof",
+      "status": "rendered",
+      "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/s3d_c12_scene_vertical_city_roof.png",
+      "imageBytes": 1449856,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "seconds": 2.6064665409503505,
+      "camera": {
+        "runtimeCameraM": [
+          -29,
+          44,
+          29
+        ],
+        "runtimeTargetM": [
+          -18.5,
+          35.2,
+          15.5
+        ],
+        "blenderLocationM": [
+          -29.0,
+          -29.0,
+          44.0
+        ],
+        "blenderTargetM": [
+          -18.5,
+          -15.5,
+          35.20000076293945
+        ],
+        "lensMm": 32,
+        "rotationEulerRadians": [
+          1.0955840349197388,
+          -1.4358333544350899e-07,
+          -0.6610432863235474
+        ]
+      },
+      "hiddenAuthoredModules": []
+    },
+    {
+      "view": "court",
+      "status": "rendered",
+      "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/s3d_c12_scene_vertical_city_court.png",
+      "imageBytes": 1615886,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "seconds": 3.1932307919487357,
+      "camera": {
+        "runtimeCameraM": [
+          31,
+          17,
+          -3
+        ],
+        "runtimeTargetM": [
+          18,
+          1.1,
+          -18
+        ],
+        "blenderLocationM": [
+          31.0,
+          3.0,
+          17.0
+        ],
+        "blenderTargetM": [
+          18.0,
+          18.0,
+          1.100000023841858
+        ],
+        "lensMm": 45,
+        "rotationEulerRadians": [
+          0.8954275250434875,
+          -5.8561870019957496e-08,
+          0.7140907645225525
+        ]
+      },
+      "hiddenAuthoredModules": []
+    }
+  ],
+  "presentationOnlyObjects": [
+    "PRESENTATION_ground",
+    "PRESENTATION_main_road",
+    "PRESENTATION_north_sidewalk",
+    "PRESENTATION_south_sidewalk",
+    "PRESENTATION_lane_dash_-69",
+    "PRESENTATION_lane_dash_-60",
+    "PRESENTATION_lane_dash_-51",
+    "PRESENTATION_lane_dash_-42",
+    "PRESENTATION_lane_dash_-33",
+    "PRESENTATION_lane_dash_-24",
+    "PRESENTATION_lane_dash_-15",
+    "PRESENTATION_lane_dash_-6",
+    "PRESENTATION_lane_dash_3",
+    "PRESENTATION_lane_dash_12",
+    "PRESENTATION_lane_dash_21",
+    "PRESENTATION_lane_dash_30",
+    "PRESENTATION_lane_dash_39"
+  ],
+  "geometryPolicy": "Every authored building, interior, mechanism, court element, RCI building, and street prop is a collection instance of its shipped GLB. No proxy buildings or hidden authored modules.",
+  "coordinateConversion": "Blender (x, -zGround, up) metres; Blender Z rotation = C12 yaw * 30 degrees"
+}

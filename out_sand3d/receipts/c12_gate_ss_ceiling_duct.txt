@@ -1,0 +1,14 @@
+== ss_ceiling_duct (station_rooms, out ss_ceiling_duct_3x3x0.2.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1300.000,  -600.000) mm -> x (-1300)  [err 1.19e-05 mm], z (-600)  [err 2.98e-06 mm]
+     (-1300.000,  -200.000) mm -> x (-1300)  [err 1.19e-05 mm], z (-200)  [err 2.98e-06 mm]
+     ( -150.000,  -600.000) mm -> x (-150)  [err 5.96e-06 mm], z (-600)  [err 2.98e-06 mm]
+     ( -150.000,  -200.000) mm -> x (-150)  [err 5.96e-06 mm], z (-200)  [err 2.98e-06 mm]
+     (  150.000,  -600.000) mm -> x (150)  [err 5.96e-06 mm], z (-600)  [err 2.98e-06 mm]
+     (  150.000,  -200.000) mm -> x (150)  [err 5.96e-06 mm], z (-200)  [err 2.98e-06 mm]
+     ( 1300.000,  -600.000) mm -> x (1300)  [err 1.19e-05 mm], z (-600)  [err 2.98e-06 mm]
+     ( 1300.000,  -200.000) mm -> x (1300)  [err 1.19e-05 mm], z (-200)  [err 2.98e-06 mm]
+   C12 GATE: PASS

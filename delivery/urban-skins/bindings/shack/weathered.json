@@ -1,0 +1,179 @@
+{
+  "baked_features": [],
+  "bounds_gltf": {
+    "max": [
+      1.5,
+      1.5,
+      0.09600000083446503
+    ],
+    "min": [
+      -1.5,
+      -1.5,
+      -0.09600000083446503
+    ]
+  },
+  "collider_mode": "box",
+  "family": "shack",
+  "generation_method": "procedural",
+  "geometry_policy": "bindings only; no geometry export or source mutation",
+  "id": "urban-skin.shack.weathered",
+  "lora_generation": false,
+  "material_only": true,
+  "position_accessors": [
+    {
+      "accessor": 0,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.5,
+        1.5,
+        0.096
+      ],
+      "mesh": 0,
+      "min": [
+        -1.5,
+        -1.5,
+        -0.096
+      ],
+      "primitive": 0,
+      "sha256": "e3dca6dde58248a3ef127ee83717f9b30f6701f2319842c30c9ead7b98eaf0af"
+    },
+    {
+      "accessor": 4,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.36,
+        0.08,
+        0.014
+      ],
+      "mesh": 1,
+      "min": [
+        -1.36,
+        -0.08,
+        -0.014
+      ],
+      "primitive": 0,
+      "sha256": "7f3dca14497ce0eee4e2cd69cba9e0d10be7e31e1ee1f34492b18e1af944a3ac"
+    },
+    {
+      "accessor": 8,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.5,
+        0.12,
+        0.014
+      ],
+      "mesh": 2,
+      "min": [
+        -1.5,
+        -0.12,
+        -0.014
+      ],
+      "primitive": 0,
+      "sha256": "f45e030f1cc9eff7a3bdabdc4366a37cc5e6b2cb902e1d28bb6817bb182364a9"
+    },
+    {
+      "accessor": 12,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.07,
+        1.38,
+        0.014
+      ],
+      "mesh": 3,
+      "min": [
+        -0.07,
+        -1.38,
+        -0.014
+      ],
+      "primitive": 0,
+      "sha256": "caf7d552bb9e3b5426c0a544154f969981f44909968966859dfd2f655fa674cb"
+    },
+    {
+      "accessor": 16,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.07,
+        1.38,
+        0.014
+      ],
+      "mesh": 4,
+      "min": [
+        -0.07,
+        -1.38,
+        -0.014
+      ],
+      "primitive": 0,
+      "sha256": "caf7d552bb9e3b5426c0a544154f969981f44909968966859dfd2f655fa674cb"
+    },
+    {
+      "accessor": 20,
+      "byte_length": 3600,
+      "count": 300,
+      "max": [
+        1.36,
+        1.3,
+        0.013
+      ],
+      "mesh": 5,
+      "min": [
+        -1.36,
+        -1.3,
+        -0.013
+      ],
+      "primitive": 0,
+      "sha256": "fbb28125169492548024666217557720d474602e29897536abd724ccc909922e"
+    }
+  ],
+  "position_sha256": "e2afe5cb1a68b7e1da5bc298e82e7b24b05cd71575336b4050e9f3dd910a9e3b",
+  "schema": 1,
+  "semantic_assignments": {
+    "foundation": {
+      "material": "rough_fieldstone",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/rough_fieldstone__weathered.png",
+      "tile_sha256": "dbd974b8f65769f9cc77a8f30be814617a8168243a906d75372478580d976952",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "roof": {
+      "material": "rusted_corrugated_steel",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/rusted_corrugated_steel__weathered.png",
+      "tile_sha256": "736e9dc944fa0779b5e6963ae54a0529e40c5ebe4eb537384a48e2b5d310f037",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "walls": {
+      "material": "weathered_clapboard",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/weathered_clapboard__weathered.png",
+      "tile_sha256": "b259600a43951f537db89ae1517a1cf33d9f3df54ce447eb6323297dd30fcf04",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    }
+  },
+  "socket_type": "wall",
+  "source_glb": "out_sand3d/wall_clapboard_cream_3x3.glb",
+  "source_glb_sha256": "e3af291e00e44d3e025853669d6b2393fdc0c758d38c8f45e6e6d913e0bf8948",
+  "surface_only": true,
+  "target_mm": [
+    3000,
+    220,
+    3000
+  ],
+  "variant": "weathered",
+  "work_order": "WO-C12-012",
+  "world_dims_mm": [
+    220.0,
+    3000.0,
+    3000.0
+  ]
+}

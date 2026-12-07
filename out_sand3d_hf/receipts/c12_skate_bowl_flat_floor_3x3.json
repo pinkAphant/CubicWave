@@ -1,0 +1,76 @@
+{
+  "id": "c12_skate_bowl_flat_floor_3x3",
+  "prompt": "C12 3000x3000x200 mm troweled `concrete` (#d6d2c6) bowl flat-bottom slab seated at z=0: 200 mm slab with crisp flush edges and a centered 240 mm circular recessed `steel` (#555c64) pool main-drain grate (`s3d.facets(12)`) sunk 12 mm flush into the slab.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_skate_bowl_flat_floor_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      200.0,
+      3000.0
+    ],
+    "tris": 56,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "coplanar overlapping faces causing Z-fighting: bowl_slab & pool_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+      "enclosed mesh(es) require placement on the outer surface of host volume: ['pool_grate buried inside bowl_slab']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 304,
+      "elapsed_sec": 5.52,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_skate_bowl_flat_floor_3x3.py\", line 13, in build\n    s3d.at(s3d.facets(12, 240), z=88), *GRATE, roughness=0.85\n           ~~~~~~~~~~^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\assembly.py\", line 302, in facets\n    raise ValueError(f\"facets: smooth={smooth!r} is neither True nor False\")\nValueError: facets: smooth=240 is neither True nor False"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 325,
+      "elapsed_sec": 5.89,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['pool_grate buried inside bowl_slab']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 285,
+      "elapsed_sec": 5.18,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: bowl_slab & pool_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 275,
+      "elapsed_sec": 5.0,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: bowl_slab & pool_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['pool_grate buried inside bowl_slab']"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c12_rambler_bsmt_slab_sump_3x3",
+  "prompt": "C12 3000x3000 mm basement sump-pit floor module seated at z=0: 200 mm `concrete` (#8d8c87) floor slab with a 480x480x120 mm recessed sump basin near (+900,+900), static bolted sealed dark `plastic` (#2c3035) radon basin flange (non-operable bolted service plate), and a 60 mm diameter `plastic` (#e8eaec) PVC discharge riser pipe climbing from the flange to z=1200 mm with a `rubber` (#222428) check-valve collar (use `s3d.facets(12)`).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "skate_qp_tall_3x3",
+    "floor_sq_3x3"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_sump_3x3.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_sump_3x3.glb",
+  "glb_sha256": "89f798d3e0cf973d8d4d32f65139ab0e333c4de8e25f9ca54ee5c00a33c5ed45",
+  "check": {
+    "world_dims_sorted_mm": [
+      1200.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1200.0,
+      3000.0
+    ],
+    "tris": 320,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_sump_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 678,
+      "elapsed_sec": 12.71,
+      "tok_per_sec": 53.3,
+      "ok": false,
+      "problems": [
+        "world sorted extents [1490.0, 3000.0, 3000.0] mm != target [1200.0, 3000.0, 3000.0] mm (tol 120.0 mm)",
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-1500.0..1500.0, y=-1500.0..1500.0, z=0.0..200.0 mm; gap > 0.5mm): discharge_riser(x=870..930, y=870..930, z=320..1400), riser_collar(x=860..940, y=860..940, z=1390..1490)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['sump_basin buried inside basement_floor']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 754,
+      "elapsed_sec": 13.9,
+      "tok_per_sec": 54.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [1580.0, 3000.0, 3000.0] mm != target [1200.0, 3000.0, 3000.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 808,
+      "elapsed_sec": 14.88,
+      "tok_per_sec": 54.3,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

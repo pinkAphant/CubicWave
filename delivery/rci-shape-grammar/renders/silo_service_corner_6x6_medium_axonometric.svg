@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="820" viewBox="0 0 900 820">
+<rect width="100%" height="100%" fill="#f7f5ef"/>
+<text x="55" y="42" font-family="sans-serif" font-size="22" font-weight="700">c12_rci_silo_service_corner_6x6_medium</text>
+<text x="55" y="67" font-family="sans-serif" font-size="13">Schematic source axonometric · ground-floor furniture · not a GLB render</text>
+<polygon points="450.00,315.21 801.82,518.33 450.00,721.46 98.18,518.33" fill="#d8d4ca" stroke="#35434a" stroke-width="1"/>
+<polygon points="801.82,531.88 450.00,735.00 450.00,721.46 801.82,518.33" fill="#aaa69e" stroke="#35434a" stroke-width="1"/>
+<polygon points="98.18,531.88 450.00,735.00 450.00,721.46 98.18,518.33" fill="#bebaaf" stroke="#35434a" stroke-width="1"/>
+<polygon points="479.32,349.06 584.87,410.00 543.82,433.70 438.27,372.76" fill="#b78555" stroke="#35434a" stroke-width="1"/>
+<polygon points="584.87,470.94 543.82,494.64 543.82,433.70 584.87,410.00" fill="#725538" stroke="#35434a" stroke-width="1"/>
+<polygon points="438.27,433.70 543.82,494.64 543.82,433.70 438.27,372.76" fill="#586f68" stroke="#35434a" stroke-width="1"/>
+<polygon points="274.09,464.17 332.73,498.02 303.41,514.95 244.77,481.09" fill="#b78555" stroke="#35434a" stroke-width="1"/>
+<polygon points="332.73,579.27 303.41,596.20 303.41,514.95 332.73,498.02" fill="#725538" stroke="#35434a" stroke-width="1"/>
+<polygon points="244.77,562.34 303.41,596.20 303.41,514.95 244.77,481.09" fill="#586f68" stroke="#35434a" stroke-width="1"/>
+<polygon points="652.30,374.45 699.21,401.54 669.89,418.46 622.98,391.38" fill="#b78555" stroke="#35434a" stroke-width="1"/>
+<polygon points="699.21,523.41 669.89,540.34 669.89,418.46 699.21,401.54" fill="#725538" stroke="#35434a" stroke-width="1"/>
+<polygon points="622.98,513.26 669.89,540.34 669.89,418.46 622.98,391.38" fill="#586f68" stroke="#35434a" stroke-width="1"/>
+<polygon points="450.00,85.00 801.82,288.12 450.00,491.25 98.18,288.12" fill="none" stroke="#27363e" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="55" y="785" font-family="sans-serif" font-size="13">Dashed outline: exact roof interface. Doors, apertures, and upper floors are detailed in the plan and recipe.</text>
+</svg>

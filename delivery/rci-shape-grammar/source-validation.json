@@ -1,0 +1,323 @@
+{
+  "work_order": "WO-C12-011",
+  "shape_count": 14,
+  "variant_count": 42,
+  "queue_entry_count": 17,
+  "source_plan_failures": 0,
+  "measurements": [
+    {
+      "dims_mm": [
+        3000.0,
+        6000.0,
+        3900.0
+      ],
+      "bounds_mm": [
+        -1500.0,
+        -3000.0,
+        0.0,
+        1500.0,
+        3000.0,
+        3900.0
+      ],
+      "source_triangles": 812,
+      "mesh_nodes": 68,
+      "tri_budget": 1100
+    },
+    {
+      "dims_mm": [
+        6000.0,
+        6600.0,
+        4200.0
+      ],
+      "bounds_mm": [
+        -3000.0,
+        -3600.0,
+        0.0,
+        3000.0,
+        3000.0,
+        4200.0
+      ],
+      "source_triangles": 908,
+      "mesh_nodes": 76,
+      "tri_budget": 1200
+    },
+    {
+      "dims_mm": [
+        6000.0,
+        9000.0,
+        4350.0
+      ],
+      "bounds_mm": [
+        -3000.0,
+        -4500.0,
+        0.0,
+        3000.0,
+        4500.0,
+        4350.0
+      ],
+      "source_triangles": 1100,
+      "mesh_nodes": 92,
+      "tri_budget": 1400
+    },
+    {
+      "dims_mm": [
+        3000.0,
+        6000.0,
+        6650.0
+      ],
+      "bounds_mm": [
+        -1500.0,
+        -3000.0,
+        0.0,
+        1500.0,
+        3000.0,
+        6650.0
+      ],
+      "source_triangles": 1692,
+      "mesh_nodes": 141,
+      "tri_budget": 2200
+    },
+    {
+      "dims_mm": [
+        12000.0,
+        12000.0,
+        7325.0
+      ],
+      "bounds_mm": [
+        -6000.0,
+        -6000.0,
+        0.0,
+        6000.0,
+        6000.0,
+        7325.0
+      ],
+      "source_triangles": 3072,
+      "mesh_nodes": 256,
+      "tri_budget": 3900
+    },
+    {
+      "dims_mm": [
+        6000.0,
+        9750.0,
+        3700.0
+      ],
+      "bounds_mm": [
+        -3000.0,
+        -5250.0,
+        0.0,
+        3000.0,
+        4500.0,
+        3700.0
+      ],
+      "source_triangles": 1200,
+      "mesh_nodes": 100,
+      "tri_budget": 1500
+    },
+    {
+      "dims_mm": [
+        9000.0,
+        12900.0,
+        4325.0
+      ],
+      "bounds_mm": [
+        -4500.0,
+        -6900.0,
+        0.0,
+        4500.0,
+        6000.0,
+        4325.0
+      ],
+      "source_triangles": 1524,
+      "mesh_nodes": 127,
+      "tri_budget": 2000
+    },
+    {
+      "dims_mm": [
+        12000.0,
+        12000.0,
+        7425.0
+      ],
+      "bounds_mm": [
+        -6000.0,
+        -6000.0,
+        0.0,
+        6000.0,
+        6000.0,
+        7425.0
+      ],
+      "source_triangles": 3168,
+      "mesh_nodes": 264,
+      "tri_budget": 4000
+    },
+    {
+      "dims_mm": [
+        6000.0,
+        3200.0,
+        3600.0
+      ],
+      "bounds_mm": [
+        -3000.0,
+        -1700.0,
+        0.0,
+        3000.0,
+        1500.0,
+        3600.0
+      ],
+      "source_triangles": 876,
+      "mesh_nodes": 73,
+      "tri_budget": 1100
+    },
+    {
+      "dims_mm": [
+        9000.0,
+        12200.0,
+        5620.0
+      ],
+      "bounds_mm": [
+        -4500.0,
+        -6200.0,
+        0.0,
+        4500.0,
+        6000.0,
+        5620.0
+      ],
+      "source_triangles": 1880,
+      "mesh_nodes": 127,
+      "tri_budget": 2400
+    },
+    {
+      "dims_mm": [
+        12000.0,
+        18180.0,
+        5725.0
+      ],
+      "bounds_mm": [
+        -6000.0,
+        -9180.0,
+        0.0,
+        6000.0,
+        9000.0,
+        5725.0
+      ],
+      "source_triangles": 1908,
+      "mesh_nodes": 159,
+      "tri_budget": 2400
+    },
+    {
+      "dims_mm": [
+        9000.0,
+        9000.0,
+        5000.0
+      ],
+      "bounds_mm": [
+        -3000.0,
+        -7500.0,
+        0.0,
+        6000.0,
+        1500.0,
+        5000.0
+      ],
+      "source_triangles": 848,
+      "mesh_nodes": 71,
+      "tri_budget": 1100
+    },
+    {
+      "dims_mm": [
+        6000.0,
+        6960.0,
+        3550.0
+      ],
+      "bounds_mm": [
+        -3000.0,
+        -3480.0,
+        0.0,
+        3000.0,
+        3480.0,
+        3550.0
+      ],
+      "source_triangles": 2616,
+      "mesh_nodes": 78,
+      "tri_budget": 3300
+    },
+    {
+      "dims_mm": [
+        6000.0,
+        6000.0,
+        7300.0
+      ],
+      "bounds_mm": [
+        -3000.0,
+        -3000.0,
+        0.0,
+        3000.0,
+        3000.0,
+        7300.0
+      ],
+      "source_triangles": 2092,
+      "mesh_nodes": 75,
+      "tri_budget": 2700
+    },
+    {
+      "dims_mm": [
+        30000.0,
+        27000.0,
+        7325.0
+      ],
+      "bounds_mm": [
+        -16500.0,
+        -10500.0,
+        0.0,
+        13500.0,
+        16500.0,
+        7325.0
+      ],
+      "source_triangles": 9276,
+      "mesh_nodes": 774,
+      "tri_budget": 11600
+    },
+    {
+      "dims_mm": [
+        28500.0,
+        25950.0,
+        7425.0
+      ],
+      "bounds_mm": [
+        -13500.0,
+        -12450.0,
+        0.0,
+        15000.0,
+        13500.0,
+        7425.0
+      ],
+      "source_triangles": 6768,
+      "mesh_nodes": 564,
+      "tri_budget": 8500
+    },
+    {
+      "dims_mm": [
+        33000.0,
+        32070.0,
+        7300.0
+      ],
+      "bounds_mm": [
+        -16500.0,
+        -18090.0,
+        0.0,
+        16500.0,
+        13980.0,
+        7300.0
+      ],
+      "source_triangles": 9344,
+      "mesh_nodes": 510,
+      "tri_budget": 11700
+    }
+  ],
+  "not_run": [
+    "shared full build gate",
+    "Khronos glTF validation",
+    "C12 GLB gate",
+    "KHR3 reload",
+    "runtime collision traversal",
+    "shipped-GLB renders"
+  ]
+}

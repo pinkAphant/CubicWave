@@ -1,0 +1,43 @@
+{
+  "id": "dining_bench_farmhouse_1500",
+  "prompt": "1500mm farmhouse pine dining bench sized to slide cleanly under dining_table_rect_farmhouse_6seat 1500x380x460mm, floor z=0. Four sturdy chamfered pine legs (60x60x420mm, pine #C59B65) braced by a recessed center tie beam (z=160mm) beneath a solid chamfered 40mm seat plank (1500x380x40mm at z=420..460, seat top z=460mm).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "floor_sq_3x3",
+    "prop_coffee_table"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\dining_bench_farmhouse_1500.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\dining_bench_farmhouse_1500.glb",
+  "glb_sha256": "30d6780d32592e4d5d4413df722cdfb1b75a5e03731e09295c4e19748defe87d",
+  "check": {
+    "world_dims_sorted_mm": [
+      380.0,
+      460.0,
+      1560.0
+    ],
+    "world_xyz_mm": [
+      1560.0,
+      460.0,
+      380.0
+    ],
+    "tris": 216,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\dining_bench_farmhouse_1500.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 638,
+      "elapsed_sec": 12.07,
+      "tok_per_sec": 52.8,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

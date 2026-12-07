@@ -1,0 +1,17 @@
+== c12_rci_warehouse_12x18 (rci_industrial, out c12_rci_warehouse_12x18.glb)
+   manifest: PASS
+   footprint: 12 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-6000.000, -9000.000) mm -> x (-6000)  [err 0.00e+00 mm], z (-9000)  [err 0.00e+00 mm]
+     (-6000.000,  9000.000) mm -> x (-6000)  [err 0.00e+00 mm], z (9000)  [err 0.00e+00 mm]
+     (-3175.000,  9000.000) mm -> x (-3175)  [err 2.98e-06 mm], z (9000)  [err 3.58e-06 mm]
+     (-3175.000,  9180.000) mm -> x (-3175)  [err 2.98e-06 mm], z (9180)  [err 3.58e-06 mm]
+     (-2825.000,  9000.000) mm -> x (-2825)  [err 2.98e-06 mm], z (9000)  [err 3.58e-06 mm]
+     (-2825.000,  9180.000) mm -> x (-2825)  [err 2.98e-06 mm], z (9180)  [err 3.58e-06 mm]
+     ( 2825.000,  9000.000) mm -> x (2825)  [err 2.98e-06 mm], z (9000)  [err 3.58e-06 mm]
+     ( 2825.000,  9180.000) mm -> x (2825)  [err 2.98e-06 mm], z (9180)  [err 3.58e-06 mm]
+     ( 3175.000,  9000.000) mm -> x (3175)  [err 2.98e-06 mm], z (9000)  [err 3.58e-06 mm]
+     ( 3175.000,  9180.000) mm -> x (3175)  [err 2.98e-06 mm], z (9180)  [err 3.58e-06 mm]
+     ( 6000.000, -9000.000) mm -> x (6000)  [err 0.00e+00 mm], z (-9000)  [err 0.00e+00 mm]
+     ( 6000.000,  9000.000) mm -> x (6000)  [err 0.00e+00 mm], z (9000)  [err 0.00e+00 mm]
+   C12 GATE: PASS

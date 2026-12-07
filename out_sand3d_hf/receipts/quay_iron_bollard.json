@@ -1,0 +1,43 @@
+{
+  "id": "quay_iron_bollard",
+  "prompt": "Harbor mooring bollard seated at z=0 (280x280x540mm): square steel (#3a3f45) base flange plate 60mm thick, cylindrical cast-iron column shaft, and wider flared mushroom cap.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "road_manhole_6x6",
+    "c12_fae_stalk_crown"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\quay_iron_bollard.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\quay_iron_bollard.glb",
+  "glb_sha256": "fc75b3bdec7cfb09c45372d1d169297d3c73628a06e7abf6a040a567cd926fa5",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      280.0,
+      600.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      600.0,
+      280.0
+    ],
+    "tris": 520,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\quay_iron_bollard.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 295,
+      "elapsed_sec": 6.01,
+      "tok_per_sec": 49.1,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

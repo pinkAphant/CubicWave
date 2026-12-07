@@ -1,0 +1,39 @@
+piece                    authored mm            nodes  check
+c12_rci_shack_3x6        3000 x 6000 x 3900        65  ok
+c12_rci_cottage_6x6      6000 x 6600 x 4200        73  ok
+c12_rci_loot_house_6x9   6000 x 9000 x 4350        89  ok
+c12_rci_row_house_3x6    3000 x 6000 x 6650       137  ok
+c12_rci_apartment_core_12x12 12000 x 12000 x 7325     249  ok
+c12_rci_shop_6x9         6000 x 9750 x 3700        97  ok
+c12_rci_diner_9x12       9000 x 12900 x 4325      124  ok
+c12_rci_office_floor_12x12 12000 x 12000 x 7425     257  ok
+c12_rci_service_frontage_6x3 6000 x 3200 x 3600        70  ok
+c12_rci_workshop_9x12    9000 x 12200 x 5620      117  ok
+c12_rci_warehouse_12x18  12000 x 18180 x 5725     149  ok
+c12_rci_loading_dock_6x3 9000 x 9000 x 5000        61  ok
+c12_rci_utility_pad_6x6  6000 x 6960 x 3550        75  ok
+c12_rci_silo_service_corner_6x6 6000 x 6000 x 7300        72  ok
+c12_rci_residential      30000 x 27000 x 7325     750  ok
+c12_rci_commercial       28500 x 25950 x 7425     548  ok
+c12_rci_industrial       33000 x 32070 x 7300     474  ok
+
+Khronos glTF-Validator over /var/folders/zq/5kc4fwxs153c7pk8bwy_w8mh0000gn/T/gltf_validate_only_q6mvohnv/:
+  VALID    c12_rci_apartment_core_12x12.glb
+  VALID    c12_rci_commercial.glb
+  VALID    c12_rci_cottage_6x6.glb
+  VALID    c12_rci_diner_9x12.glb
+  VALID    c12_rci_industrial.glb
+  VALID    c12_rci_loading_dock_6x3.glb
+  VALID    c12_rci_loot_house_6x9.glb
+  VALID    c12_rci_office_floor_12x12.glb
+  VALID    c12_rci_residential.glb
+  VALID    c12_rci_row_house_3x6.glb
+  VALID    c12_rci_service_frontage_6x3.glb
+  VALID    c12_rci_shack_3x6.glb
+  VALID    c12_rci_shop_6x9.glb
+  VALID    c12_rci_silo_service_corner_6x6.glb
+  VALID    c12_rci_utility_pad_6x6.glb
+  VALID    c12_rci_warehouse_12x18.glb
+  VALID    c12_rci_workshop_9x12.glb
+
+PASS all 17 pieces: authored dims exact, world dims in metres proven from the files, floors at 0, scale-free nodes, clean names, dual KHR layers, joints exported, Khronos validator VALID

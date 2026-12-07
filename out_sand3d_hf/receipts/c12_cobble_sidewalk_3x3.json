@@ -1,0 +1,60 @@
+{
+  "id": "c12_cobble_sidewalk_3x3",
+  "prompt": "C12 3000x3000x150 mm square heritage paver sidewalk tile seated at z=0 (curb facing +X): 500 mm chamfered `rock` (#928e86) curb blocks along +X beside recessed grid-scored warm `rock` (#7b7770) flag pavers.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_3x3.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_3x3.glb",
+  "glb_sha256": "47d3e2cea75f377e839cf1bace2f2d121a14054ddb4b10e43548005cac841627",
+  "check": {
+    "world_dims_sorted_mm": [
+      150.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      150.0,
+      3000.0
+    ],
+    "tris": 898,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 428,
+      "elapsed_sec": 7.75,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_3x3.py\", line 15, in build\n    curb = s3d.cut(curb, s3d.at(s3d.box(\"chamfer_cut\", 560, 3200, 180), x=1250))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'curb' away \u2014 nothing would be left"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 785,
+      "elapsed_sec": 14.18,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_cobble_sidewalk_3x3.py\", line 18, in build\n    s3d.chamfer(curb, 10, \"top side\", \"side\")\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 1158, in chamfer\n    base = d if d2 is None else min(d, d2)   # cut equal first, as far as both faces allow\n                                ~~~^^^^^^^\nTypeError: '<' not supported between instances of 'str' and 'int'"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 522,
+      "elapsed_sec": 9.47,
+      "tok_per_sec": 55.1,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

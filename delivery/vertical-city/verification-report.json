@@ -1,0 +1,459 @@
+{
+  "workOrder": "WO-C12-029",
+  "verifiedAt": "2026-12-02T02:18:43.714Z",
+  "recipePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/vertical-city.json",
+  "recipeSha256": "7ea4418a9ceec30fb30de5f0546787477b4a5cea539a18fde2052caa3184ce6a",
+  "totalVerificationMs": 30589.968667,
+  "rapierVersion": "0.19.2",
+  "fixedStepSeconds": 0.008333333333333333,
+  "loadCycles": {
+    "status": "run",
+    "stableResources": true,
+    "stablePhysics": true,
+    "cycles": [
+      {
+        "cycle": 0,
+        "status": "run",
+        "loadMs": 250.91720799999985,
+        "counts": {
+          "authoredModules": 621,
+          "rciLots": 4,
+          "instances": 625,
+          "uniqueGlbs": 54,
+          "meshes": 4633,
+          "bodies": 3237,
+          "colliders": 4411,
+          "joints": 118
+        },
+        "resources": {
+          "geometries": 1058,
+          "materials": 214,
+          "textures": 0
+        },
+        "disposed": {
+          "bodies": 0,
+          "colliders": 0,
+          "joints": 0
+        }
+      },
+      {
+        "cycle": 1,
+        "status": "run",
+        "loadMs": 140.68037500000014,
+        "counts": {
+          "authoredModules": 621,
+          "rciLots": 4,
+          "instances": 625,
+          "uniqueGlbs": 54,
+          "meshes": 4633,
+          "bodies": 3237,
+          "colliders": 4411,
+          "joints": 118
+        },
+        "resources": {
+          "geometries": 1058,
+          "materials": 214,
+          "textures": 0
+        },
+        "disposed": {
+          "bodies": 0,
+          "colliders": 0,
+          "joints": 0
+        }
+      },
+      {
+        "cycle": 2,
+        "status": "run",
+        "loadMs": 132.82504100000006,
+        "counts": {
+          "authoredModules": 621,
+          "rciLots": 4,
+          "instances": 625,
+          "uniqueGlbs": 54,
+          "meshes": 4633,
+          "bodies": 3237,
+          "colliders": 4411,
+          "joints": 118
+        },
+        "resources": {
+          "geometries": 1058,
+          "materials": 214,
+          "textures": 0
+        },
+        "disposed": {
+          "bodies": 0,
+          "colliders": 0,
+          "joints": 0
+        }
+      }
+    ]
+  },
+  "elevators": [
+    {
+      "id": "tower-elevator",
+      "status": "run",
+      "visitedFloors": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "maxFloorErrorM": 0.014923691749572754,
+      "maxRiderErrorM": 0.048876821994781494,
+      "maxUnsafeMovingFrames": 0
+    },
+    {
+      "id": "hotel-elevator",
+      "status": "run",
+      "visitedFloors": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "maxFloorErrorM": 0.014818310737609863,
+      "maxRiderErrorM": 0.048809826374053955,
+      "maxUnsafeMovingFrames": 0
+    }
+  ],
+  "escalators": [
+    {
+      "id": "tower-escalator",
+      "status": "run",
+      "upCompleted": true,
+      "downCompleted": true,
+      "maxSupportErrorM": 0.05465489454074479,
+      "supportRayHits": 3
+    },
+    {
+      "id": "hotel-escalator",
+      "status": "run",
+      "upCompleted": true,
+      "downCompleted": true,
+      "maxSupportErrorM": 0.054641972253757665,
+      "supportRayHits": 3
+    }
+  ],
+  "hotelEntrance": {
+    "id": "hotel-covered-arrival",
+    "status": "run",
+    "opened": true,
+    "closedAfterDeparture": true,
+    "maxLeftTravelM": 1.1499259948730476,
+    "maxRightTravelM": 1.1499259948730476
+  },
+  "curtains": [
+    {
+      "id": "guest-floor-0002",
+      "status": "run",
+      "joints": [
+        "curtain_blackout_left",
+        "curtain_blackout_right"
+      ],
+      "maxOpenErrorM": 9.536743159621608e-7,
+      "maxHalfErrorM": 0.00000553131103475657,
+      "maxClosedErrorM": 5.722045894884786e-7
+    },
+    {
+      "id": "guest-floor-0005",
+      "status": "run",
+      "joints": [
+        "curtain_blackout_left",
+        "curtain_blackout_right"
+      ],
+      "maxOpenErrorM": 9.536743177385176e-7,
+      "maxHalfErrorM": 0.000037956237794345427,
+      "maxClosedErrorM": 5.722045912648355e-7
+    },
+    {
+      "id": "guest-floor-0008",
+      "status": "run",
+      "joints": [
+        "curtain_sheer_left",
+        "curtain_sheer_right"
+      ],
+      "maxOpenErrorM": 3.814697273618606e-7,
+      "maxHalfErrorM": 0.000037002563477939177,
+      "maxClosedErrorM": 7.629394538355427e-7
+    },
+    {
+      "id": "guest-floor-0011",
+      "status": "run",
+      "joints": [
+        "curtain_blackout_left",
+        "curtain_blackout_right"
+      ],
+      "maxOpenErrorM": 5.722045890443894e-7,
+      "maxHalfErrorM": 0.00000553131103475657,
+      "maxClosedErrorM": 5.722045894884786e-7
+    },
+    {
+      "id": "guest-floor-0014",
+      "status": "run",
+      "joints": [
+        "curtain_sheer_left",
+        "curtain_sheer_right"
+      ],
+      "maxOpenErrorM": 3.814697273618606e-7,
+      "maxHalfErrorM": 0.00003700256347616282,
+      "maxClosedErrorM": 7.629394538355427e-7
+    },
+    {
+      "id": "guest-floor-0017",
+      "status": "run",
+      "joints": [
+        "curtain_blackout_left",
+        "curtain_blackout_right"
+      ],
+      "maxOpenErrorM": 3.814697273618606e-7,
+      "maxHalfErrorM": 0.000037002563477939177,
+      "maxClosedErrorM": 7.629394538355427e-7
+    }
+  ],
+  "traversal": [
+    {
+      "id": "hotel-covered-arrival",
+      "status": "run",
+      "completedWaypoints": 8,
+      "totalWaypoints": 8,
+      "maxVerticalErrorM": 0.05112328529357901,
+      "elapsedSimSeconds": 24.12499999999927,
+      "openedDoorJoints": [],
+      "entranceOpened": true,
+      "finalPosition": [
+        28.4749813079834,
+        0.8988147974014282,
+        18.278076171875
+      ]
+    },
+    {
+      "id": "court-road-access",
+      "status": "run",
+      "completedWaypoints": 3,
+      "totalWaypoints": 3,
+      "maxVerticalErrorM": 0.006386670589446974,
+      "elapsedSimSeconds": 7.98333333333352,
+      "openedDoorJoints": [],
+      "finalPosition": [
+        18,
+        0.8191961646080017,
+        -17.72659683227539
+      ]
+    },
+    {
+      "id": "guest-room-101",
+      "status": "run",
+      "completedWaypoints": 3,
+      "totalWaypoints": 3,
+      "maxVerticalErrorM": 0.0006033420562747693,
+      "elapsedSimSeconds": 8.283333333333504,
+      "openedDoorJoints": [
+        "hotel_room_entry"
+      ],
+      "maxDoorErrorRad": 2.0038173476066845e-7,
+      "finalPosition": [
+        10.199999809265137,
+        3.8993966579437256,
+        26.17633819580078
+      ]
+    },
+    {
+      "id": "guest-room-102",
+      "status": "run",
+      "completedWaypoints": 3,
+      "totalWaypoints": 3,
+      "maxVerticalErrorM": 0.0006033420562747693,
+      "elapsedSimSeconds": 8.283333333333504,
+      "openedDoorJoints": [
+        "hotel_room_entry"
+      ],
+      "maxDoorErrorRad": 2.0038173476066845e-7,
+      "finalPosition": [
+        16.200000762939453,
+        3.8993966579437256,
+        26.17633819580078
+      ]
+    },
+    {
+      "id": "guest-room-103",
+      "status": "run",
+      "completedWaypoints": 3,
+      "totalWaypoints": 3,
+      "maxVerticalErrorM": 0.0006033420562747693,
+      "elapsedSimSeconds": 8.283333333333504,
+      "openedDoorJoints": [
+        "hotel_room_entry"
+      ],
+      "maxDoorErrorRad": 0.0000017967607979230138,
+      "finalPosition": [
+        22.200000762939453,
+        3.8993966579437256,
+        26.17633819580078
+      ]
+    },
+    {
+      "id": "guest-room-104",
+      "status": "run",
+      "completedWaypoints": 3,
+      "totalWaypoints": 3,
+      "maxVerticalErrorM": 0.0006033420562747693,
+      "elapsedSimSeconds": 8.283333333333504,
+      "openedDoorJoints": [
+        "hotel_room_entry"
+      ],
+      "maxDoorErrorRad": 1.1249143883063084e-7,
+      "finalPosition": [
+        13.800000190734863,
+        3.8993966579437256,
+        9.823654174804688
+      ]
+    },
+    {
+      "id": "guest-room-105",
+      "status": "run",
+      "completedWaypoints": 3,
+      "totalWaypoints": 3,
+      "maxVerticalErrorM": 0.0006033420562747693,
+      "elapsedSimSeconds": 8.283333333333504,
+      "openedDoorJoints": [
+        "hotel_room_entry"
+      ],
+      "maxDoorErrorRad": 0.0000018846510292380714,
+      "finalPosition": [
+        19.799999237060547,
+        3.8993966579437256,
+        9.823655128479004
+      ]
+    },
+    {
+      "id": "guest-room-106",
+      "status": "run",
+      "completedWaypoints": 3,
+      "totalWaypoints": 3,
+      "maxVerticalErrorM": 0.0006033420562747693,
+      "elapsedSimSeconds": 8.283333333333504,
+      "openedDoorJoints": [
+        "hotel_room_entry"
+      ],
+      "maxDoorErrorRad": 0.0000021336146847072968,
+      "finalPosition": [
+        25.799999237060547,
+        3.8993966579437256,
+        9.823655128479004
+      ]
+    },
+    {
+      "id": "tower-roof-stair-route",
+      "status": "run",
+      "completedWaypoints": 146,
+      "totalWaypoints": 146,
+      "maxVerticalErrorM": 0.49999995231628436,
+      "elapsedSimSeconds": 86.22500000001469,
+      "openedDoorJoints": [
+        "roof_access_door"
+      ],
+      "maxDoorErrorRad": 2.460113601721048e-8,
+      "highestStoreyReached": 12,
+      "finalPosition": [
+        -17.526573181152344,
+        37.093597412109375,
+        12.566634178161621
+      ]
+    },
+    {
+      "id": "lot-000-interior",
+      "status": "run",
+      "completedWaypoints": 4,
+      "totalWaypoints": 4,
+      "maxVerticalErrorM": 0.001123332977294833,
+      "elapsedSimSeconds": 12.38333333333327,
+      "openedDoorJoints": [
+        "loot_house_6x9_front_door_hinge",
+        "loot_house_6x9_bedroom_door_hinge"
+      ],
+      "maxDoorErrorRad": 0.00001655985597692755,
+      "finalPosition": [
+        -65.19999694824219,
+        0.8988766670227051,
+        -6.276941776275635
+      ]
+    },
+    {
+      "id": "lot-001-interior",
+      "status": "run",
+      "completedWaypoints": 4,
+      "totalWaypoints": 4,
+      "maxVerticalErrorM": 0.0011233925819396084,
+      "elapsedSimSeconds": 12.99166666666657,
+      "openedDoorJoints": [
+        "office_floor_12x12_front_door_hinge",
+        "office_floor_12x12_reception_door_hinge"
+      ],
+      "maxDoorErrorRad": 1.1249143883063084e-7,
+      "finalPosition": [
+        -51.5,
+        0.8988767862319946,
+        -8.277531623840332
+      ]
+    },
+    {
+      "id": "lot-002-interior",
+      "status": "run",
+      "completedWaypoints": 4,
+      "totalWaypoints": 4,
+      "maxVerticalErrorM": 0.0011232733726500577,
+      "elapsedSimSeconds": 10.51666666666671,
+      "openedDoorJoints": [
+        "service_frontage_6x3_front_door_hinge",
+        "service_frontage_6x3_service_inner_door_hinge"
+      ],
+      "maxDoorErrorRad": 0.000007874837549826097,
+      "finalPosition": [
+        -45.92155456542969,
+        0.8988767862319946,
+        -5.507882118225098
+      ]
+    },
+    {
+      "id": "lot-003-interior",
+      "status": "run",
+      "completedWaypoints": 4,
+      "totalWaypoints": 4,
+      "maxVerticalErrorM": 0.0011232733726500577,
+      "elapsedSimSeconds": 10.51666666666671,
+      "openedDoorJoints": [
+        "service_frontage_6x3_front_door_hinge",
+        "service_frontage_6x3_service_inner_door_hinge"
+      ],
+      "maxDoorErrorRad": 0.000007874837549826097,
+      "finalPosition": [
+        -37.92155456542969,
+        0.8988767862319946,
+        -5.507882118225098
+      ]
+    }
+  ],
+  "completedContent": {
+    "roofAccess": {
+      "status": "run",
+      "highestStoreyReached": 12,
+      "waypoints": 146
+    },
+    "guestRooms": {
+      "status": "run",
+      "routes": 6
+    },
+    "curtains": {
+      "status": "run",
+      "packs": 6,
+      "joints": 12
+    },
+    "rciInteriors": {
+      "status": "run",
+      "routes": 4
+    }
+  },
+  "staticOnly": [],
+  "notRun": [],
+  "overall": "passed"
+}

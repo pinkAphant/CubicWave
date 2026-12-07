@@ -1,0 +1,5 @@
+[
+  {"id":"c12_bridge_creek_abutment_6x3","family":"c12_bridge_creek","out":"c12_bridge_creek_abutment_6x3.glb","dims_mm":[6000,3000,3000],"joints":[],"colliderMode":"box","socketType":"bridge_abutment","tri_budget":300,"placementClass":"c12","materialLanguage":"timber-stone","ok":true},
+  {"id":"c12_bridge_creek_approach_6x1500","family":"c12_bridge_creek","out":"c12_bridge_creek_approach_6x1500.glb","dims_mm":[4500,1500,520],"joints":[],"colliderMode":"trimesh","socketType":"road","tri_budget":900,"placementClass":"c12","roadTopMm":400,"sidewalkTopMm":400,"roadCenterline":{"axis":"+Y","crownMm":400,"consumer":"@khr3/roads"},"ok":true},
+  {"id":"c12_bridge_river_approach_6x6","family":"c12_bridge_river","out":"c12_bridge_river_approach_6x6.glb","dims_mm":[4500,6000,520],"joints":[],"colliderMode":"trimesh","socketType":"road","tri_budget":1300,"placementClass":"c12","roadTopMm":400,"sidewalkTopMm":400,"roadCenterline":{"axis":"+Y","crownMm":400,"consumer":"@khr3/roads"},"ok":true}
+]

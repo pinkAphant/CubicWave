@@ -1,0 +1,32 @@
+{
+  "schema": "cubicwave.visual-assembly-run/v1",
+  "scenePrograms": 1,
+  "assemblyGlbs": 6,
+  "previewPngs": 19,
+  "centralIntegration": {
+    "status": "reported by central integration for the merged 33 marine/bridge assets",
+    "buildAndKhronos": "PASS 33/33; Khronos VALID 33/33",
+    "c12Gate": "PASS 33/33"
+  },
+  "sourceAudits": {
+    "WO-C12-014": "PASS",
+    "WO-C12-017": "PASS",
+    "WO-C12-018": "PASS creek and river",
+    "WO-C12-019": "PASS"
+  },
+  "contractTests": "PASS 5/5; pre-fix RED receipt retained",
+  "changedModuleBuildAndCheck": "PASS 2/2; exact dimensions, zero floor, dual KHR layers",
+  "changedModuleC12Gate": "PASS 2/2",
+  "regeneratedSharedGlbs": [
+    "c12_bridge_pylon_brace_6x3.glb",
+    "c12_drawbridge_leaf_3x6.glb",
+    "c12_drawbridge_crossing.glb"
+  ],
+  "runtimeGaps": [
+    "No live car or player traversal is claimed; traversal rows are analytic source/geometry checks.",
+    "No KHR3 runtime reload, joint-drive, collision, resource-stability, or controller interlock test is claimed.",
+    "Assembly GLBs are visual compositions of shipped modules, not replacements for the bounded module GLBs."
+  ],
+  "remainingFailures": [],
+  "khronos": "VALID 9/9 regenerated assembly/shared GLBs; 0 errors and 0 warnings in dedicated receipts"
+}

@@ -1,0 +1,14 @@
+== veh_derby_viking_keg_1p (c12_derby, out veh_derby_viking_keg_1p.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -656.000,  -820.000) mm -> x (-656)  [err 1.81e-05 mm], z (-820)  [err 7.15e-06 mm]
+     ( -656.000,   820.000) mm -> x (-656)  [err 1.81e-05 mm], z (820)  [err 7.15e-06 mm]
+     ( -564.000,  -820.000) mm -> x (-564)  [err 1.05e-05 mm], z (-820)  [err 7.15e-06 mm]
+     ( -564.000,   820.000) mm -> x (-564)  [err 1.05e-05 mm], z (820)  [err 7.15e-06 mm]
+     (  564.000,  -820.000) mm -> x (564)  [err 1.05e-05 mm], z (-820)  [err 7.15e-06 mm]
+     (  564.000,   820.000) mm -> x (564)  [err 1.05e-05 mm], z (820)  [err 7.15e-06 mm]
+     (  656.000,  -820.000) mm -> x (656)  [err 1.81e-05 mm], z (-820)  [err 7.15e-06 mm]
+     (  656.000,   820.000) mm -> x (656)  [err 1.81e-05 mm], z (820)  [err 7.15e-06 mm]
+   C12 GATE: PASS

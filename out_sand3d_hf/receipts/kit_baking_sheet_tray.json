@@ -1,0 +1,43 @@
+{
+  "id": "kit_baking_sheet_tray",
+  "prompt": "Rimmed aluminium (#CFD4DA) rectangular baking sheet pan (420 x 300 x 24 mm): solid 12 mm thick base slab at z=0 surrounded by four 14 mm wide x 12 mm high perimeter rim rails with chamfered outer corners and subtle recessed interior.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "roof_flat_3x3",
+    "ss_ceiling_tile"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_baking_sheet_tray.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\kit_baking_sheet_tray.glb",
+  "glb_sha256": "2886060d92f76f9ffeda671a3152c1b4722385cdbde124164d971d257dc7ca96",
+  "check": {
+    "world_dims_sorted_mm": [
+      24.0,
+      300.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      24.0,
+      300.0
+    ],
+    "tris": 188,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_baking_sheet_tray.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 395,
+      "elapsed_sec": 7.47,
+      "tok_per_sec": 52.9,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

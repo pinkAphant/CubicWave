@@ -1,0 +1,21 @@
+== c12_rci_commercial (rci_scene, out c12_rci_commercial.glb)
+   manifest: PASS
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-13500.000, -7600.000) mm -> x (-13500)  [err 0.00e+00 mm], z (-7600)  [err 1.82e-12 mm]
+     (-13500.000, -4600.000) mm -> x (-13500)  [err 0.00e+00 mm], z (-4600)  [err 1.82e-12 mm]
+     (-13500.000,  1125.000) mm -> x (-13500)  [err 0.00e+00 mm], z (1125)  [err 0.00e+00 mm]
+     (-13500.000, 10125.000) mm -> x (-13500)  [err 0.00e+00 mm], z (10125)  [err 0.00e+00 mm]
+     (-7500.000, -7600.000) mm -> x (-7500)  [err 0.00e+00 mm], z (-7600)  [err 1.82e-12 mm]
+     (-7500.000, -4600.000) mm -> x (-7500)  [err 0.00e+00 mm], z (-4600)  [err 1.82e-12 mm]
+     (-7500.000,  1125.000) mm -> x (-7500)  [err 0.00e+00 mm], z (1125)  [err 0.00e+00 mm]
+     (-7500.000, 10125.000) mm -> x (-7500)  [err 0.00e+00 mm], z (10125)  [err 0.00e+00 mm]
+     (-4500.000,  -450.000) mm -> x (-4500)  [err 0.00e+00 mm], z (-450)  [err 1.71e-13 mm]
+     (-4500.000, 11550.000) mm -> x (-4500)  [err 0.00e+00 mm], z (11550)  [err 0.00e+00 mm]
+     ( 3000.000, -13500.000) mm -> x (3000)  [err 0.00e+00 mm], z (-13500)  [err 0.00e+00 mm]
+     ( 3000.000, -1500.000) mm -> x (3000)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     ( 4500.000,  -450.000) mm -> x (4500)  [err 0.00e+00 mm], z (-450)  [err 1.71e-13 mm]
+     ( 4500.000, 11550.000) mm -> x (4500)  [err 0.00e+00 mm], z (11550)  [err 0.00e+00 mm]
+     (15000.000, -13500.000) mm -> x (15000)  [err 0.00e+00 mm], z (-13500)  [err 0.00e+00 mm]
+     (15000.000, -1500.000) mm -> x (15000)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+   C12 GATE: PASS

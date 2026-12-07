@@ -1,0 +1,25 @@
+== c12_tower_interior_utility_3x3 (c12_tower_interior, out c12_tower_interior_utility_3x3.glb)
+   manifest: PASS
+   footprint: 20 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  1400.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     (-1500.000,  1500.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+     (-1250.000, -1200.000) mm -> x (-1250)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]
+     (-1250.000,  -600.000) mm -> x (-1250)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]
+     ( -550.000, -1200.000) mm -> x (-550)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]
+     ( -550.000,  -600.000) mm -> x (-550)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]
+     ( -450.000,  1400.000) mm -> x (-450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     ( -450.000,  1500.000) mm -> x (-450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+     ( -350.000, -1200.000) mm -> x (-350)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]
+     ( -350.000,  -600.000) mm -> x (-350)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]
+     (  350.000, -1200.000) mm -> x (350)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]
+     (  350.000,  -600.000) mm -> x (350)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]
+     (  450.000,  1400.000) mm -> x (450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     (  450.000,  1500.000) mm -> x (450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+     (  550.000, -1200.000) mm -> x (550)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]
+     (  550.000,  -600.000) mm -> x (550)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]
+     ( 1250.000, -1200.000) mm -> x (1250)  [err 5.96e-06 mm], z (-1200)  [err 1.19e-05 mm]
+     ( 1250.000,  -600.000) mm -> x (1250)  [err 5.96e-06 mm], z (-600)  [err 1.19e-05 mm]
+     ( 1500.000,  1400.000) mm -> x (1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     ( 1500.000,  1500.000) mm -> x (1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+   C12 GATE: PASS

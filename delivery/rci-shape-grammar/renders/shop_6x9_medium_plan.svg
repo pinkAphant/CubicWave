@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="706.7" height="1020.0" viewBox="0 0 706.7 1020.0">
+<rect width="100%" height="100%" fill="#f7f5ef"/>
+<text x="100" y="35" font-family="sans-serif" font-size="22" font-weight="700">c12_rci_shop_6x9_medium</text>
+<text x="100" y="58" font-family="sans-serif" font-size="13">Exact source plan · dimensions in mm · not a GLB render</text>
+<g transform="translate(353.333,480.000) scale(0.084444)">
+<rect x="-3000.0" y="-4500.0" width="6000.0" height="9000.0" fill="#e4e0d7" stroke="#17242b" stroke-width="45"/>
+<rect x="-2250.0" y="0" width="900.0" height="4500.0" fill="#5ca9d6" stroke="none" opacity="0.18"/>
+<rect x="-2250.0" y="-4500.0" width="900.0" height="4500.0" fill="#5ca9d6" stroke="none" opacity="0.18"/>
+<rect x="-3000.0" y="-2050.0" width="6000.0" height="100.0" fill="#4c5154" stroke="none" />
+<rect x="600.0" y="2200.0" width="1800.0" height="600.0" fill="#6d817b" stroke="#263238" opacity="0.82" stroke-width="15"/>
+<text x="1500.0" y="2500.0" text-anchor="middle" font-family="sans-serif" font-size="150" fill="#fff">counter</text>
+<rect x="1300.0" y="-3650.0" width="1000.0" height="500.0" fill="#b87c4d" stroke="#263238" opacity="0.82" stroke-width="15"/>
+<text x="1800.0" y="-3400.0" text-anchor="middle" font-family="sans-serif" font-size="150" fill="#fff">cabinet</text>
+<rect x="-1350.0" y="250.0" width="1200.0" height="350.0" fill="#b87c4d" stroke="#263238" opacity="0.82" stroke-width="15"/>
+<text x="-750.0" y="425.0" text-anchor="middle" font-family="sans-serif" font-size="150" fill="#fff">shelf</text>
+<rect x="1600.0" y="-675.0" width="1200.0" height="350.0" fill="#b87c4d" stroke="#263238" opacity="0.82" stroke-width="15"/>
+<text x="2200.0" y="-500.0" text-anchor="middle" font-family="sans-serif" font-size="150" fill="#fff">shelf</text>
+<circle cx="-1800" cy="4500.0" r="130" fill="#2c8b62" stroke="#fff" stroke-width="35"/>
+<text x="-1620" y="4320.0" font-family="sans-serif" font-size="150" fill="#174b37">front_door</text>
+<circle cx="-1800" cy="-4500.0" r="130" fill="#2c8b62" stroke="#fff" stroke-width="35"/>
+<text x="-1620" y="-4680.0" font-family="sans-serif" font-size="150" fill="#174b37">rear_service_door</text>
+</g>
+<text x="100" y="995.0" font-family="sans-serif" font-size="13">Blue: pedestrian routes · orange: vehicle approach · purple: stair · green circles: articulated access</text>
+</svg>

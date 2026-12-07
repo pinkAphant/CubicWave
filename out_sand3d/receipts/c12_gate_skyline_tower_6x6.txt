@@ -1,0 +1,10 @@
+== skyline_tower_6x6 (dreamcast_tower, out skyline_tower_6x6.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 4 unique verts at y <= -0.0004 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-2980.000, -2980.000) mm -> x (-2980)  [err 1.91e-05 mm], z (-2980)  [err 1.91e-05 mm]
+     (-2980.000,  2980.000) mm -> x (-2980)  [err 1.91e-05 mm], z (2980)  [err 1.91e-05 mm]
+     ( 2980.000, -2980.000) mm -> x (2980)  [err 1.91e-05 mm], z (-2980)  [err 1.91e-05 mm]
+     ( 2980.000,  2980.000) mm -> x (2980)  [err 1.91e-05 mm], z (2980)  [err 1.91e-05 mm]
+   C12 GATE: PASS

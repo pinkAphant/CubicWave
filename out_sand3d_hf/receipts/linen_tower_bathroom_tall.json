@@ -1,0 +1,71 @@
+{
+  "id": "linen_tower_bathroom_tall",
+  "prompt": "Tall narrow bathroom linen tower cabinet 420x360x1840mm, front at -Y, floor z=0. Painted crisp white birch carcass (birch #EFECE6) with 80mm plinth and chamfered crown: upper tall towel cabinet (z=1020..1780mm, clear 376x320x740mm w/ 2 shelves giving 235mm clear bays) via s3d.joint('door_upper', du, kind='revolute', axis='-Z', range=(0, 105)); mid-height sliding drawer (z=820..1000mm) via s3d.joint('drawer_mid', dm, kind='prismatic', axis='-Y', range=(0, 260)); lower hamper/cleaner cabinet (z=90..800mm, clear 376x320x690mm w/ 1 shelf) via s3d.joint('door_lower', dl, kind='revolute', axis='-Z', range=(0, 105)), all with chrome knobs (chrome #CFD6DD).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "prop_filing_cabinet",
+    "wall_shoji_sliding_door"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\linen_tower_bathroom_tall.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      360.0,
+      420.0,
+      1840.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      1840.0,
+      360.0
+    ],
+    "tris": 652,
+    "nodes": 7,
+    "joints": [
+      "door_lower",
+      "door_upper",
+      "drawer_mid"
+    ],
+    "physics_joints": 3,
+    "preview_png": null,
+    "problems": [
+      "completely occluded/buried mesh(es) (place outside host volume): ['knob_upper buried inside door_upper']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1549,
+      "elapsed_sec": 29.24,
+      "tok_per_sec": 53.0,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['knob_mid buried inside drawer_mid']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1505,
+      "elapsed_sec": 28.02,
+      "tok_per_sec": 53.7,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\linen_tower_bathroom_tall.py\", line 78, in build\n    body = cabinet(\"body\")\n  File \"D:\\CubicWave\\out_sand3d_hf\\linen_tower_bathroom_tall.py\", line 53, in cabinet\n    body = s3d.join(body, du)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 545, in join\n    refuse_using_up(others, \"join\")\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\joints.py\", line 625, in refuse_using_up\n    raise ValueError(f\"{verb}: {_name(tool)!r} moves by its joint {found[0]['name']!r}: {verb} would use it \"\n                     f\"up, and the joint with it (a copy carries its joints too) \u2014 make the tool from a part \"\n                     f\"that does not move; s3d.seat(host, part) cuts the cavity and leaves the part as it is\")\nValueError: join: 'door_upper' moves by its joint 'door_upper': join would use it up, and the joint with it (a copy carries its joints too) \u2014 make the tool from a part that does not move; s3d.seat(host, part) cuts the cavity and leaves the part as it is"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1755,
+      "elapsed_sec": 32.75,
+      "tok_per_sec": 53.6,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['knob_upper buried inside door_upper']"
+      ]
+    }
+  ]
+}

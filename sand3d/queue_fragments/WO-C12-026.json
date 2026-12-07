@@ -1,0 +1,32 @@
+[
+  {
+    "id": "c12_escalator_3x9",
+    "family": "c12_escalator",
+    "out": "c12_escalator_3x9.glb",
+    "dims_mm": [3000, 9000, 4340],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 1800,
+    "ok": true
+  },
+  {
+    "id": "c12_escalator_3x9_landing",
+    "family": "c12_escalator",
+    "out": "c12_escalator_3x9_landing.glb",
+    "dims_mm": [3000, 1901.924, 1340],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "c12_escalator_3x9_balustrade",
+    "family": "c12_escalator",
+    "out": "c12_escalator_3x9_balustrade.glb",
+    "dims_mm": [3000, 5196.152, 4340],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 500,
+    "ok": true
+  }
+]

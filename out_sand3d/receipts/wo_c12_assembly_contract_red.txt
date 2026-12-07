@@ -1,0 +1,112 @@
+test_leaf_has_road_datum_hinge_and_overhead_side_counterweights (__main__.DrawbridgeSourceContract.test_leaf_has_road_datum_hinge_and_overhead_side_counterweights) ... /Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py:234: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+FAIL
+test_pylon_bracing_stays_on_outer_side_planes (__main__.DrawbridgeSourceContract.test_pylon_bracing_stays_on_outer_side_planes) ... FAIL
+test_bounded_module_dimensions_match_both_queues (__main__.SupportStackContract.test_bounded_module_dimensions_match_both_queues) ...
+  test_bounded_module_dimensions_match_both_queues (__main__.SupportStackContract.test_bounded_module_dimensions_match_both_queues) (asset='c12_drawbridge_leaf_3x6') ... FAIL
+  test_bounded_module_dimensions_match_both_queues (__main__.SupportStackContract.test_bounded_module_dimensions_match_both_queues) (asset='c12_bridge_pylon_brace_6x3') ... FAIL
+test_bridge_core_support_stack_has_exact_contacts (__main__.SupportStackContract.test_bridge_core_support_stack_has_exact_contacts) ... FAIL
+test_river_support_stack_has_exact_contacts (__main__.SupportStackContract.test_river_support_stack_has_exact_contacts) ... FAIL
+
+======================================================================
+FAIL: test_leaf_has_road_datum_hinge_and_overhead_side_counterweights (__main__.DrawbridgeSourceContract.test_leaf_has_road_datum_hinge_and_overhead_side_counterweights)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 131, in test_leaf_has_road_datum_hinge_and_overhead_side_counterweights
+    self.assertEqual(mesh_bounds_mm(root), [[-2375, -3500, 0], [2375, 3500, 6000]])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ([-2375.0, -3500.0, 0.0], [2375.0, 3500.0, 2400.0]) != [[-2375, -3500, 0], [2375, 3500, 6000]]
+
+======================================================================
+FAIL: test_pylon_bracing_stays_on_outer_side_planes (__main__.DrawbridgeSourceContract.test_pylon_bracing_stays_on_outer_side_planes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 155, in test_pylon_bracing_stays_on_outer_side_planes
+    self.assertEqual(mesh_bounds_mm(root), [[-3000, -1500, 0], [3000, 1500, 3000]])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ([-3000.0, -200.0, 0.0], [3000.0, 200.0, 3000.0]) != [[-3000, -1500, 0], [3000, 1500, 3000]]
+
+======================================================================
+FAIL: test_bounded_module_dimensions_match_both_queues (__main__.SupportStackContract.test_bounded_module_dimensions_match_both_queues) (asset='c12_drawbridge_leaf_3x6')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 120, in test_bounded_module_dimensions_match_both_queues
+    self.assertEqual(queue_entry("sand3d/queue.json", asset)["dims_mm"], dims)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [4750, 7000, 2400] != [4750, 7000, 6000]
+
+First differing element 2:
+2400
+6000
+
+- [4750, 7000, 2400]
+?              ^^
+
++ [4750, 7000, 6000]
+?              ^^
+
+
+======================================================================
+FAIL: test_bounded_module_dimensions_match_both_queues (__main__.SupportStackContract.test_bounded_module_dimensions_match_both_queues) (asset='c12_bridge_pylon_brace_6x3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 120, in test_bounded_module_dimensions_match_both_queues
+    self.assertEqual(queue_entry("sand3d/queue.json", asset)["dims_mm"], dims)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [6000, 400, 3000] != [6000, 3000, 3000]
+
+First differing element 1:
+400
+3000
+
+- [6000, 400, 3000]
+?        ^
+
++ [6000, 3000, 3000]
+?        ^^
+
+
+======================================================================
+FAIL: test_bridge_core_support_stack_has_exact_contacts (__main__.SupportStackContract.test_bridge_core_support_stack_has_exact_contacts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 86, in test_bridge_core_support_stack_has_exact_contacts
+    self.assert_support_stack(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        support["cap"]["positionMm"][1],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [row["positionMm"][1] for row in support["pierCourses"]],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [row["positionMm"][1] for row in support["bearings"]],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 76, in assert_support_stack
+    self.assertEqual(cap_top, -200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: 0 != -200
+
+======================================================================
+FAIL: test_river_support_stack_has_exact_contacts (__main__.SupportStackContract.test_river_support_stack_has_exact_contacts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 97, in test_river_support_stack_has_exact_contacts
+    self.assert_support_stack(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        by_asset["c12_bridge_pile_cap_6x3"][0],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        by_asset["c12_bridge_pier_3x3"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        by_asset["c12_bridge_bearing_750"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/nate/Documents/GitHub/CubicWave/delivery/bridge-core/assembly_contract_test.py", line 76, in assert_support_stack
+    self.assertEqual(cap_top, -200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: 0 != -200
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.138s
+
+FAILED (failures=6)

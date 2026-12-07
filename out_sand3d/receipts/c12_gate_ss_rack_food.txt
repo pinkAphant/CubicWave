@@ -1,0 +1,22 @@
+== ss_rack_food (station_props, out ss_rack_food_0.6x0.4x1.8.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -300.000,  -200.000) mm -> x (-300)  [err 1.19e-05 mm], z (-200)  [err 2.98e-06 mm]
+     ( -300.000,  -140.000) mm -> x (-300)  [err 1.19e-05 mm], z (-140)  [err 5.96e-07 mm]
+     ( -300.000,   140.000) mm -> x (-300)  [err 1.19e-05 mm], z (140)  [err 5.96e-07 mm]
+     ( -300.000,   200.000) mm -> x (-300)  [err 1.19e-05 mm], z (200)  [err 2.98e-06 mm]
+     ( -240.000,  -200.000) mm -> x (-240)  [err 5.36e-06 mm], z (-200)  [err 2.98e-06 mm]
+     ( -240.000,  -140.000) mm -> x (-240)  [err 5.36e-06 mm], z (-140)  [err 5.96e-07 mm]
+     ( -240.000,   140.000) mm -> x (-240)  [err 5.36e-06 mm], z (140)  [err 5.96e-07 mm]
+     ( -240.000,   200.000) mm -> x (-240)  [err 5.36e-06 mm], z (200)  [err 2.98e-06 mm]
+     (  240.000,  -200.000) mm -> x (240)  [err 5.36e-06 mm], z (-200)  [err 2.98e-06 mm]
+     (  240.000,  -140.000) mm -> x (240)  [err 5.36e-06 mm], z (-140)  [err 5.96e-07 mm]
+     (  240.000,   140.000) mm -> x (240)  [err 5.36e-06 mm], z (140)  [err 5.96e-07 mm]
+     (  240.000,   200.000) mm -> x (240)  [err 5.36e-06 mm], z (200)  [err 2.98e-06 mm]
+     (  300.000,  -200.000) mm -> x (300)  [err 1.19e-05 mm], z (-200)  [err 2.98e-06 mm]
+     (  300.000,  -140.000) mm -> x (300)  [err 1.19e-05 mm], z (-140)  [err 5.96e-07 mm]
+     (  300.000,   140.000) mm -> x (300)  [err 1.19e-05 mm], z (140)  [err 5.96e-07 mm]
+     (  300.000,   200.000) mm -> x (300)  [err 1.19e-05 mm], z (200)  [err 2.98e-06 mm]
+   C12 GATE: PASS

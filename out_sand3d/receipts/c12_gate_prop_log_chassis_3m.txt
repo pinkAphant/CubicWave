@@ -1,0 +1,12 @@
+== prop_log_chassis_3m (c12_forest, out prop_log_chassis_3m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 6 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1480.000,     0.000) mm -> x (-1480)  [err 1.91e-05 mm], z (0)  [err 0.00e+00 mm]
+     (-1050.000,     0.000) mm -> x (-1050)  [err 4.77e-05 mm], z (0)  [err 0.00e+00 mm]
+     ( -870.000,     0.000) mm -> x (-870)  [err 4.77e-06 mm], z (0)  [err 0.00e+00 mm]
+     (  870.000,     0.000) mm -> x (870)  [err 4.77e-06 mm], z (0)  [err 0.00e+00 mm]
+     ( 1050.000,     0.000) mm -> x (1050)  [err 4.77e-05 mm], z (0)  [err 0.00e+00 mm]
+     ( 1480.000,     0.000) mm -> x (1480)  [err 1.91e-05 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

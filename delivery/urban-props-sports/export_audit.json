@@ -1,0 +1,173 @@
+{
+  "workOrder": "WO-C12-027",
+  "pass": true,
+  "errors": [],
+  "modules": [
+    {
+      "id": "urban_light_pole",
+      "file": "urban_light_pole.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 5,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "urban_traffic_signal",
+      "file": "urban_traffic_signal.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 7,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "urban_pedestrian_signal",
+      "file": "urban_pedestrian_signal.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 5,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "urban_utility_cabinet",
+      "file": "urban_utility_cabinet.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 8,
+      "colliders": 3,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "urban_bike_rack",
+      "file": "urban_bike_rack.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 15,
+      "colliders": 15,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "urban_parking_meter",
+      "file": "urban_parking_meter.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 5,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "urban_bollard",
+      "file": "urban_bollard.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 3,
+      "colliders": 3,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "urban_waste_pair",
+      "file": "urban_waste_pair.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 6,
+      "colliders": 4,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "court_strip_3x3",
+      "file": "court_strip_3x3.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 2,
+      "colliders": 1,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "court_strip_3x9",
+      "file": "court_strip_3x9.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 2,
+      "colliders": 1,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "court_hoop_mount_pad_3x3",
+      "file": "court_hoop_mount_pad_3x3.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 5,
+      "colliders": 1,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "court_basketball_hoop",
+      "file": "court_basketball_hoop.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 24,
+      "colliders": 7,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "court_scoreboard",
+      "file": "court_scoreboard.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 6,
+      "colliders": 3,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "court_bench",
+      "file": "court_bench.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 6,
+      "colliders": 6,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "court_fence_3m",
+      "file": "court_fence_3m.glb",
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 13,
+      "colliders": 13,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    }
+  ],
+  "officialKhronosValidator": "PASS: 15/15 VALID, zero errors and zero warnings"
+}

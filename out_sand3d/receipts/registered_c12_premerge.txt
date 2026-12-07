@@ -1,0 +1,159 @@
+c12_gate self-tests (WO-C12-001 acceptance):
+  twelve exact yaw transforms over the crown's six edge mids:
+    yaw  0 (  0 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  1 ( 30 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  2 ( 60 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  3 ( 90 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  4 (120 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  5 (150 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  6 (180 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  7 (210 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  8 (240 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw  9 (270 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw 10 (300 deg): 6 mids -> exact lattice, small coefficients: yes
+    yaw 11 (330 deg): 6 mids -> exact lattice, small coefficients: yes
+  exact six-triangle ring closure (a + b*sqrt(3))/2^k integer arithmetic:
+    tri 0: center (0+0*sqrt(3), 0+0*sqrt(3)) mm  = (0.000, 0.000), yaw 0
+    tri 1: center (1500+0*sqrt(3), 0+500*sqrt(3)) mm  = (1500.000, 866.025), yaw 10
+    tri 2: center (3000+0*sqrt(3), 0+0*sqrt(3)) mm  = (3000.000, 0.000), yaw 8
+    tri 3: center (3000+0*sqrt(3), 0-1000*sqrt(3)) mm  = (3000.000, -1732.051), yaw 6
+    tri 4: center (1500+0*sqrt(3), 0-1500*sqrt(3)) mm  = (1500.000, -2598.076), yaw 4
+    tri 5: center (0+0*sqrt(3), 0-1000*sqrt(3)) mm  = (0.000, -1732.051), yaw 2
+    after 6 snaps: center (0.000000, 0.000000), yaw 0
+    adjacent center spacing: ['1732.051', '1732.051', '1732.051', '1732.051', '1732.051', '1732.051'] mm (expect all 1732.051 = 1000*sqrt(3))
+    zero-drift closure: True
+  canonical proof tools/c12_ring_closure.mjs: zero drift: true
+
+no --only/--all: defaulting to the 7 pieces declaring sockets
+
+== c12_fae_stalk_crown (fae, out c12_fae_stalk_crown.glb)
+   manifest: PASS
+   footprint: 14 unique verts at y <= -0.0001 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-3173.205,   100.000) mm -> x (-6691+2031*sqrt(3))  [err 8.90e-05 mm], z (100)  [err 1.49e-06 mm]
+     (-3000.000,     0.000) mm -> x (-3000)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+     (-1673.206,  2698.076) mm -> x (-511-671*sqrt(3))  [err 1.20e-04 mm], z (3791-631*sqrt(3))  [err 6.93e-05 mm]
+     (-1500.000, -2798.076) mm -> x (-1500)  [err 0.00e+00 mm], z (-3891+631*sqrt(3))  [err 2.60e-05 mm]
+     (-1500.000, -2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     (-1500.000,  2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (1500*sqrt(3))  [err 1.06e-04 mm]
+     (-1500.000,  2798.076) mm -> x (-1500)  [err 0.00e+00 mm], z (3891-631*sqrt(3))  [err 2.60e-05 mm]
+     ( 1500.000, -2798.076) mm -> x (1500)  [err 0.00e+00 mm], z (-3891+631*sqrt(3))  [err 2.60e-05 mm]
+     ( 1500.000, -2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 1500.000,  2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 1500.000,  2798.076) mm -> x (1500)  [err 0.00e+00 mm], z (3891-631*sqrt(3))  [err 2.60e-05 mm]
+     ( 1673.205,  2698.076) mm -> x (1500+100*sqrt(3))  [err 6.27e-05 mm], z (3791-631*sqrt(3))  [err 6.93e-05 mm]
+     ( 3000.000,     0.000) mm -> x (3000)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+     ( 3173.205,   100.000) mm -> x (6691-2031*sqrt(3))  [err 8.90e-05 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS
+
+== c12_fae_cap (fae, out c12_fae_cap.glb)
+   manifest: PASS
+   footprint: 6 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-3000.000,     0.000) mm -> x (-3000)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+     (-1500.000, -2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     (-1500.000,  2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 1500.000, -2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 1500.000,  2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 3000.000,     0.000) mm -> x (3000)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS
+
+== c12_fae_door (fae, out c12_fae_door.glb)
+   manifest: PASS
+   footprint: 28 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -700.000,  -100.000) mm -> x (-700)  [err 2.98e-06 mm], z (-100)  [err 1.49e-06 mm]
+     ( -700.000,   100.000) mm -> x (-700)  [err 2.98e-06 mm], z (100)  [err 1.49e-06 mm]
+     ( -550.000,  -100.000) mm -> x (-550)  [err 2.98e-06 mm], z (-100)  [err 1.49e-06 mm]
+     ( -550.000,   -22.000) mm -> x (-550)  [err 0.00e+00 mm], z (-22)  [err 1.19e-07 mm]
+     ( -550.000,    30.000) mm -> x (-550)  [err 0.00e+00 mm], z (30)  [err 6.71e-07 mm]
+     ( -550.000,   100.000) mm -> x (-550)  [err 2.98e-06 mm], z (100)  [err 1.49e-06 mm]
+     ( -330.000,   -30.000) mm -> x (-330)  [err 1.19e-06 mm], z (-30)  [err 6.71e-07 mm]
+     ( -330.000,   -22.000) mm -> x (-330)  [err 1.19e-06 mm], z (-22)  [err 1.19e-07 mm]
+     ( -330.000,    22.000) mm -> x (-330)  [err 1.19e-06 mm], z (22)  [err 1.19e-07 mm]
+     ( -330.000,    30.000) mm -> x (-330)  [err 1.19e-06 mm], z (30)  [err 6.71e-07 mm]
+     ( -110.000,   -30.000) mm -> x (-110)  [err 2.38e-06 mm], z (-30)  [err 6.71e-07 mm]
+     ( -110.000,   -22.000) mm -> x (-110)  [err 2.38e-06 mm], z (-22)  [err 1.19e-07 mm]
+     ( -110.000,    22.000) mm -> x (-110)  [err 2.38e-06 mm], z (22)  [err 1.19e-07 mm]
+     ( -110.000,    30.000) mm -> x (-110)  [err 2.38e-06 mm], z (30)  [err 6.71e-07 mm]
+     (  110.000,   -30.000) mm -> x (110)  [err 2.62e-05 mm], z (-30)  [err 6.71e-07 mm]
+     (  110.000,   -22.000) mm -> x (110)  [err 2.62e-05 mm], z (-22)  [err 1.19e-07 mm]
+     (  110.000,    22.000) mm -> x (110)  [err 2.62e-05 mm], z (22)  [err 1.19e-07 mm]
+     (  110.000,    30.000) mm -> x (110)  [err 2.62e-05 mm], z (30)  [err 6.71e-07 mm]
+     (  330.000,   -30.000) mm -> x (330)  [err 4.77e-06 mm], z (-30)  [err 6.71e-07 mm]
+     (  330.000,   -22.000) mm -> x (330)  [err 4.77e-06 mm], z (-22)  [err 1.19e-07 mm]
+     (  330.000,    22.000) mm -> x (330)  [err 4.77e-06 mm], z (22)  [err 1.19e-07 mm]
+     (  330.000,    30.000) mm -> x (330)  [err 4.77e-06 mm], z (30)  [err 6.71e-07 mm]
+     (  550.000,  -100.000) mm -> x (550)  [err 2.98e-06 mm], z (-100)  [err 1.49e-06 mm]
+     (  550.000,   -22.000) mm -> x (550)  [err 2.38e-05 mm], z (-22)  [err 1.19e-07 mm]
+     (  550.000,    30.000) mm -> x (550)  [err 2.38e-05 mm], z (30)  [err 6.71e-07 mm]
+     (  550.000,   100.000) mm -> x (550)  [err 2.98e-06 mm], z (100)  [err 1.49e-06 mm]
+     (  700.000,  -100.000) mm -> x (700)  [err 2.98e-06 mm], z (-100)  [err 1.49e-06 mm]
+     (  700.000,   100.000) mm -> x (700)  [err 2.98e-06 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS
+
+== c12_fae_window (fae, out c12_fae_window.glb)
+   manifest: PASS
+   footprint: 4 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -280.000,  -100.000) mm -> x (-280)  [err 1.19e-06 mm], z (-100)  [err 1.49e-06 mm]
+     ( -280.000,   100.000) mm -> x (-280)  [err 1.19e-06 mm], z (100)  [err 1.49e-06 mm]
+     (  280.000,  -100.000) mm -> x (280)  [err 1.19e-06 mm], z (-100)  [err 1.49e-06 mm]
+     (  280.000,   100.000) mm -> x (280)  [err 1.19e-06 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS
+
+== c12_fae_collar (fae, out c12_fae_collar.glb)
+   manifest: PASS
+   footprint: 12 unique verts at y <= -0.0001 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-3000.000,     0.000) mm -> x (-3000)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+     (-2800.000,     0.000) mm -> x (-2800)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+     (-1500.000, -2598.076) mm -> x (-1500)  [err 1.19e-05 mm], z (-3691+631*sqrt(3))  [err 5.84e-05 mm]
+     (-1500.000,  2598.076) mm -> x (-1500)  [err 1.19e-05 mm], z (3691-631*sqrt(3))  [err 5.84e-05 mm]
+     (-1400.000, -2424.871) mm -> x (-1400)  [err 1.19e-05 mm], z (-3691+731*sqrt(3))  [err 1.21e-04 mm]
+     (-1400.000,  2424.871) mm -> x (-1400)  [err 1.19e-05 mm], z (3691-731*sqrt(3))  [err 1.21e-04 mm]
+     ( 1400.000, -2424.871) mm -> x (1400)  [err 1.19e-05 mm], z (-3691+731*sqrt(3))  [err 1.21e-04 mm]
+     ( 1400.000,  2424.871) mm -> x (1400)  [err 1.19e-05 mm], z (3691-731*sqrt(3))  [err 1.21e-04 mm]
+     ( 1500.000, -2598.076) mm -> x (1500)  [err 1.19e-05 mm], z (-3691+631*sqrt(3))  [err 5.84e-05 mm]
+     ( 1500.000,  2598.076) mm -> x (1500)  [err 1.19e-05 mm], z (3691-631*sqrt(3))  [err 5.84e-05 mm]
+     ( 2800.000,     0.000) mm -> x (2800)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+     ( 3000.000,     0.000) mm -> x (3000)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS
+
+== dock_shore_root (marine_docks, out dock_shore_root.glb)
+   manifest: PASS
+   footprint: 12 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1500.000,  1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+     (-1280.000,  1270.000) mm -> x (-1280)  [err 1.79e-06 mm], z (1270)  [err 1.79e-06 mm]
+     (-1280.000,  1430.000) mm -> x (-1280)  [err 1.79e-06 mm], z (1430)  [err 1.79e-06 mm]
+     (-1120.000,  1270.000) mm -> x (-1120)  [err 1.79e-06 mm], z (1270)  [err 1.79e-06 mm]
+     (-1120.000,  1430.000) mm -> x (-1120)  [err 1.79e-06 mm], z (1430)  [err 1.79e-06 mm]
+     ( 1120.000,  1270.000) mm -> x (1120)  [err 1.79e-06 mm], z (1270)  [err 1.79e-06 mm]
+     ( 1120.000,  1430.000) mm -> x (1120)  [err 1.79e-06 mm], z (1430)  [err 1.79e-06 mm]
+     ( 1280.000,  1270.000) mm -> x (1280)  [err 1.79e-06 mm], z (1270)  [err 1.79e-06 mm]
+     ( 1280.000,  1430.000) mm -> x (1280)  [err 1.79e-06 mm], z (1430)  [err 1.79e-06 mm]
+     ( 1500.000, -1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     ( 1500.000,  1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+   C12 GATE: PASS
+
+== c12_bridge_deck_3x6 (c12_bridge, out c12_bridge_deck_3x6.glb)
+   manifest: PASS
+   footprint: 12 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -3000.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]
+     (-1500.000,  3000.000) mm -> x (-1500)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+     (-1210.000, -3000.000) mm -> x (-1210)  [err 5.96e-07 mm], z (-3000)  [err 0.00e+00 mm]
+     (-1210.000,  3000.000) mm -> x (-1210)  [err 5.96e-07 mm], z (3000)  [err 0.00e+00 mm]
+     ( -990.000, -3000.000) mm -> x (-990)  [err 5.96e-07 mm], z (-3000)  [err 0.00e+00 mm]
+     ( -990.000,  3000.000) mm -> x (-990)  [err 5.96e-07 mm], z (3000)  [err 0.00e+00 mm]
+     (  990.000, -3000.000) mm -> x (990)  [err 5.96e-07 mm], z (-3000)  [err 0.00e+00 mm]
+     (  990.000,  3000.000) mm -> x (990)  [err 5.96e-07 mm], z (3000)  [err 0.00e+00 mm]
+     ( 1210.000, -3000.000) mm -> x (1210)  [err 5.96e-07 mm], z (-3000)  [err 0.00e+00 mm]
+     ( 1210.000,  3000.000) mm -> x (1210)  [err 5.96e-07 mm], z (3000)  [err 0.00e+00 mm]
+     ( 1500.000, -3000.000) mm -> x (1500)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]
+     ( 1500.000,  3000.000) mm -> x (1500)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+   C12 GATE: PASS
+
+C12 gate: 7/7 PASS

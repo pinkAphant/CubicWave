@@ -1,0 +1,17 @@
+== c12_urban_contract_scene.json: c12_urban_contract_scene
+   verdict: PASS; counts: {"boundaries": 1, "error_codes": 0, "instances": 17, "rooms": 2}
+C12 URBAN ASSEMBLY GATE: PASS
+[
+  {
+    "counts": {
+      "boundaries": 1,
+      "error_codes": 0,
+      "instances": 17,
+      "rooms": 2
+    },
+    "errors": [],
+    "id": "c12_urban_contract_scene",
+    "notes": [],
+    "ok": true
+  }
+]

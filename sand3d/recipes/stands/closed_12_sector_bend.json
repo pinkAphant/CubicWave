@@ -1,0 +1,1188 @@
+{
+  "schema": "c12-assembly-recipe/v1",
+  "workOrder": "WO-C12-016",
+  "name": "closed_12_sector_bend",
+  "units": "mm exact; exported GLB metres",
+  "frame": "+Y up; yaw 0 faces +Z; yaw indices are exact 30-degree steps",
+  "parameters": {
+    "sectors": 12,
+    "sectorDegrees": 30,
+    "innerRadiusMm": 3000,
+    "outerRadiusMm": 9000,
+    "radialInterfaceMm": 6000,
+    "aisleEverySectors": 3,
+    "origin": "annulus-center; no bisector translation"
+  },
+  "placements": [
+    {
+      "asset": "c12_bleacher_wedge_inner_aisle_30",
+      "glb": "c12_bleacher_wedge_inner_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_aisle_30",
+      "glb": "c12_bleacher_wedge_outer_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 1
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 1
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 1
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 1
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 2
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 2
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 2
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 2
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_aisle_30",
+      "glb": "c12_bleacher_wedge_inner_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_aisle_30",
+      "glb": "c12_bleacher_wedge_outer_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 4
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 4
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 4
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 4
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 5
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 5
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 5
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 5
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_aisle_30",
+      "glb": "c12_bleacher_wedge_inner_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 6
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_aisle_30",
+      "glb": "c12_bleacher_wedge_outer_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 6
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 6
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 6
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 7
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 7
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 7
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 7
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 8
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 8
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 8
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 8
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_aisle_30",
+      "glb": "c12_bleacher_wedge_inner_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 9
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_aisle_30",
+      "glb": "c12_bleacher_wedge_outer_aisle_30.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 9
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 9
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 9
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 10
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 10
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 10
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 10
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_inner_30",
+      "glb": "c12_bleacher_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 11
+      }
+    },
+    {
+      "asset": "c12_bleacher_wedge_outer_30",
+      "glb": "c12_bleacher_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "seating",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 11
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_inner_30",
+      "glb": "c12_bleacher_rail_wedge_inner_30.glb",
+      "classification": "C12",
+      "role": "exposed-inner-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 11
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_wedge_outer_30",
+      "glb": "c12_bleacher_rail_wedge_outer_30.glb",
+      "classification": "C12",
+      "role": "exposed-outer-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 11
+      }
+    }
+  ],
+  "audit": {
+    "pass": true,
+    "errors": [],
+    "sectorSeamsChecked": 36,
+    "maxSeamErrorMm": 0,
+    "tierElevationsMm": [
+      450,
+      900,
+      1350
+    ],
+    "aisleIntermediateElevationsMm": [
+      225,
+      675,
+      1125
+    ],
+    "exposedRailCount": 24,
+    "seatCollidersInAisles": 0
+  }
+}

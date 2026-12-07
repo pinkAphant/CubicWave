@@ -1,0 +1,63 @@
+{
+  "id": "cobble_speed_bump_strip_3m",
+  "prompt": "Metric 3000x460x80 mm bolt-down modular parking/street speed bump seated at z=0: parabolic-beveled 460 mm deep, 80 mm tall strip composed of 6 interlocking alternating black `rubber` (#202226) and yellow `painted_metal` (#e5ba24) sections with rounded end caps and recessed `steel` (#7e858d) anchor washer pockets.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\cobble_speed_bump_strip_3m.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\cobble_speed_bump_strip_3m.py\", line 134, in <module>\n    Y_BUMP\nNameError: name 'Y_BUMP' is not defined. Did you mean: 'Y_BUMP_C'?"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1167,
+      "elapsed_sec": 21.03,
+      "tok_per_sec": 55.5,
+      "ok": false,
+      "problems": [
+        "world sorted extents [980.0, 2620.0, 3000.0] mm != target [80.0, 460.0, 3000.0] mm (tol 150.0 mm)",
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1500.0..1500.0, y=-750.0..230.0, z=0.0..120.0 mm): bump_rubber.001(x=-230..230, y=-750..-250, z=1040..1120), bump_rubber.002(x=-230..230, y=-750..-250, z=2040..2120), bump_rubber_cap.001(x=-40..40, y=-730..-230, z=1000..1080), bump_rubber_cap.002(x=-40..40, y=-730..-230, z=2000..2080), bump_rubber_washer_pocket.001(x=-22..22, y=-720..-220, z=1018..1062), bump_rubber_washer_pocket.002(x=-22..22, y=-720..-220, z=2018..2062)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1176,
+      "elapsed_sec": 21.45,
+      "tok_per_sec": 54.8,
+      "ok": false,
+      "problems": [
+        "world sorted extents [80.0, 93.33, 3250.0] mm != target [80.0, 460.0, 3000.0] mm (tol 150.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: section & section.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly); section & section.002 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['section.001 buried inside section', 'section.002 buried inside section', 'washer buried inside section']",
+        "uncolored default material detected: assign explicit s3d.material(part, kind, color='#RRGGBB') on every solid"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1214,
+      "elapsed_sec": 22.08,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "world sorted extents [250.0, 720.0, 3000.0] mm != target [80.0, 460.0, 3000.0] mm (tol 150.0 mm)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 2600,
+      "elapsed_sec": 47.33,
+      "tok_per_sec": 54.9,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\cobble_speed_bump_strip_3m.py\", line 134, in <module>\n    Y_BUMP\nNameError: name 'Y_BUMP' is not defined. Did you mean: 'Y_BUMP_C'?"
+      ]
+    }
+  ]
+}

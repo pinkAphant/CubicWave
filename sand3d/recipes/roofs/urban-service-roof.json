@@ -1,0 +1,1139 @@
+{
+  "audits": {
+    "doorSweepClear": true,
+    "scuppersOpen": true,
+    "serviceExitClearMm": 1200,
+    "stairOpeningUncapped": true
+  },
+  "id": "c12-roof-urban-9m-service",
+  "modules": [
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_access_3x3",
+      "instanceKey": "shared:c12_roof_urban_access_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-access"
+    },
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_square_3x3",
+      "instanceKey": "shared:c12_roof_urban_square_3x3",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "roof-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_parapet_3m",
+      "instanceKey": "shared:c12_roof_urban_parapet_3m",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guarded-edge"
+    },
+    {
+      "asset": "c12_roof_urban_coping_3m",
+      "instanceKey": "shared:c12_roof_urban_coping_3m",
+      "pose_mm": {
+        "up_mm": 4000,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 4000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "coping"
+    },
+    {
+      "asset": "c12_roof_urban_walkway_3x1",
+      "instanceKey": "shared:c12_roof_urban_walkway_3x1",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 1500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 1500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "exit-to-service-route"
+    },
+    {
+      "asset": "c12_roof_urban_hvac_curb_3x3",
+      "instanceKey": "shared:c12_roof_urban_hvac_curb_3x3",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "service-curb"
+    },
+    {
+      "asset": "c12_roof_urban_hvac_3x3",
+      "instanceKey": "shared:c12_roof_urban_hvac_3x3",
+      "pose_mm": {
+        "up_mm": 3450,
+        "x_mm": 3000,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3450,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "service-equipment"
+    },
+    {
+      "asset": "c12_roof_urban_skylight_3x3",
+      "instanceKey": "shared:c12_roof_urban_skylight_3x3",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": -3000,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "glazed-skylight"
+    },
+    {
+      "asset": "c12_roof_urban_drain",
+      "instanceKey": "shared:c12_roof_urban_drain",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": -3900,
+        "yaw": 0,
+        "z_ground_mm": -3900
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -3900,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3900,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "drainage"
+    },
+    {
+      "asset": "c12_roof_urban_drain",
+      "instanceKey": "shared:c12_roof_urban_drain",
+      "pose_mm": {
+        "up_mm": 3000,
+        "x_mm": 3900,
+        "yaw": 0,
+        "z_ground_mm": 3900
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3900,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3900,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "drainage"
+    }
+  ],
+  "name": "9 m urban service roof with functional access",
+  "placementClass": "c12",
+  "resourcePolicy": "Reuse one loaded asset resource per instanceKey; never clone geometry per storey.",
+  "roofWalkingDatumMm": 3000,
+  "routes": [
+    {
+      "id": "interior-to-roof",
+      "minimumHeadroomMm": 2100,
+      "points_mm": [
+        [
+          -600,
+          0,
+          -1500
+        ],
+        [
+          -600,
+          3000,
+          1500
+        ],
+        [
+          750,
+          3000,
+          900
+        ],
+        [
+          4500,
+          3000,
+          900
+        ]
+      ]
+    }
+  ],
+  "schema": "c12.composed-assembly/v1",
+  "units": "mm",
+  "upAxis": "+Y",
+  "yawSteps": 12
+}

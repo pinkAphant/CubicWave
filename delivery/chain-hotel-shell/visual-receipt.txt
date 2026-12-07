@@ -1,0 +1,12 @@
+WO-C12-023 static visual receipt
+
+Source: sand3d/recipes/hotel/chain-hotel.json via c12_hotel_review_scene.py.
+Lobby cutaway omits glazed facade/entrance and identity modules and hides canopy roof/fascia only for visibility; columns and luggage walk remain.
+
+Proof images:
+- c12_hotel_arrival.png
+- c12_hotel_lobby.png
+
+All images are static Sand3D source-assembly renders, 1200 px or larger on both axes.
+Review visibility changes do not alter shipped asset geometry or physics.
+Not live traversal, animated physics sweeps, runtime integration, or central gate evidence.

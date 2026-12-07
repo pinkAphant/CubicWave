@@ -1,0 +1,50 @@
+{
+  "id": "litter_glass_bottle_green",
+  "prompt": "Chunky upright faceted emerald-green glass bottle at z=0 (76x76x240mm), smashable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 0.5 kg). Use facets(8): glass cylindrical body (d=76, z=0..135), tapered glass shoulder cone (d=76..28, z=135..185), slender bottle neck (d=28, z=185..232), flanged lip ring, and a cream ceramic/plastic wrap label band around z=45..110. Materials: glass, ceramic, brass.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\litter_glass_bottle_green.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\litter_glass_bottle_green.glb",
+  "glb_sha256": "840ad024ded49aa90f08cfeccf78148036653459642bce2683e8706a39efb3be",
+  "check": {
+    "world_dims_sorted_mm": [
+      84.0,
+      84.0,
+      242.0
+    ],
+    "world_xyz_mm": [
+      84.0,
+      242.0,
+      84.0
+    ],
+    "tris": 928,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_glass_bottle_green.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 495,
+      "elapsed_sec": 8.97,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "thin sub-8mm part(s) require >=10mm thickness: flange(6.0mm)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 525,
+      "elapsed_sec": 9.53,
+      "tok_per_sec": 55.1,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "cubicwave.marine-dock-recipes/v1",
+  "units": "mm",
+  "coordinateSpace": "sand3d-z-up",
+  "waterlineMm": 0,
+  "deckDatumsMm": { "shore": 200, "gangwayLower": 200, "gangwayUpper": 800, "waterBays": 800 },
+  "shoreRoot": {
+    "asset": "dock_shore_root",
+    "placementClass": "c12-hybrid",
+    "c12Scope": "landward-root-only",
+    "pose": {
+      "positionMmExact": {
+        "x": { "a": 0, "b": 0, "k": 0 },
+        "up": { "a": 0, "b": 0, "k": 0 },
+        "z_ground": { "a": 0, "b": 0, "k": 0 }
+      },
+      "yaw": 0
+    },
+    "sockets": [
+      { "name": "landward", "kind": "edge", "midMm": [0, 200, -1500], "yaw": 6 },
+      { "name": "gangway", "kind": "edge", "midMm": [0, 200, 1500], "yaw": 0 }
+    ]
+  },
+  "marina": {
+    "source": "sand3d/programs/dock_marina_assembly.py",
+    "instances": [
+      { "id": "shore", "asset": "dock_shore_root", "positionMm": [0, 0, 0], "yawDeg": 0, "class": "c12-hybrid-root" },
+      { "id": "gangway", "asset": "dock_gangway_1500x3000", "positionMm": [0, 3000, 0], "yawDeg": 0, "class": "metric-transition" },
+      { "id": "landing", "asset": "dock_end_3x3", "positionMm": [0, 6000, -2000], "yawDeg": 0, "class": "c12-hybrid" }
+    ],
+    "waterLayout": {
+      "class": "SO(3)",
+      "pivotMm": [0, 7500, 0],
+      "yawDeg": 17.0,
+      "quaternionSand3d": [0.0, 0.0, 0.14780941112976058, 0.9890158633619168],
+      "quaternionRuntimeYUp": [0.0, -0.14780941112976058, 0.0, 0.9890158633619168],
+      "roundTrip": "R(-17deg) * R(+17deg) = I; translation is applied after local rotation about pivotMm",
+      "instances": [
+        { "id": "straight", "asset": "dock_end_3x3", "positionMm": [0, 1500, -2000], "yawDeg": 0 },
+        { "id": "tee", "asset": "dock_t_junction_6x3", "positionMm": [0, 4500, -2000], "yawDeg": 0 },
+        { "id": "finger-west", "asset": "dock_finger_3x6", "positionMm": [-6000, 4500, -2000], "yawDeg": 90 },
+        { "id": "finger-east", "asset": "dock_finger_3x6", "positionMm": [6000, 4500, -2000], "yawDeg": 90 }
+      ]
+    }
+  },
+  "foundationContract": {
+    "pileNames": ["pile_sw", "pile_se", "pile_nw", "pile_ne"],
+    "structuralPilesPerFrame": 4,
+    "pilesAreAtDeclaredCorners": true,
+    "bedToDeckMm": 3000,
+    "recipeBedElevationMm": -2000,
+    "visibleUnderwaterEmbedmentMm": 2000,
+    "colliderMode": "convexHull",
+    "bracing": "paired underwater side X-braces plus transverse headstocks"
+  },
+  "traversal": { "deckTopContinuous": true, "gangwayEndpointLipMm": 0, "fingerBoatSidesOpen": true },
+  "hybridRejection": { "pureC12WaterYawDeg": 17.0, "expected": "fail", "reason": "17 degrees is not a C12 yaw step; only the SO(3) water group may use it" }
+}

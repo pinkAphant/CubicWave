@@ -1,0 +1,45 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [],
+  "connections": [],
+  "expect": {
+    "ok": true
+  },
+  "id": "valid_metric",
+  "instances": [
+    {
+      "id": "prop",
+      "piece": "metric_prop",
+      "pose": {
+        "rotation_quat_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "translation_mm": [
+          100,
+          200,
+          300
+        ]
+      }
+    }
+  ],
+  "placement_class": "metric",
+  "rooms": [
+    {
+      "id": "mount_space",
+      "instances": [
+        "prop"
+      ],
+      "storey": "ground"
+    }
+  ],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm": 1200,
+      "id": "ground"
+    }
+  ]
+}

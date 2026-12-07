@@ -1,0 +1,17 @@
+[
+  {"id":"c12_bridge_deck_3x6","family":"c12_bridge","out":"c12_bridge_deck_3x6.glb","dims_mm":[3000,6000,400],"joints":[],"colliderMode":"trimesh","socketType":"road","tri_budget":900,"placementClass":"c12","roadCenterline":{"axis":"+Y","crownMm":400,"consumer":"@khr3/roads"},"sockets":[
+    {"kind":"edge","yaw":6,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":400,"b":0,"k":0},"z_ground":{"a":-3000,"b":0,"k":0}}},
+    {"kind":"edge","yaw":0,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":400,"b":0,"k":0},"z_ground":{"a":3000,"b":0,"k":0}}}
+  ],"ok":true},
+  {"id":"c12_bridge_sidewalk_750x6000","family":"c12_bridge","out":"c12_bridge_sidewalk_750x6000.glb","dims_mm":[750,6000,520],"joints":[],"colliderMode":"trimesh","socketType":"sidewalk","tri_budget":300,"placementClass":"c12","walkingTopMm":400,"ok":true},
+  {"id":"c12_bridge_fence_6m","family":"c12_bridge","out":"c12_bridge_fence_6m.glb","dims_mm":[150,6000,1200],"joints":[],"colliderMode":"box","socketType":"fence","tri_budget":700,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_curb_transition_750x1500","family":"c12_bridge","out":"c12_bridge_curb_transition_750x1500.glb","dims_mm":[750,1500,520],"joints":[],"colliderMode":"trimesh","socketType":"sidewalk","tri_budget":200,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_pier_3x3","family":"c12_bridge","out":"c12_bridge_pier_3x3.glb","dims_mm":[1600,1600,3000],"joints":[],"colliderMode":"box","socketType":"bridge_support","tri_budget":300,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_pile_cap_6x3","family":"c12_bridge","out":"c12_bridge_pile_cap_6x3.glb","dims_mm":[6000,3000,600],"joints":[],"colliderMode":"box","socketType":"bridge_support","tri_budget":300,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_bearing_750","family":"c12_bridge","out":"c12_bridge_bearing_750.glb","dims_mm":[750,750,200],"joints":[],"colliderMode":"box","socketType":"bridge_bearing","tri_budget":150,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_pylon_leg_3x3","family":"c12_bridge","out":"c12_bridge_pylon_leg_3x3.glb","dims_mm":[1400,1400,3000],"joints":[],"colliderMode":"box","socketType":"bridge_pylon","tri_budget":300,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_pylon_brace_6x3","family":"c12_bridge","out":"c12_bridge_pylon_brace_6x3.glb","dims_mm":[6000,3000,3000],"joints":[],"colliderMode":"convexHull","socketType":"bridge_pylon","tri_budget":500,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_pylon_cap_6x3","family":"c12_bridge","out":"c12_bridge_pylon_cap_6x3.glb","dims_mm":[6000,3000,800],"joints":[],"colliderMode":"box","socketType":"bridge_pylon","tri_budget":300,"placementClass":"c12","mountSockets":["cable_mount_0","cable_mount_1","cable_mount_2"],"ok":true},
+  {"id":"c12_bridge_abutment_6x3","family":"c12_bridge","out":"c12_bridge_abutment_6x3.glb","dims_mm":[6000,3000,3000],"joints":[],"colliderMode":"box","socketType":"bridge_abutment","tri_budget":300,"placementClass":"c12","ok":true},
+  {"id":"c12_bridge_foot_deck_1500x6000","family":"c12_bridge","out":"c12_bridge_foot_deck_1500x6000.glb","dims_mm":[1500,6000,400],"joints":[],"colliderMode":"box","socketType":"sidewalk","tri_budget":400,"placementClass":"c12","traffic":"pedestrian-only","ok":true}
+]

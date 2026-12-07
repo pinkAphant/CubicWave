@@ -1,0 +1,10 @@
+== prop_bookshelf (house_props, out prop_bookshelf.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 4 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -494.000,  -394.000) mm -> x (-494)  [err 1.22e-05 mm], z (-394)  [err 5.72e-06 mm]
+     ( -494.000,    -6.000) mm -> x (-494)  [err 1.22e-05 mm], z (-6)  [err 5.72e-06 mm]
+     (  494.000,  -394.000) mm -> x (494)  [err 1.22e-05 mm], z (-394)  [err 5.72e-06 mm]
+     (  494.000,    -6.000) mm -> x (494)  [err 1.22e-05 mm], z (-6)  [err 5.72e-06 mm]
+   C12 GATE: PASS

@@ -1,0 +1,22 @@
+== ss_bed_bunk_frame (station_props, out ss_bed_bunk_frame_0.9x2x1.8.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -450.000, -1000.000) mm -> x (-450)  [err 1.19e-05 mm], z (-1000)  [err 0.00e+00 mm]
+     ( -450.000,  -920.000) mm -> x (-450)  [err 1.19e-05 mm], z (-920)  [err 1.67e-05 mm]
+     ( -450.000,   920.000) mm -> x (-450)  [err 1.19e-05 mm], z (920)  [err 1.67e-05 mm]
+     ( -450.000,  1000.000) mm -> x (-450)  [err 1.19e-05 mm], z (1000)  [err 0.00e+00 mm]
+     ( -370.000, -1000.000) mm -> x (-370)  [err 4.77e-06 mm], z (-1000)  [err 0.00e+00 mm]
+     ( -370.000,  -920.000) mm -> x (-370)  [err 4.77e-06 mm], z (-920)  [err 1.67e-05 mm]
+     ( -370.000,   920.000) mm -> x (-370)  [err 4.77e-06 mm], z (920)  [err 1.67e-05 mm]
+     ( -370.000,  1000.000) mm -> x (-370)  [err 4.77e-06 mm], z (1000)  [err 0.00e+00 mm]
+     (  370.000, -1000.000) mm -> x (370)  [err 4.77e-06 mm], z (-1000)  [err 0.00e+00 mm]
+     (  370.000,  -920.000) mm -> x (370)  [err 4.77e-06 mm], z (-920)  [err 1.67e-05 mm]
+     (  370.000,   920.000) mm -> x (370)  [err 4.77e-06 mm], z (920)  [err 1.67e-05 mm]
+     (  370.000,  1000.000) mm -> x (370)  [err 4.77e-06 mm], z (1000)  [err 0.00e+00 mm]
+     (  450.000, -1000.000) mm -> x (450)  [err 1.19e-05 mm], z (-1000)  [err 0.00e+00 mm]
+     (  450.000,  -920.000) mm -> x (450)  [err 1.19e-05 mm], z (-920)  [err 1.67e-05 mm]
+     (  450.000,   920.000) mm -> x (450)  [err 1.19e-05 mm], z (920)  [err 1.67e-05 mm]
+     (  450.000,  1000.000) mm -> x (450)  [err 1.19e-05 mm], z (1000)  [err 0.00e+00 mm]
+   C12 GATE: PASS

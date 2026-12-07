@@ -1,0 +1,78 @@
+{
+  "id": "garage_car_battery",
+  "prompt": "Lootable 12V automotive lead-acid car battery seated at z=0 (280x180x220 mm, dynamic loot prop ~16 kg): ribbed matte-black plastic (#1E2024) battery case with overhanging molded top cover, 6 top cell vent cap plugs in red glossy_plastic (#C82E28), chunky lead brushed_steel (#AEB6BE) positive and negative terminal posts flanked by red and blue plastic collar rings, and a raised side carry strap arch.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\garage_car_battery.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      236.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      236.0,
+      180.0
+    ],
+    "tris": 780,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "coplanar overlapping faces causing Z-fighting: body & terminal share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & terminal.002 share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & terminal.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & terminal.003 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+      "enclosed mesh(es) require placement on the outer surface of host volume: ['carry_strap buried inside cover', 'collar buried inside collar_blue', 'collar.001 buried inside collar_blue.001', 'collar.002 buried inside collar_blue.002', 'collar.003 buried inside collar_blue.003', 'collar_blue buried inside collar', 'collar_blue.001 buried inside collar.001', 'collar_blue.002 buried inside collar.002', 'collar_blue.003 buried inside collar.003']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1041,
+      "elapsed_sec": 18.8,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: body & cover share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & carry_strap share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & vent_cap_1 share coplanar outer plane (offset one face by >=4mm or trim cleanly); carry_strap & cover share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['carry_strap buried inside body', 'collar_red buried inside body', 'cover buried inside body', 'terminal_pos buried inside body', 'vent_cap_1 buried inside body']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1211,
+      "elapsed_sec": 21.98,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: collar & collar_blue share coplanar outer plane (offset one face by >=4mm or trim cleanly); cover & strap share coplanar outer plane (offset one face by >=4mm or trim cleanly); cover & vent_cap share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['collar buried inside body', 'collar_blue buried inside body', 'terminal buried inside body', 'vent_cap buried inside cover']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1440,
+      "elapsed_sec": 26.18,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\garage_car_battery.py\", line 78, in build\n    caps = [s3d.material(s, \"glossy_plastic\", color=c) for s, c in zip(caps, VENT_COLORS)]\n            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\materials.py\", line 141, in material\n    given = {\"color\": None if color is None or function is not None else _hex(color, \"color\")}\n                                                                         ~~~~^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\materials.py\", line 192, in _hex\n    raise ValueError(f\"material: {name}={color!r} is not a colour \u2014 write '#rrggbb' or (r, g, b) in 0..1\")\nValueError: material: color='red' is not a colour \u2014 write '#rrggbb' or (r, g, b) in 0..1"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1032,
+      "elapsed_sec": 18.79,
+      "tok_per_sec": 54.9,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: body & terminal share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & terminal.002 share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & terminal.001 share coplanar outer plane (offset one face by >=4mm or trim cleanly); body & terminal.003 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['carry_strap buried inside cover', 'collar buried inside collar_blue', 'collar.001 buried inside collar_blue.001', 'collar.002 buried inside collar_blue.002', 'collar.003 buried inside collar_blue.003', 'collar_blue buried inside collar', 'collar_blue.001 buried inside collar.001', 'collar_blue.002 buried inside collar.002', 'collar_blue.003 buried inside collar.003']"
+      ]
+    }
+  ]
+}

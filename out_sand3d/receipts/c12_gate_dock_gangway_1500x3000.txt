@@ -1,0 +1,10 @@
+== dock_gangway_1500x3000 (marine_docks, out dock_gangway_1500x3000.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 4 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -650.000,  1380.000) mm -> x (-650)  [err 2.38e-05 mm], z (1380)  [err 1.34e-06 mm]
+     ( -650.000,  1500.000) mm -> x (-650)  [err 2.38e-05 mm], z (1500)  [err 1.34e-06 mm]
+     (  650.000,  1380.000) mm -> x (650)  [err 2.38e-05 mm], z (1380)  [err 1.34e-06 mm]
+     (  650.000,  1500.000) mm -> x (650)  [err 2.38e-05 mm], z (1500)  [err 1.34e-06 mm]
+   C12 GATE: PASS

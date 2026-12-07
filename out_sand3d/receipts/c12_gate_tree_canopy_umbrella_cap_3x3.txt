@@ -1,0 +1,30 @@
+== tree_canopy_umbrella_cap_3x3 (c12_forest, out tree_canopy_umbrella_cap_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 24 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,     0.000) mm -> x (-1500)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+     (-1299.038,  -750.000) mm -> x (-750*sqrt(3))  [err 5.31e-05 mm], z (-750)  [err 0.00e+00 mm]
+     (-1299.038,   750.000) mm -> x (-750*sqrt(3))  [err 5.31e-05 mm], z (750)  [err 0.00e+00 mm]
+     (-1262.500,     0.000) mm -> x (-1938+390*sqrt(3))  [err 1.37e-04 mm], z (0)  [err 0.00e+00 mm]
+     (-1093.357,  -631.250) mm -> x (-3106+1162*sqrt(3))  [err 5.37e-06 mm], z (-969+195*sqrt(3))  [err 6.87e-05 mm]
+     (-1093.357,   631.250) mm -> x (-3106+1162*sqrt(3))  [err 5.37e-06 mm], z (969-195*sqrt(3))  [err 6.87e-05 mm]
+     ( -750.000, -1299.038) mm -> x (-750)  [err 0.00e+00 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     ( -750.000,  1299.038) mm -> x (-750)  [err 0.00e+00 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     ( -631.250, -1093.357) mm -> x (-969+195*sqrt(3))  [err 6.87e-05 mm], z (-3106+1162*sqrt(3))  [err 5.37e-06 mm]
+     ( -631.250,  1093.357) mm -> x (-969+195*sqrt(3))  [err 6.87e-05 mm], z (3106-1162*sqrt(3))  [err 5.37e-06 mm]
+     (    0.000, -1500.000) mm -> x (0)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     (    0.000, -1262.500) mm -> x (0)  [err 0.00e+00 mm], z (-1938+390*sqrt(3))  [err 1.37e-04 mm]
+     (    0.000,  1262.500) mm -> x (0)  [err 0.00e+00 mm], z (1938-390*sqrt(3))  [err 1.37e-04 mm]
+     (    0.000,  1500.000) mm -> x (0)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+     (  631.250, -1093.357) mm -> x (969-195*sqrt(3))  [err 6.87e-05 mm], z (-3106+1162*sqrt(3))  [err 5.37e-06 mm]
+     (  631.250,  1093.357) mm -> x (969-195*sqrt(3))  [err 6.87e-05 mm], z (3106-1162*sqrt(3))  [err 5.37e-06 mm]
+     (  750.000, -1299.038) mm -> x (750)  [err 0.00e+00 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     (  750.000,  1299.038) mm -> x (750)  [err 0.00e+00 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     ( 1093.357,  -631.250) mm -> x (3106-1162*sqrt(3))  [err 5.37e-06 mm], z (-969+195*sqrt(3))  [err 6.87e-05 mm]
+     ( 1093.357,   631.250) mm -> x (3106-1162*sqrt(3))  [err 5.37e-06 mm], z (969-195*sqrt(3))  [err 6.87e-05 mm]
+     ( 1262.500,     0.000) mm -> x (1938-390*sqrt(3))  [err 1.37e-04 mm], z (0)  [err 0.00e+00 mm]
+     ( 1299.038,  -750.000) mm -> x (750*sqrt(3))  [err 5.31e-05 mm], z (-750)  [err 0.00e+00 mm]
+     ( 1299.038,   750.000) mm -> x (750*sqrt(3))  [err 5.31e-05 mm], z (750)  [err 0.00e+00 mm]
+     ( 1500.000,     0.000) mm -> x (1500)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

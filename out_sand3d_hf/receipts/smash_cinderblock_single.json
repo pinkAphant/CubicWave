@@ -1,0 +1,40 @@
+{
+  "id": "smash_cinderblock_single",
+  "prompt": "Single hollow two-core grey concrete cinderblock at z=0 (400x200x200mm), smashable/throwable dynamic prop (PIECE_META dynamic_root=True, dynamic mass 16 kg). Chamfered 400x200x200 concrete block with two cleanly through-cut vertical rectangular core voids (130x120x220 at x=+-95) leaving honest 35mm outer shells and central web. Materials: concrete.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\smash_cinderblock_single.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\smash_cinderblock_single.glb",
+  "glb_sha256": "3f55fec7e98d3193dd5035b8ddd7c5c61e44a83a49e428b16d206e0ffc5b6e9b",
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      200.0,
+      400.0
+    ],
+    "world_xyz_mm": [
+      400.0,
+      200.0,
+      200.0
+    ],
+    "tris": 68,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smash_cinderblock_single.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 290,
+      "elapsed_sec": 5.29,
+      "tok_per_sec": 54.8,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

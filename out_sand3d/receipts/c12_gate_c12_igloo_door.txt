@@ -1,0 +1,27 @@
+== c12_igloo_door (c12_igloo, out c12_igloo_door.glb)
+   manifest: PASS
+   footprint: 22 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1000.000,  -100.000) mm -> x (-1000)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (-1000.000,   100.000) mm -> x (-1000)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( -900.000,  -100.000) mm -> x (-900)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     ( -900.000,   100.000) mm -> x (-900)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( -870.000,   -30.000) mm -> x (-870)  [err 6.71e-07 mm], z (-30)  [err 6.71e-07 mm]
+     ( -870.000,    30.000) mm -> x (-870)  [err 6.71e-07 mm], z (30)  [err 6.71e-07 mm]
+     ( -580.000,   -30.000) mm -> x (-580)  [err 7.15e-06 mm], z (-30)  [err 6.71e-07 mm]
+     ( -580.000,    30.000) mm -> x (-580)  [err 7.15e-06 mm], z (30)  [err 6.71e-07 mm]
+     ( -290.000,   -30.000) mm -> x (-290)  [err 1.43e-05 mm], z (-30)  [err 6.71e-07 mm]
+     ( -290.000,    30.000) mm -> x (-290)  [err 1.43e-05 mm], z (30)  [err 6.71e-07 mm]
+     (   -0.000,   -30.000) mm -> x (0)  [err 2.38e-05 mm], z (-30)  [err 6.71e-07 mm]
+     (   -0.000,    30.000) mm -> x (0)  [err 2.38e-05 mm], z (30)  [err 6.71e-07 mm]
+     (  290.000,   -30.000) mm -> x (290)  [err 5.72e-05 mm], z (-30)  [err 6.71e-07 mm]
+     (  290.000,    30.000) mm -> x (290)  [err 5.72e-05 mm], z (30)  [err 6.71e-07 mm]
+     (  580.000,   -30.000) mm -> x (580)  [err 1.91e-05 mm], z (-30)  [err 6.71e-07 mm]
+     (  580.000,    30.000) mm -> x (580)  [err 1.91e-05 mm], z (30)  [err 6.71e-07 mm]
+     (  870.000,   -30.000) mm -> x (870)  [err 1.91e-05 mm], z (-30)  [err 6.71e-07 mm]
+     (  870.000,    30.000) mm -> x (870)  [err 1.91e-05 mm], z (30)  [err 6.71e-07 mm]
+     (  900.000,  -100.000) mm -> x (900)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (  900.000,   100.000) mm -> x (900)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( 1000.000,  -100.000) mm -> x (1000)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1000.000,   100.000) mm -> x (1000)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

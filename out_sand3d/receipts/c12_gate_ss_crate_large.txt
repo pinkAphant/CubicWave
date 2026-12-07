@@ -1,0 +1,22 @@
+== ss_crate_large (station_cargo, out ss_crate_large_1.5m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -750.000,  -750.000) mm -> x (-750)  [err 0.00e+00 mm], z (-750)  [err 0.00e+00 mm]
+     ( -750.000,  -600.000) mm -> x (-750)  [err 0.00e+00 mm], z (-600)  [err 2.38e-05 mm]
+     ( -750.000,   600.000) mm -> x (-750)  [err 0.00e+00 mm], z (600)  [err 2.38e-05 mm]
+     ( -750.000,   750.000) mm -> x (-750)  [err 0.00e+00 mm], z (750)  [err 0.00e+00 mm]
+     ( -600.000,  -750.000) mm -> x (-600)  [err 2.38e-05 mm], z (-750)  [err 0.00e+00 mm]
+     ( -600.000,  -600.000) mm -> x (-600)  [err 2.38e-05 mm], z (-600)  [err 2.38e-05 mm]
+     ( -600.000,   600.000) mm -> x (-600)  [err 2.38e-05 mm], z (600)  [err 2.38e-05 mm]
+     ( -600.000,   750.000) mm -> x (-600)  [err 2.38e-05 mm], z (750)  [err 0.00e+00 mm]
+     (  600.000,  -750.000) mm -> x (600)  [err 2.38e-05 mm], z (-750)  [err 0.00e+00 mm]
+     (  600.000,  -600.000) mm -> x (600)  [err 2.38e-05 mm], z (-600)  [err 2.38e-05 mm]
+     (  600.000,   600.000) mm -> x (600)  [err 2.38e-05 mm], z (600)  [err 2.38e-05 mm]
+     (  600.000,   750.000) mm -> x (600)  [err 2.38e-05 mm], z (750)  [err 0.00e+00 mm]
+     (  750.000,  -750.000) mm -> x (750)  [err 0.00e+00 mm], z (-750)  [err 0.00e+00 mm]
+     (  750.000,  -600.000) mm -> x (750)  [err 0.00e+00 mm], z (-600)  [err 2.38e-05 mm]
+     (  750.000,   600.000) mm -> x (750)  [err 0.00e+00 mm], z (600)  [err 2.38e-05 mm]
+     (  750.000,   750.000) mm -> x (750)  [err 0.00e+00 mm], z (750)  [err 0.00e+00 mm]
+   C12 GATE: PASS

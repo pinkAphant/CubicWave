@@ -1,0 +1,18 @@
+== vice_jukebox_neon (vice_pack, out vice_jukebox_neon.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -450.000,  -325.000) mm -> x (-450)  [err 1.19e-05 mm], z (-325)  [err 1.19e-05 mm]
+     ( -450.000,   325.000) mm -> x (-450)  [err 1.19e-05 mm], z (325)  [err 1.19e-05 mm]
+     ( -300.000,  -325.000) mm -> x (-300)  [err 1.19e-05 mm], z (-325)  [err 1.19e-05 mm]
+     ( -300.000,    45.000) mm -> x (-300)  [err 1.19e-05 mm], z (45)  [err 3.35e-07 mm]
+     ( -300.000,    75.000) mm -> x (-300)  [err 1.19e-05 mm], z (75)  [err 3.35e-07 mm]
+     ( -300.000,   325.000) mm -> x (-300)  [err 1.19e-05 mm], z (325)  [err 1.19e-05 mm]
+     (  300.000,  -325.000) mm -> x (300)  [err 1.19e-05 mm], z (-325)  [err 1.19e-05 mm]
+     (  300.000,    45.000) mm -> x (300)  [err 1.19e-05 mm], z (45)  [err 3.35e-07 mm]
+     (  300.000,    75.000) mm -> x (300)  [err 1.19e-05 mm], z (75)  [err 3.35e-07 mm]
+     (  300.000,   325.000) mm -> x (300)  [err 1.19e-05 mm], z (325)  [err 1.19e-05 mm]
+     (  450.000,  -325.000) mm -> x (450)  [err 1.19e-05 mm], z (-325)  [err 1.19e-05 mm]
+     (  450.000,   325.000) mm -> x (450)  [err 1.19e-05 mm], z (325)  [err 1.19e-05 mm]
+   C12 GATE: PASS

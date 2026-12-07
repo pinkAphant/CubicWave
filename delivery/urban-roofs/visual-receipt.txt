@@ -1,0 +1,12 @@
+WO-C12-020 static visual receipt
+
+Source: sand3d/recipes/roofs/urban-service-roof.json via c12_roof_review_scene.py.
+Roof access cutaway hides the bulkhead cap/front/left and door leaf/handle review occluders; the frame, landing and stair remain visible.
+
+Proof images:
+- c12_roof_access.png
+- c12_roof_service.png
+
+All images are static Sand3D source-assembly renders, 1200 px or larger on both axes.
+Review visibility changes do not alter shipped asset geometry or physics.
+Not live traversal, animated physics sweeps, runtime integration, or central gate evidence.

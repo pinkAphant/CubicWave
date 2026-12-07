@@ -1,0 +1,610 @@
+{
+  "c12": {
+    "c12_hotel_corridor_3x9": {
+      "lines": [
+        "== c12_hotel_corridor_3x9 (c12_hotel_shell, out c12_hotel_corridor_3x9.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     ( -700.000, -4500.000) mm -> x (-700)  [err 1.19e-05 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     ( -700.000,  4500.000) mm -> x (-700)  [err 1.19e-05 mm], z (4500)  [err 0.00e+00 mm]",
+        "     (  700.000, -4500.000) mm -> x (700)  [err 1.19e-05 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     (  700.000,  4500.000) mm -> x (700)  [err 1.19e-05 mm], z (4500)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_entrance_auto_6x3": {
+      "lines": [
+        "== c12_hotel_entrance_auto_6x3 (c12_hotel_shell, out c12_hotel_entrance_auto_6x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 24 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-3000.000,  -100.000) mm -> x (-3000)  [err 2.38e-05 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-3000.000,   100.000) mm -> x (-3000)  [err 2.38e-05 mm], z (100)  [err 1.49e-06 mm]",
+        "     (-1200.000,  -100.000) mm -> x (-1200)  [err 2.38e-05 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-1200.000,   100.000) mm -> x (-1200)  [err 2.38e-05 mm], z (100)  [err 1.49e-06 mm]",
+        "     (-1190.000,   -30.000) mm -> x (-1190)  [err 2.24e-07 mm], z (-30)  [err 6.71e-07 mm]",
+        "     (-1190.000,    30.000) mm -> x (-1190)  [err 2.24e-07 mm], z (30)  [err 6.71e-07 mm]",
+        "     (-1110.000,   -30.000) mm -> x (-1110)  [err 3.58e-06 mm], z (-30)  [err 6.71e-07 mm]",
+        "     (-1110.000,    30.000) mm -> x (-1110)  [err 3.58e-06 mm], z (30)  [err 6.71e-07 mm]",
+        "     (  -90.000,   -30.000) mm -> x (-90)  [err 1.43e-05 mm], z (-30)  [err 6.71e-07 mm]",
+        "     (  -90.000,    30.000) mm -> x (-90)  [err 1.43e-05 mm], z (30)  [err 6.71e-07 mm]",
+        "     (  -10.000,   -30.000) mm -> x (-10)  [err 5.72e-05 mm], z (-30)  [err 6.71e-07 mm]",
+        "     (  -10.000,    30.000) mm -> x (-10)  [err 5.72e-05 mm], z (30)  [err 6.71e-07 mm]",
+        "     (   10.000,   -30.000) mm -> x (10)  [err 5.72e-05 mm], z (-30)  [err 6.71e-07 mm]",
+        "     (   10.000,    30.000) mm -> x (10)  [err 5.72e-05 mm], z (30)  [err 6.71e-07 mm]",
+        "     (   90.000,   -30.000) mm -> x (90)  [err 1.43e-05 mm], z (-30)  [err 6.71e-07 mm]",
+        "     (   90.000,    30.000) mm -> x (90)  [err 1.43e-05 mm], z (30)  [err 6.71e-07 mm]",
+        "     ( 1110.000,   -30.000) mm -> x (1110)  [err 3.58e-06 mm], z (-30)  [err 6.71e-07 mm]",
+        "     ( 1110.000,    30.000) mm -> x (1110)  [err 3.58e-06 mm], z (30)  [err 6.71e-07 mm]",
+        "     ( 1190.000,   -30.000) mm -> x (1190)  [err 2.24e-07 mm], z (-30)  [err 6.71e-07 mm]",
+        "     ( 1190.000,    30.000) mm -> x (1190)  [err 2.24e-07 mm], z (30)  [err 6.71e-07 mm]",
+        "     ( 1200.000,  -100.000) mm -> x (1200)  [err 2.38e-05 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 1200.000,   100.000) mm -> x (1200)  [err 2.38e-05 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 3000.000,  -100.000) mm -> x (3000)  [err 2.38e-05 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 3000.000,   100.000) mm -> x (3000)  [err 2.38e-05 mm], z (100)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_fascia_identity_a_9m": {
+      "lines": [
+        "== c12_hotel_fascia_identity_a_9m (c12_hotel_shell, out c12_hotel_fascia_identity_a_9m.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-4500.000,  -150.000) mm -> x (-4500)  [err 0.00e+00 mm], z (-150)  [err 5.96e-06 mm]",
+        "     (-4500.000,   150.000) mm -> x (-4500)  [err 0.00e+00 mm], z (150)  [err 5.96e-06 mm]",
+        "     ( 4500.000,  -150.000) mm -> x (4500)  [err 0.00e+00 mm], z (-150)  [err 5.96e-06 mm]",
+        "     ( 4500.000,   150.000) mm -> x (4500)  [err 0.00e+00 mm], z (150)  [err 5.96e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_fascia_identity_b_9m": {
+      "lines": [
+        "== c12_hotel_fascia_identity_b_9m (c12_hotel_shell, out c12_hotel_fascia_identity_b_9m.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-4500.000,  -150.000) mm -> x (-4500)  [err 0.00e+00 mm], z (-150)  [err 5.96e-06 mm]",
+        "     (-4500.000,   150.000) mm -> x (-4500)  [err 0.00e+00 mm], z (150)  [err 5.96e-06 mm]",
+        "     ( 4500.000,  -150.000) mm -> x (4500)  [err 0.00e+00 mm], z (-150)  [err 5.96e-06 mm]",
+        "     ( 4500.000,   150.000) mm -> x (4500)  [err 0.00e+00 mm], z (150)  [err 5.96e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_floor_6x9": {
+      "lines": [
+        "== c12_hotel_floor_6x9 (c12_hotel_shell, out c12_hotel_floor_6x9.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-3000.000, -4500.000) mm -> x (-3000)  [err 0.00e+00 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     (-3000.000,  4500.000) mm -> x (-3000)  [err 0.00e+00 mm], z (4500)  [err 0.00e+00 mm]",
+        "     ( 3000.000, -4500.000) mm -> x (3000)  [err 0.00e+00 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     ( 3000.000,  4500.000) mm -> x (3000)  [err 0.00e+00 mm], z (4500)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_lounge_6x6": {
+      "lines": [
+        "== c12_hotel_lounge_6x6 (c12_hotel_shell, out c12_hotel_lounge_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 24 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-2600.000,  -400.000) mm -> x (-2600)  [err 1.19e-05 mm], z (-400)  [err 5.96e-06 mm]",
+        "     (-2600.000,   400.000) mm -> x (-2600)  [err 1.19e-05 mm], z (400)  [err 5.96e-06 mm]",
+        "     (-2400.000, -2100.000) mm -> x (-2400)  [err 9.54e-05 mm], z (-2100)  [err 9.54e-05 mm]",
+        "     (-2400.000,  2100.000) mm -> x (-2400)  [err 9.54e-05 mm], z (2100)  [err 9.54e-05 mm]",
+        "     (-1000.000,  -400.000) mm -> x (-1000)  [err 1.19e-05 mm], z (-400)  [err 5.96e-06 mm]",
+        "     (-1000.000,   400.000) mm -> x (-1000)  [err 1.19e-05 mm], z (400)  [err 5.96e-06 mm]",
+        "     ( -600.000,  -400.000) mm -> x (-600)  [err 2.38e-05 mm], z (-400)  [err 5.96e-06 mm]",
+        "     ( -600.000,   400.000) mm -> x (-600)  [err 2.38e-05 mm], z (400)  [err 5.96e-06 mm]",
+        "     ( -400.000, -2000.000) mm -> x (-400)  [err 5.96e-06 mm], z (-2000)  [err 5.96e-06 mm]",
+        "     ( -400.000, -1200.000) mm -> x (-400)  [err 5.96e-06 mm], z (-1200)  [err 5.96e-06 mm]",
+        "     ( -400.000,  1200.000) mm -> x (-400)  [err 5.96e-06 mm], z (1200)  [err 5.96e-06 mm]",
+        "     ( -400.000,  2000.000) mm -> x (-400)  [err 5.96e-06 mm], z (2000)  [err 5.96e-06 mm]",
+        "     (  400.000, -2000.000) mm -> x (400)  [err 5.96e-06 mm], z (-2000)  [err 5.96e-06 mm]",
+        "     (  400.000, -1200.000) mm -> x (400)  [err 5.96e-06 mm], z (-1200)  [err 5.96e-06 mm]",
+        "     (  400.000,  1200.000) mm -> x (400)  [err 5.96e-06 mm], z (1200)  [err 5.96e-06 mm]",
+        "     (  400.000,  2000.000) mm -> x (400)  [err 5.96e-06 mm], z (2000)  [err 5.96e-06 mm]",
+        "     (  600.000,  -400.000) mm -> x (600)  [err 2.38e-05 mm], z (-400)  [err 5.96e-06 mm]",
+        "     (  600.000,   400.000) mm -> x (600)  [err 2.38e-05 mm], z (400)  [err 5.96e-06 mm]",
+        "     ( 1000.000,  -400.000) mm -> x (1000)  [err 1.19e-05 mm], z (-400)  [err 5.96e-06 mm]",
+        "     ( 1000.000,   400.000) mm -> x (1000)  [err 1.19e-05 mm], z (400)  [err 5.96e-06 mm]",
+        "     ( 2400.000, -2100.000) mm -> x (2400)  [err 9.54e-05 mm], z (-2100)  [err 9.54e-05 mm]",
+        "     ( 2400.000,  2100.000) mm -> x (2400)  [err 9.54e-05 mm], z (2100)  [err 9.54e-05 mm]",
+        "     ( 2600.000,  -400.000) mm -> x (2600)  [err 1.19e-05 mm], z (-400)  [err 5.96e-06 mm]",
+        "     ( 2600.000,   400.000) mm -> x (2600)  [err 1.19e-05 mm], z (400)  [err 5.96e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_porte_cochere_9x9": {
+      "lines": [
+        "== c12_hotel_porte_cochere_9x9 (c12_hotel_shell, out c12_hotel_porte_cochere_9x9.glb)",
+        "   manifest: PASS",
+        "   footprint: 20 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-4300.000, -4300.000) mm -> x (-4300)  [err 1.19e-05 mm], z (-4300)  [err 1.19e-05 mm]",
+        "     (-4300.000, -3700.000) mm -> x (-4300)  [err 1.19e-05 mm], z (-3700)  [err 1.19e-05 mm]",
+        "     (-4300.000,  3700.000) mm -> x (-4300)  [err 1.19e-05 mm], z (3700)  [err 1.19e-05 mm]",
+        "     (-4300.000,  4300.000) mm -> x (-4300)  [err 1.19e-05 mm], z (4300)  [err 1.19e-05 mm]",
+        "     (-3700.000, -4300.000) mm -> x (-3700)  [err 1.19e-05 mm], z (-4300)  [err 1.19e-05 mm]",
+        "     (-3700.000, -3700.000) mm -> x (-3700)  [err 1.19e-05 mm], z (-3700)  [err 1.19e-05 mm]",
+        "     (-3700.000,  3700.000) mm -> x (-3700)  [err 1.19e-05 mm], z (3700)  [err 1.19e-05 mm]",
+        "     (-3700.000,  4300.000) mm -> x (-3700)  [err 1.19e-05 mm], z (4300)  [err 1.19e-05 mm]",
+        "     ( 2500.000, -4500.000) mm -> x (2500)  [err 0.00e+00 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     ( 2500.000,  4500.000) mm -> x (2500)  [err 0.00e+00 mm], z (4500)  [err 0.00e+00 mm]",
+        "     ( 3700.000, -4300.000) mm -> x (3700)  [err 1.19e-05 mm], z (-4300)  [err 1.19e-05 mm]",
+        "     ( 3700.000, -3700.000) mm -> x (3700)  [err 1.19e-05 mm], z (-3700)  [err 1.19e-05 mm]",
+        "     ( 3700.000,  3700.000) mm -> x (3700)  [err 1.19e-05 mm], z (3700)  [err 1.19e-05 mm]",
+        "     ( 3700.000,  4300.000) mm -> x (3700)  [err 1.19e-05 mm], z (4300)  [err 1.19e-05 mm]",
+        "     ( 4300.000, -4300.000) mm -> x (4300)  [err 1.19e-05 mm], z (-4300)  [err 1.19e-05 mm]",
+        "     ( 4300.000, -3700.000) mm -> x (4300)  [err 1.19e-05 mm], z (-3700)  [err 1.19e-05 mm]",
+        "     ( 4300.000,  3700.000) mm -> x (4300)  [err 1.19e-05 mm], z (3700)  [err 1.19e-05 mm]",
+        "     ( 4300.000,  4300.000) mm -> x (4300)  [err 1.19e-05 mm], z (4300)  [err 1.19e-05 mm]",
+        "     ( 4500.000, -4500.000) mm -> x (4500)  [err 0.00e+00 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     ( 4500.000,  4500.000) mm -> x (4500)  [err 0.00e+00 mm], z (4500)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_reception_6x3": {
+      "lines": [
+        "== c12_hotel_reception_6x3 (c12_hotel_shell, out c12_hotel_reception_6x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 12 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-2700.000, -1350.000) mm -> x (-2700)  [err 2.38e-05 mm], z (-1350)  [err 5.96e-06 mm]",
+        "     (-2700.000,  -650.000) mm -> x (-2700)  [err 2.38e-05 mm], z (-650)  [err 5.96e-06 mm]",
+        "     (-2400.000, -1150.000) mm -> x (-2400)  [err 9.54e-05 mm], z (-1150)  [err 1.19e-05 mm]",
+        "     (-2400.000,  -250.000) mm -> x (-2400)  [err 9.54e-05 mm], z (-250)  [err 1.19e-05 mm]",
+        "     ( -900.000, -1350.000) mm -> x (-900)  [err 2.38e-05 mm], z (-1350)  [err 5.96e-06 mm]",
+        "     ( -900.000,  -650.000) mm -> x (-900)  [err 2.38e-05 mm], z (-650)  [err 5.96e-06 mm]",
+        "     ( 1500.000,  -700.000) mm -> x (1500)  [err 1.19e-05 mm], z (-700)  [err 2.38e-05 mm]",
+        "     ( 1500.000,  1100.000) mm -> x (1500)  [err 1.19e-05 mm], z (1100)  [err 2.38e-05 mm]",
+        "     ( 2400.000,  -700.000) mm -> x (2400)  [err 1.19e-05 mm], z (-700)  [err 2.38e-05 mm]",
+        "     ( 2400.000,  1100.000) mm -> x (2400)  [err 1.19e-05 mm], z (1100)  [err 2.38e-05 mm]",
+        "     ( 2400.000, -1150.000) mm -> x (2400)  [err 9.54e-05 mm], z (-1150)  [err 1.19e-05 mm]",
+        "     ( 2400.000,  -250.000) mm -> x (2400)  [err 9.54e-05 mm], z (-250)  [err 1.19e-05 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_restroom_3x3": {
+      "lines": [
+        "== c12_hotel_restroom_3x3 (c12_hotel_shell, out c12_hotel_restroom_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 16 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000,  1400.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     (-1500.000,  1500.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (-1050.000,  -925.000) mm -> x (-1050)  [err 0.00e+00 mm], z (-925)  [err 1.19e-05 mm]",
+        "     (-1050.000,  -275.000) mm -> x (-1050)  [err 0.00e+00 mm], z (-275)  [err 1.19e-05 mm]",
+        "     ( -550.000,  -925.000) mm -> x (-550)  [err 0.00e+00 mm], z (-925)  [err 1.19e-05 mm]",
+        "     ( -550.000,  -275.000) mm -> x (-550)  [err 0.00e+00 mm], z (-275)  [err 1.19e-05 mm]",
+        "     ( -450.000,  1400.000) mm -> x (-450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     ( -450.000,  1500.000) mm -> x (-450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (  450.000,  1400.000) mm -> x (450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     (  450.000,  1500.000) mm -> x (450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "     (  675.000,  -775.000) mm -> x (675)  [err 0.00e+00 mm], z (-775)  [err 0.00e+00 mm]",
+        "     (  675.000,  -525.000) mm -> x (675)  [err 0.00e+00 mm], z (-525)  [err 0.00e+00 mm]",
+        "     (  925.000,  -775.000) mm -> x (925)  [err 0.00e+00 mm], z (-775)  [err 0.00e+00 mm]",
+        "     (  925.000,  -525.000) mm -> x (925)  [err 0.00e+00 mm], z (-525)  [err 0.00e+00 mm]",
+        "     ( 1500.000,  1400.000) mm -> x (1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]",
+        "     ( 1500.000,  1500.000) mm -> x (1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_service_door_3x3": {
+      "lines": [
+        "== c12_hotel_service_door_3x3 (c12_hotel_shell, out c12_hotel_service_door_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 8 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( -500.000,  -100.000) mm -> x (-500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( -500.000,   100.000) mm -> x (-500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     (  500.000,  -100.000) mm -> x (500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (  500.000,   100.000) mm -> x (500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_hotel_window_6x3": {
+      "lines": [
+        "== c12_hotel_window_6x3 (c12_hotel_shell, out c12_hotel_window_6x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 8 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-3000.000,  -100.000) mm -> x (-3000)  [err 1.49e-06 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-3000.000,   100.000) mm -> x (-3000)  [err 1.49e-06 mm], z (100)  [err 1.49e-06 mm]",
+        "     (-2800.000,  -100.000) mm -> x (-2800)  [err 1.49e-06 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-2800.000,   100.000) mm -> x (-2800)  [err 1.49e-06 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 2800.000,  -100.000) mm -> x (2800)  [err 1.49e-06 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 2800.000,   100.000) mm -> x (2800)  [err 1.49e-06 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 3000.000,  -100.000) mm -> x (3000)  [err 1.49e-06 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 3000.000,   100.000) mm -> x (3000)  [err 1.49e-06 mm], z (100)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    }
+  },
+  "ok": true,
+  "pieces": [
+    {
+      "authored_dims_mm": [
+        6000,
+        9000,
+        200
+      ],
+      "colliders": 1,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_floor_6x9.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 1,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_floor_6x9.py",
+      "target_mm": [
+        6000,
+        9000,
+        200
+      ],
+      "tri_budget": 2000,
+      "tris": 12,
+      "world_dims_mm": [
+        200.0,
+        6000.0,
+        9000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        6000,
+        200,
+        3000
+      ],
+      "colliders": 8,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_window_6x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 8,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_window_6x3.py",
+      "target_mm": [
+        6000,
+        200,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 96,
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        6000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        6000,
+        350,
+        3000
+      ],
+      "colliders": 7,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_entrance_auto_6x3.glb",
+      "joints": [
+        "hotel_entry_left",
+        "hotel_entry_right"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "hotel_entry_left": 38.0,
+        "hotel_entry_right": 38.0
+      },
+      "nodes": 7,
+      "ok": true,
+      "physics_joints": 2,
+      "program": "sand3d/programs/c12_hotel_entrance_auto_6x3.py",
+      "target_mm": [
+        6000,
+        350,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 180,
+      "world_dims_mm": [
+        350.0,
+        3000.0,
+        6000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        200,
+        3000
+      ],
+      "colliders": 4,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_service_door_3x3.glb",
+      "joints": [
+        "hotel_service_door"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "hotel_service_door": 85.8
+      },
+      "nodes": 4,
+      "ok": true,
+      "physics_joints": 1,
+      "program": "sand3d/programs/c12_hotel_service_door_3x3.py",
+      "target_mm": [
+        3000,
+        200,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 60,
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        9000,
+        9000,
+        4500
+      ],
+      "colliders": 14,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_porte_cochere_9x9.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 14,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_porte_cochere_9x9.py",
+      "target_mm": [
+        9000,
+        9000,
+        4500
+      ],
+      "tri_budget": 2000,
+      "tris": 168,
+      "world_dims_mm": [
+        4500.0,
+        9000.0,
+        9000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        9000,
+        380,
+        900
+      ],
+      "colliders": 7,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_fascia_identity_a_9m.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 7,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_fascia_identity_a_9m.py",
+      "target_mm": [
+        9000,
+        380,
+        900
+      ],
+      "tri_budget": 2000,
+      "tris": 84,
+      "world_dims_mm": [
+        380.0,
+        900.0,
+        9000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        9000,
+        380,
+        900
+      ],
+      "colliders": 5,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_fascia_identity_b_9m.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 5,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_fascia_identity_b_9m.py",
+      "target_mm": [
+        9000,
+        380,
+        900
+      ],
+      "tri_budget": 2000,
+      "tris": 60,
+      "world_dims_mm": [
+        380.0,
+        900.0,
+        9000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        5200,
+        2450,
+        2350
+      ],
+      "colliders": 10,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_reception_6x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 10,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_reception_6x3.py",
+      "target_mm": [
+        5200,
+        2450,
+        2350
+      ],
+      "tri_budget": 2000,
+      "tris": 120,
+      "world_dims_mm": [
+        2350.0,
+        2450.0,
+        5200.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        5200,
+        4200,
+        2760
+      ],
+      "colliders": 11,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_lounge_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 11,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_lounge_6x6.py",
+      "target_mm": [
+        5200,
+        4200,
+        2760
+      ],
+      "tri_budget": 2000,
+      "tris": 132,
+      "world_dims_mm": [
+        2760.0,
+        4200.0,
+        5200.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        800,
+        1200,
+        1600
+      ],
+      "colliders": 9,
+      "family": "metric_prop",
+      "file": "c12_hotel_luggage_cart.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 9,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_luggage_cart.py",
+      "target_mm": [
+        800,
+        1200,
+        1600
+      ],
+      "tri_budget": 2000,
+      "tris": 108,
+      "world_dims_mm": [
+        800.0,
+        1200.0,
+        1600.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        2450,
+        3000
+      ],
+      "colliders": 9,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_restroom_3x3.glb",
+      "joints": [
+        "hotel_restroom_door"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "hotel_restroom_door": 47.59
+      },
+      "nodes": 9,
+      "ok": true,
+      "physics_joints": 1,
+      "program": "sand3d/programs/c12_hotel_restroom_3x3.py",
+      "target_mm": [
+        3000,
+        2450,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 108,
+      "world_dims_mm": [
+        2450.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        1400,
+        9000,
+        2760
+      ],
+      "colliders": 0,
+      "family": "c12_hotel_shell",
+      "file": "c12_hotel_corridor_3x9.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 4,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_hotel_corridor_3x9.py",
+      "target_mm": [
+        1400,
+        9000,
+        2760
+      ],
+      "tri_budget": 2000,
+      "tris": 48,
+      "world_dims_mm": [
+        1400.0,
+        2760.0,
+        9000.0
+      ]
+    }
+  ],
+  "sharedManifestModified": false,
+  "sharedQueueModified": false,
+  "workOrder": "WO-C12-023"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "statue_bronze_alley_cat_shrine",
+  "prompt": "Beloved folk-tribute chubby bronze neighborhood alley-cat statue at z=0 (680x720x1080mm). Low concrete curb plinth (680x720x360) carrying a squat, round, smugly sitting faceted copper/brass cat loaf with one stubby paw slightly raised, notched left ear tip, wide cheek wedges, and curled tail tucked around its front paws, plus a tiny brass fish offering resting at its feet. Materials: concrete, copper, brass.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "found_sq_3x3",
+    "prop_bookshelf"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\statue_bronze_alley_cat_shrine.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      720.0,
+      940.0,
+      1970.0
+    ],
+    "world_xyz_mm": [
+      940.0,
+      1970.0,
+      720.0
+    ],
+    "tris": 104,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "world sorted extents [720.0, 940.0, 1970.0] mm != target [680.0, 720.0, 1080.0] mm (tol 120.0 mm)",
+      "coplanar overlapping faces causing Z-fighting: body & plinth share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+      "Khronos gltf-validator failed: \":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 369..371 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 372..374 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 375..377 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"}],\"truncated\":false}\n"
+    ],
+    "validator": "INVALID (rc=1)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 936,
+      "elapsed_sec": 17.04,
+      "tok_per_sec": 54.9,
+      "ok": false,
+      "problems": [
+        "world sorted extents [680.0, 720.0, 720.0] mm != target [680.0, 720.0, 1080.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 895,
+      "elapsed_sec": 16.1,
+      "tok_per_sec": 55.6,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-340.0..340.0, y=-360.0..360.0, z=0.0..650.0 mm): brass_fish(x=-330..-150, y=-390..-250, z=940..1120), cheek_l(x=-290..-150, y=-350..-290, z=660..800), cheek_r(x=150..290, y=-350..-290, z=660..800), curled_tail(x=-320..120, y=-350..-290, z=880..940), notched_ear(x=-260..-140, y=-340..-300, z=820..940), raised_paw(x=110..210, y=-370..-270, z=940..1040)",
+        "coplanar overlapping faces causing Z-fighting: curled_tail & notched_ear share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 906,
+      "elapsed_sec": 16.4,
+      "tok_per_sec": 55.3,
+      "ok": false,
+      "problems": [
+        "world sorted extents [760.0, 1120.0, 1180.0] mm != target [680.0, 720.0, 1080.0] mm (tol 120.0 mm)",
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-340.0..340.0, y=-300.0..720.0, z=0.0..520.0 mm): body(x=-420..220, y=-460..-320, z=820..1120), body#island1(x=-360..-220, y=-380..-320, z=660..800), body#island3(x=80..220, y=-380..-320, z=660..800)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1364,
+      "elapsed_sec": 24.75,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "world sorted extents [720.0, 940.0, 1970.0] mm != target [680.0, 720.0, 1080.0] mm (tol 120.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: body & plinth share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "Khronos gltf-validator failed: \":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 369..371 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 372..374 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"},{\"code\":\"ACCESSOR_VECTOR3_NON_UNIT\",\"message\":\"Vector3 at accessor indices 375..377 is not of unit length: 0.\",\"severity\":0,\"pointer\":\"/meshes/0/primitives/0/attributes/NORMAL\"}],\"truncated\":false}\n"
+      ]
+    }
+  ]
+}

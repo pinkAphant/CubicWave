@@ -1,0 +1,59 @@
+{
+  "id": "c12_rambler_bsmt_slab_3x3",
+  "prompt": "C12 3000x3000x200 mm poured basement floor slab seated at z=0: main trowel-finished `concrete` (#8d8c87) slab 200 mm thick with 16 mm perimeter chamfer, two orthogonal 20x12 mm control-joint grooves cut at x=0 and y=0, and a 40x25 mm French-drain relief channel along the -Y edge. Flush C12 square edge sockets.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_3x3.py\", line 14, in build\n    s3d.hole(slab, 20, on=(0, 0), depth=12, rx=90)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: hole() got an unexpected keyword argument 'rx'"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 499,
+      "elapsed_sec": 9.08,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_3x3.py\", line 14, in build\n    s3d.hole(slab, 20, on=(0, 0), depth=12, rx=90)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: hole() got an unexpected keyword argument 'rx'"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 499,
+      "elapsed_sec": 9.08,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_3x3.py\", line 14, in build\n    s3d.hole(slab, 20, on=(0, 0), depth=12, ry=90)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: hole() got an unexpected keyword argument 'ry'"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 499,
+      "elapsed_sec": 9.13,
+      "tok_per_sec": 54.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_3x3.py\", line 14, in build\n    s3d.hole(slab, 20, on=(0, 0), depth=12, rz=90)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: hole() got an unexpected keyword argument 'rz'"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 499,
+      "elapsed_sec": 9.14,
+      "tok_per_sec": 54.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_slab_3x3.py\", line 14, in build\n    s3d.hole(slab, 20, on=(0, 0), depth=12, rx=90)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: hole() got an unexpected keyword argument 'rx'"
+      ]
+    }
+  ]
+}

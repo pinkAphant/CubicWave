@@ -1,0 +1,172 @@
+{
+  "workOrder": "WO-C12-027",
+  "pass": true,
+  "errors": [],
+  "modules": [
+    {
+      "id": "urban_light_pole",
+      "worldDimsMm": [
+        600.0,
+        1750.0,
+        5800.0
+      ],
+      "floorYmm": -3e-06,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "urban_traffic_signal",
+      "worldDimsMm": [
+        450.0,
+        1975.0,
+        5400.0
+      ],
+      "floorYmm": -3e-06,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "urban_pedestrian_signal",
+      "worldDimsMm": [
+        400.0,
+        480.0,
+        3200.0
+      ],
+      "floorYmm": -3e-06,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "urban_utility_cabinet",
+      "worldDimsMm": [
+        600.0,
+        1000.0,
+        1450.0
+      ],
+      "floorYmm": -1e-06,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "urban_bike_rack",
+      "worldDimsMm": [
+        780.0,
+        800.0,
+        1380.0
+      ],
+      "floorYmm": -6e-06,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "urban_parking_meter",
+      "worldDimsMm": [
+        260.0,
+        300.0,
+        1290.0
+      ],
+      "floorYmm": 0.0,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "urban_bollard",
+      "worldDimsMm": [
+        260.0,
+        260.0,
+        900.0
+      ],
+      "floorYmm": 0.0,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "urban_waste_pair",
+      "worldDimsMm": [
+        630.0,
+        1000.0,
+        1210.0
+      ],
+      "floorYmm": 1.2e-05,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "court_strip_3x3",
+      "worldDimsMm": [
+        122.0,
+        3000.0,
+        3000.0
+      ],
+      "floorYmm": 1e-06,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "court_strip_3x9",
+      "worldDimsMm": [
+        122.0,
+        3000.0,
+        9000.0
+      ],
+      "floorYmm": 1e-06,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "court_hoop_mount_pad_3x3",
+      "worldDimsMm": [
+        145.0,
+        3000.0,
+        3000.0
+      ],
+      "floorYmm": 1e-06,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "court_basketball_hoop",
+      "worldDimsMm": [
+        1595.0,
+        1880.0,
+        3950.0
+      ],
+      "floorYmm": -1e-06,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "court_scoreboard",
+      "worldDimsMm": [
+        247.5,
+        2400.0,
+        2550.0
+      ],
+      "floorYmm": 0.0,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "court_bench",
+      "worldDimsMm": [
+        585.0,
+        900.0,
+        1800.0
+      ],
+      "floorYmm": -4e-06,
+      "latticeFootprintChecked": false,
+      "yawErrors": []
+    },
+    {
+      "id": "court_fence_3m",
+      "worldDimsMm": [
+        90.0,
+        2400.0,
+        3000.0
+      ],
+      "floorYmm": -4.8e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    }
+  ]
+}

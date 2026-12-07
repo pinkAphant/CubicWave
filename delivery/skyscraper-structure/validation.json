@@ -1,0 +1,668 @@
+{
+  "c12": {
+    "c12_tower_column_3m": {
+      "lines": [
+        "== c12_tower_column_3m (c12_tower_structure, out c12_tower_column_3m.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     ( -300.000,  -300.000) mm -> x (-300)  [err 1.19e-05 mm], z (-300)  [err 1.19e-05 mm]",
+        "     ( -300.000,   300.000) mm -> x (-300)  [err 1.19e-05 mm], z (300)  [err 1.19e-05 mm]",
+        "     (  300.000,  -300.000) mm -> x (300)  [err 1.19e-05 mm], z (-300)  [err 1.19e-05 mm]",
+        "     (  300.000,   300.000) mm -> x (300)  [err 1.19e-05 mm], z (300)  [err 1.19e-05 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_crown_3x3": {
+      "lines": [
+        "== c12_tower_crown_3x3 (c12_tower_structure, out c12_tower_crown_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 16 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000, -1500.000) mm -> x (-1500)  [err 1.49e-06 mm], z (-1500)  [err 1.49e-06 mm]",
+        "     (-1500.000, -1300.000) mm -> x (-1500)  [err 1.49e-06 mm], z (-1300)  [err 1.49e-06 mm]",
+        "     (-1500.000,  1300.000) mm -> x (-1500)  [err 1.49e-06 mm], z (1300)  [err 1.49e-06 mm]",
+        "     (-1500.000,  1500.000) mm -> x (-1500)  [err 1.49e-06 mm], z (1500)  [err 1.49e-06 mm]",
+        "     (-1300.000, -1500.000) mm -> x (-1300)  [err 1.49e-06 mm], z (-1500)  [err 1.49e-06 mm]",
+        "     (-1300.000, -1300.000) mm -> x (-1300)  [err 1.49e-06 mm], z (-1300)  [err 1.49e-06 mm]",
+        "     (-1300.000,  1300.000) mm -> x (-1300)  [err 1.49e-06 mm], z (1300)  [err 1.49e-06 mm]",
+        "     (-1300.000,  1500.000) mm -> x (-1300)  [err 1.49e-06 mm], z (1500)  [err 1.49e-06 mm]",
+        "     ( 1300.000, -1500.000) mm -> x (1300)  [err 1.49e-06 mm], z (-1500)  [err 1.49e-06 mm]",
+        "     ( 1300.000, -1300.000) mm -> x (1300)  [err 1.49e-06 mm], z (-1300)  [err 1.49e-06 mm]",
+        "     ( 1300.000,  1300.000) mm -> x (1300)  [err 1.49e-06 mm], z (1300)  [err 1.49e-06 mm]",
+        "     ( 1300.000,  1500.000) mm -> x (1300)  [err 1.49e-06 mm], z (1500)  [err 1.49e-06 mm]",
+        "     ( 1500.000, -1500.000) mm -> x (1500)  [err 1.49e-06 mm], z (-1500)  [err 1.49e-06 mm]",
+        "     ( 1500.000, -1300.000) mm -> x (1500)  [err 1.49e-06 mm], z (-1300)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  1300.000) mm -> x (1500)  [err 1.49e-06 mm], z (1300)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  1500.000) mm -> x (1500)  [err 1.49e-06 mm], z (1500)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_curtain_3x3": {
+      "lines": [
+        "== c12_tower_curtain_3x3 (c12_tower_structure, out c12_tower_curtain_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 16 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     (-1400.000,  -100.000) mm -> x (-1400)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-1400.000,   -50.000) mm -> x (-1400)  [err 2.38e-05 mm], z (-50)  [err 7.45e-07 mm]",
+        "     (-1400.000,    50.000) mm -> x (-1400)  [err 2.38e-05 mm], z (50)  [err 7.45e-07 mm]",
+        "     (-1400.000,   100.000) mm -> x (-1400)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]",
+        "     (  -50.000,  -100.000) mm -> x (-50)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (  -50.000,   100.000) mm -> x (-50)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]",
+        "     (   50.000,  -100.000) mm -> x (50)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (   50.000,   100.000) mm -> x (50)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 1400.000,  -100.000) mm -> x (1400)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 1400.000,   -50.000) mm -> x (1400)  [err 2.38e-05 mm], z (-50)  [err 7.45e-07 mm]",
+        "     ( 1400.000,    50.000) mm -> x (1400)  [err 2.38e-05 mm], z (50)  [err 7.45e-07 mm]",
+        "     ( 1400.000,   100.000) mm -> x (1400)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_curtain_door_3x3": {
+      "lines": [
+        "== c12_tower_curtain_door_3x3 (c12_tower_structure, out c12_tower_curtain_door_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 8 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( -500.000,  -100.000) mm -> x (-500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( -500.000,   100.000) mm -> x (-500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     (  500.000,  -100.000) mm -> x (500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (  500.000,   100.000) mm -> x (500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_floor_3x3": {
+      "lines": [
+        "== c12_tower_floor_3x3 (c12_tower_structure, out c12_tower_floor_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000, -1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]",
+        "     (-1500.000,  1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]",
+        "     ( 1500.000, -1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]",
+        "     ( 1500.000,  1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_floor_6x6": {
+      "lines": [
+        "== c12_tower_floor_6x6 (c12_tower_structure, out c12_tower_floor_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-3000.000, -3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     (-3000.000,  3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000, -3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000,  3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_floor_9x9": {
+      "lines": [
+        "== c12_tower_floor_9x9 (c12_tower_structure, out c12_tower_floor_9x9.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-4500.000, -4500.000) mm -> x (-4500)  [err 0.00e+00 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     (-4500.000,  4500.000) mm -> x (-4500)  [err 0.00e+00 mm], z (4500)  [err 0.00e+00 mm]",
+        "     ( 4500.000, -4500.000) mm -> x (4500)  [err 0.00e+00 mm], z (-4500)  [err 0.00e+00 mm]",
+        "     ( 4500.000,  4500.000) mm -> x (4500)  [err 0.00e+00 mm], z (4500)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_floor_stair_3x3": {
+      "lines": [
+        "== c12_tower_floor_stair_3x3 (c12_tower_structure, out c12_tower_floor_stair_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 8 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000, -1500.000) mm -> x (-1500)  [err 5.96e-06 mm], z (-1500)  [err 0.00e+00 mm]",
+        "     (-1500.000,  1500.000) mm -> x (-1500)  [err 5.96e-06 mm], z (1500)  [err 0.00e+00 mm]",
+        "     (-1200.000, -1500.000) mm -> x (-1200)  [err 5.96e-06 mm], z (-1500)  [err 0.00e+00 mm]",
+        "     (-1200.000,  1500.000) mm -> x (-1200)  [err 5.96e-06 mm], z (1500)  [err 0.00e+00 mm]",
+        "     (    0.000, -1500.000) mm -> x (0)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]",
+        "     (    0.000,  1500.000) mm -> x (0)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]",
+        "     ( 1500.000, -1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]",
+        "     ( 1500.000,  1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_floor_void_3x3": {
+      "lines": [
+        "== c12_tower_floor_void_3x3 (c12_tower_structure, out c12_tower_floor_void_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 12 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000, -1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500)  [err 1.49e-06 mm]",
+        "     (-1500.000, -1300.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1300)  [err 1.49e-06 mm]",
+        "     (-1500.000,  1300.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1300)  [err 1.49e-06 mm]",
+        "     (-1500.000,  1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1500)  [err 1.49e-06 mm]",
+        "     (-1300.000, -1300.000) mm -> x (-1300)  [err 1.49e-06 mm], z (-1300)  [err 4.77e-05 mm]",
+        "     (-1300.000,  1300.000) mm -> x (-1300)  [err 1.49e-06 mm], z (1300)  [err 4.77e-05 mm]",
+        "     ( 1300.000, -1300.000) mm -> x (1300)  [err 1.49e-06 mm], z (-1300)  [err 4.77e-05 mm]",
+        "     ( 1300.000,  1300.000) mm -> x (1300)  [err 1.49e-06 mm], z (1300)  [err 4.77e-05 mm]",
+        "     ( 1500.000, -1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1500)  [err 1.49e-06 mm]",
+        "     ( 1500.000, -1300.000) mm -> x (1500)  [err 0.00e+00 mm], z (-1300)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  1300.000) mm -> x (1500)  [err 0.00e+00 mm], z (1300)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (1500)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_foundation_6x6": {
+      "lines": [
+        "== c12_tower_foundation_6x6 (c12_tower_structure, out c12_tower_foundation_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-3000.000, -3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     (-3000.000,  3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000, -3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000,  3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_service_door_3x3": {
+      "lines": [
+        "== c12_tower_service_door_3x3 (c12_tower_structure, out c12_tower_service_door_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 8 unique verts at y <= 0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( -500.000,  -100.000) mm -> x (-500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( -500.000,   100.000) mm -> x (-500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     (  500.000,  -100.000) mm -> x (500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     (  500.000,   100.000) mm -> x (500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]",
+        "     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_setback_6x6": {
+      "lines": [
+        "== c12_tower_setback_6x6 (c12_tower_structure, out c12_tower_setback_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-3000.000, -3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     (-3000.000,  3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000, -3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000,  3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_stair_3x3": {
+      "lines": [
+        "== c12_tower_stair_3x3 (c12_tower_structure, out c12_tower_stair_3x3.glb)",
+        "   manifest: PASS",
+        "   footprint: 8 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-1280.000,  1420.000) mm -> x (-1280)  [err 6.71e-07 mm], z (1420)  [err 6.71e-07 mm]",
+        "     (-1280.000,  1480.000) mm -> x (-1280)  [err 6.71e-07 mm], z (1480)  [err 6.71e-07 mm]",
+        "     (-1220.000,  1420.000) mm -> x (-1220)  [err 6.71e-07 mm], z (1420)  [err 6.71e-07 mm]",
+        "     (-1220.000,  1480.000) mm -> x (-1220)  [err 6.71e-07 mm], z (1480)  [err 6.71e-07 mm]",
+        "     (-1200.000,  1200.000) mm -> x (-1200)  [err 2.38e-05 mm], z (1200)  [err 5.96e-06 mm]",
+        "     (-1200.000,  1500.000) mm -> x (-1200)  [err 2.38e-05 mm], z (1500)  [err 5.96e-06 mm]",
+        "     (    0.000,  1200.000) mm -> x (0)  [err 2.38e-05 mm], z (1200)  [err 5.96e-06 mm]",
+        "     (    0.000,  1500.000) mm -> x (0)  [err 2.38e-05 mm], z (1500)  [err 5.96e-06 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    },
+    "c12_tower_transfer_6x6": {
+      "lines": [
+        "== c12_tower_transfer_6x6 (c12_tower_structure, out c12_tower_transfer_6x6.glb)",
+        "   manifest: PASS",
+        "   footprint: 4 unique verts at y <= -0.0000 mm",
+        "   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)",
+        "     (-3000.000, -3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     (-3000.000,  3000.000) mm -> x (-3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000, -3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]",
+        "     ( 3000.000,  3000.000) mm -> x (3000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]",
+        "   C12 GATE: PASS"
+      ],
+      "ok": true
+    }
+  },
+  "ok": true,
+  "pieces": [
+    {
+      "authored_dims_mm": [
+        3000,
+        3000,
+        200
+      ],
+      "colliders": 1,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_floor_3x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 1,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_floor_3x3.py",
+      "target_mm": [
+        3000,
+        3000,
+        200
+      ],
+      "tri_budget": 2000,
+      "tris": 12,
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        6000,
+        6000,
+        200
+      ],
+      "colliders": 1,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_floor_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 1,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_floor_6x6.py",
+      "target_mm": [
+        6000,
+        6000,
+        200
+      ],
+      "tri_budget": 2000,
+      "tris": 12,
+      "world_dims_mm": [
+        200.0,
+        6000.0,
+        6000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        9000,
+        9000,
+        200
+      ],
+      "colliders": 1,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_floor_9x9.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 1,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_floor_9x9.py",
+      "target_mm": [
+        9000,
+        9000,
+        200
+      ],
+      "tri_budget": 2000,
+      "tris": 12,
+      "world_dims_mm": [
+        200.0,
+        9000.0,
+        9000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        3000,
+        200
+      ],
+      "colliders": 2,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_floor_stair_3x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 2,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_floor_stair_3x3.py",
+      "target_mm": [
+        3000,
+        3000,
+        200
+      ],
+      "tri_budget": 2000,
+      "tris": 24,
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        3000,
+        200
+      ],
+      "colliders": 4,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_floor_void_3x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 4,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_floor_void_3x3.py",
+      "target_mm": [
+        3000,
+        3000,
+        200
+      ],
+      "tri_budget": 2000,
+      "tris": 48,
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        600,
+        600,
+        2850
+      ],
+      "colliders": 3,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_column_3m.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 3,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_column_3m.py",
+      "target_mm": [
+        600,
+        600,
+        2850
+      ],
+      "tri_budget": 2000,
+      "tris": 36,
+      "world_dims_mm": [
+        600.0,
+        600.0,
+        2850.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        6000,
+        6000,
+        600
+      ],
+      "colliders": 4,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_transfer_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 4,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_transfer_6x6.py",
+      "target_mm": [
+        6000,
+        6000,
+        600
+      ],
+      "tri_budget": 2000,
+      "tris": 48,
+      "world_dims_mm": [
+        600.0,
+        6000.0,
+        6000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        6000,
+        6000,
+        600
+      ],
+      "colliders": 2,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_foundation_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 2,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_foundation_6x6.py",
+      "target_mm": [
+        6000,
+        6000,
+        600
+      ],
+      "tri_budget": 2000,
+      "tris": 24,
+      "world_dims_mm": [
+        600.0,
+        6000.0,
+        6000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        1280,
+        3000,
+        4100
+      ],
+      "colliders": 12,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_stair_3x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 12,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_stair_3x3.py",
+      "target_mm": [
+        1280,
+        3000,
+        4100
+      ],
+      "tri_budget": 2000,
+      "tris": 144,
+      "world_dims_mm": [
+        1280.0,
+        3000.0,
+        4100.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        200,
+        3000
+      ],
+      "colliders": 8,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_curtain_3x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 8,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_curtain_3x3.py",
+      "target_mm": [
+        3000,
+        200,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 96,
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        210,
+        3000
+      ],
+      "colliders": 4,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_service_door_3x3.glb",
+      "joints": [
+        "tower_service_door"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "tower_service_door": 85.84
+      },
+      "nodes": 4,
+      "ok": true,
+      "physics_joints": 1,
+      "program": "sand3d/programs/c12_tower_service_door_3x3.py",
+      "target_mm": [
+        3000,
+        210,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 60,
+      "world_dims_mm": [
+        210.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        210,
+        3000
+      ],
+      "colliders": 4,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_curtain_door_3x3.glb",
+      "joints": [
+        "tower_lobby_door"
+      ],
+      "khronos": "VALID",
+      "mass_kg": {
+        "tower_lobby_door": 85.84
+      },
+      "nodes": 4,
+      "ok": true,
+      "physics_joints": 1,
+      "program": "sand3d/programs/c12_tower_curtain_door_3x3.py",
+      "target_mm": [
+        3000,
+        210,
+        3000
+      ],
+      "tri_budget": 2000,
+      "tris": 60,
+      "world_dims_mm": [
+        210.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        6000,
+        6000,
+        800
+      ],
+      "colliders": 5,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_setback_6x6.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 5,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_setback_6x6.py",
+      "target_mm": [
+        6000,
+        6000,
+        800
+      ],
+      "tri_budget": 2000,
+      "tris": 60,
+      "world_dims_mm": [
+        800.0,
+        6000.0,
+        6000.0
+      ]
+    },
+    {
+      "authored_dims_mm": [
+        3000,
+        3000,
+        1500
+      ],
+      "colliders": 8,
+      "family": "c12_tower_structure",
+      "file": "c12_tower_crown_3x3.glb",
+      "joints": [],
+      "khronos": "VALID",
+      "mass_kg": {},
+      "nodes": 8,
+      "ok": true,
+      "physics_joints": 0,
+      "program": "sand3d/programs/c12_tower_crown_3x3.py",
+      "target_mm": [
+        3000,
+        3000,
+        1500
+      ],
+      "tri_budget": 2000,
+      "tris": 96,
+      "world_dims_mm": [
+        1500.0,
+        3000.0,
+        3000.0
+      ]
+    }
+  ],
+  "sharedManifestModified": false,
+  "sharedQueueModified": false,
+  "workOrder": "WO-C12-021"
+}

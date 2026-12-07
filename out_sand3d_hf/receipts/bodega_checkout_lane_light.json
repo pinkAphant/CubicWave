@@ -1,0 +1,40 @@
+{
+  "id": "bodega_checkout_lane_light",
+  "prompt": "Vertical supermarket checkout lane number marker pole seated at z=0 (220x220x2150 mm): square dark steel (#2B2F34) base flange (220x220x20 mm), vertical brushed_steel (#C4CCD2) tube pole (d=48, h=1880 mm, facets(10)), topped at z=1900..2150 by an illuminated beveled yellow-white light (#FFF0A8) lantern cube with dark painted_metal (#22252A) top and bottom trim caps.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bodega_checkout_lane_light.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\bodega_checkout_lane_light.glb",
+  "glb_sha256": "6387c431d471c3cd86ae3ff1215c6658cb37d475b2be7b7895cd84e285d4745b",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      220.0,
+      2050.0
+    ],
+    "world_xyz_mm": [
+      220.0,
+      2050.0,
+      220.0
+    ],
+    "tris": 84,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bodega_checkout_lane_light.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 530,
+      "elapsed_sec": 9.5,
+      "tok_per_sec": 55.8,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

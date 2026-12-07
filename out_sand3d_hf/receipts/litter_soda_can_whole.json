@@ -1,0 +1,61 @@
+{
+  "id": "litter_soda_can_whole",
+  "prompt": "Upright intact red painted_metal/aluminium 330ml soda can at z=0 (70x70x126mm), dynamic physics prop (PIECE_META dynamic_root=True, dynamic mass 0.2 kg). Use facets(10): chamfered aluminium bottom cone (z=0..12), red painted_metal cylindrical body (d=70, z=12..112), tapered brushed aluminium top neck (z=112..126) with recessed top end pocket and chunky pull-tab bar. Materials: painted_metal, aluminium.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\litter_soda_can_whole.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\litter_soda_can_whole.glb",
+  "glb_sha256": "786a4900cc1eb3ac31e7291858004db49f4b4029ff797a0cd0659ef0df14bb50",
+  "check": {
+    "world_dims_sorted_mm": [
+      66.57,
+      70.0,
+      136.0
+    ],
+    "world_xyz_mm": [
+      70.0,
+      136.0,
+      66.57
+    ],
+    "tris": 108,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_soda_can_whole.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 607,
+      "elapsed_sec": 10.99,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-35.0..35.0, y=-33.3..33.3, z=0.0..100.0 mm): body#island1(x=-35..35, y=-33..33, z=112..122), neck(x=-27..27, y=-26..26, z=112..126), pull_tab(x=-18..18, y=-17..17, z=124..136)",
+        "coplanar overlapping faces causing Z-fighting: body & neck share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 459,
+      "elapsed_sec": 8.43,
+      "tok_per_sec": 54.5,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: body & neck share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 394,
+      "elapsed_sec": 7.19,
+      "tok_per_sec": 54.8,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

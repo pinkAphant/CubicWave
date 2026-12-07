@@ -1,0 +1,173 @@
+{
+  "schema": "c12.rci.grammar.v1",
+  "zone": "commercial",
+  "units": "mm",
+  "shapes": [
+    {
+      "id": "shop_6x9",
+      "size_mm": [6000, 9000],
+      "storeys": 1,
+      "roof": {"kind": "flat", "parapet_mm": 500},
+      "side_window_count": 2,
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -1800, "width_mm": 1100, "height_mm": 2200, "access": "front"},
+          {"id": "display_window", "kind": "window", "u_mm": 1200, "width_mm": 2400, "height_mm": 1600, "sill_mm": 600}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": 1800, "width_mm": 1000, "height_mm": 2100, "access": "service"},
+          {"id": "stock_window", "kind": "window", "u_mm": -1200, "width_mm": 1200, "height_mm": 1000, "sill_mm": 1200}
+        ]
+      },
+      "partitions": [
+        {"id": "stock_partition", "axis": "x", "at_mm": 2000, "center_mm": 0, "length_mm": 6000,
+         "openings": [{"id": "stock_door", "kind": "door", "u_mm": -1800, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "checkout_screen", "axis": "y", "at_mm": 500, "center_mm": -1500, "length_mm": 2500,
+         "openings": [{"id": "checkout_opening", "kind": "open", "u_mm": 0, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "counter", "preferred_mm": [1500, -2500]},
+        {"kind": "shelf", "preferred_mm": [-2200, -500], "loot": true},
+        {"kind": "shelf", "preferred_mm": [2200, 500], "loot": true},
+        {"kind": "cabinet", "preferred_mm": [1800, 3400], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "crate", "preferred_mm": [-1800, 3400], "loot": true}],
+      "features": [
+        {"kind": "awning", "width_mm": 4800, "depth_mm": 750, "height_mm": 180},
+        {"kind": "sign", "width_mm": 3600, "height_mm": 500}
+      ],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "diner_9x12",
+      "size_mm": [9000, 12000],
+      "storeys": 1,
+      "roof": {"kind": "flat", "parapet_mm": 550},
+      "side_window_count": 3,
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -3000, "width_mm": 1200, "height_mm": 2200, "access": "front"},
+          {"id": "front_window_a", "kind": "window", "u_mm": 0, "width_mm": 2400, "height_mm": 1500, "sill_mm": 700},
+          {"id": "front_window_b", "kind": "window", "u_mm": 3200, "width_mm": 1800, "height_mm": 1500, "sill_mm": 700}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": -3000, "width_mm": 1000, "height_mm": 2100, "access": "service"},
+          {"id": "kitchen_window", "kind": "window", "u_mm": 1500, "width_mm": 1800, "height_mm": 1000, "sill_mm": 1200}
+        ]
+      },
+      "partitions": [
+        {"id": "kitchen_partition", "axis": "x", "at_mm": 3000, "center_mm": 0, "length_mm": 9000,
+         "openings": [
+           {"id": "kitchen_door", "kind": "door", "u_mm": 3000, "width_mm": 1000, "height_mm": 2100},
+           {"id": "counter_pass", "kind": "open", "u_mm": 0, "width_mm": 2400, "height_mm": 1200, "sill_mm": 900}
+         ]}
+      ],
+      "dense_partitions": [
+        {"id": "pantry_divider", "axis": "y", "at_mm": -1500, "center_mm": 4500, "length_mm": 2800,
+         "openings": [{"id": "pantry_opening", "kind": "open", "u_mm": 0, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "booth", "preferred_mm": [-2500, -3500]},
+        {"kind": "booth", "preferred_mm": [0, -3500]},
+        {"kind": "booth", "preferred_mm": [2500, -3500]},
+        {"kind": "counter", "preferred_mm": [0, 1800]},
+        {"kind": "cabinet", "preferred_mm": [-3000, 4800], "loot": true}
+      ],
+      "dense_furniture": [
+        {"kind": "table", "preferred_mm": [2500, 0]},
+        {"kind": "crate", "preferred_mm": [3000, 4800], "loot": true}
+      ],
+      "features": [
+        {"kind": "awning", "width_mm": 7200, "depth_mm": 900, "height_mm": 200},
+        {"kind": "sign", "width_mm": 5400, "height_mm": 650},
+        {"kind": "hvac", "at_mm": [2500, 3000], "size_mm": [2400, 1800, 900]}
+      ],
+      "light_furniture_count": 3
+    },
+    {
+      "id": "office_floor_12x12",
+      "size_mm": [12000, 12000],
+      "storeys_by_variant": {"light": 1, "medium": 2, "dense": 3},
+      "roof": {"kind": "flat", "parapet_mm": 600},
+      "side_window_count": 3,
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -4500, "width_mm": 1200, "height_mm": 2200, "access": "front"},
+          {"id": "front_window_a", "kind": "window", "u_mm": 0, "width_mm": 2400, "height_mm": 1600, "sill_mm": 700},
+          {"id": "front_window_b", "kind": "window", "u_mm": 4500, "width_mm": 2400, "height_mm": 1600, "sill_mm": 700}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": 0, "width_mm": 1100, "height_mm": 2200, "access": "service"},
+          {"id": "rear_window_a", "kind": "window", "u_mm": -4500, "width_mm": 2400, "height_mm": 1600, "sill_mm": 700},
+          {"id": "rear_window_b", "kind": "window", "u_mm": 4500, "width_mm": 2400, "height_mm": 1600, "sill_mm": 700}
+        ]
+      },
+      "stairs": {"start_mm": [-1500, -4500], "direction": "y+", "width_mm": 1200, "going_mm": 250, "rise_mm": 200, "landing_depth_mm": 1000},
+      "partitions": [
+        {"id": "office_spine", "floor": 0, "axis": "x", "at_mm": 1000, "center_mm": 0, "length_mm": 12000,
+         "openings": [
+           {"id": "reception_door", "kind": "door", "u_mm": -4500, "width_mm": 1100, "height_mm": 2100},
+           {"id": "core_door", "kind": "door", "u_mm": -1500, "width_mm": 1100, "height_mm": 2100},
+           {"id": "service_corridor_door", "kind": "door", "u_mm": 0, "width_mm": 1100, "height_mm": 2100}
+         ]},
+        {"id": "upper_office_spine", "floor": 1, "axis": "x", "at_mm": 1000, "center_mm": 0, "length_mm": 12000,
+         "openings": [
+           {"id": "upper_core_door", "kind": "door", "u_mm": -1500, "width_mm": 1100, "height_mm": 2100},
+           {"id": "upper_service_door", "kind": "door", "u_mm": 0, "width_mm": 1100, "height_mm": 2100}
+         ]}
+      ],
+      "dense_partitions": [
+        {"id": "meeting_room_divider", "floor": 0, "axis": "y", "at_mm": 1500, "center_mm": 4500, "length_mm": 3000,
+         "openings": [{"id": "meeting_room_door", "kind": "door", "u_mm": 0, "width_mm": 1100, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "counter", "preferred_mm": [-4000, -3000]},
+        {"kind": "desk", "preferred_mm": [0, -3000]},
+        {"kind": "desk", "preferred_mm": [3500, -3000]},
+        {"kind": "table", "preferred_mm": [4000, 4200]},
+        {"kind": "desk", "floor": 1, "preferred_mm": [4200, -4200]},
+        {"kind": "table", "floor": 1, "preferred_mm": [4200, 4200]}
+      ],
+      "dense_furniture": [
+        {"kind": "cabinet", "preferred_mm": [-4500, 4200], "loot": true},
+        {"kind": "desk", "floor": 2, "preferred_mm": [4200, -4200]}
+      ],
+      "features": [{"kind": "hvac", "at_mm": [3000, 3000], "size_mm": [3000, 1800, 1000]}],
+      "light_furniture_count": 3
+    },
+    {
+      "id": "service_frontage_6x3",
+      "size_mm": [6000, 3000],
+      "storeys": 1,
+      "roof": {"kind": "flat", "parapet_mm": 400},
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -1800, "width_mm": 1000, "height_mm": 2100, "access": "front"},
+          {"id": "service_window", "kind": "window", "u_mm": 1200, "width_mm": 2400, "height_mm": 1200, "sill_mm": 900}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": 1800, "width_mm": 1000, "height_mm": 2100, "access": "service"},
+          {"id": "rear_window", "kind": "window", "u_mm": -1200, "width_mm": 1500, "height_mm": 1000, "sill_mm": 1100}
+        ]
+      },
+      "partitions": [
+        {"id": "service_divider", "axis": "y", "at_mm": 500, "center_mm": 0, "length_mm": 3000,
+         "openings": [{"id": "service_inner_door", "kind": "door", "u_mm": 0, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "counter_screen", "axis": "x", "at_mm": 500, "center_mm": 1750, "length_mm": 2300,
+         "openings": [{"id": "counter_opening", "kind": "open", "u_mm": 0, "width_mm": 1000, "height_mm": 1200, "sill_mm": 900}]}
+      ],
+      "furniture": [
+        {"kind": "counter", "preferred_mm": [1700, -700]},
+        {"kind": "shelf", "preferred_mm": [-2200, 700], "loot": true},
+        {"kind": "cabinet", "preferred_mm": [2200, 700], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "crate", "preferred_mm": [0, -700], "loot": true}],
+      "features": [{"kind": "sign", "width_mm": 4200, "height_mm": 450}],
+      "light_furniture_count": 2
+    }
+  ]
+}

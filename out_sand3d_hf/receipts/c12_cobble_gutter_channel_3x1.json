@@ -1,0 +1,79 @@
+{
+  "id": "c12_cobble_gutter_channel_3x1",
+  "prompt": "C12 3000x600x120 mm modular street-edge linear trench drain & granite gutter seated at z=0: dished pale granite `rock` (#8e8a82) border blocks flanking a recessed 240 mm wide galvanized `steel` (#757d86) slotted linear trench grate.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_gutter_channel_3x1.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      600.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      120.0,
+      600.0
+    ],
+    "tris": 160,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "coplanar overlapping faces causing Z-fighting: c12_deck & c12_grave_l share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_deck & c12_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_deck & c12_grave_r share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+      "enclosed mesh(es) require placement on the outer surface of host volume: ['c12_grate buried inside c12_deck', 'c12_grave_l buried inside c12_deck', 'c12_grave_r buried inside c12_deck']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 433,
+      "elapsed_sec": 7.82,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: c12_border_l & c12_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_border_r & c12_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_deck & c12_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['c12_border_l buried inside c12_deck', 'c12_border_r buried inside c12_deck', 'c12_grate buried inside c12_deck']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 555,
+      "elapsed_sec": 10.05,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: c12_deck & c12_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['c12_grate buried inside c12_deck']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 864,
+      "elapsed_sec": 15.66,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: c12_border_l & c12_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_border_l & c12_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_border_r & c12_deck share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_border_r & c12_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['c12_border_l buried inside c12_deck', 'c12_border_r buried inside c12_deck', 'c12_grate buried inside c12_deck', 'c12_grave buried inside c12_deck']"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 629,
+      "elapsed_sec": 11.46,
+      "tok_per_sec": 54.9,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: c12_deck & c12_grave_l share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_deck & c12_grate share coplanar outer plane (offset one face by >=4mm or trim cleanly); c12_deck & c12_grave_r share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['c12_grate buried inside c12_deck', 'c12_grave_l buried inside c12_deck', 'c12_grave_r buried inside c12_deck']"
+      ]
+    }
+  ]
+}

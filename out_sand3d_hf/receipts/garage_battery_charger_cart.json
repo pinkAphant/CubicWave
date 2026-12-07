@@ -1,0 +1,63 @@
+{
+  "id": "garage_battery_charger_cart",
+  "prompt": "Wheeled heavy-duty 12V/24V shop battery starter and charger cart seated at z=0 (420x440x920 mm): bright yellow painted_metal (#E4B422) vertical steel rectifier housing on 2 rear rubber wheels and tubular chrome push handle, slanted top control faceplate with analog ammeter gauge, rotary timer dials, toggle switches, and twin front clamp holsters holding chunky red and black rubber jumper clamps.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "prop_heavy_steel_crate",
+    "prop_vending_cooler"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\garage_battery_charger_cart.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\garage_battery_charger_cart.glb",
+  "glb_sha256": "3babafbf67d712f410702f1e82570f530ecdd3482d3e63173c9fb17a7784aee0",
+  "check": {
+    "world_dims_sorted_mm": [
+      400.0,
+      444.0,
+      880.0
+    ],
+    "world_xyz_mm": [
+      400.0,
+      880.0,
+      444.0
+    ],
+    "tris": 187,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\garage_battery_charger_cart.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1992,
+      "elapsed_sec": 37.1,
+      "tok_per_sec": 53.7,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-200.0..200.0, y=-200.0..200.0, z=0.0..50.0 mm; gap > 0.5mm): ammeter(x=-50..50, y=70..90, z=580..680), body(x=-200..200, y=-200..200, z=100..300), clamp_holster_0(x=-180..180, y=-110..70, z=60..200), clamp_red_0(x=-180..180, y=-110..70, z=200..340), faceplate(x=-140..140, y=86..102, z=680..800), handle(x=-142..142, y=-157..37, z=100..150), switch_0_-1(x=-140..140, y=-150..150, z=560..600), timer_dial_0_-1(x=-150..150, y=-150..150, z=500..560)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1220,
+      "elapsed_sec": 22.63,
+      "tok_per_sec": 53.9,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\garage_battery_charger_cart.py\", line 43, in <module>\n    CLAMP_BLACK = s3d.cut(CLAMP_BLACK, *CLAMP_HOLES)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: cut: 'clamp_hole' was used up by cut(clamp_red_0, ...) on line 42; a tool is consumed by the boolean. To keep it, pass s3d.copy(clamp_hole) to cut instead."
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1428,
+      "elapsed_sec": 26.46,
+      "tok_per_sec": 54.0,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

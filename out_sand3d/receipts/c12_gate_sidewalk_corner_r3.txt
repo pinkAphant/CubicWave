@@ -1,0 +1,17 @@
+== sidewalk_corner_r3 (roads, out S_Corner_12gon_R3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 11 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1500.000, -1000.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1000)  [err 0.00e+00 mm]
+     (-1500.000,  1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+     ( -250.000,  -665.064) mm -> x (-250)  [err 0.00e+00 mm], z (149-470*sqrt(3))  [err 9.77e-05 mm]
+     ( -250.000,  -665.063) mm -> x (-250)  [err 0.00e+00 mm], z (2851-2030*sqrt(3))  [err 1.16e-04 mm]
+     (    0.000, -1098.076) mm -> x (0)  [err 0.00e+00 mm], z (-2191+631*sqrt(3))  [err 4.55e-05 mm]
+     (  665.063,   250.000) mm -> x (-2851+2030*sqrt(3))  [err 1.16e-04 mm], z (250)  [err 0.00e+00 mm]
+     (  665.064,   250.000) mm -> x (-149+470*sqrt(3))  [err 9.77e-05 mm], z (250)  [err 0.00e+00 mm]
+     ( 1000.000,  1500.000) mm -> x (1000)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+     ( 1098.076,     0.000) mm -> x (2191-631*sqrt(3))  [err 4.55e-05 mm], z (0)  [err 0.00e+00 mm]
+     ( 1500.000,  1500.000) mm -> x (1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+   C12 GATE: PASS

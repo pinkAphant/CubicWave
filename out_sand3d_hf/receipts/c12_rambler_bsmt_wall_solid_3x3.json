@@ -1,0 +1,63 @@
+{
+  "id": "c12_rambler_bsmt_wall_solid_3x3",
+  "prompt": "C12 3000x250x3000 mm poured basement retaining wall seated at z=0: lower 2840 mm cast `concrete` (#848582) stem wall with horizontal formwork tie-rod dimples cut 12 mm deep, dark `rubber` (#26282a) exterior damp-proofing skirt up to z=1500 mm on -Y face, top 160 mm `pine` (#c89d66) double rim sill plate with six hexagonal `steel` (#7e848a) anchor bolt nuts.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "wall_shinobi_balcony",
+    "ss_wall_recess"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_solid_3x3.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_solid_3x3.glb",
+  "glb_sha256": "21daf529329bb8e1ded043fa2c694d40825c8fc1e9791726c93236c872308b40",
+  "check": {
+    "world_dims_sorted_mm": [
+      275.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      275.0
+    ],
+    "tris": 260,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_solid_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 597,
+      "elapsed_sec": 11.29,
+      "tok_per_sec": 52.9,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['damp_skirt buried inside bsmt_wall']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 618,
+      "elapsed_sec": 11.39,
+      "tok_per_sec": 54.2,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['bolt_nut buried inside sill_plate', 'bolt_nut.001 buried inside sill_plate', 'bolt_nut.002 buried inside sill_plate', 'bolt_nut.003 buried inside sill_plate']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 717,
+      "elapsed_sec": 13.21,
+      "tok_per_sec": 54.3,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "hf_c12_log_cabin_3x3",
+  "prompt": "Snap-kit log cabin, 3000x3000 footprint, 4-fold symmetric under 90 degree rotation about z. Floor slab 3000x3000x150 at z=0. Four walls of stacked horizontal log cylinders (d=250) resting directly on the slab, 8 courses stacked at z=150 step 250, each wall length 3000 along its edge, corner logs overlap at corners. Gabled roof: two sloped planks 3300x1700x100 meeting at ridge, resting directly on the top log course. All parts touching, no gaps.",
+  "model": "mlx-community/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated-4bit",
+  "adapter": "/Users/nate/Documents/GitHub/CubicWave/LoRAs/sand3d_mlx/adapters",
+  "few_shot_ids": [
+    "skate_bowl_corner_sq_3x3",
+    "ss_room_open_corner"
+  ],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_c12_log_cabin_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_c12_log_cabin_3x3.py\", line 58, in build\n    body = s3d.join(body, corners)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 544, in join\n    _solids(\"join\", ob, *others)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 677, in _solids\n    raise TypeError(f\"{verb}: a solid is expected, not {type(ob).__name__}\")\nTypeError: join: a solid is expected, not list"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 2000,
+      "elapsed_sec": 58.5,
+      "tok_per_sec": 34.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_c12_log_cabin_3x3.py\", line 44, in build\n    body = s3d.join(walls)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 544, in join\n    _solids(\"join\", ob, *others)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 677, in _solids\n    raise TypeError(f\"{verb}: a solid is expected, not {type(ob).__name__}\")\nTypeError: join: a solid is expected, not list"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 2000,
+      "elapsed_sec": 63.41,
+      "tok_per_sec": 31.5,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_c12_log_cabin_3x3.py\", line 44, in build\n    body = s3d.join(walls)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 544, in join\n    _solids(\"join\", ob, *others)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 677, in _solids\n    raise TypeError(f\"{verb}: a solid is expected, not {type(ob).__name__}\")\nTypeError: join: a solid is expected, not list"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 2000,
+      "elapsed_sec": 66.64,
+      "tok_per_sec": 30.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_c12_log_cabin_3x3.py\", line 44, in build\n    body = s3d.join(walls)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 544, in join\n    _solids(\"join\", ob, *others)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 677, in _solids\n    raise TypeError(f\"{verb}: a solid is expected, not {type(ob).__name__}\")\nTypeError: join: a solid is expected, not list"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1684,
+      "elapsed_sec": 60.25,
+      "tok_per_sec": 28.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_c12_log_cabin_3x3.py\", line 58, in build\n    body = s3d.join(body, corners)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 544, in join\n    _solids(\"join\", ob, *others)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/edit.py\", line 677, in _solids\n    raise TypeError(f\"{verb}: a solid is expected, not {type(ob).__name__}\")\nTypeError: join: a solid is expected, not list"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "c12_rambler_ceiling_attic_hatch_3x3",
+  "prompt": "C12 3000x3000x200 mm interior ceiling cassette with attic access hatch seated at z=0: separate matte white `ceramic` (#f2f0ea) ceiling frame slabs leaving a genuine clear 700x1200 mm center attic cutout framed in `birch` (#f6f4ee) trim, plus a real flush hinged `birch` drop-down access hatch panel with brass pull ring (`s3d.joint('attic_hatch_hinge', hatch_panel, kind='revolute', axis='X', range=(-95, 0))`).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "floor_frame_hatch",
+    "door_hinged_single"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_ceiling_attic_hatch_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      220.0,
+      3000.0
+    ],
+    "tris": 252,
+    "nodes": 3,
+    "joints": [
+      "attic_hatch_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": null,
+    "problems": [
+      "completely occluded/buried mesh(es) (place outside host volume): ['attic_hatch_panel buried inside ceiling_back']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1120,
+      "elapsed_sec": 21.13,
+      "tok_per_sec": 53.0,
+      "ok": false,
+      "problems": [
+        "world sorted extents [1600.0, 3000.0, 3000.0] mm != target [200.0, 3000.0, 3000.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 973,
+      "elapsed_sec": 17.86,
+      "tok_per_sec": 54.5,
+      "ok": false,
+      "problems": [
+        "world sorted extents [1400.0, 3000.0, 3100.0] mm != target [200.0, 3000.0, 3000.0] mm (tol 120.0 mm)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['ceiling_back buried inside ceiling_deck', 'ceiling_left buried inside ceiling_deck', 'ceiling_right buried inside ceiling_deck']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 991,
+      "elapsed_sec": 18.27,
+      "tok_per_sec": 54.3,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['attic_hatch_panel buried inside ceiling_back']"
+      ]
+    }
+  ]
+}

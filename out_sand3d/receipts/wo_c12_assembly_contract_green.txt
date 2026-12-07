@@ -1,0 +1,12 @@
+test_leaf_has_road_datum_hinge_and_overhead_side_counterweights (__main__.DrawbridgeSourceContract.test_leaf_has_road_datum_hinge_and_overhead_side_counterweights) ... /Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py:234: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+ok
+test_pylon_bracing_stays_on_outer_side_planes (__main__.DrawbridgeSourceContract.test_pylon_bracing_stays_on_outer_side_planes) ... ok
+test_bounded_module_dimensions_match_both_queues (__main__.SupportStackContract.test_bounded_module_dimensions_match_both_queues) ... ok
+test_bridge_core_support_stack_has_exact_contacts (__main__.SupportStackContract.test_bridge_core_support_stack_has_exact_contacts) ... ok
+test_river_support_stack_has_exact_contacts (__main__.SupportStackContract.test_river_support_stack_has_exact_contacts) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.138s
+
+OK

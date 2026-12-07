@@ -1,0 +1,14 @@
+== ss_canister_fuel (station_cargo, out ss_canister_fuel_1m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -244.000,     0.000) mm -> x (-244)  [err 2.74e-06 mm], z (0)  [err 0.00e+00 mm]
+     ( -172.534,  -172.534) mm -> x (-2154+1144*sqrt(3))  [err 1.28e-04 mm], z (-2154+1144*sqrt(3))  [err 1.28e-04 mm]
+     ( -172.534,   172.534) mm -> x (-2154+1144*sqrt(3))  [err 1.28e-04 mm], z (2154-1144*sqrt(3))  [err 1.28e-04 mm]
+     (    0.000,  -244.000) mm -> x (0)  [err 0.00e+00 mm], z (-244)  [err 2.74e-06 mm]
+     (    0.000,   244.000) mm -> x (0)  [err 0.00e+00 mm], z (244)  [err 2.74e-06 mm]
+     (  172.534,  -172.534) mm -> x (2154-1144*sqrt(3))  [err 1.28e-04 mm], z (-2154+1144*sqrt(3))  [err 1.28e-04 mm]
+     (  172.534,   172.534) mm -> x (2154-1144*sqrt(3))  [err 1.28e-04 mm], z (2154-1144*sqrt(3))  [err 1.28e-04 mm]
+     (  244.000,     0.000) mm -> x (244)  [err 2.74e-06 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

@@ -1,0 +1,115 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [
+    {
+      "kind": "walk",
+      "landings": [
+        {
+          "instance": "a",
+          "room": "room_a",
+          "socket": "north"
+        },
+        {
+          "instance": "b",
+          "room": "room_b",
+          "socket": "south"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "a": {
+        "instance": "a",
+        "socket": "north"
+      },
+      "b": {
+        "instance": "b",
+        "socket": "south"
+      },
+      "kind": "edge"
+    }
+  ],
+  "expect": {
+    "ok": true
+  },
+  "id": "valid_rectangle_3x9",
+  "instances": [
+    {
+      "id": "a",
+      "piece": "rectangle_3x9",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "b",
+      "piece": "rectangle_3x9",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 9000,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    }
+  ],
+  "placement_class": "c12",
+  "rooms": [
+    {
+      "id": "room_a",
+      "instances": [
+        "a"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "room_b",
+      "instances": [
+        "b"
+      ],
+      "storey": "ground"
+    }
+  ],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 200,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "c12_rambler_floor_main_3x3",
+  "prompt": "C12 3000x3000x200 mm main-storey residential timber floor cassette seated at z=0: lower 165 mm `pine` (#b89362) structural joist deck (with white `ceramic` #f0eee8 ceiling soffit underside for basement/lower rooms) topped by 35 mm warm honey `oak` (#be8f58) strip flooring with clean C12 perimeter edges.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "floor_sq_3x3",
+    "found_sq_3x3"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_floor_main_3x3.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_floor_main_3x3.glb",
+  "glb_sha256": "f739c0767a48a7495103c49c06c84ef90f851328aff2904a7cc0e150ceb0e985",
+  "check": {
+    "world_dims_sorted_mm": [
+      230.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      230.0,
+      3000.0
+    ],
+    "tris": 60,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_floor_main_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 346,
+      "elapsed_sec": 6.84,
+      "tok_per_sec": 50.6,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+== floor_tri_3m (c12_struct, out floor_triangle_3m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 18 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  1285.182) mm -> x (-1500)  [err 0.00e+00 mm], z (1351-38*sqrt(3))  [err 7.01e-05 mm]
+     (-1492.000,  1299.038) mm -> x (-1492)  [err 1.62e-05 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     (-1150.321,   679.519) mm -> x (-2484+770*sqrt(3))  [err 1.29e-04 mm], z (30+375*sqrt(3))  [err 5.52e-05 mm]
+     (-1115.680,   619.519) mm -> x (-2484+790*sqrt(3))  [err 1.17e-04 mm], z (-30+375*sqrt(3))  [err 5.76e-05 mm]
+     ( -775.321,    30.000) mm -> x (-2109+770*sqrt(3))  [err 1.29e-04 mm], z (30)  [err 6.71e-07 mm]
+     ( -740.680,   -30.000) mm -> x (-2109+790*sqrt(3))  [err 1.17e-04 mm], z (-30)  [err 6.71e-07 mm]
+     ( -400.321,  -619.519) mm -> x (-1734+770*sqrt(3))  [err 1.29e-04 mm], z (30-375*sqrt(3))  [err 5.76e-05 mm]
+     ( -365.680,  -679.519) mm -> x (1957-1341*sqrt(3))  [err 1.24e-04 mm], z (-30-375*sqrt(3))  [err 5.52e-05 mm]
+     (   -8.000, -1299.038) mm -> x (-8)  [err 3.80e-07 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     (    8.000, -1299.038) mm -> x (8)  [err 3.80e-07 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     (  365.680,  -679.519) mm -> x (-1957+1341*sqrt(3))  [err 1.24e-04 mm], z (-30-375*sqrt(3))  [err 5.52e-05 mm]
+     (  400.321,  -619.519) mm -> x (1734-770*sqrt(3))  [err 1.29e-04 mm], z (30-375*sqrt(3))  [err 5.76e-05 mm]
+     (  740.680,   -30.000) mm -> x (2109-790*sqrt(3))  [err 1.17e-04 mm], z (-30)  [err 6.71e-07 mm]
+     (  775.320,    30.000) mm -> x (3098-1341*sqrt(3))  [err 1.26e-04 mm], z (30)  [err 6.71e-07 mm]
+     ( 1115.680,   619.519) mm -> x (2484-790*sqrt(3))  [err 1.17e-04 mm], z (-30+375*sqrt(3))  [err 5.76e-05 mm]
+     ( 1150.321,   679.519) mm -> x (2484-770*sqrt(3))  [err 1.29e-04 mm], z (30+375*sqrt(3))  [err 5.52e-05 mm]
+     ( 1492.000,  1299.038) mm -> x (1492)  [err 1.62e-05 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     ( 1500.000,  1285.182) mm -> x (1500)  [err 0.00e+00 mm], z (1351-38*sqrt(3))  [err 7.01e-05 mm]
+   C12 GATE: PASS

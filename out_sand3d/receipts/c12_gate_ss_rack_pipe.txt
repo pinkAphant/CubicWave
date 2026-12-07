@@ -1,0 +1,14 @@
+== ss_rack_pipe (station_props, out ss_rack_pipe_1.5x0.3x0.5.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -750.000,  -150.000) mm -> x (-750)  [err 0.00e+00 mm], z (-150)  [err 5.96e-06 mm]
+     ( -750.000,   150.000) mm -> x (-750)  [err 0.00e+00 mm], z (150)  [err 5.96e-06 mm]
+     ( -690.000,  -150.000) mm -> x (-690)  [err 2.38e-06 mm], z (-150)  [err 5.96e-06 mm]
+     ( -690.000,   150.000) mm -> x (-690)  [err 2.38e-06 mm], z (150)  [err 5.96e-06 mm]
+     (  690.000,  -150.000) mm -> x (690)  [err 2.38e-06 mm], z (-150)  [err 5.96e-06 mm]
+     (  690.000,   150.000) mm -> x (690)  [err 2.38e-06 mm], z (150)  [err 5.96e-06 mm]
+     (  750.000,  -150.000) mm -> x (750)  [err 0.00e+00 mm], z (-150)  [err 5.96e-06 mm]
+     (  750.000,   150.000) mm -> x (750)  [err 0.00e+00 mm], z (150)  [err 5.96e-06 mm]
+   C12 GATE: PASS

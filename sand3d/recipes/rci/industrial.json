@@ -1,0 +1,222 @@
+{
+  "schema": "c12.rci.grammar.v1",
+  "zone": "industrial",
+  "units": "mm",
+  "shapes": [
+    {
+      "id": "workshop_9x12",
+      "size_mm": [9000, 12000],
+      "storeys": 1,
+      "wall_height_by_variant_mm": {"light": 3400, "medium": 3800, "dense": 4200},
+      "roof": {"kind": "flat", "parapet_mm": 500},
+      "side_window_count": 3,
+      "side_window_sill_mm": 2000,
+      "side_window_height_mm": 700,
+      "exterior": {
+        "front": [
+          {"id": "front_rollup", "kind": "rollup", "u_mm": -1800, "width_mm": 3600, "height_mm": 3000, "access": "front"},
+          {"id": "front_door", "kind": "door", "u_mm": 3000, "width_mm": 1000, "height_mm": 2100, "access": "front"},
+          {"id": "front_window", "kind": "window", "u_mm": 1000, "width_mm": 1000, "height_mm": 700, "sill_mm": 2300, "floors": [0]}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": -3000, "width_mm": 1000, "height_mm": 2100, "access": "service"},
+          {"id": "rear_window", "kind": "window", "u_mm": 1500, "width_mm": 1800, "height_mm": 700, "sill_mm": 2000}
+        ]
+      },
+      "vehicle_routes": [
+        {"id": "workshop_vehicle_approach", "rect_mm": [-3600, -16000, 0, 0], "clear_width_mm": 3600,
+         "clear_height_mm": 3000, "approach_depth_mm": 10000, "dock_edge_y_mm": -6000}
+      ],
+      "partitions": [
+        {"id": "tool_room_partition", "axis": "x", "at_mm": 2500, "center_mm": 0, "length_mm": 9000,
+         "openings": [{"id": "tool_room_door", "kind": "door", "u_mm": 3000, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "welding_screen", "axis": "y", "at_mm": 1000, "center_mm": -2500, "length_mm": 3500,
+         "openings": [{"id": "welding_opening", "kind": "open", "u_mm": 0, "width_mm": 1400, "height_mm": 2400}]}
+      ],
+      "furniture": [
+        {"kind": "workbench", "preferred_mm": [3000, -2500], "loot": true},
+        {"kind": "locker", "preferred_mm": [-3500, 4500], "loot": true},
+        {"kind": "pallet", "preferred_mm": [2500, 1000]},
+        {"kind": "cabinet", "preferred_mm": [0, 4500], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "crate", "preferred_mm": [-2500, 4000], "loot": true}],
+      "features": [
+        {"kind": "stack", "at_mm": [3000, 4500], "diameter_mm": 600, "height_mm": 5200},
+        {"kind": "hvac", "at_mm": [-2000, 2000], "size_mm": [2400, 1800, 900]},
+        {"kind": "sign", "width_mm": 3600, "height_mm": 500}
+      ],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "warehouse_12x18",
+      "size_mm": [12000, 18000],
+      "storeys": 1,
+      "wall_height_by_variant_mm": {"light": 3600, "medium": 4000, "dense": 4400},
+      "roof": {"kind": "flat", "parapet_mm": 600},
+      "side_window_count": 4,
+      "side_window_sill_mm": 2200,
+      "side_window_height_mm": 700,
+      "exterior": {
+        "front": [
+          {"id": "front_rollup", "kind": "rollup", "u_mm": -3000, "width_mm": 4000, "height_mm": 3200, "access": "front"},
+          {"id": "front_door", "kind": "door", "u_mm": 4500, "width_mm": 1100, "height_mm": 2200, "access": "front"},
+          {"id": "front_window", "kind": "window", "u_mm": 1500, "width_mm": 1800, "height_mm": 700, "sill_mm": 2400, "floors": [0]}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": -4500, "width_mm": 1100, "height_mm": 2200, "access": "service"},
+          {"id": "rear_window", "kind": "window", "u_mm": 1500, "width_mm": 2400, "height_mm": 700, "sill_mm": 2400}
+        ]
+      },
+      "vehicle_routes": [
+        {"id": "warehouse_vehicle_approach", "rect_mm": [-5000, -23000, -1000, 0], "clear_width_mm": 4000,
+         "clear_height_mm": 3200, "approach_depth_mm": 14000, "dock_edge_y_mm": -9000}
+      ],
+      "partitions": [
+        {"id": "dispatch_partition", "axis": "x", "at_mm": 5000, "center_mm": 0, "length_mm": 12000,
+         "openings": [
+           {"id": "dispatch_door", "kind": "door", "u_mm": 4500, "width_mm": 1100, "height_mm": 2100},
+           {"id": "dispatch_opening", "kind": "open", "u_mm": -2500, "width_mm": 3000, "height_mm": 3000}
+         ]}
+      ],
+      "dense_partitions": [
+        {"id": "secure_store_divider", "axis": "y", "at_mm": 1000, "center_mm": 7000, "length_mm": 3500,
+         "openings": [{"id": "secure_store_door", "kind": "door", "u_mm": 0, "width_mm": 1100, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "pallet", "preferred_mm": [3000, -5500]},
+        {"kind": "pallet", "preferred_mm": [3000, -2500]},
+        {"kind": "workbench", "preferred_mm": [4000, 2000], "loot": true},
+        {"kind": "shelf", "preferred_mm": [-4500, 7000], "loot": true},
+        {"kind": "locker", "preferred_mm": [4500, 7500], "loot": true}
+      ],
+      "dense_furniture": [
+        {"kind": "pallet", "preferred_mm": [0, -4500]},
+        {"kind": "crate", "preferred_mm": [-3000, 7000], "loot": true}
+      ],
+      "features": [
+        {"kind": "dock_bumpers", "count": 2},
+        {"kind": "hvac", "at_mm": [-3000, 3000], "size_mm": [3000, 2400, 1100]},
+        {"kind": "hvac", "at_mm": [3000, 3000], "size_mm": [3000, 2400, 1100]}
+      ],
+      "light_furniture_count": 3
+    },
+    {
+      "id": "loading_dock_6x3",
+      "size_mm": [6000, 3000],
+      "storeys": 1,
+      "foundation_height_mm": 1200,
+      "wall_height_by_variant_mm": {"light": 3400, "medium": 3800, "dense": 4200},
+      "roof": {"kind": "flat", "parapet_mm": 450},
+      "exterior": {
+        "front": [
+          {"id": "front_rollup", "kind": "rollup", "u_mm": -1100, "width_mm": 3600, "height_mm": 3000, "access": "front"},
+          {"id": "front_door", "kind": "door", "u_mm": 2200, "width_mm": 900, "height_mm": 2100, "access": "front"}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": -2200, "width_mm": 900, "height_mm": 2100, "access": "service"},
+          {"id": "rear_window", "kind": "window", "u_mm": 1000, "width_mm": 1500, "height_mm": 800, "sill_mm": 1800}
+        ]
+      },
+      "vehicle_routes": [
+        {"id": "dock_vehicle_approach", "rect_mm": [-2900, -10500, 700, 0], "clear_width_mm": 3600,
+         "clear_height_mm": 3000, "approach_depth_mm": 9000, "dock_edge_y_mm": -1500}
+      ],
+      "route_obstacles": [
+        {"id": "dock_ramp", "rect_mm": [3000, -7500, 6000, -1500]}
+      ],
+      "partitions": [
+        {"id": "dock_office_divider", "axis": "y", "at_mm": 750, "center_mm": 0, "length_mm": 3000,
+         "openings": [{"id": "dock_office_door", "kind": "door", "u_mm": 0, "width_mm": 900, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "workbench", "preferred_mm": [-1800, 700], "loot": true},
+        {"kind": "cabinet", "preferred_mm": [2200, 700], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "crate", "preferred_mm": [0, 700], "loot": true}],
+      "features": [
+        {"kind": "dock_bumpers", "count": 2},
+        {"kind": "dock_ramp", "at_mm": [4500, -4500], "width_mm": 3000, "run_mm": 6000, "height_mm": 1200}
+      ],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "utility_pad_6x6",
+      "size_mm": [6000, 6000],
+      "storeys": 1,
+      "roof": {"kind": "flat", "parapet_mm": 350},
+      "exterior": {
+        "front": [
+          {"id": "front_gate", "kind": "door", "u_mm": -1800, "width_mm": 1100, "height_mm": 2100, "access": "front"},
+          {"id": "control_window", "kind": "window", "u_mm": 1500, "width_mm": 1500, "height_mm": 1000, "sill_mm": 1100}
+        ],
+        "rear": [
+          {"id": "rear_service_gate", "kind": "door", "u_mm": 1800, "width_mm": 1100, "height_mm": 2100, "access": "service"},
+          {"id": "rear_window", "kind": "window", "u_mm": -1500, "width_mm": 1500, "height_mm": 1000, "sill_mm": 1100}
+        ]
+      },
+      "route_obstacles": [
+        {"id": "transformer", "rect_mm": [600, 900, 2400, 2100]}
+      ],
+      "partitions": [
+        {"id": "control_partition", "axis": "x", "at_mm": 750, "center_mm": 0, "length_mm": 6000,
+         "openings": [{"id": "control_door", "kind": "door", "u_mm": -1800, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "battery_screen", "axis": "y", "at_mm": 0, "center_mm": -1500, "length_mm": 2500,
+         "openings": [{"id": "battery_opening", "kind": "open", "u_mm": 0, "width_mm": 1100, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "cabinet", "preferred_mm": [-2200, 2000], "loot": true},
+        {"kind": "workbench", "preferred_mm": [1800, -1800]},
+        {"kind": "locker", "preferred_mm": [-2200, -1800], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "crate", "preferred_mm": [0, 2200], "loot": true}],
+      "features": [
+        {"kind": "transformer", "at_mm": [1500, 1500], "size_mm": [1800, 1200, 1600]},
+        {"kind": "bollards", "count": 4}
+      ],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "silo_service_corner_6x6",
+      "size_mm": [6000, 6000],
+      "storeys": 1,
+      "wall_height_by_variant_mm": {"light": 3000, "medium": 3400, "dense": 3800},
+      "roof": {"kind": "flat", "parapet_mm": 400},
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -1800, "width_mm": 1000, "height_mm": 2100, "access": "front"},
+          {"id": "control_window", "kind": "window", "u_mm": 1500, "width_mm": 1500, "height_mm": 1000, "sill_mm": 1100}
+        ],
+        "rear": [
+          {"id": "rear_service_door", "kind": "door", "u_mm": 1800, "width_mm": 1000, "height_mm": 2100, "access": "service"},
+          {"id": "rear_window", "kind": "window", "u_mm": -1500, "width_mm": 1500, "height_mm": 1000, "sill_mm": 1100}
+        ]
+      },
+      "route_obstacles": [
+        {"id": "silo", "rect_mm": [300, 300, 2700, 2700]}
+      ],
+      "partitions": [
+        {"id": "control_partition", "axis": "x", "at_mm": 750, "center_mm": 0, "length_mm": 6000,
+         "openings": [{"id": "control_door", "kind": "door", "u_mm": -1800, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "pump_screen", "axis": "y", "at_mm": 0, "center_mm": -1500, "length_mm": 2500,
+         "openings": [{"id": "pump_opening", "kind": "open", "u_mm": 0, "width_mm": 1100, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "workbench", "preferred_mm": [-1800, -1800], "loot": true},
+        {"kind": "cabinet", "preferred_mm": [-2200, 2200], "loot": true},
+        {"kind": "locker", "preferred_mm": [1800, -1800], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "crate", "preferred_mm": [0, -2200], "loot": true}],
+      "features": [
+        {"kind": "silo", "at_mm": [1500, 1500], "diameter_mm": 2400, "height_mm": 6500},
+        {"kind": "stack", "at_mm": [-2200, 2200], "diameter_mm": 450, "height_mm": 4800}
+      ],
+      "light_furniture_count": 2
+    }
+  ]
+}

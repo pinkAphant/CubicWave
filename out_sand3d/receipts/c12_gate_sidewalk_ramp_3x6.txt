@@ -1,0 +1,20 @@
+== sidewalk_ramp_3x6 (roads, out S_AccessibleRamp_3x6.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 14 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -3000.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]
+     (-1500.000,  3000.000) mm -> x (-1500)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+     (    0.000,  -750.000) mm -> x (0)  [err 0.00e+00 mm], z (-750)  [err 0.00e+00 mm]
+     (    0.000,   750.000) mm -> x (0)  [err 0.00e+00 mm], z (750)  [err 0.00e+00 mm]
+     ( 1000.000, -3000.000) mm -> x (1000)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]
+     ( 1000.000,  -750.000) mm -> x (1000)  [err 0.00e+00 mm], z (-750)  [err 0.00e+00 mm]
+     ( 1000.000,   750.000) mm -> x (1000)  [err 0.00e+00 mm], z (750)  [err 0.00e+00 mm]
+     ( 1000.000,  3000.000) mm -> x (1000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+     ( 1295.455,   545.455) mm -> x (1460-95*sqrt(3))  [err 1.72e-04 mm], z (-641+685*sqrt(3))  [err 1.76e-04 mm]
+     ( 1312.500,   750.000) mm -> x (637+390*sqrt(3))  [err 1.85e-04 mm], z (750)  [err 0.00e+00 mm]
+     ( 1500.000, -3000.000) mm -> x (1500)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]
+     ( 1500.000,  -750.000) mm -> x (1500)  [err 0.00e+00 mm], z (-750)  [err 0.00e+00 mm]
+     ( 1500.000,   750.000) mm -> x (1500)  [err 0.00e+00 mm], z (750)  [err 0.00e+00 mm]
+     ( 1500.000,  3000.000) mm -> x (1500)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+   C12 GATE: PASS

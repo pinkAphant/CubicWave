@@ -1,0 +1,161 @@
+{
+  "baked_features": [],
+  "bounds_gltf": {
+    "max": [
+      1.3200000524520874,
+      1.5,
+      0.10999999940395355
+    ],
+    "min": [
+      -1.3200000524520874,
+      -1.5,
+      -0.10999999940395355
+    ]
+  },
+  "collider_mode": "box",
+  "family": "warehouse",
+  "generation_method": "procedural",
+  "geometry_policy": "bindings only; no geometry export or source mutation",
+  "id": "urban-skin.warehouse.derelict",
+  "lora_generation": false,
+  "material_only": true,
+  "position_accessors": [
+    {
+      "accessor": 0,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.09,
+        1.5,
+        0.11
+      ],
+      "mesh": 0,
+      "min": [
+        -0.09,
+        -1.5,
+        -0.11
+      ],
+      "primitive": 0,
+      "sha256": "ada0dd37c3d0dbb739526679d8f5f6107b237bef3e14902808937a8b273368ad"
+    },
+    {
+      "accessor": 4,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.09,
+        1.5,
+        0.11
+      ],
+      "mesh": 1,
+      "min": [
+        -0.09,
+        -1.5,
+        -0.11
+      ],
+      "primitive": 0,
+      "sha256": "ada0dd37c3d0dbb739526679d8f5f6107b237bef3e14902808937a8b273368ad"
+    },
+    {
+      "accessor": 8,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.32,
+        1.5,
+        0.095
+      ],
+      "mesh": 2,
+      "min": [
+        -1.32,
+        -1.5,
+        -0.095
+      ],
+      "primitive": 0,
+      "sha256": "44bc1c6f8a48228bd6a19917e601931127c4289a3a450ca0ea81642fb86ef4af"
+    },
+    {
+      "accessor": 12,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.32,
+        0.13,
+        0.015
+      ],
+      "mesh": 3,
+      "min": [
+        -1.32,
+        -0.13,
+        -0.015
+      ],
+      "primitive": 0,
+      "sha256": "7f2b0dcac70450592d0d8885b11c64d2df0b6dd30a8c4856474c9ea64e8b1847"
+    },
+    {
+      "accessor": 16,
+      "byte_length": 4752,
+      "count": 396,
+      "max": [
+        1.14,
+        1.37,
+        0.013
+      ],
+      "mesh": 4,
+      "min": [
+        -1.14,
+        -1.37,
+        -0.013
+      ],
+      "primitive": 0,
+      "sha256": "bf1ae911828aa19afa75a67a4e58f5a43a4219847b77f228ec6352b55885a1c3"
+    }
+  ],
+  "position_sha256": "08544b39ff53687e710529bf2cb4d3adbfeba03fd24735ec947b2edd86f2539c",
+  "schema": 1,
+  "semantic_assignments": {
+    "roof": {
+      "material": "galvanized_steel",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/cold-marine-civic/galvanized_steel__derelict.png",
+      "tile_sha256": "fc7cb2f550e358f765479dd62a264916f8f0e3c1b025b892f9be06444f6edee2",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "slab": {
+      "material": "bridge_concrete",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/cold-marine-civic/bridge_concrete__derelict.png",
+      "tile_sha256": "c88e9b896a79cae98922748bcf719727aae9bb0cf9695d07b5f6baf2cc392aa4",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "walls": {
+      "material": "rusted_corrugated_steel",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/rusted_corrugated_steel__derelict.png",
+      "tile_sha256": "41be68f5e9fa2d8bed9c4eb5fe66637bbb58f010a041c113e181c383daf27316",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    }
+  },
+  "socket_type": "wall",
+  "source_glb": "out_sand3d/wall_corrugated_steel_3x3.glb",
+  "source_glb_sha256": "f77cc0e2c2ba593198f3df739f9fd4a49a1b1454b98a953528bc866ac7f7fdda",
+  "surface_only": true,
+  "target_mm": [
+    3000,
+    220,
+    3000
+  ],
+  "variant": "derelict",
+  "work_order": "WO-C12-012",
+  "world_dims_mm": [
+    220.0,
+    3000.0,
+    3000.0
+  ]
+}

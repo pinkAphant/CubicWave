@@ -1,0 +1,14 @@
+WO-C12-021 static visual receipt
+
+Source: sand3d/recipes/skyscraper/tower-12-storey.json via c12_tower_review_scene.py.
+The full-height cutaway omits exterior-aperture modules so all twelve furnished storeys and reserved voids can be inspected.
+Storeys 8-11 use one envelope-checked 6x6 pack at (-3000, 3000) plus restroom/utility support; storey 11 retains its mechanical pack.
+Podium furniture uses two narrower furnished packs left of the reserved escalator cells; the recipe validator rejects envelope, shaft and furniture-overlap violations.
+
+Proof images:
+- c12_tower_cutaway.png
+- c12_tower_exterior.png
+
+All images are static Sand3D source-assembly renders, 1200 px or larger on both axes.
+Review visibility changes do not alter shipped asset geometry or physics.
+Not live traversal, animated physics sweeps, runtime integration, or central gate evidence.

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "workOrder": "WO-C12-025",
+  "name": "C12 three-storey glass elevator",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "modules": [
+    {
+      "id": "compact-3x3",
+      "asset": "c12_elevator_3x3.glb",
+      "program": "../../sand3d/programs/c12_elevator_3x3.py",
+      "shaft": [3, 9, 3],
+      "doorOpeningWidth": 1.2
+    },
+    {
+      "id": "panoramic-6x6",
+      "asset": "c12_elevator_6x6.glb",
+      "program": "../../sand3d/programs/c12_elevator_6x6.py",
+      "shaft": [3, 9, 6],
+      "doorOpeningWidth": 2.4
+    }
+  ],
+  "storeys": [
+    { "floor": 0, "landingY": 0.2, "liftTarget": 0 },
+    { "floor": 1, "landingY": 3.2, "liftTarget": 3 },
+    { "floor": 2, "landingY": 6.2, "liftTarget": 6 }
+  ],
+  "controller": {
+    "module": "threejs-khr-world/src/core/elevatorController.ts",
+    "liftJoint": "elevator_lift",
+    "cabDoors": ["lift_cab_door_left_slide", "lift_cab_door_right_slide"],
+    "landingDoors": [
+      ["landing_0_door_left_slide", "landing_0_door_right_slide"],
+      ["landing_1_door_left_slide", "landing_1_door_right_slide"],
+      ["landing_2_door_left_slide", "landing_2_door_right_slide"]
+    ],
+    "callControls": ["call_floor_0", "call_floor_1", "call_floor_2"],
+    "floorControls": ["cab_floor_0", "cab_floor_1", "cab_floor_2"]
+  },
+  "placement": {
+    "origin": "shaft-footprint-center-at-structural-base",
+    "snapMetres": 3,
+    "nodeScale": [1, 1, 1]
+  }
+}

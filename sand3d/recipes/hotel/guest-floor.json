@@ -1,0 +1,870 @@
+{
+  "adjoiningPairs": [
+    {
+      "leftRoomJoint": "hotel_adjoining_right",
+      "rightRoomJoint": "hotel_adjoining_left",
+      "rooms": [
+        102,
+        103
+      ],
+      "sharedWallXmm": 3000
+    }
+  ],
+  "corridorClearWidthMm": 1600,
+  "curtainAudit": {
+    "crossesGlazingOrFurniture": false,
+    "openHalfClosedStatesSupported": true,
+    "openStacksWithinBay": true,
+    "travelMm": 1350
+  },
+  "id": "c12-hotel-guest-floor-six-rooms",
+  "modules": [
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guest-room-structure",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_room_standard_6x9",
+      "instanceKey": "shared:c12_hotel_room_standard_6x9",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-guest-room",
+      "storey": 1
+    },
+    {
+      "asset": "c12_curtain_blackout_3m",
+      "instanceKey": "shared:c12_curtain_blackout_3m",
+      "pose_mm": {
+        "up_mm": 900,
+        "x_mm": -6000,
+        "yaw": 0,
+        "z_ground_mm": 200
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 900,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "working-window-curtains",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guest-room-structure",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_room_adjoining_6x9",
+      "instanceKey": "shared:c12_hotel_room_adjoining_6x9",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-guest-room",
+      "storey": 1
+    },
+    {
+      "asset": "c12_curtain_blackout_3m",
+      "instanceKey": "shared:c12_curtain_blackout_3m",
+      "pose_mm": {
+        "up_mm": 900,
+        "x_mm": 0,
+        "yaw": 0,
+        "z_ground_mm": 200
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 900,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "working-window-curtains",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guest-room-structure",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_room_adjoining_6x9",
+      "instanceKey": "shared:c12_hotel_room_adjoining_6x9",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": 4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-guest-room",
+      "storey": 1
+    },
+    {
+      "asset": "c12_curtain_sheer_3m",
+      "instanceKey": "shared:c12_curtain_sheer_3m",
+      "pose_mm": {
+        "up_mm": 900,
+        "x_mm": 6000,
+        "yaw": 0,
+        "z_ground_mm": 200
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 900,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "working-window-curtains",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": -6000,
+        "yaw": 6,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guest-room-structure",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_room_standard_6x9",
+      "instanceKey": "shared:c12_hotel_room_standard_6x9",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": -6000,
+        "yaw": 6,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-guest-room",
+      "storey": 1
+    },
+    {
+      "asset": "c12_curtain_blackout_3m",
+      "instanceKey": "shared:c12_curtain_blackout_3m",
+      "pose_mm": {
+        "up_mm": 900,
+        "x_mm": -6000,
+        "yaw": 6,
+        "z_ground_mm": -200
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 900,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -200,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "working-window-curtains",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 0,
+        "yaw": 6,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guest-room-structure",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_room_accessible_6x9",
+      "instanceKey": "shared:c12_hotel_room_accessible_6x9",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 0,
+        "yaw": 6,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-guest-room",
+      "storey": 1
+    },
+    {
+      "asset": "c12_curtain_sheer_3m",
+      "instanceKey": "shared:c12_curtain_sheer_3m",
+      "pose_mm": {
+        "up_mm": 900,
+        "x_mm": 0,
+        "yaw": 6,
+        "z_ground_mm": -200
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 900,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -200,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "working-window-curtains",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_floor_6x9",
+      "instanceKey": "shared:c12_hotel_floor_6x9",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 6000,
+        "yaw": 6,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "guest-room-structure",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_room_standard_6x9",
+      "instanceKey": "shared:c12_hotel_room_standard_6x9",
+      "pose_mm": {
+        "up_mm": 200,
+        "x_mm": 6000,
+        "yaw": 6,
+        "z_ground_mm": -4500
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "furnished-guest-room",
+      "storey": 1
+    },
+    {
+      "asset": "c12_curtain_blackout_3m",
+      "instanceKey": "shared:c12_curtain_blackout_3m",
+      "pose_mm": {
+        "up_mm": 900,
+        "x_mm": 6000,
+        "yaw": 6,
+        "z_ground_mm": -200
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 900,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -200,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "working-window-curtains",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_corridor_3x9",
+      "instanceKey": "shared:c12_hotel_corridor_3x9",
+      "pose_mm": {
+        "up_mm": 180,
+        "x_mm": -4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 180,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": -4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "flush-guest-corridor",
+      "storey": 1
+    },
+    {
+      "asset": "c12_hotel_corridor_3x9",
+      "instanceKey": "shared:c12_hotel_corridor_3x9",
+      "pose_mm": {
+        "up_mm": 180,
+        "x_mm": 4500,
+        "yaw": 3,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 180,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 4500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "flush-guest-corridor",
+      "storey": 1
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": 0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-elevator-void",
+      "storey": 1
+    },
+    {
+      "asset": "c12_tower_floor_3x3",
+      "instanceKey": "shared:c12_tower_floor_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": 3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "lift-service-landing",
+      "storey": 1
+    },
+    {
+      "asset": "c12_tower_floor_3x3",
+      "instanceKey": "shared:c12_tower_floor_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": 6000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 6000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "lift-service-landing",
+      "storey": 1
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": -9000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -9000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-escalator-void",
+      "storey": 1
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": -6000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -6000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-escalator-void",
+      "storey": 1
+    },
+    {
+      "asset": "c12_tower_floor_void_3x3",
+      "instanceKey": "shared:c12_tower_floor_void_3x3",
+      "pose_mm": {
+        "up_mm": 0,
+        "x_mm": 10500,
+        "yaw": 0,
+        "z_ground_mm": -3000
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 10500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": -3000,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "reserved-escalator-void",
+      "storey": 1
+    }
+  ],
+  "name": "Deterministic six-room furnished hotel floor",
+  "placementClass": "c12",
+  "reservedShafts": [
+    {
+      "cellCenterMm": [
+        10500,
+        0
+      ],
+      "footprintMm": [
+        3000,
+        3000
+      ],
+      "geometrySuppliedHere": false,
+      "id": "hotel-elevator",
+      "ownerWorkOrder": "WO-C12-025"
+    },
+    {
+      "cellCenterMm": [
+        10500,
+        -6000
+      ],
+      "footprintMm": [
+        3000,
+        9000
+      ],
+      "geometrySuppliedHere": false,
+      "id": "hotel-escalator",
+      "ownerWorkOrder": "WO-C12-026"
+    }
+  ],
+  "resourcePolicy": "Reuse one loaded asset resource per instanceKey; never clone geometry per storey.",
+  "roomCount": 6,
+  "roomSchedule": [
+    {
+      "bathroomDoor": true,
+      "curtain": "blackout",
+      "entryFlushAtMm": 200,
+      "room": 101,
+      "variant": "standard",
+      "windowWidthMm": 3000
+    },
+    {
+      "bathroomDoor": true,
+      "curtain": "blackout",
+      "entryFlushAtMm": 200,
+      "room": 102,
+      "variant": "adjoining",
+      "windowWidthMm": 3000
+    },
+    {
+      "bathroomDoor": true,
+      "curtain": "sheer",
+      "entryFlushAtMm": 200,
+      "room": 103,
+      "variant": "adjoining",
+      "windowWidthMm": 3000
+    },
+    {
+      "bathroomDoor": true,
+      "curtain": "blackout",
+      "entryFlushAtMm": 200,
+      "room": 104,
+      "variant": "standard",
+      "windowWidthMm": 3000
+    },
+    {
+      "bathroomDoor": true,
+      "curtain": "sheer",
+      "entryFlushAtMm": 200,
+      "room": 105,
+      "variant": "accessible",
+      "windowWidthMm": 3000
+    },
+    {
+      "bathroomDoor": true,
+      "curtain": "blackout",
+      "entryFlushAtMm": 200,
+      "room": 106,
+      "variant": "standard",
+      "windowWidthMm": 3000
+    }
+  ],
+  "schema": "c12.composed-assembly/v1",
+  "seed": 12024,
+  "traversal": {
+    "bathroomRouteClear": true,
+    "everyRoomReachable": true,
+    "luggageAtEntryDoesNotSealDoor": true
+  },
+  "units": "mm",
+  "upAxis": "+Y",
+  "variationRule": "fixed room schedule indexed by plan x/y; regeneration has no random state",
+  "yawSteps": 12
+}

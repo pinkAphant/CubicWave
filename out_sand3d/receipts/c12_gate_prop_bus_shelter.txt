@@ -1,0 +1,30 @@
+== prop_bus_shelter (vice_pack, out prop_bus_shelter.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 24 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1455.000,  -725.000) mm -> x (-1455)  [err 4.29e-05 mm], z (-725)  [err 2.38e-05 mm]
+     (-1455.000,  -635.000) mm -> x (-1455)  [err 4.29e-05 mm], z (-635)  [err 9.54e-06 mm]
+     (-1455.000,   635.000) mm -> x (-1455)  [err 4.29e-05 mm], z (635)  [err 9.54e-06 mm]
+     (-1455.000,   725.000) mm -> x (-1455)  [err 4.29e-05 mm], z (725)  [err 2.38e-05 mm]
+     (-1365.000,  -725.000) mm -> x (-1365)  [err 9.54e-06 mm], z (-725)  [err 2.38e-05 mm]
+     (-1365.000,  -635.000) mm -> x (-1365)  [err 9.54e-06 mm], z (-635)  [err 9.54e-06 mm]
+     (-1365.000,   635.000) mm -> x (-1365)  [err 9.54e-06 mm], z (635)  [err 9.54e-06 mm]
+     (-1365.000,   725.000) mm -> x (-1365)  [err 9.54e-06 mm], z (725)  [err 2.38e-05 mm]
+     ( -635.000,  -590.000) mm -> x (-635)  [err 2.15e-05 mm], z (-590)  [err 6.56e-06 mm]
+     ( -635.000,  -170.000) mm -> x (-635)  [err 2.15e-05 mm], z (-170)  [err 6.56e-06 mm]
+     ( -565.000,  -590.000) mm -> x (-565)  [err 1.43e-05 mm], z (-590)  [err 6.56e-06 mm]
+     ( -565.000,  -170.000) mm -> x (-565)  [err 1.43e-05 mm], z (-170)  [err 6.56e-06 mm]
+     (  965.000,  -590.000) mm -> x (965)  [err 1.43e-05 mm], z (-590)  [err 6.56e-06 mm]
+     (  965.000,  -170.000) mm -> x (965)  [err 1.43e-05 mm], z (-170)  [err 6.56e-06 mm]
+     ( 1035.000,  -590.000) mm -> x (1035)  [err 2.15e-05 mm], z (-590)  [err 6.56e-06 mm]
+     ( 1035.000,  -170.000) mm -> x (1035)  [err 2.15e-05 mm], z (-170)  [err 6.56e-06 mm]
+     ( 1365.000,  -725.000) mm -> x (1365)  [err 9.54e-06 mm], z (-725)  [err 2.38e-05 mm]
+     ( 1365.000,  -635.000) mm -> x (1365)  [err 9.54e-06 mm], z (-635)  [err 9.54e-06 mm]
+     ( 1365.000,   635.000) mm -> x (1365)  [err 9.54e-06 mm], z (635)  [err 9.54e-06 mm]
+     ( 1365.000,   725.000) mm -> x (1365)  [err 9.54e-06 mm], z (725)  [err 2.38e-05 mm]
+     ( 1455.000,  -725.000) mm -> x (1455)  [err 4.29e-05 mm], z (-725)  [err 2.38e-05 mm]
+     ( 1455.000,  -635.000) mm -> x (1455)  [err 4.29e-05 mm], z (-635)  [err 9.54e-06 mm]
+     ( 1455.000,   635.000) mm -> x (1455)  [err 4.29e-05 mm], z (635)  [err 9.54e-06 mm]
+     ( 1455.000,   725.000) mm -> x (1455)  [err 4.29e-05 mm], z (725)  [err 2.38e-05 mm]
+   C12 GATE: PASS

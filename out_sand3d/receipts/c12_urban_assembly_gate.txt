@@ -1,0 +1,74 @@
+C12 urban assembly fixture gate
+command: python3 sand3d/c12_assembly_gate.py --fixtures
+== invalid_c12_yaw_17.json: invalid_c12_yaw_17
+   expected: FAIL codes C12_YAW; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 1, "rooms": 0}
+   note: square: direct GLB POSITION interface check against square_interfaces.glb
+   C12_YAW: instances[0]: 17 degrees is not a C12 yaw index 0..11
+== invalid_disconnected_rooms.json: invalid_disconnected_rooms
+   expected: FAIL codes DISCONNECTED_CIRCULATION; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 2, "rooms": 2}
+   note: square: direct GLB POSITION interface check against square_interfaces.glb
+   DISCONNECTED_CIRCULATION: rooms disconnected from 'room_a': ['room_b']
+== invalid_duplicate_instance.json: invalid_duplicate_instance
+   expected: FAIL codes DUPLICATE_INSTANCE; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 1, "rooms": 0}
+   note: square: direct GLB POSITION interface check against square_interfaces.glb
+   DUPLICATE_INSTANCE: duplicate instance id 'same'
+== invalid_elevator_between_floors.json: invalid_elevator_between_floors
+   expected: FAIL codes LANDING_HEIGHT; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 2, "instances": 4, "rooms": 2}
+   SOCKET_MISMATCH: circulation_links[1].landings[1].room_socket: exact points differ: (Ex(a=-1500, b=0, k=0), Ex(a=2500, b=0, k=0), Ex(a=0, b=0, k=0)) != (Ex(a=-1500, b=0, k=0), Ex(a=3000, b=0, k=0), Ex(a=0, b=0, k=0))
+   LANDING_HEIGHT: circulation_links[1].landings[1]: landing up (2500+0*sqrt(3))/1 != storey datum (3000+0*sqrt(3))/1
+== invalid_geometry_interface.json: invalid_geometry_interface
+   expected: FAIL codes GEOMETRY_INTERFACE_MISMATCH; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 1, "rooms": 0}
+   note: bad_geometry_square: direct GLB POSITION interface check against square_interfaces_bad.glb
+   GEOMETRY_INTERFACE_MISMATCH: pieces.bad_geometry_square.geometry.east: shipped POSITION delta mm (0.10001659393310547, 2.9802322387695312e-06, 0.0) exceeds 0.001
+== invalid_hybrid_undeclared.json: invalid_hybrid_undeclared
+   expected: FAIL codes SO3_BOUNDARY_UNDECLARED; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 2, "instances": 2, "rooms": 0}
+   SO3_BOUNDARY_UNDECLARED: hybrid assembly has no declared SO(3) boundary
+   SO3_BOUNDARY_UNDECLARED: connections[0]: exact/SO(3) join lacks a named boundary
+   SO3_BOUNDARY_ORPHAN: outer instance 'water' is not connected to a declared boundary
+== invalid_off_lattice_socket.json: invalid_off_lattice_socket
+   expected: FAIL codes C12_SOCKET_NOT_EXACT; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 1, "rooms": 0}
+   C12_SOCKET_NOT_EXACT: pieces.off_lattice_square.sockets.east: missing mid_mm_exact; numeric coordinates cannot claim C12
+== invalid_overlapping_foundation.json: invalid_overlapping_foundation
+   expected: FAIL codes OVERLAP; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 2, "rooms": 0}
+   note: square: direct GLB POSITION interface check against square_interfaces.glb
+   OVERLAP: instances 'a' and 'b' interfere with positive volume
+== invalid_sealed_door.json: invalid_sealed_door
+   expected: FAIL codes APERTURE_BLOCKED; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 1, "rooms": 2}
+   APERTURE_BLOCKED: aperture door.walkthrough intersects blocker door.sealed_panel
+== invalid_stair_capped.json: invalid_stair_capped
+   expected: FAIL codes APERTURE_BLOCKED; expectation matched: true
+   verdict: FAIL; counts: {"boundaries": 0, "error_codes": 1, "instances": 4, "rooms": 2}
+   APERTURE_BLOCKED: aperture stair.top_clear intersects blocker stair.solid_cap
+== valid_door.json: valid_door
+   expected: PASS; expectation matched: true
+   verdict: PASS; counts: {"boundaries": 0, "error_codes": 0, "instances": 1, "rooms": 2}
+== valid_hybrid_dock.json: valid_hybrid_dock
+   expected: PASS; expectation matched: true
+   verdict: PASS; counts: {"boundaries": 1, "error_codes": 0, "instances": 2, "rooms": 0}
+== valid_metric.json: valid_metric
+   expected: PASS; expectation matched: true
+   verdict: PASS; counts: {"boundaries": 0, "error_codes": 0, "instances": 1, "rooms": 1}
+== valid_rectangle_3x9.json: valid_rectangle_3x9
+   expected: PASS; expectation matched: true
+   verdict: PASS; counts: {"boundaries": 0, "error_codes": 0, "instances": 2, "rooms": 2}
+== valid_square.json: valid_square
+   expected: PASS; expectation matched: true
+   verdict: PASS; counts: {"boundaries": 0, "error_codes": 0, "instances": 2, "rooms": 2}
+   note: square: direct GLB POSITION interface check against square_interfaces.glb
+== valid_triangle_ring.json: valid_triangle_ring
+   expected: PASS; expectation matched: true
+   verdict: PASS; counts: {"boundaries": 0, "error_codes": 0, "instances": 6, "rooms": 6}
+== valid_vertical_core.json: valid_vertical_core
+   expected: PASS; expectation matched: true
+   verdict: PASS; counts: {"boundaries": 0, "error_codes": 0, "instances": 4, "rooms": 2}
+fixture expectations: 17/17 PASS
+C12 URBAN ASSEMBLY GATE: PASS

@@ -1,0 +1,161 @@
+{
+  "baked_features": [],
+  "bounds_gltf": {
+    "max": [
+      1.2999999523162842,
+      1.5,
+      0.10000000149011612
+    ],
+    "min": [
+      -1.2999999523162842,
+      -1.5,
+      -0.10000000149011612
+    ]
+  },
+  "collider_mode": "box",
+  "family": "shop",
+  "generation_method": "procedural",
+  "geometry_policy": "bindings only; no geometry export or source mutation",
+  "id": "urban-skin.shop.derelict",
+  "lora_generation": false,
+  "material_only": true,
+  "position_accessors": [
+    {
+      "accessor": 0,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.2,
+        0.45,
+        0.1
+      ],
+      "mesh": 0,
+      "min": [
+        -1.2,
+        -0.45,
+        -0.1
+      ],
+      "primitive": 0,
+      "sha256": "b36118083bd9f18434bd905b9ff8bef2e0ea846ea34eedd49260cc8cf2295c71"
+    },
+    {
+      "accessor": 4,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.15,
+        1.5,
+        0.1
+      ],
+      "mesh": 1,
+      "min": [
+        -0.15,
+        -1.5,
+        -0.1
+      ],
+      "primitive": 0,
+      "sha256": "d02aa5f78699d07fb6e0d10069a7dbf4441b3342d19f6ca76737307edb37391a"
+    },
+    {
+      "accessor": 8,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        0.15,
+        1.5,
+        0.1
+      ],
+      "mesh": 2,
+      "min": [
+        -0.15,
+        -1.5,
+        -0.1
+      ],
+      "primitive": 0,
+      "sha256": "d02aa5f78699d07fb6e0d10069a7dbf4441b3342d19f6ca76737307edb37391a"
+    },
+    {
+      "accessor": 12,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.3,
+        0.26,
+        0.043
+      ],
+      "mesh": 3,
+      "min": [
+        -1.3,
+        -0.26,
+        -0.043
+      ],
+      "primitive": 0,
+      "sha256": "86ff9c0b784db2d162914521d7e327d3d2027283a0db0712fd686d7227b65e4a"
+    },
+    {
+      "accessor": 16,
+      "byte_length": 1152,
+      "count": 96,
+      "max": [
+        1.27,
+        0.24,
+        0.007
+      ],
+      "mesh": 4,
+      "min": [
+        -1.27,
+        -0.24,
+        -0.007
+      ],
+      "primitive": 0,
+      "sha256": "2550b4ef01d2075e863ff86a284cf3be2591c577e2c8e96aef636ec59f159a14"
+    }
+  ],
+  "position_sha256": "cf72586119516051552dd2a54b14c31651227222d94d74a333a0b3350786a244",
+  "schema": 1,
+  "semantic_assignments": {
+    "accent": {
+      "material": "worn_diner_enamel",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/worn_diner_enamel__derelict.png",
+      "tile_sha256": "ce72a7e0f2acbf04c93bdda08f2fd82cc7ca9702b0cef3971dd9a17b403d9f34",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "service": {
+      "material": "rusted_corrugated_steel",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/rusted_corrugated_steel__derelict.png",
+      "tile_sha256": "41be68f5e9fa2d8bed9c4eb5fe66637bbb58f010a041c113e181c383daf27316",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "walls": {
+      "material": "dark_brick",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/dark_brick__derelict.png",
+      "tile_sha256": "b9becbdd0829c3273e3e0f77342b0b74e0700d7be7ff1de0490102d5e7d3b232",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    }
+  },
+  "socket_type": "wall",
+  "source_glb": "out_sand3d/wall_shopfront_open_3x3.glb",
+  "source_glb_sha256": "2e1d205ae9de0a9fbb67a2c46704275053a0bbd44267ee4ef467778c03cfe1ee",
+  "surface_only": true,
+  "target_mm": [
+    3000,
+    300,
+    3000
+  ],
+  "variant": "derelict",
+  "work_order": "WO-C12-012",
+  "world_dims_mm": [
+    300.0,
+    3000.0,
+    3000.0
+  ]
+}

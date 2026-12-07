@@ -1,0 +1,78 @@
+{
+  "id": "egress_casement_win_1200",
+  "prompt": "Metric 1200x260x1100 mm code-compliant basement egress casement window insert seated at z=0 (drops straight into `c12_rambler_bsmt_wall_egress_3x3` aperture): 100 mm deep white `plastic` (#f1f0ec) thermal perimeter frame leaving a clear 1040x940 mm escape opening, and a single full-size outward-swinging glazed casement leaf (`plastic` frame + `glass` #a4d5f0 + `chrome` crank latch) hinged via `s3d.joint('egress_casement_hinge', egress_leaf, kind='revolute', axis='Z', range=(-95, 0))`.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\egress_casement_win_1200.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      165.5,
+      1000.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      1000.0,
+      165.5
+    ],
+    "tris": 128,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-600.0..600.0, y=-60.0..20.0, z=0.0..1000.0 mm): egress_latch(x=490..526, y=-146..-134, z=438..502)",
+      "enclosed mesh(es) require placement on the outer surface of host volume: ['egress_glass buried inside egress_leaf']",
+      "joints exported [] != required ['egress_casement_hinge']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 939,
+      "elapsed_sec": 16.97,
+      "tok_per_sec": 55.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\egress_casement_win_1200.py\", line 44, in build\n    s3d.joint(\n    ~~~~~~~~~^\n        \"egress_casement_hinge\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n        range=(0, 95),\n        ^^^^^^^^^^^^^^\n    )\n    ^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\joints.py\", line 312, in joint\n    raise ValueError(f\"{verb}: on is read on {where}: read it on the part {_name(ob)!r} moves on\")\nValueError: joint 'egress_casement_hinge': on is read on 'egress_leaf_jamb_l', which is inside the child: read it on the part 'egress_leaf' moves on"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1063,
+      "elapsed_sec": 19.24,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-60.0..60.0, y=-154.0..-140.0, z=0.0..12.0 mm): egress_frame(x=-600..600, y=-50..50, z=134..1234), egress_leaf(x=-520..520, y=-5..5, z=134..1074), egress_leaf#island1(x=-510..510, y=-3..3, z=144..1064)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 863,
+      "elapsed_sec": 15.7,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\egress_casement_win_1200.py\", line 33, in build\n    frame = egress_frame(w, d, h)\n  File \"D:\\CubicWave\\out_sand3d_hf\\egress_casement_win_1200.py\", line 18, in egress_frame\n    frame = s3d.cut(frame, s3d.at(s3d.box(\"opening_cut\", OWB, ODB + 20, OHB + 20), z=0))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'egress_frame' away \u2014 nothing would be left"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1120,
+      "elapsed_sec": 20.33,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-600.0..600.0, y=-60.0..20.0, z=0.0..1000.0 mm): egress_latch(x=490..526, y=-146..-134, z=438..502)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['egress_glass buried inside egress_leaf']",
+        "joints exported [] != required ['egress_casement_hinge']"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "c12_log_cabin_3x3_hf_v2_repair",
+  "prompt": "c12 log cabin 3x3",
+  "model": "LoRAs/sand3d_c12_e3_stock_mlx_4bit",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 78, in build\n    wall_core = _frame()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 35, in _frame\n    core = _logs()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 29, in _logs\n    parts.append(s3d.material(log, *colors))\n                 ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named '#5c4d3a'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1767,
+      "elapsed_sec": 61.49,
+      "tok_per_sec": 28.7,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 78, in build\n    wall_core = _frame()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 35, in _frame\n    core = _logs()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 28, in _logs\n    log = s3d.at(s3d.cylinder(f\"log_{i + 1}\", 280), rz=90 if i % 2 else 0, z=z + 100)\n                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: cylinder() missing 1 required positional argument: 'h'"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1782,
+      "elapsed_sec": 98.02,
+      "tok_per_sec": 18.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 78, in build\n    wall_core = _frame()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 35, in _frame\n    core = _logs()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 29, in _logs\n    parts.append(s3d.material(log, *colors))\n                 ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named '#5c4d3a'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1783,
+      "elapsed_sec": 121.8,
+      "tok_per_sec": 14.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 78, in build\n    wall_core = _frame()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 35, in _frame\n    core = _logs()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 29, in _logs\n    parts.append(s3d.material(log, *colors))\n                 ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named '#5c4d3a'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1783,
+      "elapsed_sec": 120.47,
+      "tok_per_sec": 14.8,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 78, in build\n    wall_core = _frame()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 35, in _frame\n    core = _logs()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 29, in _logs\n    parts.append(s3d.material(log, *colors))\n                 ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named '#5c4d3a'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+      ]
+    },
+    {
+      "attempt": 5,
+      "tokens": 1783,
+      "elapsed_sec": 144.62,
+      "tok_per_sec": 12.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 78, in build\n    wall_core = _frame()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 35, in _frame\n    core = _logs()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 29, in _logs\n    parts.append(s3d.material(log, *colors))\n                 ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named '#5c4d3a'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+      ]
+    },
+    {
+      "attempt": 6,
+      "tokens": 1783,
+      "elapsed_sec": 117.65,
+      "tok_per_sec": 15.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 78, in build\n    wall_core = _frame()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 35, in _frame\n    core = _logs()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf_v2_repair.py\", line 29, in _logs\n    parts.append(s3d.material(log, *colors))\n                 ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named '#5c4d3a'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+      ]
+    }
+  ]
+}

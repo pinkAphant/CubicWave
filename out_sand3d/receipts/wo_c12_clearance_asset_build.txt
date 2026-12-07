@@ -1,0 +1,9 @@
+piece                    authored mm            nodes  check
+c12_bridge_pylon_brace_6x3 6000 x 3000 x 3000        12  ok
+c12_drawbridge_leaf_3x6  4750 x 7000 x 6000         2  ok
+
+Khronos glTF-Validator over /var/folders/zq/5kc4fwxs153c7pk8bwy_w8mh0000gn/T/gltf_validate_only_2ql8unp8/:
+  VALID    c12_bridge_pylon_brace_6x3.glb
+  VALID    c12_drawbridge_leaf_3x6.glb
+
+PASS all 2 pieces: authored dims exact, world dims in metres proven from the files, floors at 0, scale-free nodes, clean names, dual KHR layers, joints exported, Khronos validator VALID

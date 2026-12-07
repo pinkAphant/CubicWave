@@ -1,0 +1,77 @@
+{
+  "id": "bathmat_plush_rect",
+  "prompt": "Plush ribbed cotton rectangular bathmat 780x500x22mm, floor z=0. 10mm non-slip latex backing pad (rubber #DDD8CE) topped by a 12mm soft-chamfered tufted cotton bathmat slab (fabric #6D8B8E) with a raised perimeter border frame and 5 parallel wide plush ridges.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bathmat_plush_rect.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      28.0,
+      500.0,
+      780.0
+    ],
+    "world_xyz_mm": [
+      780.0,
+      28.0,
+      500.0
+    ],
+    "tris": 212,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "coplanar overlapping faces causing Z-fighting: bathmat_border & bathmat_slab share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 558,
+      "elapsed_sec": 9.99,
+      "tok_per_sec": 55.8,
+      "ok": false,
+      "problems": [
+        "thin sub-8mm part(s) require >=10mm thickness: bathmat_border(2.0mm)",
+        "coplanar overlapping faces causing Z-fighting: bathmat_border & bathmat_pad share coplanar outer plane (offset one face by >=4mm or trim cleanly); bathmat_ridge_1 & bathmat_slab share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['bathmat_border buried inside bathmat_pad']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 543,
+      "elapsed_sec": 9.8,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "thin sub-8mm part(s) require >=10mm thickness: bathmat_border(2.0mm), bathmat_ridge_0(4.0mm), bathmat_ridge_1(4.0mm), bathmat_ridge_2(4.0mm), bathmat_ridge_3(4.0mm)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['bathmat_ridge_0 buried inside bathmat_slab', 'bathmat_ridge_1 buried inside bathmat_slab', 'bathmat_ridge_2 buried inside bathmat_slab', 'bathmat_ridge_3 buried inside bathmat_slab', 'bathmat_ridge_4 buried inside bathmat_slab']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 701,
+      "elapsed_sec": 12.66,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bathmat_plush_rect.py\", line 30\n    return s3d.assembly(\"bathmat_plush_rect\", backing, pad, border, ridges)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: 'return' outside function"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 550,
+      "elapsed_sec": 9.92,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: bathmat_border & bathmat_slab share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    }
+  ]
+}

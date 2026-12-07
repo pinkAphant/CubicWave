@@ -1,0 +1,22 @@
+== ladder_rope_3m (c12_forest, out ladder_rope_3m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0001 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -338.000,     0.000) mm -> x (-338)  [err 4.77e-07 mm], z (0)  [err 0.00e+00 mm]
+     ( -332.728,   -12.728) mm -> x (755-628*sqrt(3))  [err 9.13e-05 mm], z (1075-628*sqrt(3))  [err 9.29e-05 mm]
+     ( -332.728,    12.728) mm -> x (755-628*sqrt(3))  [err 9.13e-05 mm], z (-1075+628*sqrt(3))  [err 9.29e-05 mm]
+     ( -320.000,   -18.000) mm -> x (-320)  [err 7.15e-06 mm], z (-18)  [err 7.75e-07 mm]
+     ( -320.000,    18.000) mm -> x (-320)  [err 7.15e-06 mm], z (18)  [err 7.75e-07 mm]
+     ( -307.272,   -12.728) mm -> x (-1395+628*sqrt(3))  [err 1.06e-04 mm], z (1075-628*sqrt(3))  [err 9.29e-05 mm]
+     ( -307.272,    12.728) mm -> x (-1395+628*sqrt(3))  [err 1.06e-04 mm], z (-1075+628*sqrt(3))  [err 9.29e-05 mm]
+     ( -302.000,     0.000) mm -> x (-302)  [err 1.38e-05 mm], z (0)  [err 0.00e+00 mm]
+     (  302.000,     0.000) mm -> x (302)  [err 1.38e-05 mm], z (0)  [err 0.00e+00 mm]
+     (  307.272,   -12.728) mm -> x (1395-628*sqrt(3))  [err 1.06e-04 mm], z (1075-628*sqrt(3))  [err 9.29e-05 mm]
+     (  307.272,    12.728) mm -> x (1395-628*sqrt(3))  [err 1.06e-04 mm], z (-1075+628*sqrt(3))  [err 9.29e-05 mm]
+     (  320.000,   -18.000) mm -> x (320)  [err 7.15e-06 mm], z (-18)  [err 7.75e-07 mm]
+     (  320.000,    18.000) mm -> x (320)  [err 7.15e-06 mm], z (18)  [err 7.75e-07 mm]
+     (  332.728,   -12.728) mm -> x (-755+628*sqrt(3))  [err 9.13e-05 mm], z (1075-628*sqrt(3))  [err 9.29e-05 mm]
+     (  332.728,    12.728) mm -> x (-755+628*sqrt(3))  [err 9.13e-05 mm], z (-1075+628*sqrt(3))  [err 9.29e-05 mm]
+     (  338.000,     0.000) mm -> x (338)  [err 4.77e-07 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

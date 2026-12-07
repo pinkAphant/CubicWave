@@ -1,0 +1,38 @@
+{
+  "textures": [
+    {
+      "model": "krea_2_turbo_q6p.ckpt",
+      "lora": "kolmogorov_architecture.safetensors",
+      "lora_weight": 0.85,
+      "seed": 12015,
+      "prompt": "A seamless tileable material sheet of warm cream sandstone blocks with subtle chipped edges, sparse teal painted repair patches and gentle deterministic wear. Orthographic flat surface filling the entire frame, uniform lighting, no perspective, no objects, no border, no text, no shadows. Low-poly game material texture with dense chunky point-sampled pixel detail and clear restrained color.",
+      "output": "sandstone.png",
+      "source": "renders/kolmogorov/texture_sandstone.png",
+      "source_sha256": "9aac55230a60f5c5f52b659f4285c594219adee1b3af475b83929f5baac905db",
+      "sha256": "9c89313bfaf07e9c6cdaa0edf1c5fed747b26254cffeef6df85654285115e8f0",
+      "size": 512,
+      "texel_density": "512 px per metre",
+      "sampler": "nearest",
+      "wrap": "REPEAT",
+      "aesthetic": "Kolmogorov",
+      "seam_method": "mirrored-quadrants"
+    },
+    {
+      "model": "krea_2_turbo_q6p.ckpt",
+      "lora": "kolmogorov_architecture.safetensors",
+      "lora_weight": 0.85,
+      "seed": 12016,
+      "prompt": "A seamless tileable material sheet of cheerful teal painted corrugated metal with fine orange rust at a few edges and bolts, uniform flat lighting, orthographic surface filling the entire frame, no perspective, no objects, no border, no text. Low-poly game material texture with dense chunky point-sampled pixel detail and crisp readable color.",
+      "output": "painted_metal.png",
+      "source": "renders/kolmogorov/texture_painted_metal.png",
+      "source_sha256": "c07f4db7f5279803d3758d461fd0bc3d22189da84b87d93cb48d357e0355d102",
+      "sha256": "66af685de9ea9a1af103ae6f5d35670f7291ccf6bdaeee673bfecb2c9b5dcfe1",
+      "size": 512,
+      "texel_density": "512 px per metre",
+      "sampler": "nearest",
+      "wrap": "REPEAT",
+      "aesthetic": "Kolmogorov",
+      "seam_method": "mirrored-quadrants"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+Khronos glTF-Validator — external validation of out/*.glb
+Package: gltf-validator (npm) | Validator version: 2.0.0-dev.3.10
+Node: v26.5.1 | Run: 2026-12-01T02:10:21.692Z
+Files found: 3
+
+==============================================================================
+FILE: out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_bridge_pylon_brace_6x3.glb
+==============================================================================
+Verdict: VALID (no errors) — 0 error(s), 0 warning(s), 13 information, 0 hint(s)
+
+Complete validator report (JSON):
+{
+  "uri": "out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_bridge_pylon_brace_6x3.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-01T02:10:21.716Z",
+  "issues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 13,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_physics_rigid_bodies'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/4/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/5/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/6/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/7/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/8/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/9/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/10/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/11/primitives/0/attributes/TEXCOORD_0"
+      }
+    ],
+    "truncated": false
+  },
+  "info": {
+    "version": "2.0",
+    "generator": "cubicwave-kit/0.9-export_khr/1.0",
+    "extensionsUsed": [
+      "KHR_physics_rigid_bodies"
+    ],
+    "resources": [
+      {
+        "pointer": "/buffers/0",
+        "mimeType": "application/gltf-buffer",
+        "storage": "glb",
+        "byteLength": 14688
+      }
+    ],
+    "animationCount": 0,
+    "materialCount": 2,
+    "hasMorphTargets": false,
+    "hasSkins": false,
+    "hasTextures": false,
+    "hasDefaultScene": true,
+    "drawCallCount": 12,
+    "totalVertexCount": 432,
+    "totalTriangleCount": 144,
+    "maxUVs": 1,
+    "maxInfluences": 0,
+    "maxAttributes": 3
+  }
+}
+
+==============================================================================
+FILE: out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_drawbridge_crossing.glb
+==============================================================================
+Verdict: VALID (no errors) — 0 error(s), 0 warning(s), 0 information, 0 hint(s)
+
+Complete validator report (JSON):
+{
+  "uri": "out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_drawbridge_crossing.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-01T02:10:21.760Z",
+  "issues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false
+  },
+  "info": {
+    "version": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.42",
+    "extensionsUsed": [
+      "KHR_materials_clearcoat",
+      "KHR_materials_transmission"
+    ],
+    "resources": [
+      {
+        "pointer": "/buffers/0",
+        "mimeType": "application/gltf-buffer",
+        "storage": "glb",
+        "byteLength": 233880
+      }
+    ],
+    "animationCount": 0,
+    "materialCount": 13,
+    "hasMorphTargets": false,
+    "hasSkins": false,
+    "hasTextures": false,
+    "hasDefaultScene": true,
+    "drawCallCount": 397,
+    "totalVertexCount": 9720,
+    "totalTriangleCount": 4892,
+    "maxUVs": 0,
+    "maxInfluences": 0,
+    "maxAttributes": 2
+  }
+}
+
+==============================================================================
+FILE: out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_drawbridge_leaf_3x6.glb
+==============================================================================
+Verdict: VALID (no errors) — 0 error(s), 0 warning(s), 10 information, 0 hint(s)
+
+Complete validator report (JSON):
+{
+  "uri": "out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_drawbridge_leaf_3x6.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-01T02:10:21.767Z",
+  "issues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 10,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_interactivity'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_node_hoverability'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/1"
+      },
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_node_selectability'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/2"
+      },
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_physics_rigid_bodies'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/3"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/1/primitives/1/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/1/primitives/2/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/1/primitives/3/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/1/primitives/4/attributes/TEXCOORD_0"
+      }
+    ],
+    "truncated": false
+  },
+  "info": {
+    "version": "2.0",
+    "generator": "cubicwave-kit/0.9-export_khr/1.0",
+    "extensionsUsed": [
+      "KHR_interactivity",
+      "KHR_node_hoverability",
+      "KHR_node_selectability",
+      "KHR_physics_rigid_bodies"
+    ],
+    "resources": [
+      {
+        "pointer": "/buffers/0",
+        "mimeType": "application/gltf-buffer",
+        "storage": "glb",
+        "byteLength": 47816
+      }
+    ],
+    "animationCount": 2,
+    "materialCount": 5,
+    "hasMorphTargets": false,
+    "hasSkins": false,
+    "hasTextures": false,
+    "hasDefaultScene": true,
+    "drawCallCount": 6,
+    "totalVertexCount": 1404,
+    "totalTriangleCount": 468,
+    "maxUVs": 1,
+    "maxInfluences": 0,
+    "maxAttributes": 3
+  }
+}
+
+==============================================================================
+SUMMARY
+==============================================================================
+Validator: gltf-validator (npm) 2.0.0-dev.3.10 — Khronos glTF-Validator (github.com/KhronosGroup/glTF-Validator)
+out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_bridge_pylon_brace_6x3.glb: VALID — 0 error(s), 0 warning(s), 13 information, 0 hint(s)
+out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_drawbridge_crossing.glb: VALID — 0 error(s), 0 warning(s), 0 information, 0 hint(s)
+out_sand3d/receipts/wo_c12_clearance_shared_glbs/c12_drawbridge_leaf_3x6.glb: VALID — 0 error(s), 0 warning(s), 10 information, 0 hint(s)
+
+Total: 3 file(s), 0 error(s), 0 tool failure(s).
+Overall: ALL FILES VALID (no errors).

@@ -1,0 +1,828 @@
+[
+  {
+    "id": "c12_rci_shack_3x6",
+    "program": "c12_rci_shack_3x6",
+    "family": "rci_residential",
+    "out": "c12_rci_shack_3x6.glb",
+    "dims_mm": [
+      3000.0,
+      6000.0,
+      3900.0
+    ],
+    "joints": [
+      "shack_3x6_front_door_hinge",
+      "shack_3x6_rear_door_hinge",
+      "shack_3x6_sleeping_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_cottage_6x6",
+    "program": "c12_rci_cottage_6x6",
+    "family": "rci_residential",
+    "out": "c12_rci_cottage_6x6.glb",
+    "dims_mm": [
+      6000.0,
+      6600.0,
+      4200.0
+    ],
+    "joints": [
+      "cottage_6x6_front_door_hinge",
+      "cottage_6x6_rear_door_hinge",
+      "cottage_6x6_bedroom_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1200,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_loot_house_6x9",
+    "program": "c12_rci_loot_house_6x9",
+    "family": "rci_residential",
+    "out": "c12_rci_loot_house_6x9.glb",
+    "dims_mm": [
+      6000.0,
+      9000.0,
+      4350.0
+    ],
+    "joints": [
+      "loot_house_6x9_front_door_hinge",
+      "loot_house_6x9_rear_door_hinge",
+      "loot_house_6x9_bedroom_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_row_house_3x6",
+    "program": "c12_rci_row_house_3x6",
+    "family": "rci_residential",
+    "out": "c12_rci_row_house_3x6.glb",
+    "dims_mm": [
+      3000.0,
+      6000.0,
+      6650.0
+    ],
+    "joints": [
+      "row_house_3x6_front_door_hinge",
+      "row_house_3x6_rear_door_hinge",
+      "row_house_3x6_service_door_hinge",
+      "row_house_3x6_landing_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2200,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_apartment_core_12x12",
+    "program": "c12_rci_apartment_core_12x12",
+    "family": "rci_residential",
+    "out": "c12_rci_apartment_core_12x12.glb",
+    "dims_mm": [
+      12000.0,
+      12000.0,
+      7325.0
+    ],
+    "joints": [
+      "apartment_core_12x12_front_door_hinge",
+      "apartment_core_12x12_rear_door_hinge",
+      "apartment_core_12x12_front_unit_door_hinge",
+      "apartment_core_12x12_core_door_hinge",
+      "apartment_core_12x12_rear_unit_door_hinge",
+      "apartment_core_12x12_upper_core_door_hinge",
+      "apartment_core_12x12_upper_rear_unit_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 3900,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_shop_6x9",
+    "program": "c12_rci_shop_6x9",
+    "family": "rci_commercial",
+    "out": "c12_rci_shop_6x9.glb",
+    "dims_mm": [
+      6000.0,
+      9750.0,
+      3700.0
+    ],
+    "joints": [
+      "shop_6x9_front_door_hinge",
+      "shop_6x9_rear_service_door_hinge",
+      "shop_6x9_stock_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_diner_9x12",
+    "program": "c12_rci_diner_9x12",
+    "family": "rci_commercial",
+    "out": "c12_rci_diner_9x12.glb",
+    "dims_mm": [
+      9000.0,
+      12900.0,
+      4325.0
+    ],
+    "joints": [
+      "diner_9x12_front_door_hinge",
+      "diner_9x12_rear_service_door_hinge",
+      "diner_9x12_kitchen_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_office_floor_12x12",
+    "program": "c12_rci_office_floor_12x12",
+    "family": "rci_commercial",
+    "out": "c12_rci_office_floor_12x12.glb",
+    "dims_mm": [
+      12000.0,
+      12000.0,
+      7425.0
+    ],
+    "joints": [
+      "office_floor_12x12_front_door_hinge",
+      "office_floor_12x12_rear_service_door_hinge",
+      "office_floor_12x12_reception_door_hinge",
+      "office_floor_12x12_core_door_hinge",
+      "office_floor_12x12_service_corridor_door_hinge",
+      "office_floor_12x12_upper_core_door_hinge",
+      "office_floor_12x12_upper_service_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 4000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_service_frontage_6x3",
+    "program": "c12_rci_service_frontage_6x3",
+    "family": "rci_commercial",
+    "out": "c12_rci_service_frontage_6x3.glb",
+    "dims_mm": [
+      6000.0,
+      3200.0,
+      3600.0
+    ],
+    "joints": [
+      "service_frontage_6x3_front_door_hinge",
+      "service_frontage_6x3_rear_service_door_hinge",
+      "service_frontage_6x3_service_inner_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_workshop_9x12",
+    "program": "c12_rci_workshop_9x12",
+    "family": "rci_industrial",
+    "out": "c12_rci_workshop_9x12.glb",
+    "dims_mm": [
+      9000.0,
+      12200.0,
+      5620.0
+    ],
+    "joints": [
+      "workshop_9x12_front_rollup_raise",
+      "workshop_9x12_front_door_hinge",
+      "workshop_9x12_rear_service_door_hinge",
+      "workshop_9x12_tool_room_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_warehouse_12x18",
+    "program": "c12_rci_warehouse_12x18",
+    "family": "rci_industrial",
+    "out": "c12_rci_warehouse_12x18.glb",
+    "dims_mm": [
+      12000.0,
+      18180.0,
+      5725.0
+    ],
+    "joints": [
+      "warehouse_12x18_front_rollup_raise",
+      "warehouse_12x18_front_door_hinge",
+      "warehouse_12x18_rear_service_door_hinge",
+      "warehouse_12x18_dispatch_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_loading_dock_6x3",
+    "program": "c12_rci_loading_dock_6x3",
+    "family": "rci_industrial",
+    "out": "c12_rci_loading_dock_6x3.glb",
+    "dims_mm": [
+      9000.0,
+      9000.0,
+      5000.0
+    ],
+    "joints": [
+      "loading_dock_6x3_front_rollup_raise",
+      "loading_dock_6x3_front_door_hinge",
+      "loading_dock_6x3_rear_service_door_hinge",
+      "loading_dock_6x3_dock_office_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_utility_pad_6x6",
+    "program": "c12_rci_utility_pad_6x6",
+    "family": "rci_industrial",
+    "out": "c12_rci_utility_pad_6x6.glb",
+    "dims_mm": [
+      6000.0,
+      6960.0,
+      3550.0
+    ],
+    "joints": [
+      "utility_pad_6x6_front_gate_hinge",
+      "utility_pad_6x6_rear_service_gate_hinge",
+      "utility_pad_6x6_control_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 3300,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_silo_service_corner_6x6",
+    "program": "c12_rci_silo_service_corner_6x6",
+    "family": "rci_industrial",
+    "out": "c12_rci_silo_service_corner_6x6.glb",
+    "dims_mm": [
+      6000.0,
+      6000.0,
+      7300.0
+    ],
+    "joints": [
+      "silo_service_corner_6x6_front_door_hinge",
+      "silo_service_corner_6x6_rear_service_door_hinge",
+      "silo_service_corner_6x6_control_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2700,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_residential",
+    "program": "c12_rci_residential",
+    "family": "rci_scene",
+    "out": "c12_rci_residential.glb",
+    "dims_mm": [
+      30000.0,
+      27000.0,
+      7325.0
+    ],
+    "joints": [
+      "shack_front_door_hinge",
+      "shack_rear_door_hinge",
+      "shack_sleeping_door_hinge",
+      "cottage_front_door_hinge",
+      "cottage_rear_door_hinge",
+      "cottage_bedroom_door_hinge",
+      "loot_house_front_door_hinge",
+      "loot_house_rear_door_hinge",
+      "loot_house_bedroom_door_hinge",
+      "row_a_front_door_hinge",
+      "row_a_rear_door_hinge",
+      "row_a_service_door_hinge",
+      "row_a_landing_door_hinge",
+      "row_b_front_door_hinge",
+      "row_b_rear_door_hinge",
+      "row_b_service_door_hinge",
+      "row_b_landing_door_hinge",
+      "apartment_front_door_hinge",
+      "apartment_rear_door_hinge",
+      "apartment_front_unit_door_hinge",
+      "apartment_core_door_hinge",
+      "apartment_rear_unit_door_hinge",
+      "apartment_upper_core_door_hinge",
+      "apartment_upper_rear_unit_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "scene",
+    "ok": true,
+    "tri_budget": 11600,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_commercial",
+    "program": "c12_rci_commercial",
+    "family": "rci_scene",
+    "out": "c12_rci_commercial.glb",
+    "dims_mm": [
+      28500.0,
+      25950.0,
+      7425.0
+    ],
+    "joints": [
+      "shop_front_door_hinge",
+      "shop_rear_service_door_hinge",
+      "shop_stock_door_hinge",
+      "diner_front_door_hinge",
+      "diner_rear_service_door_hinge",
+      "diner_kitchen_door_hinge",
+      "office_front_door_hinge",
+      "office_rear_service_door_hinge",
+      "office_reception_door_hinge",
+      "office_core_door_hinge",
+      "office_service_corridor_door_hinge",
+      "office_upper_core_door_hinge",
+      "office_upper_service_door_hinge",
+      "service_front_door_hinge",
+      "service_rear_service_door_hinge",
+      "service_service_inner_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "scene",
+    "ok": true,
+    "tri_budget": 8500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_industrial",
+    "program": "c12_rci_industrial",
+    "family": "rci_scene",
+    "out": "c12_rci_industrial.glb",
+    "dims_mm": [
+      33000.0,
+      32070.0,
+      7300.0
+    ],
+    "joints": [
+      "workshop_front_rollup_raise",
+      "workshop_front_door_hinge",
+      "workshop_rear_service_door_hinge",
+      "workshop_tool_room_door_hinge",
+      "warehouse_front_rollup_raise",
+      "warehouse_front_door_hinge",
+      "warehouse_rear_service_door_hinge",
+      "warehouse_dispatch_door_hinge",
+      "loading_dock_front_rollup_raise",
+      "loading_dock_front_door_hinge",
+      "loading_dock_rear_service_door_hinge",
+      "loading_dock_dock_office_door_hinge",
+      "utility_front_gate_hinge",
+      "utility_rear_service_gate_hinge",
+      "utility_control_door_hinge",
+      "silo_front_door_hinge",
+      "silo_rear_service_door_hinge",
+      "silo_control_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "scene",
+    "ok": true,
+    "tri_budget": 11700,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  }
+]

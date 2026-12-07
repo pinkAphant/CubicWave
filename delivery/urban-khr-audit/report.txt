@@ -1,0 +1,66 @@
+Urban real-KHR articulation audit: PASS
+Generated: 2026-12-01T05:38:25.981Z
+Scope: generic joint motion only; no player traversal, automatic sensor sequence, or full mechanism sequence is claimed.
+
+Queue assets: 146; articulated assets: 41; declared joints: 174
+Assets pass/fail: 41/0
+Structural joints pass/fail: 174/0
+Motion joints pass/fail: 174/0
+Endpoints pass/fail/attempted: 348/0/348
+Failures: 0
+Rapier: 31816 steps, 265.133 simulated seconds at 0.008333333333333333 s/step
+Wall time: 3.960 seconds
+Geometry/material/texture resources disposed: 52836/52836
+Physics cleanup is recorded per joint as bodies/colliders/joints before and after disposal.
+
+Per asset:
+PASS c12_rci_shack_3x6: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=65 wall=0.064s
+PASS c12_rci_cottage_6x6: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=73 wall=0.035s
+PASS c12_rci_loot_house_6x9: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=89 wall=0.034s
+PASS c12_rci_row_house_3x6: declared=4 structure=4/4 motion=4/4 bodies=5 colliders=137 wall=0.053s
+PASS c12_rci_apartment_core_12x12: declared=7 structure=7/7 motion=7/7 bodies=8 colliders=249 wall=0.148s
+PASS c12_rci_shop_6x9: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=97 wall=0.029s
+PASS c12_rci_diner_9x12: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=124 wall=0.035s
+PASS c12_rci_office_floor_12x12: declared=7 structure=7/7 motion=7/7 bodies=8 colliders=257 wall=0.156s
+PASS c12_rci_service_frontage_6x3: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=70 wall=0.024s
+PASS c12_rci_workshop_9x12: declared=4 structure=4/4 motion=4/4 bodies=5 colliders=117 wall=0.044s
+PASS c12_rci_warehouse_12x18: declared=4 structure=4/4 motion=4/4 bodies=5 colliders=149 wall=0.051s
+PASS c12_rci_loading_dock_6x3: declared=4 structure=4/4 motion=4/4 bodies=5 colliders=61 wall=0.028s
+PASS c12_rci_utility_pad_6x6: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=75 wall=0.025s
+PASS c12_rci_silo_service_corner_6x6: declared=3 structure=3/3 motion=3/3 bodies=4 colliders=72 wall=0.024s
+PASS c12_rci_residential: declared=24 structure=24/24 motion=24/24 bodies=25 colliders=750 wall=1.418s
+PASS c12_rci_commercial: declared=16 structure=16/16 motion=16/16 bodies=17 colliders=548 wall=0.716s
+PASS c12_rci_industrial: declared=18 structure=18/18 motion=18/18 bodies=19 colliders=474 wall=0.674s
+PASS c12_igloo_door: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=4 wall=0.005s
+PASS c12_igloo_9m: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=160 wall=0.031s
+PASS c12_drawbridge_leaf_3x6: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=2 wall=0.003s
+PASS c12_drawbridge_locking_rest: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=5 wall=0.002s
+PASS c12_drawbridge_pylon_sheave: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=2 wall=0.002s
+PASS c12_toll_booth_3x3: declared=2 structure=2/2 motion=2/2 bodies=3 colliders=14 wall=0.006s
+PASS c12_toll_lane_barrier_6m: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=2 wall=0.004s
+PASS c12_elevator_3x3: declared=15 structure=15/15 motion=15/15 bodies=16 colliders=44 wall=0.139s
+PASS c12_elevator_6x6: declared=15 structure=15/15 motion=15/15 bodies=16 colliders=44 wall=0.126s
+PASS c12_roof_urban_hatch_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=6 wall=0.003s
+PASS c12_roof_urban_access_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=20 wall=0.003s
+PASS c12_tower_service_door_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=4 wall=0.002s
+PASS c12_tower_curtain_door_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=4 wall=0.002s
+PASS c12_tower_interior_cellular_office_6x6: declared=2 structure=2/2 motion=2/2 bodies=3 colliders=38 wall=0.008s
+PASS c12_tower_interior_restroom_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=9 wall=0.002s
+PASS c12_tower_interior_utility_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=9 wall=0.002s
+PASS c12_hotel_entrance_auto_6x3: declared=2 structure=2/2 motion=2/2 bodies=3 colliders=7 wall=0.004s
+PASS c12_hotel_service_door_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=4 wall=0.002s
+PASS c12_hotel_restroom_3x3: declared=1 structure=1/1 motion=1/1 bodies=2 colliders=9 wall=0.002s
+PASS c12_hotel_room_standard_6x9: declared=2 structure=2/2 motion=2/2 bodies=3 colliders=34 wall=0.010s
+PASS c12_hotel_room_accessible_6x9: declared=2 structure=2/2 motion=2/2 bodies=3 colliders=34 wall=0.009s
+PASS c12_hotel_room_adjoining_6x9: declared=4 structure=4/4 motion=4/4 bodies=5 colliders=40 wall=0.020s
+PASS c12_curtain_blackout_3m: declared=2 structure=2/2 motion=2/2 bodies=3 colliders=5 wall=0.004s
+PASS c12_curtain_sheer_3m: declared=2 structure=2/2 motion=2/2 bodies=3 colliders=5 wall=0.004s
+
+Failures:
+none
+
+Remaining limits:
+- Each declared revolute/prismatic joint is driven independently to authored open and closed targets with real Rapier stepping.
+- No player traversal, elevator floor-call sequence, drawbridge interlock sequence, entrance proximity sensor sequence, or escalator ride is asserted.
+- Escalator queue entries declare no joints and therefore have no generic joint-motion cases: c12_escalator_3x9, c12_escalator_3x9_landing, c12_escalator_3x9_balustrade.
+- Targets use max(0.01, 3% of authored span) tolerance and 30 stable frames; original limits and drive gains are unchanged.

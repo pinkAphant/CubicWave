@@ -1,0 +1,60 @@
+{
+  "id": "c12_rambler_part_door_center_3x3",
+  "prompt": "C12 3000x140x3000 mm residential interior partition wall with centered doorway seated at z=0: separate matte `ceramic` (#f0ede5) wall piers and lintel framing a clear 860x2080 mm center walkthrough opening, `birch` trim casing, and a real flush contemporary `oak` (#b88854) door leaf with `brushed_steel` lever handle hinged via `s3d.joint('int_door_center_hinge', door_leaf, kind='revolute', axis='Z', range=(0, 100))`.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_door_center_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_door_center_3x3.py\", line 34, in build\n    door_leaf = s3d.cut(\n        door_leaf,\n        s3d.at(s3d.box(\"door_cut\", 860, 260, 2080), x=0, y=0, z=0),\n    )\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'door_leaf' away \u2014 nothing would be left"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 951,
+      "elapsed_sec": 17.19,
+      "tok_per_sec": 55.3,
+      "ok": false,
+      "problems": [
+        "thin sub-8mm part(s) require >=10mm thickness: lintel(0.0mm)",
+        "coplanar overlapping faces causing Z-fighting: casing_trim & door_leaf share coplanar outer plane (offset one face by >=4mm or trim cleanly); door_leaf & handle share coplanar outer plane (offset one face by >=4mm or trim cleanly); door_leaf & pier_left share coplanar outer plane (offset one face by >=4mm or trim cleanly); door_leaf & pier_right share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1860,
+      "elapsed_sec": 33.83,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_door_center_3x3.py:29: UserWarning: join (line 29): 'pier_left' keeps its 'ceramic #f0ede5', and the parts joined into it lose theirs: 'birch #d4c2a8' on 'casing_trim', 'sill_left', 'sill_right', 'sill_mid', 'lintel' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  wall_body = s3d.join(wall_body, casing_crown, sill_l, sill_r, sill_mid, lintel)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_door_center_3x3.py\", line 42, in build\n    s3d.joint(\"int_door_center_hinge\", door_leaf, on=s3d.bbox(door_stile_l, \"+X-Z\"), axis=\"Z\", range=(0, 100))\n                                                     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: bbox: 'door_stile_l' was used up by join(door_panel, ...) on line 41; a tool is consumed by the boolean. To keep it, pass s3d.copy(door_stile_l) to join instead."
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1019,
+      "elapsed_sec": 18.48,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: casing_trim & door_leaf share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1553,
+      "elapsed_sec": 28.2,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_door_center_3x3.py\", line 34, in build\n    door_leaf = s3d.cut(\n        door_leaf,\n        s3d.at(s3d.box(\"door_cut\", 860, 260, 2080), x=0, y=0, z=0),\n    )\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 534, in cut\n    return _boolean(ob, tools, \"DIFFERENCE\", strip=True, verb=\"cut\", aimed=True) if tools else ob\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 409, in _boolean\n    raise ValueError(f\"{verb}: the tools take all of {name!r} away \u2014 nothing would be left\")\nValueError: cut: the tools take all of 'door_leaf' away \u2014 nothing would be left"
+      ]
+    }
+  ]
+}

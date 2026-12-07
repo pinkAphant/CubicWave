@@ -1,0 +1,18 @@
+== prop_dresser (house_props, out prop_dresser.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -550.000,  -495.000) mm -> x (-550)  [err 1.19e-05 mm], z (-495)  [err 4.77e-06 mm]
+     ( -550.000,    -5.000) mm -> x (-550)  [err 1.19e-05 mm], z (-5)  [err 4.77e-06 mm]
+     ( -545.000,  -500.000) mm -> x (-545)  [err 1.67e-05 mm], z (-500)  [err 0.00e+00 mm]
+     ( -545.000,     0.000) mm -> x (-545)  [err 1.67e-05 mm], z (0)  [err 0.00e+00 mm]
+     ( -510.000,   -30.000) mm -> x (-510)  [err 9.54e-06 mm], z (-30)  [err 1.19e-06 mm]
+     ( -510.000,     0.000) mm -> x (-510)  [err 9.54e-06 mm], z (0)  [err 0.00e+00 mm]
+     (  510.000,   -30.000) mm -> x (510)  [err 9.54e-06 mm], z (-30)  [err 1.19e-06 mm]
+     (  510.000,     0.000) mm -> x (510)  [err 9.54e-06 mm], z (0)  [err 0.00e+00 mm]
+     (  545.000,  -500.000) mm -> x (545)  [err 1.67e-05 mm], z (-500)  [err 0.00e+00 mm]
+     (  545.000,     0.000) mm -> x (545)  [err 1.67e-05 mm], z (0)  [err 0.00e+00 mm]
+     (  550.000,  -495.000) mm -> x (550)  [err 1.19e-05 mm], z (-495)  [err 4.77e-06 mm]
+     (  550.000,    -5.000) mm -> x (550)  [err 1.19e-05 mm], z (-5)  [err 4.77e-06 mm]
+   C12 GATE: PASS

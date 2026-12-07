@@ -1,0 +1,166 @@
+{
+  "schema": "cubicwave.visual-assembly-evidence/v1",
+  "workOrder": "WO-C12-018",
+  "recipe": "sand3d/recipes/bridge/creekCrossing.json",
+  "sceneInput": "rebuilt out_sand3d module GLBs composed from the current delivery recipes",
+  "instanceCoordinateSpace": "Sand3D/Blender Z-up [x,y,z] mm; C12 recipe [x,up,z_ground] converted by c12_position",
+  "sceneBoundsSand3dMm": {
+    "min": [
+      -3000.0,
+      -4500.0,
+      -3000.0
+    ],
+    "max": [
+      3000.0,
+      4500.0,
+      1600.0
+    ]
+  },
+  "centralIntegration": {
+    "status": "reported by central integration for the merged 33 marine/bridge assets",
+    "buildAndKhronos": "PASS 33/33; Khronos VALID 33/33",
+    "c12Gate": "PASS 33/33"
+  },
+  "assemblyGlb": "delivery/creek-river-bridges/creek_full_crossing.glb",
+  "instanceCount": 9,
+  "instances": [
+    {
+      "id": "south-approach",
+      "asset": "c12_bridge_creek_approach_6x1500",
+      "positionSand3dMm": [
+        0,
+        -3750,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "deck",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "north-approach",
+      "asset": "c12_bridge_creek_approach_6x1500",
+      "positionSand3dMm": [
+        0,
+        3750,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "walk-left",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        0,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "walk-right",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        0,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-left",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        0,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-right",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        0,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "south-abutment",
+      "asset": "c12_bridge_creek_abutment_6x3",
+      "positionSand3dMm": [
+        0,
+        -3000,
+        -3000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "north-abutment",
+      "asset": "c12_bridge_creek_abutment_6x3",
+      "positionSand3dMm": [
+        0,
+        3000,
+        -3000
+      ],
+      "yawDeg": 0
+    }
+  ],
+  "previews": [
+    "creek_full_crossing.png",
+    "creek_support_underside.png"
+  ],
+  "runtimeGaps": [
+    "No live car or player traversal is claimed; traversal rows are analytic source/geometry checks.",
+    "No KHR3 runtime reload, joint-drive, collision, resource-stability, or controller interlock test is claimed.",
+    "Assembly GLBs are visual compositions of shipped modules, not replacements for the bounded module GLBs."
+  ],
+  "sourceAudit": {
+    "crossingClassMm": [
+      6000,
+      9000
+    ],
+    "spanCount": 1,
+    "spanLengthMm": 6000,
+    "approachCount": 2,
+    "approachLengthMmEach": 1500,
+    "fullRoadLengthMm": 9000,
+    "abutmentCount": 2,
+    "roadEndpointsYmm": [
+      -4500,
+      4500
+    ],
+    "roadCrownMm": 400,
+    "sidewalkTopMm": 400,
+    "bankSeams": [
+      {
+        "seamYmm": -3000,
+        "roadStepMm": 0,
+        "sidewalkStepMm": 0,
+        "tangentDot": 1.0
+      },
+      {
+        "seamYmm": 3000,
+        "roadStepMm": 0,
+        "sidewalkStepMm": 0,
+        "tangentDot": 1.0
+      }
+    ],
+    "declaredWaterClearanceBelowDeckMm": 2800,
+    "abutmentBodyAndCapRangeMm": [
+      -3000,
+      0
+    ],
+    "analyticTraversal": "PASS both directions: 0 mm approach/deck steps and continuous +Y tangent; not live car/player proof",
+    "pass": true
+  }
+}

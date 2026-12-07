@@ -1,0 +1,63 @@
+piece                    authored mm            nodes  check
+c12_bleacher_bench_3x3   3000 x 3000 x 2130        32  ok
+c12_bleacher_seat_3x3    3000 x 3000 x 2200        65  ok
+c12_bleacher_aisle_3x3   3000 x 3000 x 1350        23  ok
+c12_bleacher_accessible_deck_3x3 3000 x 3000 x 452         10  ok
+c12_bleacher_frame_3x3   2960 x 2800 x 1230        17  ok
+c12_bleacher_triangle_infill_3m 3000 x 2598 x 450          1  ok
+c12_bleacher_rail_3m     3000 x 80 x 1100           4  ok
+c12_bleacher_rail_side_3m 70 x 3000 x 2450          10  ok
+c12_bleacher_wedge_inner_30 3120 x 3402 x 2110        24  ok
+c12_bleacher_wedge_inner_aisle_30 3120 x 3402 x 1350        21  ok
+c12_bleacher_wedge_outer_30 4620 x 3804 x 2110        24  ok
+c12_bleacher_wedge_outer_aisle_30 4620 x 3804 x 1350        21  ok
+c12_bleacher_rail_wedge_inner_30 1580 x 482 x 1100          4  ok
+c12_bleacher_rail_wedge_outer_30 4580 x 1286 x 1100         4  ok
+urban_light_pole         1750 x 600 x 5800          5  ok
+urban_traffic_signal     1975 x 450 x 5400          7  ok
+urban_pedestrian_signal  480 x 400 x 3200           5  ok
+urban_utility_cabinet    1000 x 600 x 1450          8  ok
+urban_bike_rack          1380 x 780 x 800          15  ok
+urban_parking_meter      300 x 260 x 1290           5  ok
+urban_bollard            260 x 260 x 900            3  ok
+urban_waste_pair         1210 x 630 x 1000          6  ok
+court_strip_3x3          3000 x 3000 x 122          2  ok
+court_strip_3x9          3000 x 9000 x 122          2  ok
+court_hoop_mount_pad_3x3 3000 x 3000 x 145          5  ok
+court_basketball_hoop    1880 x 1595 x 3950        24  ok
+court_scoreboard         2400 x 248 x 2550          6  ok
+court_bench              1800 x 585 x 900           6  ok
+court_fence_3m           3000 x 90 x 2400          13  ok
+
+Khronos glTF-Validator over /var/folders/zq/5kc4fwxs153c7pk8bwy_w8mh0000gn/T/gltf_validate_only_twtihzu5/:
+  VALID    c12_bleacher_accessible_deck_3x3.glb
+  VALID    c12_bleacher_aisle_3x3.glb
+  VALID    c12_bleacher_bench_3x3.glb
+  VALID    c12_bleacher_frame_3x3.glb
+  VALID    c12_bleacher_rail_3m.glb
+  VALID    c12_bleacher_rail_side_3m.glb
+  VALID    c12_bleacher_rail_wedge_inner_30.glb
+  VALID    c12_bleacher_rail_wedge_outer_30.glb
+  VALID    c12_bleacher_seat_3x3.glb
+  VALID    c12_bleacher_triangle_infill_3m.glb
+  VALID    c12_bleacher_wedge_inner_30.glb
+  VALID    c12_bleacher_wedge_inner_aisle_30.glb
+  VALID    c12_bleacher_wedge_outer_30.glb
+  VALID    c12_bleacher_wedge_outer_aisle_30.glb
+  VALID    court_basketball_hoop.glb
+  VALID    court_bench.glb
+  VALID    court_fence_3m.glb
+  VALID    court_hoop_mount_pad_3x3.glb
+  VALID    court_scoreboard.glb
+  VALID    court_strip_3x3.glb
+  VALID    court_strip_3x9.glb
+  VALID    urban_bike_rack.glb
+  VALID    urban_bollard.glb
+  VALID    urban_light_pole.glb
+  VALID    urban_parking_meter.glb
+  VALID    urban_pedestrian_signal.glb
+  VALID    urban_traffic_signal.glb
+  VALID    urban_utility_cabinet.glb
+  VALID    urban_waste_pair.glb
+
+PASS all 29 pieces: authored dims exact, world dims in metres proven from the files, floors at 0, scale-free nodes, clean names, dual KHR layers, joints exported, Khronos validator VALID

@@ -1,0 +1,5 @@
+Focused isolated build from queue.fragment.json
+Command: .venv-sand3d/bin/python sand3d/recipes/validate_c12_020_024.py --build
+Pieces: 11; C12-gated: 9
+Result: PASS
+Central assembly/render/runtime gates remain separate.

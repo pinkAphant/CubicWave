@@ -1,0 +1,65 @@
+{
+  "id": "c12_rambler_wall_full_gable_6x1500",
+  "prompt": "C12 6000x220x1500 mm symmetric full-width rambler gable-end triangle wall seated at z=0 (6:12 pitch peaking at x=0, z=1500 mm): horizontal sage `pine` (#95a193) siding strips, white `birch` (#f2efe8) verge trim boards, and a centered 540 mm octagonal `aluminium` (#dce0e4) louvered attic vent framed in `birch`.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_wall_full_gable_6x1500.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_wall_full_gable_6x1500.py\", line 90, in build\n    ridge_trim.s3d.transform(z=1480),\n    ^^^^^^^^^^^^^^\nAttributeError: 'Object' object has no attribute 's3d'"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1105,
+      "elapsed_sec": 19.88,
+      "tok_per_sec": 55.6,
+      "ok": false,
+      "problems": [
+        "world sorted extents [540.0, 1500.0, 6000.0] mm != target [220.0, 1500.0, 6000.0] mm (tol 150.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: louvered_attic & siding_strip.011 share coplanar outer plane (offset one face by >=4mm or trim cleanly); ridge_trim & ridge_trim.002 share coplanar outer plane (offset one face by >=4mm or trim cleanly); ridge_trim & siding_strip.011 share coplanar outer plane (offset one face by >=4mm or trim cleanly); ridge_trim & verge_trim.002 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['ridge_trim buried inside ridge_trim.002', 'ridge_trim.001 buried inside ridge_trim.003', 'ridge_trim.002 buried inside ridge_trim', 'ridge_trim.003 buried inside ridge_trim.001', 'verge_trim.002 buried inside ridge_trim', 'verge_trim.003 buried inside ridge_trim.001']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 979,
+      "elapsed_sec": 17.75,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [200.0, 1500.0, 6400.0] mm != target [220.0, 1500.0, 6000.0] mm (tol 150.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: attic_frame & ridge_trim share coplanar outer plane (offset one face by >=4mm or trim cleanly); attic_frame & siding_strip_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly); attic_frame & vent share coplanar outer plane (offset one face by >=4mm or trim cleanly); ridge_trim & siding_strip_0 share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['attic_frame buried inside siding_strip_0', 'ridge_trim buried inside attic_frame', 'vent buried inside attic_frame', 'verge_trim buried inside siding_strip_0']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 768,
+      "elapsed_sec": 13.94,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "world sorted extents [210.0, 1500.0, 14400.0] mm != target [220.0, 1500.0, 6000.0] mm (tol 150.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: siding_strip_000 & verge_trim share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['vent_panel_00 buried inside siding_strip_000']"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1414,
+      "elapsed_sec": 25.68,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_wall_full_gable_6x1500.py\", line 90, in build\n    ridge_trim.s3d.transform(z=1480),\n    ^^^^^^^^^^^^^^\nAttributeError: 'Object' object has no attribute 's3d'"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "workOrder": "WO-C12-028",
+  "status": "PASS_WITH_DECLARED_PROTECTED_ECS_AND_PHYSICS_GAP",
+  "focusedTests": {
+    "command": "node --import tsx --test tests/neighborhoodGenerator.test.ts tests/neighborhoodOperationSchemas.test.ts tests/neighborhoodSceneAdapter.test.ts",
+    "passed": 27,
+    "failed": 0,
+    "durationMs": 3293.879459,
+    "receipt": "receipts/focused-tests.txt"
+  },
+  "lint": {
+    "command": "npm run lint",
+    "typeScriptStatus": "PASS",
+    "receipt": "receipts/lint.txt"
+  },
+  "sourceCrosscheck": {
+    "status": "PASS",
+    "standaloneAssets": 14,
+    "expandedRecipes": 42,
+    "doorContracts": 141,
+    "inputsModified": false
+  },
+  "inMemoryPlanBenchmark": {
+    "report": "16-building-report.json",
+    "warmRuns": 12,
+    "lots": 16,
+    "recipeGenerationMeanMs": 5.566253,
+    "sceneReadyPlanMeanMs": 12.119996,
+    "deterministicRecipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7"
+  },
+  "realIsolatedThreeScene": {
+    "status": "PASS",
+    "report": "receipts/real-scene-proof.json",
+    "adapter": "src/core/neighborhoodThreeSceneAdapter.ts",
+    "realThreeSceneMutationRun": true,
+    "shippedGlbReloadRun": true,
+    "reloadCount": 3,
+    "glbFilesPerLoad": 8,
+    "glbBytesPerLoad": 1929860,
+    "firstActualSceneReadyMs": 328.788666,
+    "actualSceneReadyMeanMsAcrossFourLoads": 214.041593,
+    "oneLotEditSceneReadyMs": 7.620875,
+    "preservedUnchangedRootIdentities": 15,
+    "templateCount": 8,
+    "lotBundleCount": 16,
+    "uniqueGeometryCountPerLoad": 778,
+    "uniqueMaterialCountPerLoad": 101,
+    "uniqueTextureObjectCountPerLoad": 0,
+    "registryCountsAfterEveryDispose": 0,
+    "beforeJointCount": 54,
+    "afterJointCount": 53,
+    "gpuUploadProven": false
+  },
+  "renders": {
+    "status": "PASS",
+    "report": "receipts/blender-render-proof.json",
+    "visualReview": "receipts/render-visual-review.json",
+    "before": "renders/before-edit.png",
+    "after": "renders/after-edit.png",
+    "blenderVersion": "5.2.0 LTS",
+    "resolution": [1600, 1100],
+    "sameCamera": true,
+    "changedLotId": "lot-003",
+    "beforeRecipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7",
+    "afterRecipeSha256": "ae555972f12277ac9fbd2d4c248fa5d2661bc82c6b6d0ca3a52b43ac818ec77f"
+  },
+  "operations": [
+    "generate_neighborhood",
+    "edit_neighborhood",
+    "scaffold_neighborhood",
+    "validate_neighborhood"
+  ],
+  "protectedFilesModified": false,
+  "protectedEcsIntegrationRun": false,
+  "windowKhr3IntegrationRun": false,
+  "physicsJointSweepRun": false,
+  "liveTraversalRun": false,
+  "serverLeftRunning": false,
+  "commitOrPushPerformed": false,
+  "gap": "The isolated Three.js scene, shipped-GLB reloads, atomic edits, bounded disposal, and Blender renders are proven. Protected ECS/world and window.KHR3 integration, GPU upload, physics joint sweeps, and player/vehicle traversal were not run."
+}

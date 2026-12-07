@@ -1,0 +1,103 @@
+piece                    authored mm            nodes  check
+c12_roof_urban_square_3x3 3000 x 3000 x 200          3  ok
+c12_roof_urban_triangle_3m 3000 x 2598 x 200          1  ok
+c12_roof_urban_parapet_3m 3000 x 200 x 1000          1  ok
+c12_roof_urban_coping_3m 3000 x 280 x 80            1  ok
+c12_roof_urban_walkway_3x1 3000 x 1000 x 70          11  ok
+c12_roof_urban_hvac_curb_3x3 3000 x 3000 x 450          4  ok
+c12_roof_urban_hvac_3x3  2500 x 2500 x 1295        10  ok
+c12_roof_urban_skylight_3x3 3000 x 3000 x 560          7  ok
+c12_roof_urban_hatch_3x3 3000 x 3000 x 200          6  ok
+c12_roof_urban_access_3x3 3000 x 3000 x 6000        20  ok
+c12_roof_urban_drain     300 x 300 x 205            6  ok
+c12_tower_floor_3x3      3000 x 3000 x 200          1  ok
+c12_tower_floor_6x6      6000 x 6000 x 200          1  ok
+c12_tower_floor_9x9      9000 x 9000 x 200          1  ok
+c12_tower_floor_stair_3x3 3000 x 3000 x 200          2  ok
+c12_tower_floor_void_3x3 3000 x 3000 x 200          4  ok
+c12_tower_column_3m      600 x 600 x 2850           3  ok
+c12_tower_transfer_6x6   6000 x 6000 x 600          4  ok
+c12_tower_foundation_6x6 6000 x 6000 x 600          2  ok
+c12_tower_stair_3x3      1280 x 3000 x 4100        12  ok
+c12_tower_curtain_3x3    3000 x 200 x 3000          8  ok
+c12_tower_service_door_3x3 3000 x 210 x 3000          4  ok
+c12_tower_curtain_door_3x3 3000 x 210 x 3000          4  ok
+c12_tower_setback_6x6    6000 x 6000 x 800          5  ok
+c12_tower_crown_3x3      3000 x 3000 x 1500         8  ok
+c12_tower_interior_open_office_6x6 5600 x 5450 x 2760        44  ok
+c12_tower_interior_cellular_office_6x6 5600 x 5525 x 3000        38  ok
+c12_tower_interior_meeting_6x6 3600 x 4300 x 2760        16  ok
+c12_tower_interior_lobby_6x6 4400 x 4300 x 2760         9  ok
+c12_tower_interior_restroom_3x3 3000 x 2500 x 3000         9  ok
+c12_tower_interior_utility_3x3 3000 x 2750 x 3000         9  ok
+c12_tower_interior_mechanical_6x6 5800 x 6000 x 2760         6  ok
+c12_hotel_floor_6x9      6000 x 9000 x 200          1  ok
+c12_hotel_window_6x3     6000 x 200 x 3000          8  ok
+c12_hotel_entrance_auto_6x3 6000 x 350 x 3000          7  ok
+c12_hotel_service_door_3x3 3000 x 200 x 3000          4  ok
+c12_hotel_porte_cochere_9x9 9000 x 9000 x 4500        14  ok
+c12_hotel_fascia_identity_a_9m 9000 x 380 x 900           7  ok
+c12_hotel_fascia_identity_b_9m 9000 x 380 x 900           5  ok
+c12_hotel_reception_6x3  5200 x 2450 x 2350        10  ok
+c12_hotel_lounge_6x6     5200 x 4200 x 2760        11  ok
+c12_hotel_luggage_cart   800 x 1200 x 1600          9  ok
+c12_hotel_restroom_3x3   3000 x 2450 x 3000         9  ok
+c12_hotel_corridor_3x9   1400 x 9000 x 2760         4  ok
+c12_hotel_room_standard_6x9 6000 x 9000 x 3000        34  ok
+c12_hotel_room_accessible_6x9 6000 x 9000 x 3000        34  ok
+c12_hotel_room_adjoining_6x9 6000 x 9000 x 3000        40  ok
+c12_curtain_blackout_3m  5700 x 160 x 2300          5  ok
+c12_curtain_sheer_3m     5700 x 160 x 2300          5  ok
+
+Khronos glTF-Validator over /var/folders/zq/5kc4fwxs153c7pk8bwy_w8mh0000gn/T/gltf_validate_only_bl2cxq23/:
+  VALID    c12_curtain_blackout_3m.glb
+  VALID    c12_curtain_sheer_3m.glb
+  VALID    c12_hotel_corridor_3x9.glb
+  VALID    c12_hotel_entrance_auto_6x3.glb
+  VALID    c12_hotel_fascia_identity_a_9m.glb
+  VALID    c12_hotel_fascia_identity_b_9m.glb
+  VALID    c12_hotel_floor_6x9.glb
+  VALID    c12_hotel_lounge_6x6.glb
+  VALID    c12_hotel_luggage_cart.glb
+  VALID    c12_hotel_porte_cochere_9x9.glb
+  VALID    c12_hotel_reception_6x3.glb
+  VALID    c12_hotel_restroom_3x3.glb
+  VALID    c12_hotel_room_accessible_6x9.glb
+  VALID    c12_hotel_room_adjoining_6x9.glb
+  VALID    c12_hotel_room_standard_6x9.glb
+  VALID    c12_hotel_service_door_3x3.glb
+  VALID    c12_hotel_window_6x3.glb
+  VALID    c12_roof_urban_access_3x3.glb
+  VALID    c12_roof_urban_coping_3m.glb
+  VALID    c12_roof_urban_drain.glb
+  VALID    c12_roof_urban_hatch_3x3.glb
+  VALID    c12_roof_urban_hvac_3x3.glb
+  VALID    c12_roof_urban_hvac_curb_3x3.glb
+  VALID    c12_roof_urban_parapet_3m.glb
+  VALID    c12_roof_urban_skylight_3x3.glb
+  VALID    c12_roof_urban_square_3x3.glb
+  VALID    c12_roof_urban_triangle_3m.glb
+  VALID    c12_roof_urban_walkway_3x1.glb
+  VALID    c12_tower_column_3m.glb
+  VALID    c12_tower_crown_3x3.glb
+  VALID    c12_tower_curtain_3x3.glb
+  VALID    c12_tower_curtain_door_3x3.glb
+  VALID    c12_tower_floor_3x3.glb
+  VALID    c12_tower_floor_6x6.glb
+  VALID    c12_tower_floor_9x9.glb
+  VALID    c12_tower_floor_stair_3x3.glb
+  VALID    c12_tower_floor_void_3x3.glb
+  VALID    c12_tower_foundation_6x6.glb
+  VALID    c12_tower_interior_cellular_office_6x6.glb
+  VALID    c12_tower_interior_lobby_6x6.glb
+  VALID    c12_tower_interior_mechanical_6x6.glb
+  VALID    c12_tower_interior_meeting_6x6.glb
+  VALID    c12_tower_interior_open_office_6x6.glb
+  VALID    c12_tower_interior_restroom_3x3.glb
+  VALID    c12_tower_interior_utility_3x3.glb
+  VALID    c12_tower_service_door_3x3.glb
+  VALID    c12_tower_setback_6x6.glb
+  VALID    c12_tower_stair_3x3.glb
+  VALID    c12_tower_transfer_6x6.glb
+
+PASS all 49 pieces: authored dims exact, world dims in metres proven from the files, floors at 0, scale-free nodes, clean names, dual KHR layers, joints exported, Khronos validator VALID

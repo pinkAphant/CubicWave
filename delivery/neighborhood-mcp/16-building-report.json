@@ -1,0 +1,164 @@
+{
+  "workOrder": "WO-C12-028",
+  "measuredAt": "2026-12-01T01:12:05.785Z",
+  "machine": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpuModel": "Apple M1 Pro",
+    "logicalCpuCount": 8,
+    "totalMemoryBytes": 34359738368,
+    "nodeVersion": "v26.5.1"
+  },
+  "methodology": {
+    "cacheState": "warm process after module load and one complete warm-up",
+    "warmupMs": 54.700167,
+    "warmRunCount": 12,
+    "recipeGenerationScope": "generateNeighborhood only",
+    "sceneReadyScope": "operation validation, exact recipe generation, reference resolution, and in-memory CAS adapter commit, followed by exact serialize/parse round trip",
+    "excludedFromSceneReady": [
+      "GLB I/O",
+      "GPU upload",
+      "rendering",
+      "protected ECS/world mutation",
+      "physics traversal"
+    ]
+  },
+  "timings": {
+    "recipeGenerationMs": [
+      8.97175,
+      4.478958,
+      6.416416,
+      5.698375,
+      3.837834,
+      4.750083,
+      7.440417,
+      4.8095,
+      4.465209,
+      5.02625,
+      5.8585,
+      5.04175
+    ],
+    "sceneReadyPlanMs": [
+      11.662708,
+      15.817834,
+      14.575584,
+      10.426125,
+      16.072416,
+      14.148625,
+      11.784708,
+      13.596375,
+      8.821875,
+      11.432917,
+      8.6305,
+      8.470291
+    ],
+    "recipeGenerationSummary": {
+      "samples": 12,
+      "minMs": 3.837834,
+      "p50Ms": 5.02625,
+      "p95Ms": 8.97175,
+      "maxMs": 8.97175,
+      "meanMs": 5.566253
+    },
+    "sceneReadyPlanSummary": {
+      "samples": 12,
+      "minMs": 8.470291,
+      "p50Ms": 11.662708,
+      "p95Ms": 16.072416,
+      "maxMs": 16.072416,
+      "meanMs": 12.119996
+    }
+  },
+  "deterministicRecipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7",
+  "resourceCounts": {
+    "lots": 16,
+    "uniqueAssetRefs": 8,
+    "functionalDoors": 54,
+    "furnitureItems": 58,
+    "stairs": 3,
+    "triangleBudget": 31000
+  },
+  "zoneCounts": {
+    "residential": 7,
+    "commercial": 2,
+    "industrial": 7
+  },
+  "validation": {
+    "ok": true,
+    "receipts": [
+      {
+        "code": "ASSET_REF_INVALID",
+        "status": "pass",
+        "message": "All lot asset IDs and expanded recipe references resolve."
+      },
+      {
+        "code": "EXACT_POSE_ROUND_TRIP",
+        "status": "pass",
+        "message": "Every lot pose round-trips through @khr3/c12 exact serialization."
+      },
+      {
+        "code": "DUPLICATE_LOT",
+        "status": "pass",
+        "message": "Every lot ID is unique."
+      },
+      {
+        "code": "BOUNDS",
+        "status": "pass",
+        "message": "Every exact footprint is inside the requested bounds."
+      },
+      {
+        "code": "ROAD_CLEARANCE",
+        "status": "pass",
+        "message": "No building footprint intersects a declared road prism."
+      },
+      {
+        "code": "LOT_OVERLAP",
+        "status": "pass",
+        "message": "No pair of exact building footprints overlaps."
+      },
+      {
+        "code": "ROAD_ACCESS",
+        "status": "pass",
+        "message": "Every lot has a road-edge reference and generated lots have front access."
+      },
+      {
+        "code": "SERVICE_ACCESS",
+        "status": "pass",
+        "message": "Every generated lot has rear or service access."
+      },
+      {
+        "code": "FUNCTIONAL_DOORS",
+        "status": "pass",
+        "message": "Generated doors have authored joint IDs and clear apertures; scaffold has no door claim."
+      },
+      {
+        "code": "FURNISHING_CONTRACT",
+        "status": "pass",
+        "message": "Content mode, interiors, furniture, and stair metadata agree."
+      },
+      {
+        "code": "TRAVERSAL_CONTRACT",
+        "status": "pass",
+        "message": "Static front/rear/service door and route metadata passes; this is not runtime physics or live traversal."
+      }
+    ],
+    "liveTraversalProven": false,
+    "glbReloadProven": false
+  },
+  "sourceCrosscheck": {
+    "status": "PASS",
+    "standaloneAssetCount": 14,
+    "expandedRecipeCount": 42,
+    "doorContractCount": 141,
+    "queueReadOnly": true,
+    "recipesReadOnly": true,
+    "problems": []
+  },
+  "claimsNotMade": [
+    "instant generation",
+    "live scene mutation",
+    "GLB reload or GPU resource counts",
+    "render proof or before/after edit renders",
+    "runtime physics or live traversal"
+  ]
+}

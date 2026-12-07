@@ -1,0 +1,45 @@
+{
+  "id": "kit_blender_countertop",
+  "prompt": "Chunky retro countertop blender (200 x 200 x 410 mm): sloped glossy_plastic (#C9392F red) motorized base (200 x 200 x 150 mm) with 5 protruding white plastic speed buttons and rubber feet, seated 8-gon tapered glass (#D4EBEF) carafe (140 to 168 mm dia x 230 mm) with thick glass side handle and internal steel blade hub, plus a stepped black rubber (#26292D) top cap with center plug on prismatic joint `lid_lift` (axis='Z', range=(0, 100)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "ss_door_double",
+    "prop_nightstand"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\kit_blender_countertop.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\kit_blender_countertop.glb",
+  "glb_sha256": "f7b726a894f5c99d0be5e7808b2d5ec64add1a6adcad17fbbcd53d50752ba235",
+  "check": {
+    "world_dims_sorted_mm": [
+      268.0,
+      304.0,
+      393.0
+    ],
+    "world_xyz_mm": [
+      268.0,
+      393.0,
+      304.0
+    ],
+    "tris": 228,
+    "nodes": 7,
+    "joints": [
+      "lid_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\kit_blender_countertop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1376,
+      "elapsed_sec": 25.67,
+      "tok_per_sec": 53.6,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

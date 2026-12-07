@@ -1,0 +1,485 @@
+using deprecated parameters for the initialization function; pass a single object instead
+✔ discovers the 146-asset queue and every declared articulation without substituting mechanism tests (3.193084ms)
+✔ all 174 declared joints resolve to named KHR bodies, colliders, finite physics, limits, and drives (896.318042ms)
+▶ every declared joint moves to measured open and closed coordinates and cleans up
+  ✔ c12_rci_shack_3x6 (142.227334ms)
+  ✔ c12_rci_cottage_6x6 (75.377584ms)
+  ✔ c12_rci_loot_house_6x9 (88.311125ms)
+  ✔ c12_rci_row_house_3x6 (158.457583ms)
+  ✔ c12_rci_apartment_core_12x12 (468.480875ms)
+  ✔ c12_rci_shop_6x9 (92.747375ms)
+  ✔ c12_rci_diner_9x12 (82.553166ms)
+  ✔ c12_rci_office_floor_12x12 (531.6565ms)
+  ✔ c12_rci_service_frontage_6x3 (54.339959ms)
+  ✔ c12_rci_workshop_9x12 (273.391625ms)
+  ✔ c12_rci_warehouse_12x18 (144.343542ms)
+  ✔ c12_rci_loading_dock_6x3 (99.779958ms)
+  ✔ c12_rci_utility_pad_6x6 (58.121416ms)
+  ✔ c12_rci_silo_service_corner_6x6 (208.24025ms)
+  ✔ c12_rci_residential (5192.13675ms)
+  ✔ c12_rci_commercial (2606.6755ms)
+  ✔ c12_rci_industrial (2362.519208ms)
+  ✔ c12_igloo_door (7.693917ms)
+  ✔ c12_igloo_9m (85.975875ms)
+  ✖ c12_drawbridge_leaf_3x6 (128.625375ms)
+  ✔ c12_drawbridge_locking_rest (4.505917ms)
+  ✔ c12_drawbridge_pylon_sheave (14.263917ms)
+  ✔ c12_toll_booth_3x3 (23.412417ms)
+  ✔ c12_toll_lane_barrier_6m (9.528667ms)
+  ✖ c12_elevator_3x3 (5379.778625ms)
+  ✖ c12_elevator_6x6 (12889.975125ms)
+  ✔ c12_roof_urban_hatch_3x3 (3.9505ms)
+  ✔ c12_roof_urban_access_3x3 (6.0505ms)
+  ✔ c12_tower_service_door_3x3 (3.40925ms)
+  ✔ c12_tower_curtain_door_3x3 (4.717375ms)
+  ✔ c12_tower_interior_cellular_office_6x6 (17.306708ms)
+  ✔ c12_tower_interior_restroom_3x3 (5.898833ms)
+  ✔ c12_tower_interior_utility_3x3 (3.131375ms)
+  ✔ c12_hotel_entrance_auto_6x3 (7.890667ms)
+  ✔ c12_hotel_service_door_3x3 (3.53925ms)
+  ✔ c12_hotel_restroom_3x3 (4.487916ms)
+  ✔ c12_hotel_room_standard_6x9 (17.220958ms)
+  ✔ c12_hotel_room_accessible_6x9 (17.702541ms)
+  ✔ c12_hotel_room_adjoining_6x9 (72.64725ms)
+  ✔ c12_curtain_blackout_3m (13.980708ms)
+  ✔ c12_curtain_sheer_3m (17.55175ms)
+✖ every declared joint moves to measured open and closed coordinates and cleans up (31394.767417ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 40
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 33547.224708
+
+✖ failing tests:
+
+test at tests/urbanArticulatedAssets.test.ts:2:275
+✖ c12_drawbridge_leaf_3x6 (128.625375ms)
+  AssertionError [ERR_ASSERTION]: Unresolved, nonmoving, unreturned, or limit-violating real joints:
+  {"assetId":"c12_drawbridge_leaf_3x6","jointName":"drawbridge_leaf_hinge","phase":"open","code":"open_target_not_reached","message":"Open target was not held for the required stable frames","measurements":{"target":1.3089969389957472,"finalCoordinate":0.4147373452011871,"closestCoordinate":0.4147373452011871,"closestAbsoluteError":0.8942595937945601,"tolerance":0.039269908169872414,"steps":3600}}
+  {"assetId":"c12_drawbridge_leaf_3x6","jointName":"drawbridge_leaf_hinge","phase":"closed","code":"nonmoving_return","message":"Joint did not move measurably toward closed","measurements":{"travel":0,"minimumTravel":0.026179938779914945}}
+  {"assetId":"c12_drawbridge_leaf_3x6","jointName":"drawbridge_leaf_hinge","phase":"closed","code":"closed_target_not_reached","message":"Closed target was not held for the required stable frames","measurements":{"target":0,"finalCoordinate":0.9802073253266016,"closestCoordinate":0.4147373452011871,"closestAbsoluteError":0.4147373452011871,"tolerance":0.039269908169872414,"steps":3600}}
+  + actual - expected
+
+  + [
+  +   {
+  +     assetId: 'c12_drawbridge_leaf_3x6',
+  +     code: 'open_target_not_reached',
+  +     jointName: 'drawbridge_leaf_hinge',
+  +     measurements: {
+  +       closestAbsoluteError: 0.8942595937945601,
+  +       closestCoordinate: 0.4147373452011871,
+  +       finalCoordinate: 0.4147373452011871,
+  +       steps: 3600,
+  +       target: 1.3089969389957472,
+  +       tolerance: 0.039269908169872414
+  +     },
+  +     message: 'Open target was not held for the required stable frames',
+  +     phase: 'open'
+  +   },
+  +   {
+  +     assetId: 'c12_drawbridge_leaf_3x6',
+  +     code: 'nonmoving_return',
+  +     jointName: 'drawbridge_leaf_hinge',
+  +     measurements: {
+  +       minimumTravel: 0.026179938779914945,
+  +       travel: 0
+  +     },
+  +     message: 'Joint did not move measurably toward closed',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_drawbridge_leaf_3x6',
+  +     code: 'closed_target_not_reached',
+  +     jointName: 'drawbridge_leaf_hinge',
+  +     measurements: {
+  +       closestAbsoluteError: 0.4147373452011871,
+  +       closestCoordinate: 0.4147373452011871,
+  +       finalCoordinate: 0.9802073253266016,
+  +       steps: 3600,
+  +       target: 0,
+  +       tolerance: 0.039269908169872414
+  +     },
+  +     message: 'Closed target was not held for the required stable frames',
+  +     phase: 'closed'
+  +   }
+  + ]
+  - []
+
+      at TestContext.<anonymous> (/Users/nate/Documents/GitHub/threejs-khr-world/tests/urbanArticulatedAssets.test.ts:55:14)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async TestContext.<anonymous> (/Users/nate/Documents/GitHub/threejs-khr-world/tests/urbanArticulatedAssets.test.ts:41:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ { assetId: 'c12_drawbridge_leaf_3x6', jointName: 'drawbridge_leaf_hinge', phase: 'open', code: 'open_target_not_reached', message: 'Open target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_drawbridge_leaf_3x6', jointName: 'drawbridge_leaf_hinge', phase: 'closed', code: 'nonmoving_return', message: 'Joint did not move measurably toward closed', measurements: [Object] }, { assetId: 'c12_drawbridge_leaf_3x6', jointName: 'drawbridge_leaf_hinge', phase: 'closed', code: 'closed_target_not_reached', message: 'Closed target was not held for the required stable frames', measurements: [Object] } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/urbanArticulatedAssets.test.ts:2:275
+✖ c12_elevator_3x3 (5379.778625ms)
+  AssertionError [ERR_ASSERTION]: Unresolved, nonmoving, unreturned, or limit-violating real joints:
+  {"assetId":"c12_elevator_3x3","jointName":"elevator_lift","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.03659045696258545,"lower":0,"upper":6}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_door_left_slide","phase":"open","code":"open_target_not_reached","message":"Open target was not held for the required stable frames","measurements":{"target":-0.6,"finalCoordinate":-0.5477279711640264,"closestCoordinate":-0.5873121761218927,"closestAbsoluteError":0.012687823878107296,"tolerance":0.018,"steps":10800}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_door_right_slide","phase":"open","code":"open_target_not_reached","message":"Open target was not held for the required stable frames","measurements":{"target":0.6,"finalCoordinate":0.004916392617762646,"closestCoordinate":0.14341471372174375,"closestAbsoluteError":0.45658528627825623,"tolerance":0.018,"steps":10800}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_door_right_slide","phase":"closed","code":"nonmoving_return","message":"Joint did not move measurably toward closed","measurements":{"travel":0.00484506426801658,"minimumTravel":0.012}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_door_right_slide","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.014847795106424564,"lower":0,"upper":0.6}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_front_left_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.026707752438922573,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_front_right_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.017424690345987346,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_left_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.013030880501635703,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_right_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.010825997735514344,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_3x3","jointName":"lift_cab_roof_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.011974942840610292,"lower":0,"upper":0.001}}
+  + actual - expected
+
+  + [
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'limit_violation',
+  +     jointName: 'elevator_lift',
+  +     measurements: {
+  +       limitViolation: 0.03659045696258545,
+  +       lower: 0,
+  +       upper: 6
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'open_target_not_reached',
+  +     jointName: 'lift_cab_door_left_slide',
+  +     measurements: {
+  +       closestAbsoluteError: 0.012687823878107296,
+  +       closestCoordinate: -0.5873121761218927,
+  +       finalCoordinate: -0.5477279711640264,
+  +       steps: 10800,
+  +       target: -0.6,
+  +       tolerance: 0.018
+  +     },
+  +     message: 'Open target was not held for the required stable frames',
+  +     phase: 'open'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'open_target_not_reached',
+  +     jointName: 'lift_cab_door_right_slide',
+  +     measurements: {
+  +       closestAbsoluteError: 0.45658528627825623,
+  +       closestCoordinate: 0.14341471372174375,
+  +       finalCoordinate: 0.004916392617762646,
+  +       steps: 10800,
+  +       target: 0.6,
+  +       tolerance: 0.018
+  +     },
+  +     message: 'Open target was not held for the required stable frames',
+  +     phase: 'open'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'nonmoving_return',
+  +     jointName: 'lift_cab_door_right_slide',
+  +     measurements: {
+  +       minimumTravel: 0.012,
+  +       travel: 0.00484506426801658
+  +     },
+  +     message: 'Joint did not move measurably toward closed',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_door_right_slide',
+  +     measurements: {
+  +       limitViolation: 0.014847795106424564,
+  +       lower: 0,
+  +       upper: 0.6
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_front_left_lock',
+  +     measurements: {
+  +       limitViolation: 0.026707752438922573,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_front_right_lock',
+  +     measurements: {
+  +       limitViolation: 0.017424690345987346,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_left_lock',
+  +     measurements: {
+  +       limitViolation: 0.013030880501635703,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_right_lock',
+  +     measurements: {
+  +       limitViolation: 0.010825997735514344,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_3x3',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_roof_lock',
+  +     measurements: {
+  +       limitViolation: 0.011974942840610292,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   }
+  + ]
+  - []
+
+      at TestContext.<anonymous> (/Users/nate/Documents/GitHub/threejs-khr-world/tests/urbanArticulatedAssets.test.ts:55:14)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async TestContext.<anonymous> (/Users/nate/Documents/GitHub/threejs-khr-world/tests/urbanArticulatedAssets.test.ts:41:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ { assetId: 'c12_elevator_3x3', jointName: 'elevator_lift', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_door_left_slide', phase: 'open', code: 'open_target_not_reached', message: 'Open target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_door_right_slide', phase: 'open', code: 'open_target_not_reached', message: 'Open target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_door_right_slide', phase: 'closed', code: 'nonmoving_return', message: 'Joint did not move measurably toward closed', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_door_right_slide', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_front_left_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_front_right_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_left_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_right_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_3x3', jointName: 'lift_cab_roof_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/urbanArticulatedAssets.test.ts:2:275
+✖ c12_elevator_6x6 (12889.975125ms)
+  AssertionError [ERR_ASSERTION]: Unresolved, nonmoving, unreturned, or limit-violating real joints:
+  {"assetId":"c12_elevator_6x6","jointName":"elevator_lift","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.022551417350769043,"lower":0,"upper":6}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_back_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.035614121832821886,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_door_right_slide","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.010992844602713658,"lower":0,"upper":1.2}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_front_left_lock","phase":"open","code":"open_target_not_reached","message":"Open target was not held for the required stable frames","measurements":{"target":0.001,"finalCoordinate":0.036877946196349334,"closestCoordinate":0.0009937687275308172,"closestAbsoluteError":0.000006231272469182838,"tolerance":0.01,"steps":10800}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_front_left_lock","phase":"closed","code":"closed_target_not_reached","message":"Closed target was not held for the required stable frames","measurements":{"target":0,"finalCoordinate":-0.03674797792754079,"closestCoordinate":0.000011905333921634796,"closestAbsoluteError":0.000011905333921634796,"tolerance":0.01,"steps":10800}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_front_left_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.11080322076967271,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_front_right_lock","phase":"open","code":"open_target_not_reached","message":"Open target was not held for the required stable frames","measurements":{"target":0.001,"finalCoordinate":0.015356771991068172,"closestCoordinate":0.0010058330635191494,"closestAbsoluteError":0.000005833063519149369,"tolerance":0.01,"steps":10800}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_front_right_lock","phase":"closed","code":"closed_target_not_reached","message":"Closed target was not held for the required stable frames","measurements":{"target":0,"finalCoordinate":-0.0054539176515024605,"closestCoordinate":-0.0000017775513317072508,"closestAbsoluteError":0.0000017775513317072508,"tolerance":0.01,"steps":10800}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_front_right_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.1081671527308868,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_left_lock","phase":"open","code":"open_target_not_reached","message":"Open target was not held for the required stable frames","measurements":{"target":0.001,"finalCoordinate":-0.0036265225007087254,"closestCoordinate":0.0010005843903355658,"closestAbsoluteError":5.84390335565824e-7,"tolerance":0.01,"steps":10800}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_left_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.05821417685034706,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_right_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.03338883639505436,"lower":0,"upper":0.001}}
+  {"assetId":"c12_elevator_6x6","jointName":"lift_cab_roof_lock","phase":"closed","code":"limit_violation","message":"Measured coordinate exceeded authored limits","measurements":{"limitViolation":0.01876013263606914,"lower":0,"upper":0.001}}
+  + actual - expected
+
+  + [
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'elevator_lift',
+  +     measurements: {
+  +       limitViolation: 0.022551417350769043,
+  +       lower: 0,
+  +       upper: 6
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_back_lock',
+  +     measurements: {
+  +       limitViolation: 0.035614121832821886,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_door_right_slide',
+  +     measurements: {
+  +       limitViolation: 0.010992844602713658,
+  +       lower: 0,
+  +       upper: 1.2
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'open_target_not_reached',
+  +     jointName: 'lift_cab_front_left_lock',
+  +     measurements: {
+  +       closestAbsoluteError: 0.000006231272469182838,
+  +       closestCoordinate: 0.0009937687275308172,
+  +       finalCoordinate: 0.036877946196349334,
+  +       steps: 10800,
+  +       target: 0.001,
+  +       tolerance: 0.01
+  +     },
+  +     message: 'Open target was not held for the required stable frames',
+  +     phase: 'open'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'closed_target_not_reached',
+  +     jointName: 'lift_cab_front_left_lock',
+  +     measurements: {
+  +       closestAbsoluteError: 0.000011905333921634796,
+  +       closestCoordinate: 0.000011905333921634796,
+  +       finalCoordinate: -0.03674797792754079,
+  +       steps: 10800,
+  +       target: 0,
+  +       tolerance: 0.01
+  +     },
+  +     message: 'Closed target was not held for the required stable frames',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_front_left_lock',
+  +     measurements: {
+  +       limitViolation: 0.11080322076967271,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'open_target_not_reached',
+  +     jointName: 'lift_cab_front_right_lock',
+  +     measurements: {
+  +       closestAbsoluteError: 0.000005833063519149369,
+  +       closestCoordinate: 0.0010058330635191494,
+  +       finalCoordinate: 0.015356771991068172,
+  +       steps: 10800,
+  +       target: 0.001,
+  +       tolerance: 0.01
+  +     },
+  +     message: 'Open target was not held for the required stable frames',
+  +     phase: 'open'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'closed_target_not_reached',
+  +     jointName: 'lift_cab_front_right_lock',
+  +     measurements: {
+  +       closestAbsoluteError: 0.0000017775513317072508,
+  +       closestCoordinate: -0.0000017775513317072508,
+  +       finalCoordinate: -0.0054539176515024605,
+  +       steps: 10800,
+  +       target: 0,
+  +       tolerance: 0.01
+  +     },
+  +     message: 'Closed target was not held for the required stable frames',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_front_right_lock',
+  +     measurements: {
+  +       limitViolation: 0.1081671527308868,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'open_target_not_reached',
+  +     jointName: 'lift_cab_left_lock',
+  +     measurements: {
+  +       closestAbsoluteError: 5.84390335565824e-7,
+  +       closestCoordinate: 0.0010005843903355658,
+  +       finalCoordinate: -0.0036265225007087254,
+  +       steps: 10800,
+  +       target: 0.001,
+  +       tolerance: 0.01
+  +     },
+  +     message: 'Open target was not held for the required stable frames',
+  +     phase: 'open'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_left_lock',
+  +     measurements: {
+  +       limitViolation: 0.05821417685034706,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_right_lock',
+  +     measurements: {
+  +       limitViolation: 0.03338883639505436,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   },
+  +   {
+  +     assetId: 'c12_elevator_6x6',
+  +     code: 'limit_violation',
+  +     jointName: 'lift_cab_roof_lock',
+  +     measurements: {
+  +       limitViolation: 0.01876013263606914,
+  +       lower: 0,
+  +       upper: 0.001
+  +     },
+  +     message: 'Measured coordinate exceeded authored limits',
+  +     phase: 'closed'
+  +   }
+  + ]
+  - []
+
+      at TestContext.<anonymous> (/Users/nate/Documents/GitHub/threejs-khr-world/tests/urbanArticulatedAssets.test.ts:55:14)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async TestContext.<anonymous> (/Users/nate/Documents/GitHub/threejs-khr-world/tests/urbanArticulatedAssets.test.ts:41:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ { assetId: 'c12_elevator_6x6', jointName: 'elevator_lift', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_back_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_door_right_slide', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_front_left_lock', phase: 'open', code: 'open_target_not_reached', message: 'Open target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_front_left_lock', phase: 'closed', code: 'closed_target_not_reached', message: 'Closed target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_front_left_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_front_right_lock', phase: 'open', code: 'open_target_not_reached', message: 'Open target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_front_right_lock', phase: 'closed', code: 'closed_target_not_reached', message: 'Closed target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_front_right_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_left_lock', phase: 'open', code: 'open_target_not_reached', message: 'Open target was not held for the required stable frames', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_left_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_right_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] }, { assetId: 'c12_elevator_6x6', jointName: 'lift_cab_roof_lock', phase: 'closed', code: 'limit_violation', message: 'Measured coordinate exceeded authored limits', measurements: [Object] } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

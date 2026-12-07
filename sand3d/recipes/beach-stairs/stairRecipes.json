@@ -1,0 +1,45 @@
+{
+  "schema": "c12-assembly-recipe-v1",
+  "frame": "authored mm, Z up; yaw is integer 30-degree C12 steps",
+  "assemblies": [
+    {
+      "id": "stone_beach_switchback_6m",
+      "placementClass": "c12",
+      "source": "sand3d/programs/c12_stone_stair_hill_assembly.py",
+      "rise_mm": 6000,
+      "run_mm": 6000,
+      "flightWidthMm": 3000,
+      "flight": {"risers": 20, "riserMm": 150, "goingMm": 300, "riseMm": 3000},
+      "pieces": [
+        {"id": "c12_stone_stair_3x6", "role": "lower_flight", "positionMm": [0, 0, 0], "yaw": 0},
+        {"id": "c12_stone_stair_3x6", "role": "upper_flight", "positionMm": [3000, 3000, 3000], "yaw": 6},
+        {"id": "c12_stone_stair_rail", "role": "lower_rails", "positionMm": [0, 0, 0], "yaw": 0},
+        {"id": "c12_stone_stair_rail", "role": "upper_rails", "positionMm": [3000, 3000, 3000], "yaw": 6},
+        {"id": "c12_stone_stair_end_pad", "role": "ground_entry", "positionMm": [0, -3000, 0], "yaw": 0},
+        {"id": "c12_stone_landing_3x3", "role": "mid_arrival", "positionMm": [0, 4500, 2400], "yaw": 0, "walkingSurfaceMm": 3000},
+        {"id": "c12_stone_landing_3x3", "role": "mid_departure", "positionMm": [3000, 4500, 2400], "yaw": 0, "walkingSurfaceMm": 3000},
+        {"id": "c12_stone_landing_3x3", "role": "top_beach", "positionMm": [3000, -1500, 5400], "yaw": 0, "walkingSurfaceMm": 6000},
+        {"id": "c12_stone_landing_rail", "role": "mid_rear_guard", "positionMm": [0, 6000, 3000], "yaw": 0},
+        {"id": "c12_stone_landing_rail", "role": "mid_left_guard", "positionMm": [-1500, 4500, 3000], "yaw": 3},
+        {"id": "c12_stone_landing_rail", "role": "mid_right_guard", "positionMm": [4500, 4500, 3000], "yaw": 3},
+        {"id": "c12_stone_landing_rail", "role": "top_rear_guard", "positionMm": [3000, -3000, 6000], "yaw": 0},
+        {"id": "c12_stone_landing_rail", "role": "top_left_guard", "positionMm": [1500, -1500, 6000], "yaw": 3},
+        {"id": "c12_stone_landing_rail", "role": "top_right_guard", "positionMm": [4500, -1500, 6000], "yaw": 3}
+      ],
+      "footingStacks": [
+        {"id": "c12_stone_stair_footing", "role": "mid_arrival", "positionMm": [0, 4500, 0], "count": 4, "pitchMm": 600, "topMm": 2400},
+        {"id": "c12_stone_stair_footing", "role": "mid_departure", "positionMm": [3000, 4500, 0], "count": 4, "pitchMm": 600, "topMm": 2400},
+        {"id": "c12_stone_stair_footing", "role": "top_beach", "positionMm": [3000, -1500, 0], "count": 9, "pitchMm": 600, "topMm": 5400}
+      ],
+      "circulation": [
+        {"from": "parking_lot", "to": "ground_entry", "heightMm": 0},
+        {"from": "ground_entry", "to": "tread_01", "heightMm": 150},
+        {"from": "lower_flight", "to": "mid_arrival", "heightMm": 3000},
+        {"from": "mid_arrival", "to": "mid_departure", "heightMm": 3000},
+        {"from": "mid_departure", "to": "upper_flight", "heightMm": 3000},
+        {"from": "upper_flight", "to": "top_beach", "heightMm": 6000}
+      ],
+      "railContinuity": {"heightAbovePitchMm": 1000, "innerFaceXmm": 1520, "clearWalkingWidthMm": 3000}
+    }
+  ]
+}

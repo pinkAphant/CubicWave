@@ -1,0 +1,22 @@
+== ss_jetpack (station_equipment, out ss_jetpack.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -206.341,   -45.000) mm -> x (-577+214*sqrt(3))  [err 1.29e-04 mm], z (-45)  [err 0.00e+00 mm]
+     ( -186.910,   -91.910) mm -> x (835-590*sqrt(3))  [err 2.70e-05 mm], z (930-590*sqrt(3))  [err 2.26e-05 mm]
+     ( -186.910,     1.910) mm -> x (835-590*sqrt(3))  [err 2.70e-05 mm], z (-1020+590*sqrt(3))  [err 2.26e-05 mm]
+     ( -140.000,  -111.341) mm -> x (-140)  [err 5.96e-07 mm], z (-482+214*sqrt(3))  [err 1.29e-04 mm]
+     ( -140.000,    21.341) mm -> x (-140)  [err 5.96e-07 mm], z (392-214*sqrt(3))  [err 1.29e-04 mm]
+     (  -93.090,   -91.910) mm -> x (-1115+590*sqrt(3))  [err 2.58e-05 mm], z (930-590*sqrt(3))  [err 2.26e-05 mm]
+     (  -93.090,     1.910) mm -> x (-1115+590*sqrt(3))  [err 2.58e-05 mm], z (-1020+590*sqrt(3))  [err 2.26e-05 mm]
+     (  -73.659,   -45.000) mm -> x (297-214*sqrt(3))  [err 1.30e-04 mm], z (-45)  [err 0.00e+00 mm]
+     (   73.659,   -45.000) mm -> x (-297+214*sqrt(3))  [err 1.30e-04 mm], z (-45)  [err 0.00e+00 mm]
+     (   93.090,   -91.910) mm -> x (1115-590*sqrt(3))  [err 2.58e-05 mm], z (930-590*sqrt(3))  [err 2.26e-05 mm]
+     (   93.090,     1.910) mm -> x (1115-590*sqrt(3))  [err 2.58e-05 mm], z (-1020+590*sqrt(3))  [err 2.26e-05 mm]
+     (  140.000,  -111.341) mm -> x (140)  [err 5.96e-07 mm], z (-482+214*sqrt(3))  [err 1.29e-04 mm]
+     (  140.000,    21.341) mm -> x (140)  [err 5.96e-07 mm], z (392-214*sqrt(3))  [err 1.29e-04 mm]
+     (  186.910,   -91.910) mm -> x (-835+590*sqrt(3))  [err 2.70e-05 mm], z (930-590*sqrt(3))  [err 2.26e-05 mm]
+     (  186.910,     1.910) mm -> x (-835+590*sqrt(3))  [err 2.70e-05 mm], z (-1020+590*sqrt(3))  [err 2.26e-05 mm]
+     (  206.341,   -45.000) mm -> x (577-214*sqrt(3))  [err 1.29e-04 mm], z (-45)  [err 0.00e+00 mm]
+   C12 GATE: PASS

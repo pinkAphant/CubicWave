@@ -1,0 +1,14 @@
+== gas_canopy_roof (industrial_street, out gas-canopy-roof.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-2130.000,  -330.000) mm -> x (-2130)  [err 1.31e-05 mm], z (-330)  [err 1.31e-05 mm]
+     (-2130.000,   330.000) mm -> x (-2130)  [err 1.31e-05 mm], z (330)  [err 1.31e-05 mm]
+     (-1470.000,  -330.000) mm -> x (-1470)  [err 1.31e-05 mm], z (-330)  [err 1.31e-05 mm]
+     (-1470.000,   330.000) mm -> x (-1470)  [err 1.31e-05 mm], z (330)  [err 1.31e-05 mm]
+     ( 1470.000,  -330.000) mm -> x (1470)  [err 1.31e-05 mm], z (-330)  [err 1.31e-05 mm]
+     ( 1470.000,   330.000) mm -> x (1470)  [err 1.31e-05 mm], z (330)  [err 1.31e-05 mm]
+     ( 2130.000,  -330.000) mm -> x (2130)  [err 1.31e-05 mm], z (-330)  [err 1.31e-05 mm]
+     ( 2130.000,   330.000) mm -> x (2130)  [err 1.31e-05 mm], z (330)  [err 1.31e-05 mm]
+   C12 GATE: PASS

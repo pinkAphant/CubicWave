@@ -1,0 +1,21 @@
+{
+  "schema": "cubicwave.c12-creek-crossing/v1",
+  "units": "mm",
+  "coordinateSpace": "c12-x-up-z_ground",
+  "placementClass": "c12",
+  "classSizeMm": [6000, 9000],
+  "road": { "consumer": "@khr3/roads", "centerlineMm": [[0, 400, -4500], [0, 400, 4500]], "tangent": [0, 0, 1] },
+  "instances": [
+    { "id": "south-approach", "asset": "c12_bridge_creek_approach_6x1500", "positionMm": [0, 0, -3750], "yaw": 0 },
+    { "id": "deck", "asset": "c12_bridge_deck_3x6", "positionMm": [0, 0, 0], "yaw": 0 },
+    { "id": "north-approach", "asset": "c12_bridge_creek_approach_6x1500", "positionMm": [0, 0, 3750], "yaw": 0 },
+    { "id": "walk-left", "asset": "c12_bridge_sidewalk_750x6000", "positionMm": [-1875, 0, 0], "yaw": 6 },
+    { "id": "walk-right", "asset": "c12_bridge_sidewalk_750x6000", "positionMm": [1875, 0, 0], "yaw": 0 },
+    { "id": "fence-left", "asset": "c12_bridge_fence_6m", "positionMm": [-2300, 400, 0], "yaw": 0 },
+    { "id": "fence-right", "asset": "c12_bridge_fence_6m", "positionMm": [2300, 400, 0], "yaw": 0 },
+    { "id": "south-abutment", "asset": "c12_bridge_creek_abutment_6x3", "positionMm": [0, -3000, -3000], "yaw": 0 },
+    { "id": "north-abutment", "asset": "c12_bridge_creek_abutment_6x3", "positionMm": [0, -3000, 3000], "yaw": 0 }
+  ],
+  "supports": [{ "span": "deck", "south": "south-abutment", "north": "north-abutment", "waterClearanceBelowDeckMm": 2800 }],
+  "traversal": { "roadStepMm": 0, "sidewalkStepMm": 0, "bidirectional": true, "invisibleRamps": false }
+}

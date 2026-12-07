@@ -1,0 +1,9 @@
+== roof_tri_3m (c12_struct, out roof_triangle_3m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 3 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1480.287,  1283.038) mm -> x (-157-764*sqrt(3))  [err 1.39e-04 mm], z (-16+750*sqrt(3))  [err 8.55e-05 mm]
+     (    0.000, -1280.895) mm -> x (0)  [err 0.00e+00 mm], z (-1319+22*sqrt(3))  [err 1.13e-04 mm]
+     ( 1480.287,  1283.038) mm -> x (157+764*sqrt(3))  [err 1.39e-04 mm], z (-16+750*sqrt(3))  [err 8.55e-05 mm]
+   C12 GATE: PASS

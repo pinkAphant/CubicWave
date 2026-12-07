@@ -1,0 +1,60 @@
+{
+  "id": "c12_rambler_bsmt_lally_beam_3x3",
+  "prompt": "C12 3000x3000x3000 mm basement structural girder bay seated at z=0: central 110 mm diameter `painted_metal` (#5a312c) steel lally column (`s3d.facets(12)`) resting on a 240x240x24 mm `steel` (#42464b) bolted baseplate, topped by a 3000 mm long, 220 mm wide, 240 mm tall flanged `steel` (#55302a) I-beam spanning X at z=2760..3000 mm with welded bearing cap plate.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_lally_beam_3x3.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_lally_beam_3x3.glb",
+  "glb_sha256": "e4bcf8c02f6a0ef1208e60f8eab9e44c93af00bc43fa2127a30f50bc5fbc8715",
+  "check": {
+    "world_dims_sorted_mm": [
+      2400.0,
+      2400.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      2400.0,
+      3000.0,
+      2400.0
+    ],
+    "tris": 300,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_lally_beam_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 602,
+      "elapsed_sec": 10.87,
+      "tok_per_sec": 55.4,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-1500.0..1500.0, y=-120.0..120.0, z=0.0..2920.0 mm; gap > 0.5mm): cap_plate(x=-1500..1500, y=-100..100, z=2960..3000)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 602,
+      "elapsed_sec": 10.92,
+      "tok_per_sec": 55.1,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-1500.0..1500.0, y=-120.0..120.0, z=0.0..2920.0 mm; gap > 0.5mm): cap_plate(x=-1500..1500, y=-100..100, z=2960..3000)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1126,
+      "elapsed_sec": 20.25,
+      "tok_per_sec": 55.6,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "contract": "Material bindings reference unchanged geometry. Swaps retain source file, POSITION bytes, bounds, and socket type.",
+  "row_count": 18,
+  "rows": [
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/shack/fresh.json",
+      "binding_id": "urban-skin.shack.fresh",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          1.5,
+          0.09600000083446503
+        ],
+        "min": [
+          -1.5,
+          -1.5,
+          -0.09600000083446503
+        ]
+      },
+      "collider_mode": "box",
+      "family": "shack",
+      "material_only": true,
+      "position_sha256": "e2afe5cb1a68b7e1da5bc298e82e7b24b05cd71575336b4050e9f3dd910a9e3b",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_clapboard_cream_3x3.glb",
+      "source_glb_sha256": "e3af291e00e44d3e025853669d6b2393fdc0c758d38c8f45e6e6d913e0bf8948",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        220,
+        3000
+      ],
+      "variant": "fresh",
+      "world_dims_mm": [
+        220.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/shack/weathered.json",
+      "binding_id": "urban-skin.shack.weathered",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          1.5,
+          0.09600000083446503
+        ],
+        "min": [
+          -1.5,
+          -1.5,
+          -0.09600000083446503
+        ]
+      },
+      "collider_mode": "box",
+      "family": "shack",
+      "material_only": true,
+      "position_sha256": "e2afe5cb1a68b7e1da5bc298e82e7b24b05cd71575336b4050e9f3dd910a9e3b",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_clapboard_cream_3x3.glb",
+      "source_glb_sha256": "e3af291e00e44d3e025853669d6b2393fdc0c758d38c8f45e6e6d913e0bf8948",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        220,
+        3000
+      ],
+      "variant": "weathered",
+      "world_dims_mm": [
+        220.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/shack/derelict.json",
+      "binding_id": "urban-skin.shack.derelict",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          1.5,
+          0.09600000083446503
+        ],
+        "min": [
+          -1.5,
+          -1.5,
+          -0.09600000083446503
+        ]
+      },
+      "collider_mode": "box",
+      "family": "shack",
+      "material_only": true,
+      "position_sha256": "e2afe5cb1a68b7e1da5bc298e82e7b24b05cd71575336b4050e9f3dd910a9e3b",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_clapboard_cream_3x3.glb",
+      "source_glb_sha256": "e3af291e00e44d3e025853669d6b2393fdc0c758d38c8f45e6e6d913e0bf8948",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        220,
+        3000
+      ],
+      "variant": "derelict",
+      "world_dims_mm": [
+        220.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/house/fresh.json",
+      "binding_id": "urban-skin.house.fresh",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          1.5,
+          0.09000000357627869
+        ],
+        "min": [
+          -1.5,
+          -1.5,
+          -0.09000000357627869
+        ]
+      },
+      "collider_mode": "box",
+      "family": "house",
+      "material_only": true,
+      "position_sha256": "c10ea7dd3c121c0c5d39e93e47ed87cfe3b5a0acd334267bbf21ed49523feba4",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_stucco_pastel_3x3.glb",
+      "source_glb_sha256": "5c8566ed96e164b7fcaa96ae612d57bf87349088c06c9b94525f11cf1d7ff0dd",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        200,
+        3000
+      ],
+      "variant": "fresh",
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/house/weathered.json",
+      "binding_id": "urban-skin.house.weathered",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          1.5,
+          0.09000000357627869
+        ],
+        "min": [
+          -1.5,
+          -1.5,
+          -0.09000000357627869
+        ]
+      },
+      "collider_mode": "box",
+      "family": "house",
+      "material_only": true,
+      "position_sha256": "c10ea7dd3c121c0c5d39e93e47ed87cfe3b5a0acd334267bbf21ed49523feba4",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_stucco_pastel_3x3.glb",
+      "source_glb_sha256": "5c8566ed96e164b7fcaa96ae612d57bf87349088c06c9b94525f11cf1d7ff0dd",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        200,
+        3000
+      ],
+      "variant": "weathered",
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/house/derelict.json",
+      "binding_id": "urban-skin.house.derelict",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          1.5,
+          0.09000000357627869
+        ],
+        "min": [
+          -1.5,
+          -1.5,
+          -0.09000000357627869
+        ]
+      },
+      "collider_mode": "box",
+      "family": "house",
+      "material_only": true,
+      "position_sha256": "c10ea7dd3c121c0c5d39e93e47ed87cfe3b5a0acd334267bbf21ed49523feba4",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_stucco_pastel_3x3.glb",
+      "source_glb_sha256": "5c8566ed96e164b7fcaa96ae612d57bf87349088c06c9b94525f11cf1d7ff0dd",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        200,
+        3000
+      ],
+      "variant": "derelict",
+      "world_dims_mm": [
+        200.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/shop/fresh.json",
+      "binding_id": "urban-skin.shop.fresh",
+      "bounds_gltf": {
+        "max": [
+          1.2999999523162842,
+          1.5,
+          0.10000000149011612
+        ],
+        "min": [
+          -1.2999999523162842,
+          -1.5,
+          -0.10000000149011612
+        ]
+      },
+      "collider_mode": "box",
+      "family": "shop",
+      "material_only": true,
+      "position_sha256": "cf72586119516051552dd2a54b14c31651227222d94d74a333a0b3350786a244",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_shopfront_open_3x3.glb",
+      "source_glb_sha256": "2e1d205ae9de0a9fbb67a2c46704275053a0bbd44267ee4ef467778c03cfe1ee",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        300,
+        3000
+      ],
+      "variant": "fresh",
+      "world_dims_mm": [
+        300.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/shop/weathered.json",
+      "binding_id": "urban-skin.shop.weathered",
+      "bounds_gltf": {
+        "max": [
+          1.2999999523162842,
+          1.5,
+          0.10000000149011612
+        ],
+        "min": [
+          -1.2999999523162842,
+          -1.5,
+          -0.10000000149011612
+        ]
+      },
+      "collider_mode": "box",
+      "family": "shop",
+      "material_only": true,
+      "position_sha256": "cf72586119516051552dd2a54b14c31651227222d94d74a333a0b3350786a244",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_shopfront_open_3x3.glb",
+      "source_glb_sha256": "2e1d205ae9de0a9fbb67a2c46704275053a0bbd44267ee4ef467778c03cfe1ee",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        300,
+        3000
+      ],
+      "variant": "weathered",
+      "world_dims_mm": [
+        300.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/shop/derelict.json",
+      "binding_id": "urban-skin.shop.derelict",
+      "bounds_gltf": {
+        "max": [
+          1.2999999523162842,
+          1.5,
+          0.10000000149011612
+        ],
+        "min": [
+          -1.2999999523162842,
+          -1.5,
+          -0.10000000149011612
+        ]
+      },
+      "collider_mode": "box",
+      "family": "shop",
+      "material_only": true,
+      "position_sha256": "cf72586119516051552dd2a54b14c31651227222d94d74a333a0b3350786a244",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_shopfront_open_3x3.glb",
+      "source_glb_sha256": "2e1d205ae9de0a9fbb67a2c46704275053a0bbd44267ee4ef467778c03cfe1ee",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        300,
+        3000
+      ],
+      "variant": "derelict",
+      "world_dims_mm": [
+        300.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/warehouse/fresh.json",
+      "binding_id": "urban-skin.warehouse.fresh",
+      "bounds_gltf": {
+        "max": [
+          1.3200000524520874,
+          1.5,
+          0.10999999940395355
+        ],
+        "min": [
+          -1.3200000524520874,
+          -1.5,
+          -0.10999999940395355
+        ]
+      },
+      "collider_mode": "box",
+      "family": "warehouse",
+      "material_only": true,
+      "position_sha256": "08544b39ff53687e710529bf2cb4d3adbfeba03fd24735ec947b2edd86f2539c",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_corrugated_steel_3x3.glb",
+      "source_glb_sha256": "f77cc0e2c2ba593198f3df739f9fd4a49a1b1454b98a953528bc866ac7f7fdda",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        220,
+        3000
+      ],
+      "variant": "fresh",
+      "world_dims_mm": [
+        220.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/warehouse/weathered.json",
+      "binding_id": "urban-skin.warehouse.weathered",
+      "bounds_gltf": {
+        "max": [
+          1.3200000524520874,
+          1.5,
+          0.10999999940395355
+        ],
+        "min": [
+          -1.3200000524520874,
+          -1.5,
+          -0.10999999940395355
+        ]
+      },
+      "collider_mode": "box",
+      "family": "warehouse",
+      "material_only": true,
+      "position_sha256": "08544b39ff53687e710529bf2cb4d3adbfeba03fd24735ec947b2edd86f2539c",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_corrugated_steel_3x3.glb",
+      "source_glb_sha256": "f77cc0e2c2ba593198f3df739f9fd4a49a1b1454b98a953528bc866ac7f7fdda",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        220,
+        3000
+      ],
+      "variant": "weathered",
+      "world_dims_mm": [
+        220.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/warehouse/derelict.json",
+      "binding_id": "urban-skin.warehouse.derelict",
+      "bounds_gltf": {
+        "max": [
+          1.3200000524520874,
+          1.5,
+          0.10999999940395355
+        ],
+        "min": [
+          -1.3200000524520874,
+          -1.5,
+          -0.10999999940395355
+        ]
+      },
+      "collider_mode": "box",
+      "family": "warehouse",
+      "material_only": true,
+      "position_sha256": "08544b39ff53687e710529bf2cb4d3adbfeba03fd24735ec947b2edd86f2539c",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_corrugated_steel_3x3.glb",
+      "source_glb_sha256": "f77cc0e2c2ba593198f3df739f9fd4a49a1b1454b98a953528bc866ac7f7fdda",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        220,
+        3000
+      ],
+      "variant": "derelict",
+      "world_dims_mm": [
+        220.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 5,
+      "binding": "delivery/urban-skins/bindings/hotel/fresh.json",
+      "binding_id": "urban-skin.hotel.fresh",
+      "bounds_gltf": {
+        "max": [
+          1.4199999570846558,
+          1.5,
+          0.25
+        ],
+        "min": [
+          -1.4199999570846558,
+          -1.5,
+          -0.25
+        ]
+      },
+      "collider_mode": "box",
+      "family": "hotel",
+      "material_only": true,
+      "position_sha256": "a42fcea8828508f2f6207f6d5c9f79daa8a40c5162c275b751c63e51d2de970f",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_marquee_lobby_3x3.glb",
+      "source_glb_sha256": "d727237352f3b0c36ecfc564cc8dce2f2ba31f1713f4d19b569f8b480c5a7030",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        700,
+        3000
+      ],
+      "variant": "fresh",
+      "world_dims_mm": [
+        700.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 5,
+      "binding": "delivery/urban-skins/bindings/hotel/weathered.json",
+      "binding_id": "urban-skin.hotel.weathered",
+      "bounds_gltf": {
+        "max": [
+          1.4199999570846558,
+          1.5,
+          0.25
+        ],
+        "min": [
+          -1.4199999570846558,
+          -1.5,
+          -0.25
+        ]
+      },
+      "collider_mode": "box",
+      "family": "hotel",
+      "material_only": true,
+      "position_sha256": "a42fcea8828508f2f6207f6d5c9f79daa8a40c5162c275b751c63e51d2de970f",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_marquee_lobby_3x3.glb",
+      "source_glb_sha256": "d727237352f3b0c36ecfc564cc8dce2f2ba31f1713f4d19b569f8b480c5a7030",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        700,
+        3000
+      ],
+      "variant": "weathered",
+      "world_dims_mm": [
+        700.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 5,
+      "binding": "delivery/urban-skins/bindings/hotel/derelict.json",
+      "binding_id": "urban-skin.hotel.derelict",
+      "bounds_gltf": {
+        "max": [
+          1.4199999570846558,
+          1.5,
+          0.25
+        ],
+        "min": [
+          -1.4199999570846558,
+          -1.5,
+          -0.25
+        ]
+      },
+      "collider_mode": "box",
+      "family": "hotel",
+      "material_only": true,
+      "position_sha256": "a42fcea8828508f2f6207f6d5c9f79daa8a40c5162c275b751c63e51d2de970f",
+      "socket_type": "wall",
+      "source_glb": "out_sand3d/wall_marquee_lobby_3x3.glb",
+      "source_glb_sha256": "d727237352f3b0c36ecfc564cc8dce2f2ba31f1713f4d19b569f8b480c5a7030",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        700,
+        3000
+      ],
+      "variant": "derelict",
+      "world_dims_mm": [
+        700.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/bridge/fresh.json",
+      "binding_id": "urban-skin.bridge.fresh",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          0.550000011920929,
+          1.5
+        ],
+        "min": [
+          -1.5,
+          -0.550000011920929,
+          -1.5
+        ]
+      },
+      "collider_mode": "box",
+      "family": "bridge",
+      "material_only": true,
+      "position_sha256": "e54daaf175b56d1496e23fd14b798f67629f63b6946e0ad67a6e380a5ef2ed1a",
+      "socket_type": "floor",
+      "source_glb": "out_sand3d/bridge_rope_plank_3x3.glb",
+      "source_glb_sha256": "13badf7cd4e5d00c040a215bb83fb68c18401d3e853cacfe5c727d30610f91f3",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        3000,
+        1100
+      ],
+      "variant": "fresh",
+      "world_dims_mm": [
+        1100.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/bridge/weathered.json",
+      "binding_id": "urban-skin.bridge.weathered",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          0.550000011920929,
+          1.5
+        ],
+        "min": [
+          -1.5,
+          -0.550000011920929,
+          -1.5
+        ]
+      },
+      "collider_mode": "box",
+      "family": "bridge",
+      "material_only": true,
+      "position_sha256": "e54daaf175b56d1496e23fd14b798f67629f63b6946e0ad67a6e380a5ef2ed1a",
+      "socket_type": "floor",
+      "source_glb": "out_sand3d/bridge_rope_plank_3x3.glb",
+      "source_glb_sha256": "13badf7cd4e5d00c040a215bb83fb68c18401d3e853cacfe5c727d30610f91f3",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        3000,
+        1100
+      ],
+      "variant": "weathered",
+      "world_dims_mm": [
+        1100.0,
+        3000.0,
+        3000.0
+      ]
+    },
+    {
+      "assignment_count": 3,
+      "binding": "delivery/urban-skins/bindings/bridge/derelict.json",
+      "binding_id": "urban-skin.bridge.derelict",
+      "bounds_gltf": {
+        "max": [
+          1.5,
+          0.550000011920929,
+          1.5
+        ],
+        "min": [
+          -1.5,
+          -0.550000011920929,
+          -1.5
+        ]
+      },
+      "collider_mode": "box",
+      "family": "bridge",
+      "material_only": true,
+      "position_sha256": "e54daaf175b56d1496e23fd14b798f67629f63b6946e0ad67a6e380a5ef2ed1a",
+      "socket_type": "floor",
+      "source_glb": "out_sand3d/bridge_rope_plank_3x3.glb",
+      "source_glb_sha256": "13badf7cd4e5d00c040a215bb83fb68c18401d3e853cacfe5c727d30610f91f3",
+      "status": "PASS",
+      "target_mm": [
+        3000,
+        3000,
+        1100
+      ],
+      "variant": "derelict",
+      "world_dims_mm": [
+        1100.0,
+        3000.0,
+        3000.0
+      ]
+    }
+  ],
+  "schema": 1,
+  "work_order": "WO-C12-012"
+}

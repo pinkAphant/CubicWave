@@ -1,0 +1,14 @@
+== veh_derby_bathtub_1p (c12_derby, out veh_derby_bathtub_1p.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -571.000,  -740.000) mm -> x (-571)  [err 2.00e-05 mm], z (-740)  [err 9.54e-06 mm]
+     ( -571.000,   740.000) mm -> x (-571)  [err 2.00e-05 mm], z (740)  [err 9.54e-06 mm]
+     ( -499.000,  -740.000) mm -> x (-499)  [err 1.29e-05 mm], z (-740)  [err 9.54e-06 mm]
+     ( -499.000,   740.000) mm -> x (-499)  [err 1.29e-05 mm], z (740)  [err 9.54e-06 mm]
+     (  499.000,  -740.000) mm -> x (499)  [err 1.29e-05 mm], z (-740)  [err 9.54e-06 mm]
+     (  499.000,   740.000) mm -> x (499)  [err 1.29e-05 mm], z (740)  [err 9.54e-06 mm]
+     (  571.000,  -740.000) mm -> x (571)  [err 2.00e-05 mm], z (-740)  [err 9.54e-06 mm]
+     (  571.000,   740.000) mm -> x (571)  [err 2.00e-05 mm], z (740)  [err 9.54e-06 mm]
+   C12 GATE: PASS

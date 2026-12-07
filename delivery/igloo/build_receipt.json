@@ -1,0 +1,122 @@
+{
+  "workOrder": "WO-C12-013",
+  "queueFragment": "sand3d/queue_fragments/WO-C12-013.json",
+  "pieces": [
+    {
+      "id": "c12_igloo_shell_9m",
+      "file": "c12_igloo_shell_9m.glb",
+      "worldDimsMm": [
+        5700.0,
+        10000.0,
+        10000.0
+      ],
+      "floorYmm": 6e-06,
+      "triangles": 2834,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 145,
+      "colliders": 145,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_igloo_tunnel",
+      "file": "c12_igloo_tunnel.glb",
+      "worldDimsMm": [
+        1700.0,
+        2400.0,
+        2500.0
+      ],
+      "floorYmm": -2.4e-05,
+      "triangles": 36,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 3,
+      "colliders": 3,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_igloo_door",
+      "file": "c12_igloo_door.glb",
+      "worldDimsMm": [
+        202.5,
+        2000.0,
+        2300.0
+      ],
+      "floorYmm": 0.0,
+      "triangles": 176,
+      "joints": [
+        "inner_door_hinge"
+      ],
+      "mass_kg": {
+        "inner_door_hinge": 151.12
+      },
+      "nodes": 4,
+      "colliders": 4,
+      "physics_joints": 1,
+      "animations": 2,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_igloo_furniture",
+      "file": "c12_igloo_furniture.glb",
+      "worldDimsMm": [
+        1500.0,
+        2500.0,
+        5700.0
+      ],
+      "floorYmm": -3e-06,
+      "triangles": 96,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 8,
+      "colliders": 8,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_igloo_storage_dome",
+      "file": "c12_igloo_storage_dome.glb",
+      "worldDimsMm": [
+        2650.0,
+        5000.0,
+        5000.0
+      ],
+      "floorYmm": -3e-06,
+      "triangles": 1272,
+      "joints": [],
+      "mass_kg": {},
+      "nodes": 73,
+      "colliders": 73,
+      "physics_joints": 0,
+      "animations": 0,
+      "unused_no_collider": []
+    },
+    {
+      "id": "c12_igloo_9m",
+      "file": "c12_igloo_9m.glb",
+      "worldDimsMm": [
+        5700.0,
+        10000.0,
+        10882.755
+      ],
+      "floorYmm": -2.4e-05,
+      "triangles": 3142,
+      "joints": [
+        "inner_door_hinge"
+      ],
+      "mass_kg": {
+        "inner_door_hinge": 151.13
+      },
+      "nodes": 160,
+      "colliders": 160,
+      "physics_joints": 1,
+      "animations": 2,
+      "unused_no_collider": []
+    }
+  ]
+}

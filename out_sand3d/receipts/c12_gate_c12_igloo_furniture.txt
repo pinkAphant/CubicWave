@@ -1,0 +1,24 @@
+== c12_igloo_furniture (c12_igloo, out c12_igloo_furniture.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 18 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-3200.000, -2200.000) mm -> x (-3200)  [err 4.77e-05 mm], z (-2200)  [err 2.38e-05 mm]
+     (-3200.000,  -400.000) mm -> x (-3200)  [err 4.77e-05 mm], z (-400)  [err 2.38e-05 mm]
+     (-2300.000,  -400.000) mm -> x (-2300)  [err 1.19e-05 mm], z (-400)  [err 1.19e-05 mm]
+     (-2300.000,   200.000) mm -> x (-2300)  [err 1.19e-05 mm], z (200)  [err 1.19e-05 mm]
+     ( -700.000,  -400.000) mm -> x (-700)  [err 1.19e-05 mm], z (-400)  [err 1.19e-05 mm]
+     ( -700.000,   200.000) mm -> x (-700)  [err 1.19e-05 mm], z (200)  [err 1.19e-05 mm]
+     ( -300.000, -2200.000) mm -> x (-300)  [err 4.77e-05 mm], z (-2200)  [err 2.38e-05 mm]
+     ( -300.000,  -400.000) mm -> x (-300)  [err 4.77e-05 mm], z (-400)  [err 2.38e-05 mm]
+     (  900.000, -2300.000) mm -> x (900)  [err 1.19e-05 mm], z (-2300)  [err 0.00e+00 mm]
+     (  900.000, -2050.000) mm -> x (900)  [err 1.14e-13 mm], z (-2050)  [err 5.96e-06 mm]
+     (  900.000, -1100.000) mm -> x (900)  [err 1.14e-13 mm], z (-1100)  [err 5.96e-06 mm]
+     ( 1150.000, -2050.000) mm -> x (1150)  [err 0.00e+00 mm], z (-2050)  [err 5.96e-06 mm]
+     ( 1150.000, -1100.000) mm -> x (1150)  [err 0.00e+00 mm], z (-1100)  [err 5.96e-06 mm]
+     ( 2250.000, -2050.000) mm -> x (2250)  [err 0.00e+00 mm], z (-2050)  [err 5.96e-06 mm]
+     ( 2250.000, -1100.000) mm -> x (2250)  [err 0.00e+00 mm], z (-1100)  [err 5.96e-06 mm]
+     ( 2500.000, -2300.000) mm -> x (2500)  [err 1.19e-05 mm], z (-2300)  [err 0.00e+00 mm]
+     ( 2500.000, -2050.000) mm -> x (2500)  [err 0.00e+00 mm], z (-2050)  [err 5.96e-06 mm]
+     ( 2500.000, -1100.000) mm -> x (2500)  [err 0.00e+00 mm], z (-1100)  [err 5.96e-06 mm]
+   C12 GATE: PASS

@@ -1,0 +1,62 @@
+{
+  "id": "bar_dartboard_cabinet",
+  "prompt": "Wall-mounted pub walnut dartboard cabinet (600x140x640 mm): walnut (#593722) shallow box housing a circular faceted bristle dartboard (d=450, h=42 mm, facets(20)) with alternating cream/black foam rings and red/green bullseye bull, closed by twin panelled walnut cabinet doors with matte-black chalkboard score panels on their inner faces hinged via s3d.joint('dart_door_l', ..., kind='revolute', axis='-Z', range=(0, 165)) and s3d.joint('dart_door_r', ..., kind='revolute', axis='Z', range=(0, 165)).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "door_hinged_single",
+    "door_hinged_double"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bar_dartboard_cabinet.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\bar_dartboard_cabinet.py\", line 38, in build\n    board = s3d.cut(board, s3d.at(s3d.polygon(20, OW * (1 - 0.15)), z=OH * k / 20))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 531, in cut\n    _solids(\"cut\", ob, *tools)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 674, in _solids\n    raise TypeError(f\"{verb}: a profile is not a solid: extrude it first, s3d.extrude(name, profile, h)\")\nTypeError: cut: a profile is not a solid: extrude it first, s3d.extrude(name, profile, h)"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 2600,
+      "elapsed_sec": 49.24,
+      "tok_per_sec": 52.8,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bar_dartboard_cabinet.py\", line 214, in <module>\n    BULL_DASH_Z68\nNameError: name 'BULL_DASH_Z68' is not defined. Did you mean: 'BULL_DASH_Z6'?"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 2600,
+      "elapsed_sec": 49.45,
+      "tok_per_sec": 52.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bar_dartboard_cabinet.py\", line 161\n    W_DARK_T = s3d.material(\n                           ^\nSyntaxError: '(' was never closed"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 2600,
+      "elapsed_sec": 49.1,
+      "tok_per_sec": 53.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bar_dartboard_cabinet.py\", line 165\n    s3d.at(s3d.box(\"hinge_leaf_r\", 24, 12, H_DOOR), x=+W / 2 - W_DOOR / 2 + 12, y=D - 6\n          ^\nSyntaxError: '(' was never closed"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1647,
+      "elapsed_sec": 30.88,
+      "tok_per_sec": 53.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\bar_dartboard_cabinet.py\", line 38, in build\n    board = s3d.cut(board, s3d.at(s3d.polygon(20, OW * (1 - 0.15)), z=OH * k / 20))\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 531, in cut\n    _solids(\"cut\", ob, *tools)\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\edit.py\", line 674, in _solids\n    raise TypeError(f\"{verb}: a profile is not a solid: extrude it first, s3d.extrude(name, profile, h)\")\nTypeError: cut: a profile is not a solid: extrude it first, s3d.extrude(name, profile, h)"
+      ]
+    }
+  ]
+}

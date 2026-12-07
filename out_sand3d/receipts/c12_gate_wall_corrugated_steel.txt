@@ -1,0 +1,20 @@
+== wall_corrugated_steel (industrial_street, out wall_corrugated_steel_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 14 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 3.58e-06 mm], z (-100)  [err 5.96e-07 mm]
+     (-1500.000,   120.000) mm -> x (-1500)  [err 3.58e-06 mm], z (120)  [err 5.96e-07 mm]
+     (-1320.000,  -100.000) mm -> x (-1320)  [err 5.25e-05 mm], z (-100)  [err 1.19e-06 mm]
+     (-1320.000,    90.000) mm -> x (-1320)  [err 5.25e-05 mm], z (90)  [err 3.35e-07 mm]
+     (-1320.000,   120.000) mm -> x (-1320)  [err 5.25e-05 mm], z (120)  [err 3.35e-07 mm]
+     (-1320.000,  -100.000) mm -> x (-1320)  [err 3.58e-06 mm], z (-100)  [err 5.96e-07 mm]
+     (-1320.000,   120.000) mm -> x (-1320)  [err 3.58e-06 mm], z (120)  [err 5.96e-07 mm]
+     ( 1320.000,  -100.000) mm -> x (1320)  [err 3.58e-06 mm], z (-100)  [err 5.96e-07 mm]
+     ( 1320.000,   120.000) mm -> x (1320)  [err 3.58e-06 mm], z (120)  [err 5.96e-07 mm]
+     ( 1320.000,  -100.000) mm -> x (1320)  [err 5.25e-05 mm], z (-100)  [err 1.19e-06 mm]
+     ( 1320.000,    90.000) mm -> x (1320)  [err 5.25e-05 mm], z (90)  [err 3.35e-07 mm]
+     ( 1320.000,   120.000) mm -> x (1320)  [err 5.25e-05 mm], z (120)  [err 3.35e-07 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 3.58e-06 mm], z (-100)  [err 5.96e-07 mm]
+     ( 1500.000,   120.000) mm -> x (1500)  [err 3.58e-06 mm], z (120)  [err 5.96e-07 mm]
+   C12 GATE: PASS

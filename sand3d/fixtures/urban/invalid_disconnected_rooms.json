@@ -1,0 +1,90 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [],
+  "connections": [],
+  "expect": {
+    "codes": [
+      "DISCONNECTED_CIRCULATION"
+    ],
+    "ok": false
+  },
+  "id": "invalid_disconnected_rooms",
+  "instances": [
+    {
+      "id": "a",
+      "piece": "square",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "b",
+      "piece": "square",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 4000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    }
+  ],
+  "placement_class": "c12",
+  "rooms": [
+    {
+      "id": "room_a",
+      "instances": [
+        "a"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "room_b",
+      "instances": [
+        "b"
+      ],
+      "storey": "ground"
+    }
+  ],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 200,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    }
+  ]
+}

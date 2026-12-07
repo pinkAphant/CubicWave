@@ -1,0 +1,21 @@
+== c12_tower_interior_restroom_3x3 (c12_tower_interior, out c12_tower_interior_restroom_3x3.glb)
+   manifest: PASS
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  1400.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     (-1500.000,  1500.000) mm -> x (-1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+     (-1050.000,  -925.000) mm -> x (-1050)  [err 0.00e+00 mm], z (-925)  [err 1.19e-05 mm]
+     (-1050.000,  -275.000) mm -> x (-1050)  [err 0.00e+00 mm], z (-275)  [err 1.19e-05 mm]
+     ( -550.000,  -925.000) mm -> x (-550)  [err 0.00e+00 mm], z (-925)  [err 1.19e-05 mm]
+     ( -550.000,  -275.000) mm -> x (-550)  [err 0.00e+00 mm], z (-275)  [err 1.19e-05 mm]
+     ( -450.000,  1400.000) mm -> x (-450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     ( -450.000,  1500.000) mm -> x (-450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+     (  450.000,  1400.000) mm -> x (450)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     (  450.000,  1500.000) mm -> x (450)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+     (  675.000,  -775.000) mm -> x (675)  [err 1.14e-13 mm], z (-775)  [err 1.14e-13 mm]
+     (  675.000,  -525.000) mm -> x (675)  [err 1.14e-13 mm], z (-525)  [err 1.14e-13 mm]
+     (  925.000,  -775.000) mm -> x (925)  [err 1.14e-13 mm], z (-775)  [err 1.14e-13 mm]
+     (  925.000,  -525.000) mm -> x (925)  [err 1.14e-13 mm], z (-525)  [err 1.14e-13 mm]
+     ( 1500.000,  1400.000) mm -> x (1500)  [err 2.38e-05 mm], z (1400)  [err 7.45e-07 mm]
+     ( 1500.000,  1500.000) mm -> x (1500)  [err 2.38e-05 mm], z (1500)  [err 7.45e-07 mm]
+   C12 GATE: PASS

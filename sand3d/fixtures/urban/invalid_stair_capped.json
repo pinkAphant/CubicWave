@@ -1,0 +1,213 @@
+{
+  "catalog": "catalog.json",
+  "circulation_links": [
+    {
+      "kind": "stair",
+      "landings": [
+        {
+          "aperture": "bottom_clear",
+          "instance": "stair",
+          "room": "ground_room",
+          "room_socket": {
+            "instance": "ground",
+            "socket": "stair_bottom"
+          },
+          "socket": "bottom"
+        },
+        {
+          "aperture": "top_clear",
+          "instance": "stair",
+          "room": "upper_room",
+          "room_socket": {
+            "instance": "upper",
+            "socket": "stair_top"
+          },
+          "socket": "top"
+        }
+      ]
+    },
+    {
+      "kind": "elevator",
+      "landings": [
+        {
+          "aperture": "bottom_clear",
+          "instance": "elevator",
+          "room": "ground_room",
+          "room_socket": {
+            "instance": "ground",
+            "socket": "elevator_bottom"
+          },
+          "socket": "bottom"
+        },
+        {
+          "aperture": "top_clear",
+          "instance": "elevator",
+          "room": "upper_room",
+          "room_socket": {
+            "instance": "upper",
+            "socket": "elevator_top"
+          },
+          "socket": "top"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "a": {
+        "instance": "ground",
+        "socket": "stack_top"
+      },
+      "b": {
+        "instance": "upper",
+        "socket": "stack_bottom"
+      },
+      "kind": "stack"
+    }
+  ],
+  "expect": {
+    "codes": [
+      "APERTURE_BLOCKED"
+    ],
+    "ok": false
+  },
+  "id": "invalid_stair_capped",
+  "instances": [
+    {
+      "id": "ground",
+      "piece": "vertical_ground",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "upper",
+      "piece": "vertical_upper",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 3000,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "stair",
+      "piece": "capped_stair",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 3000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "elevator",
+      "piece": "elevator",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -2500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    }
+  ],
+  "placement_class": "c12",
+  "rooms": [
+    {
+      "id": "ground_room",
+      "instances": [
+        "ground",
+        "stair",
+        "elevator"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "upper_room",
+      "instances": [
+        "upper",
+        "stair",
+        "elevator"
+      ],
+      "storey": "upper"
+    }
+  ],
+  "schema": 1,
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 0,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    },
+    {
+      "floor_up_mm_exact": {
+        "a": 3000,
+        "b": 0,
+        "k": 0
+      },
+      "id": "upper"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "file": "modules/court_basketball_hoop.glb",
+  "rimCenterAboveMountSurfaceMm": 3050.0,
+  "rimClearInnerDiameterMm": 450.00001,
+  "backboardWidthMm": 1799.999952,
+  "backboardHeightMm": 1049.999952,
+  "backboardBottomAboveMountSurfaceMm": 2900.000024,
+  "colliderNodes": [
+    "backboard",
+    "backboard_frame",
+    "basketball_rim",
+    "hoop_base",
+    "hoop_board_arm",
+    "hoop_mast",
+    "rim_board_bracket"
+  ],
+  "netColliders": [],
+  "aggregateWholeHoopBoxCollider": false,
+  "laneClearanceNote": "support/rim trimesh only; no collider fills the under-rim play volume"
+}

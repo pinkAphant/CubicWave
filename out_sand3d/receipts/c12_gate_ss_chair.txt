@@ -1,0 +1,22 @@
+== ss_chair (station_props, out ss_chair_0.45x0.45x0.9.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -205.000,  -205.000) mm -> x (-205)  [err 1.79e-06 mm], z (-205)  [err 1.79e-06 mm]
+     ( -205.000,  -165.000) mm -> x (-205)  [err 1.79e-06 mm], z (-165)  [err 6.56e-06 mm]
+     ( -205.000,   165.000) mm -> x (-205)  [err 1.79e-06 mm], z (165)  [err 6.56e-06 mm]
+     ( -205.000,   205.000) mm -> x (-205)  [err 1.79e-06 mm], z (205)  [err 1.79e-06 mm]
+     ( -165.000,  -205.000) mm -> x (-165)  [err 6.56e-06 mm], z (-205)  [err 1.79e-06 mm]
+     ( -165.000,  -165.000) mm -> x (-165)  [err 6.56e-06 mm], z (-165)  [err 6.56e-06 mm]
+     ( -165.000,   165.000) mm -> x (-165)  [err 6.56e-06 mm], z (165)  [err 6.56e-06 mm]
+     ( -165.000,   205.000) mm -> x (-165)  [err 6.56e-06 mm], z (205)  [err 1.79e-06 mm]
+     (  165.000,  -205.000) mm -> x (165)  [err 6.56e-06 mm], z (-205)  [err 1.79e-06 mm]
+     (  165.000,  -165.000) mm -> x (165)  [err 6.56e-06 mm], z (-165)  [err 6.56e-06 mm]
+     (  165.000,   165.000) mm -> x (165)  [err 6.56e-06 mm], z (165)  [err 6.56e-06 mm]
+     (  165.000,   205.000) mm -> x (165)  [err 6.56e-06 mm], z (205)  [err 1.79e-06 mm]
+     (  205.000,  -205.000) mm -> x (205)  [err 1.79e-06 mm], z (-205)  [err 1.79e-06 mm]
+     (  205.000,  -165.000) mm -> x (205)  [err 1.79e-06 mm], z (-165)  [err 6.56e-06 mm]
+     (  205.000,   165.000) mm -> x (205)  [err 1.79e-06 mm], z (165)  [err 6.56e-06 mm]
+     (  205.000,   205.000) mm -> x (205)  [err 1.79e-06 mm], z (205)  [err 1.79e-06 mm]
+   C12 GATE: PASS

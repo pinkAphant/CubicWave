@@ -1,0 +1,1510 @@
+{
+  "schema": "c12-court-recipe/v1",
+  "workOrder": "WO-C12-027",
+  "name": "basketball_full_court_15x27",
+  "units": "mm; yaw indices are exact 30-degree steps",
+  "parameters": {
+    "playingSurfaceMm": [
+      15000,
+      27000
+    ],
+    "courtStyle": "regulation-inspired C12 rectangle; not claimed as official FIBA dimensions",
+    "keyMm": [
+      6000,
+      9000
+    ],
+    "lineWidthMm": 50,
+    "slabTopMm": 120,
+    "paintTopMm": 122
+  },
+  "placements": [
+    {
+      "asset": "court_strip_3x9",
+      "glb": "court_strip_3x9.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -6000,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        9000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1475.0,
+            -4475
+          ],
+          "bMm": [
+            -1475.0,
+            4500.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1450,
+            -4475.0
+          ],
+          "bMm": [
+            1500.0,
+            -4475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x9",
+      "glb": "court_strip_3x9.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -6000,
+        "upMm": 0,
+        "zGroundMm": 0,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        9000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1475.0,
+            -4500.0
+          ],
+          "bMm": [
+            -1475.0,
+            4500.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1450,
+            0.0
+          ],
+          "bMm": [
+            1500.0,
+            0.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x9",
+      "glb": "court_strip_3x9.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -6000,
+        "upMm": 0,
+        "zGroundMm": 9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        9000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1475.0,
+            -4500.0
+          ],
+          "bMm": [
+            -1475.0,
+            4475
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1450,
+            4475.0
+          ],
+          "bMm": [
+            1500.0,
+            4475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x9",
+      "glb": "court_strip_3x9.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 6000,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        9000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            1475.0,
+            -4475
+          ],
+          "bMm": [
+            1475.0,
+            4500.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1500.0,
+            -4475.0
+          ],
+          "bMm": [
+            1450,
+            -4475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x9",
+      "glb": "court_strip_3x9.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 6000,
+        "upMm": 0,
+        "zGroundMm": 0,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        9000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            1475.0,
+            -4500.0
+          ],
+          "bMm": [
+            1475.0,
+            4500.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1500.0,
+            0.0
+          ],
+          "bMm": [
+            1450,
+            0.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x9",
+      "glb": "court_strip_3x9.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 6000,
+        "upMm": 0,
+        "zGroundMm": 9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        9000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            1475.0,
+            -4500.0
+          ],
+          "bMm": [
+            1475.0,
+            4475
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1500.0,
+            4475.0
+          ],
+          "bMm": [
+            1450,
+            4475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": -12000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            -1475.0
+          ],
+          "bMm": [
+            1500.0,
+            -1475.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            25.0,
+            -1450
+          ],
+          "bMm": [
+            25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            25.0,
+            -1500.0
+          ],
+          "bMm": [
+            25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": -6000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            25.0,
+            -1500.0
+          ],
+          "bMm": [
+            25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": -3000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            25.0,
+            -1500.0
+          ],
+          "bMm": [
+            25.0,
+            -1475
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            50,
+            -1475.0
+          ],
+          "bMm": [
+            1500.0,
+            -1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": 0,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            0.0
+          ],
+          "bMm": [
+            1500.0,
+            0.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": 3000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            25.0,
+            1475
+          ],
+          "bMm": [
+            25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            50,
+            1475.0
+          ],
+          "bMm": [
+            1500.0,
+            1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": 6000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            25.0,
+            -1500.0
+          ],
+          "bMm": [
+            25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": 9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            25.0,
+            -1500.0
+          ],
+          "bMm": [
+            25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": 12000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            1475.0
+          ],
+          "bMm": [
+            1500.0,
+            1475.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            25.0,
+            -1500.0
+          ],
+          "bMm": [
+            25.0,
+            1450
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": -12000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            -1475.0
+          ],
+          "bMm": [
+            1500.0,
+            -1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": []
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": -6000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": []
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": -3000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            -1475.0
+          ],
+          "bMm": [
+            1500.0,
+            -1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": 0,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            0.0
+          ],
+          "bMm": [
+            1500.0,
+            0.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": 3000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            1475.0
+          ],
+          "bMm": [
+            1500.0,
+            1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": 6000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": []
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": 9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": []
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": 12000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            1475.0
+          ],
+          "bMm": [
+            1500.0,
+            1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": -12000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            -1475.0
+          ],
+          "bMm": [
+            1500.0,
+            -1475.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -25.0,
+            -1450
+          ],
+          "bMm": [
+            -25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -25.0,
+            -1500.0
+          ],
+          "bMm": [
+            -25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": -6000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -25.0,
+            -1500.0
+          ],
+          "bMm": [
+            -25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": -3000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -25.0,
+            -1500.0
+          ],
+          "bMm": [
+            -25.0,
+            -1475
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1500.0,
+            -1475.0
+          ],
+          "bMm": [
+            -50,
+            -1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": 0,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            0.0
+          ],
+          "bMm": [
+            1500.0,
+            0.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": 3000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -25.0,
+            1475
+          ],
+          "bMm": [
+            -25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -1500.0,
+            1475.0
+          ],
+          "bMm": [
+            -50,
+            1475.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": 6000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -25.0,
+            -1500.0
+          ],
+          "bMm": [
+            -25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": 9000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -25.0,
+            -1500.0
+          ],
+          "bMm": [
+            -25.0,
+            1500.0
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_strip_3x3",
+      "glb": "court_strip_3x3.glb",
+      "classification": "C12",
+      "role": "court-tile",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": 12000,
+        "yaw": 0
+      },
+      "tileMm": [
+        3000,
+        3000
+      ],
+      "paint": [
+        {
+          "aMm": [
+            -1500.0,
+            1475.0
+          ],
+          "bMm": [
+            1500.0,
+            1475.0
+          ],
+          "widthMm": 50.0
+        },
+        {
+          "aMm": [
+            -25.0,
+            -1500.0
+          ],
+          "bMm": [
+            -25.0,
+            1450
+          ],
+          "widthMm": 50.0
+        }
+      ]
+    },
+    {
+      "asset": "court_hoop_mount_pad_3x3",
+      "glb": "court_hoop_mount_pad_3x3.glb",
+      "classification": "C12-hybrid",
+      "role": "hoop-mount-pad",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": 15000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_basketball_hoop",
+      "glb": "court_basketball_hoop.glb",
+      "classification": "metric",
+      "role": "basketball-hoop",
+      "pose": {
+        "xMm": 0,
+        "upMm": 120,
+        "zGroundMm": 15000,
+        "yaw": 0
+      },
+      "rimCenterAbovePlayingSurfaceMm": 3050
+    },
+    {
+      "asset": "court_hoop_mount_pad_3x3",
+      "glb": "court_hoop_mount_pad_3x3.glb",
+      "classification": "C12-hybrid",
+      "role": "hoop-mount-pad",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": -15000,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_basketball_hoop",
+      "glb": "court_basketball_hoop.glb",
+      "classification": "metric",
+      "role": "basketball-hoop",
+      "pose": {
+        "xMm": 0,
+        "upMm": 120,
+        "zGroundMm": -15000,
+        "yaw": 6
+      },
+      "rimCenterAbovePlayingSurfaceMm": 3050
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": -12000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": -6000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": -3000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": 0,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": 3000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": 6000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": 9000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": -7500,
+        "upMm": 0,
+        "zGroundMm": 12000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": -12000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": -9000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": -6000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": -3000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": 3000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": 6000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": 9000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-side-fence",
+      "pose": {
+        "xMm": 7500,
+        "upMm": 0,
+        "zGroundMm": 12000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": -6000,
+        "upMm": 0,
+        "zGroundMm": -13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": -13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": -13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": -13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": 6000,
+        "upMm": 0,
+        "zGroundMm": -13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": -6000,
+        "upMm": 0,
+        "zGroundMm": 13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": -3000,
+        "upMm": 0,
+        "zGroundMm": 13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": 0,
+        "upMm": 0,
+        "zGroundMm": 13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": 3000,
+        "upMm": 0,
+        "zGroundMm": 13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_fence_3m",
+      "glb": "court_fence_3m.glb",
+      "classification": "C12",
+      "role": "exposed-end-fence",
+      "pose": {
+        "xMm": 6000,
+        "upMm": 0,
+        "zGroundMm": 13500,
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "court_scoreboard",
+      "glb": "court_scoreboard.glb",
+      "classification": "metric",
+      "role": "scoreboard",
+      "pose": {
+        "xMm": 9600,
+        "upMm": 0,
+        "zGroundMm": 10500,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_bench",
+      "glb": "court_bench.glb",
+      "classification": "metric",
+      "role": "team-bench",
+      "pose": {
+        "xMm": 9000,
+        "upMm": 0,
+        "zGroundMm": -3000,
+        "yaw": 3
+      }
+    },
+    {
+      "asset": "court_bench",
+      "glb": "court_bench.glb",
+      "classification": "metric",
+      "role": "team-bench",
+      "pose": {
+        "xMm": 9000,
+        "upMm": 0,
+        "zGroundMm": 0,
+        "yaw": 3
+      }
+    }
+  ],
+  "audit": {
+    "pass": true,
+    "errors": [],
+    "courtTileCount": 33,
+    "continuousPaint": "clipped from shared global line rectangles",
+    "maxCoplanarPaintOverlapMm2": 0.0,
+    "paintHeightDeltaAboveSlabMm": 2,
+    "rimCenterAbovePlayingSurfaceMm": 3050,
+    "rimClearInnerDiameterMm": 450,
+    "underHoopOversizedBoxColliders": 0,
+    "courtDimensionsMm": [
+      15000,
+      27000
+    ]
+  }
+}

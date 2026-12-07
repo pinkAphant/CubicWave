@@ -1,0 +1,40 @@
+{
+  "id": "smoke_iron_bollard",
+  "prompt": "Chunky dark steel harbor bollard seated at z=0: 260x260x40 base plate, 140mm octagonal post h=420, 200mm domed cap h=60.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\smoke_iron_bollard.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\smoke_iron_bollard.glb",
+  "glb_sha256": "a7f8c1c6ba354d5297e787b714384cced23e41277ae65c71761f25b8e689ea6c",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      260.0,
+      520.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      520.0,
+      260.0
+    ],
+    "tris": 68,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\smoke_iron_bollard.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 236,
+      "elapsed_sec": 4.62,
+      "tok_per_sec": 51.1,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

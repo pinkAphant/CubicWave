@@ -1,0 +1,2082 @@
+{
+  "circulation_links": [
+    {
+      "joint": {
+        "instance": "square_door",
+        "name": "leaf_hinge"
+      },
+      "kind": "door",
+      "landings": [
+        {
+          "aperture": "walkthrough",
+          "instance": "square_door",
+          "room": "ground_room",
+          "socket": "door"
+        },
+        {
+          "aperture": "walkthrough",
+          "instance": "square_door",
+          "room": "ground_room",
+          "socket": "door"
+        }
+      ]
+    },
+    {
+      "kind": "stair",
+      "landings": [
+        {
+          "aperture": "bottom_clear",
+          "instance": "core_stair",
+          "room": "ground_room",
+          "room_socket": {
+            "instance": "core_ground",
+            "socket": "stair_bottom"
+          },
+          "socket": "bottom"
+        },
+        {
+          "aperture": "top_clear",
+          "instance": "core_stair",
+          "room": "upper_room",
+          "room_socket": {
+            "instance": "core_upper",
+            "socket": "stair_top"
+          },
+          "socket": "top"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "a": {
+        "instance": "square_a",
+        "socket": "east"
+      },
+      "b": {
+        "instance": "square_b",
+        "socket": "west"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri_0",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri_1",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri_1",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri_2",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri_2",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri_3",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri_3",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri_4",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri_4",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri_5",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "tri_5",
+        "socket": "left"
+      },
+      "b": {
+        "instance": "tri_0",
+        "socket": "right"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "rect_a",
+        "socket": "north"
+      },
+      "b": {
+        "instance": "rect_b",
+        "socket": "south"
+      },
+      "kind": "edge"
+    },
+    {
+      "a": {
+        "instance": "core_ground",
+        "socket": "stack_top"
+      },
+      "b": {
+        "instance": "core_pedestal",
+        "socket": "stack_bottom"
+      },
+      "kind": "stack"
+    },
+    {
+      "a": {
+        "instance": "core_pedestal",
+        "socket": "stack_top"
+      },
+      "b": {
+        "instance": "core_upper",
+        "socket": "stack_bottom"
+      },
+      "kind": "stack"
+    },
+    {
+      "a": {
+        "instance": "dock_root",
+        "socket": "northeast"
+      },
+      "b": {
+        "instance": "dock_water",
+        "socket": "shore"
+      },
+      "boundary": "shore_to_water",
+      "kind": "cell"
+    }
+  ],
+  "id": "c12_urban_contract_scene",
+  "instances": [
+    {
+      "id": "square_a",
+      "piece": "square_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -18000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "square_b",
+      "piece": "square_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -15000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "functional_joints": [
+        "leaf_hinge"
+      ],
+      "id": "square_door",
+      "piece": "door_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 200,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -18000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 1600,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "tri_0",
+      "piece": "triangle_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -6000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 1000,
+            "k": 0
+          }
+        },
+        "yaw": 6
+      }
+    },
+    {
+      "id": "tri_1",
+      "piece": "triangle_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -4500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 500,
+            "k": 0
+          }
+        },
+        "yaw": 4
+      }
+    },
+    {
+      "id": "tri_2",
+      "piece": "triangle_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -4500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -500,
+            "k": 0
+          }
+        },
+        "yaw": 2
+      }
+    },
+    {
+      "id": "tri_3",
+      "piece": "triangle_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -6000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -1000,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "tri_4",
+      "piece": "triangle_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -7500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -500,
+            "k": 0
+          }
+        },
+        "yaw": 10
+      }
+    },
+    {
+      "id": "tri_5",
+      "piece": "triangle_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -7500,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 500,
+            "k": 0
+          }
+        },
+        "yaw": 8
+      }
+    },
+    {
+      "id": "rect_a",
+      "piece": "rectangle_3x9_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 6000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": -4500,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "rect_b",
+      "piece": "rectangle_3x9_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 6000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 4500,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "core_ground",
+      "piece": "core_ground_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 15000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "core_pedestal",
+      "piece": "core_pedestal_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 15000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "core_upper",
+      "piece": "core_upper_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 2800,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 15000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "core_stair",
+      "piece": "core_stair_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 18000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "dock_root",
+      "piece": "hybrid_root_contract",
+      "pose": {
+        "translation_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": -15000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 12000,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "id": "dock_water",
+      "piece": "water_deck_contract",
+      "placement_class": "c12-hybrid",
+      "pose": {
+        "rotation_quat_xyzw": [
+          0.0,
+          0.14780941112961063,
+          0.0,
+          0.9890158633619168
+        ],
+        "translation_mm": [
+          -11188.427751887237,
+          0.0,
+          15930.356710805001
+        ]
+      }
+    }
+  ],
+  "pieces": {
+    "core_ground_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "stack_top": {
+          "kind": "top",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        },
+        "stair_bottom": {
+          "kind": "cell",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3000,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 9
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "core_pedestal_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -750,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -750,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 750,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -750,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 750,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 750,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -750,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 750,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "stack_bottom": {
+          "kind": "top",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        },
+        "stack_top": {
+          "kind": "top",
+          "mid_mm_exact": {
+            "up": {
+              "a": 2800,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "core_stair_contract": {
+      "apertures": {
+        "bottom_clear": {
+          "max_mm_exact": {
+            "up": {
+              "a": 2200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1400,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -2900,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "min_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1600,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3100,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        "top_clear": {
+          "max_mm_exact": {
+            "up": {
+              "a": 5000,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1400,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 3100,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "min_mm_exact": {
+            "up": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1600,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 2900,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      },
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "bottom": {
+          "kind": "cell",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3000,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 9
+        },
+        "top": {
+          "kind": "cell",
+          "mid_mm_exact": {
+            "up": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 9
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "core_upper_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "stack_bottom": {
+          "kind": "top",
+          "mid_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        },
+        "stair_top": {
+          "kind": "cell",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 9
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "door_contract": {
+      "apertures": {
+        "walkthrough": {
+          "max_mm_exact": {
+            "up": {
+              "a": 2100,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 450,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 150,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "min_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -450,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -150,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      },
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -100,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -100,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 100,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 100,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "joints": [
+        "leaf_hinge"
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "door": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "hybrid_root_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "northeast": {
+          "kind": "cell",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "rectangle_3x9_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -4500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -4500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 4500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 4500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "north": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 4500,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        },
+        "south": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -4500,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 6
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "square_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "east": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 9
+        },
+        "north": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        },
+        "south": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 6
+        },
+        "west": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 3
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "triangle_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": -500,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": -500,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 1000,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12",
+      "sockets": {
+        "left": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -750,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 250,
+              "k": 0
+            }
+          },
+          "yaw": 2
+        },
+        "right": {
+          "kind": "edge",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 750,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 0,
+              "b": 250,
+              "k": 0
+            }
+          },
+          "yaw": 10
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    },
+    "water_deck_contract": {
+      "footprint_mm_exact": [
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": 1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        },
+        {
+          "point_mm_exact": {
+            "up": {
+              "a": 0,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": 3000,
+              "b": 0,
+              "k": 0
+            }
+          }
+        }
+      ],
+      "placement_class": "c12-hybrid",
+      "sockets": {
+        "shore": {
+          "kind": "cell",
+          "mid_mm_exact": {
+            "up": {
+              "a": 200,
+              "b": 0,
+              "k": 0
+            },
+            "x": {
+              "a": -1500,
+              "b": 0,
+              "k": 0
+            },
+            "z_ground": {
+              "a": -3000,
+              "b": 0,
+              "k": 0
+            }
+          },
+          "yaw": 0
+        }
+      },
+      "up_mm_exact": {
+        "max": {
+          "a": 200,
+          "b": 0,
+          "k": 0
+        },
+        "min": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      }
+    }
+  },
+  "placement_class": "c12-hybrid",
+  "rooms": [
+    {
+      "id": "ground_room",
+      "instances": [
+        "square_door",
+        "core_ground",
+        "core_stair"
+      ],
+      "storey": "ground"
+    },
+    {
+      "id": "upper_room",
+      "instances": [
+        "core_upper",
+        "core_stair"
+      ],
+      "storey": "upper"
+    }
+  ],
+  "schema": 1,
+  "so3_boundaries": [
+    {
+      "name": "shore_to_water",
+      "outer": {
+        "instance": "dock_water",
+        "socket": "shore"
+      },
+      "root": {
+        "instance": "dock_root",
+        "socket": "northeast"
+      },
+      "tolerance_mm": 0.001
+    }
+  ],
+  "storeys": [
+    {
+      "floor_up_mm_exact": {
+        "a": 200,
+        "b": 0,
+        "k": 0
+      },
+      "id": "ground"
+    },
+    {
+      "floor_up_mm_exact": {
+        "a": 3000,
+        "b": 0,
+        "k": 0
+      },
+      "id": "upper"
+    }
+  ]
+}

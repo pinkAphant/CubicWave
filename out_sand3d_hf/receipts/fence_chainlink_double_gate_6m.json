@@ -1,0 +1,84 @@
+{
+  "id": "fence_chainlink_double_gate_6m",
+  "prompt": "C12 6000mm industrial vehicle driveway double chainlink swing gate at z=0 (6000x200x2400mm). Two heavy galvanized steel terminal posts (d=110, z=0..2400 at x=+-2940) anchored in concrete footings flanking a full 5760mm vehicle clearance aperture. Two symmetric 2840mm-wide steel-pipe gate leaves braced diagonally and filled with 16mm diamond-mesh bars plus center drop-rod and brass padlock hasp, mounted via joints gate_left_hinge (revolute axis Z, range 0..105 deg) and gate_right_hinge (revolute axis Z, range -105..0 deg). Materials: concrete, steel, brass.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_double_gate_6m.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      2400.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      6000.0,
+      2400.0,
+      200.0
+    ],
+    "tris": 376,
+    "nodes": 10,
+    "joints": [
+      "gate_left_hinge",
+      "gate_right_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": null,
+    "problems": [
+      "completely occluded/buried mesh(es) (place outside host volume): ['driveway_apron_l buried inside gate_left_leaf', 'driveway_apron_r buried inside gate_right_leaf', 'gate_hasp buried inside gate_drop_rod']",
+      "PIECE_META unused no_collider names: ['gate_left_leaf', 'gate_right_leaf']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1332,
+      "elapsed_sec": 24.11,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [200.0, 6120.0, 15576.0] mm != target [200.0, 2400.0, 6000.0] mm (tol 120.0 mm)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['gate_post_left buried inside gate_right_leaf', 'gate_post_right buried inside gate_left_leaf']",
+        "PIECE_META unused no_collider names: ['gate_left_leaf', 'gate_right_leaf']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1332,
+      "elapsed_sec": 24.58,
+      "tok_per_sec": 54.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [200.0, 6120.0, 15576.0] mm != target [200.0, 2400.0, 6000.0] mm (tol 120.0 mm)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['gate_post_left buried inside gate_right_leaf', 'gate_post_right buried inside gate_left_leaf']",
+        "PIECE_META unused no_collider names: ['gate_left_leaf', 'gate_right_leaf']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1243,
+      "elapsed_sec": 22.52,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['driveway_apron_l buried inside gate_left_leaf', 'driveway_apron_r buried inside gate_right_leaf', 'gate_hasp buried inside gate_drop_rod']",
+        "PIECE_META unused no_collider names: ['gate_left_leaf', 'gate_right_leaf']"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1243,
+      "elapsed_sec": 22.95,
+      "tok_per_sec": 54.2,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['driveway_apron_l buried inside gate_left_leaf', 'driveway_apron_r buried inside gate_right_leaf', 'gate_hasp buried inside gate_drop_rod']",
+        "PIECE_META unused no_collider names: ['gate_left_leaf', 'gate_right_leaf']"
+      ]
+    }
+  ]
+}

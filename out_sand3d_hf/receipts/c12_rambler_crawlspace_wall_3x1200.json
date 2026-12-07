@@ -1,0 +1,64 @@
+{
+  "id": "c12_rambler_crawlspace_wall_3x1200",
+  "prompt": "C12 3000x250x1200 mm rambler crawlspace perimeter stem wall seated at z=0: `concrete` (#848582) masonry stem with 250x120 mm projecting base footing lip, a recessed 420x220 mm foundation vent opening at z=760 mm fitted with angled `aluminium` (#aeb5bc) louver blades, and top `pine` (#c89d66) mudsill plate.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "wall_alley_service",
+    "low_wall_3x900"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_crawlspace_wall_3x1200.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_crawlspace_wall_3x1200.glb",
+  "glb_sha256": "277e90e827b3d204da22a46779468538568b0eb8eed8176229ae69f34a797abf",
+  "check": {
+    "world_dims_sorted_mm": [
+      295.65,
+      880.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      880.0,
+      295.65
+    ],
+    "tris": 76,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_crawlspace_wall_3x1200.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 659,
+      "elapsed_sec": 13.31,
+      "tok_per_sec": 49.5,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: crawlspace_wall & mudsill share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['mudsill buried inside crawlspace_wall', 'vent_louvers buried inside crawlspace_wall']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 618,
+      "elapsed_sec": 11.95,
+      "tok_per_sec": 51.7,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: crawlspace_wall & mudsill share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 511,
+      "elapsed_sec": 9.85,
+      "tok_per_sec": 51.9,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

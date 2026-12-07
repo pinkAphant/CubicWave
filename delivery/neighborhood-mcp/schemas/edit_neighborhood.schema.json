@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://khr3.local/schemas/neighborhood/edit_neighborhood.schema.json",
+  "title": "edit_neighborhood",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "operation": {
+      "const": "edit_neighborhood"
+    },
+    "operationId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+    },
+    "expectedWorldRevision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "neighborhoodId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+    },
+    "lotId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+    },
+    "patch": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "assetId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+        },
+        "density": {
+          "type": "string",
+          "enum": [
+            "light",
+            "medium",
+            "dense"
+          ]
+        },
+        "furnishingLevel": {
+          "type": "string",
+          "enum": [
+            "none",
+            "full"
+          ],
+          "default": "full"
+        },
+        "palette": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+        },
+        "skinPack": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+        },
+        "pose": {
+          "$ref": "#/$defs/exactPose"
+        }
+      }
+    }
+  },
+  "required": [
+    "operation",
+    "operationId",
+    "expectedWorldRevision",
+    "neighborhoodId",
+    "lotId",
+    "patch"
+  ],
+  "$defs": {
+    "exactPose": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              ],
+              "items": false
+            },
+            {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              ],
+              "items": false
+            },
+            {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              ],
+              "items": false
+            }
+          ],
+          "items": false
+        },
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11
+        }
+      ],
+      "items": false
+    }
+  }
+}

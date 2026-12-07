@@ -1,0 +1,14 @@
+== ss_wall_rail (station_rooms, out ss_wall_rail_3x0.2x1.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (-1500.000,   100.000) mm -> x (-1500)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     (-1400.000,  -100.000) mm -> x (-1400)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (-1400.000,   100.000) mm -> x (-1400)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( 1400.000,  -100.000) mm -> x (1400)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1400.000,   100.000) mm -> x (1400)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 7.45e-07 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1500.000,   100.000) mm -> x (1500)  [err 7.45e-07 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

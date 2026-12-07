@@ -1,0 +1,14 @@
+== veh_derby_radio_wagon_1p (c12_derby, out veh_derby_radio_wagon_1p.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -476.000,  -580.000) mm -> x (-476)  [err 1.10e-05 mm], z (-580)  [err 1.67e-05 mm]
+     ( -476.000,   580.000) mm -> x (-476)  [err 1.10e-05 mm], z (580)  [err 1.67e-05 mm]
+     ( -412.000,  -580.000) mm -> x (-412)  [err 4.77e-07 mm], z (-580)  [err 1.67e-05 mm]
+     ( -412.000,   580.000) mm -> x (-412)  [err 4.77e-07 mm], z (580)  [err 1.67e-05 mm]
+     (  412.000,  -580.000) mm -> x (412)  [err 4.77e-07 mm], z (-580)  [err 1.67e-05 mm]
+     (  412.000,   580.000) mm -> x (412)  [err 4.77e-07 mm], z (580)  [err 1.67e-05 mm]
+     (  476.000,  -580.000) mm -> x (476)  [err 1.10e-05 mm], z (-580)  [err 1.67e-05 mm]
+     (  476.000,   580.000) mm -> x (476)  [err 1.10e-05 mm], z (580)  [err 1.67e-05 mm]
+   C12 GATE: PASS

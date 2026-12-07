@@ -1,0 +1,12 @@
+== ss_floor_tri (station_structure, out ss_floor_tri_3m.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 6 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  1288.646) mm -> x (-1500)  [err 0.00e+00 mm], z (744*sqrt(3))  [err 1.82e-04 mm]
+     (-1494.000,  1299.038) mm -> x (-1494)  [err 4.20e-05 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     (   -6.000, -1299.038) mm -> x (-6)  [err 5.22e-08 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     (    6.000, -1299.038) mm -> x (6)  [err 5.22e-08 mm], z (-750*sqrt(3))  [err 5.31e-05 mm]
+     ( 1494.000,  1299.038) mm -> x (1494)  [err 4.20e-05 mm], z (750*sqrt(3))  [err 5.31e-05 mm]
+     ( 1500.000,  1288.646) mm -> x (1500)  [err 0.00e+00 mm], z (744*sqrt(3))  [err 1.82e-04 mm]
+   C12 GATE: PASS

@@ -1,0 +1,67 @@
+{
+  "id": "c12_rambler_bsmt_wall_bulkhead_3x3",
+  "prompt": "C12 3000x250x3000 mm poured `concrete` (#808280) cellar bulkhead wall seated at z=0 with separate left/right piers and lintel framing a clear 1100x1950 mm cellar entry opening, heavy `steel` (#4e545c) jamb frame, and a real inward-swinging flush `painted_metal` (#5b636b) steel security door with `brass` (#c9a24b) deadbolt plate hinged via `s3d.joint('cellar_inner_door_hinge', door_leaf, kind='revolute', axis='Z', range=(0, 100))`.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_bulkhead_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_bulkhead_3x3.py:43: UserWarning: join (line 43): 'cellar_bulkhead_wall' keeps its 'concrete #808280', and the parts joined into it lose theirs: 'brass #c9a24b' on 'cellar_inner_door_hinge'; 'painted_metal #5b636b' on 'cellar_bulkhead_door_leaf'; 'steel #4e545c' on 'cellar_bulkhead_left_jamb', 'cellar_bulkhead_right_jamb' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  wall = s3d.join(wall, pier, twin, lintel, jamb, jamb_r, door_leaf, plate)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_bulkhead_3x3.py\", line 44, in build\n    s3d.joint(\"cellar_inner_door_hinge\", door_leaf, on=s3d.bbox(wall, \"-X-Y-Z\"),\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              kind=\"revolute\", axis=\"Z\", range=(0, 100))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: joint: 'cellar_bulkhead_door_leaf' was used up by join(cellar_bulkhead_wall, ...) on line 43; a tool is consumed by the boolean. To keep it, pass s3d.copy(cellar_bulkhead_door_leaf) to join instead."
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1313,
+      "elapsed_sec": 24.09,
+      "tok_per_sec": 54.5,
+      "ok": false,
+      "problems": [
+        "world floor Y=0.6000 m (must be 0.000 m; seat base at z=0)",
+        "world sorted extents [257.0, 2120.0, 3020.0] mm != target [250.0, 3000.0, 3000.0] mm (tol 120.0 mm)",
+        "sub-8mm wafer meshes prohibited: door_strike_plate(6.0mm)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['door_strike_plate buried inside cellar_bulkhead_left_jamb']",
+        "PIECE_META unused no_collider names: ['door_bolt']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1311,
+      "elapsed_sec": 24.18,
+      "tok_per_sec": 54.2,
+      "ok": false,
+      "problems": [
+        "world floor Y=0.6000 m (must be 0.000 m; seat base at z=0)",
+        "world sorted extents [257.0, 2120.0, 3020.0] mm != target [250.0, 3000.0, 3000.0] mm (tol 120.0 mm)",
+        "sub-8mm wafer meshes prohibited: door_strike_plate(6.0mm)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['door_strike_plate buried inside cellar_bulkhead_left_jamb']",
+        "PIECE_META unused no_collider names: ['door_bolt']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 912,
+      "elapsed_sec": 16.52,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_bulkhead_3x3.py:43: UserWarning: join (line 43): 'cellar_bulkhead_wall' keeps its 'concrete #808280', and the parts joined into it lose theirs: 'brass #c9a24b' on 'cellar_inner_door_hinge'; 'painted_metal #5b636b' on 'cellar_bulkhead_door_leaf'; 'steel #4e545c' on 'cellar_bulkhead_left_jamb', 'cellar_bulkhead_right_jamb' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  wall = s3d.join(wall, pier, twin, lintel, jamb, jamb_r, door_leaf, plate)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_bulkhead_3x3.py\", line 44, in build\n    s3d.joint(\"cellar_inner_door_hinge\", door_leaf, on=s3d.bbox(wall, \"-X-Y-Z\"),\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              kind=\"revolute\", axis=\"Z\", range=(0, 100))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: joint: 'cellar_bulkhead_door_leaf' was used up by join(cellar_bulkhead_wall, ...) on line 43; a tool is consumed by the boolean. To keep it, pass s3d.copy(cellar_bulkhead_door_leaf) to join instead."
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 912,
+      "elapsed_sec": 16.88,
+      "tok_per_sec": 54.0,
+      "ok": false,
+      "problems": [
+        "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_bulkhead_3x3.py:43: UserWarning: join (line 43): 'cellar_bulkhead_wall' keeps its 'concrete #808280', and the parts joined into it lose theirs: 'brass #c9a24b' on 'cellar_inner_door_hinge'; 'painted_metal #5b636b' on 'cellar_bulkhead_door_leaf'; 'steel #4e545c' on 'cellar_bulkhead_left_jamb', 'cellar_bulkhead_right_jamb' \u2014 to keep each part its material, s3d.group(name, ...) them instead of joining\n  wall = s3d.join(wall, pier, twin, lintel, jamb, jamb_r, door_leaf, plate)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_bulkhead_3x3.py\", line 44, in build\n    s3d.joint(\"cellar_inner_door_hinge\", door_leaf, on=s3d.bbox(wall, \"-X-Y-Z\"),\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              kind=\"revolute\", axis=\"Z\", range=(0, 100))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: joint: 'cellar_bulkhead_door_leaf' was used up by join(cellar_bulkhead_wall, ...) on line 43; a tool is consumed by the boolean. To keep it, pass s3d.copy(cellar_bulkhead_door_leaf) to join instead."
+      ]
+    }
+  ]
+}

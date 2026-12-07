@@ -1,0 +1,24 @@
+{
+  "generation_method": "procedural",
+  "lora_generation": false,
+  "packs": [
+    {
+      "manifest": "out/textures/kolmogorov/urban-expansion/rust-long-drive/manifest.json",
+      "pack": "rust-long-drive",
+      "texture_count": 21
+    },
+    {
+      "manifest": "out/textures/kolmogorov/urban-expansion/urban-hotel-tower/manifest.json",
+      "pack": "urban-hotel-tower",
+      "texture_count": 21
+    },
+    {
+      "manifest": "out/textures/kolmogorov/urban-expansion/cold-marine-civic/manifest.json",
+      "pack": "cold-marine-civic",
+      "texture_count": 21
+    }
+  ],
+  "schema": 1,
+  "texture_count": 63,
+  "work_order": "WO-C12-012"
+}

@@ -1,0 +1,133 @@
+{
+  "pass": true,
+  "aisles": [
+    {
+      "file": "c12_bleacher_aisle_3x3.glb",
+      "pass": true,
+      "colliderCount": 23,
+      "seatOrBenchColliders": [],
+      "treads": [
+        {
+          "node": "aisle_tread_0",
+          "topMm": 225.0
+        },
+        {
+          "node": "aisle_tread_1",
+          "topMm": 450.0
+        },
+        {
+          "node": "aisle_tread_2",
+          "topMm": 675.0
+        },
+        {
+          "node": "aisle_tread_3",
+          "topMm": 900.0
+        },
+        {
+          "node": "aisle_tread_4",
+          "topMm": 1125.0
+        },
+        {
+          "node": "aisle_tread_5",
+          "topMm": 1350.0
+        }
+      ]
+    },
+    {
+      "file": "c12_bleacher_wedge_inner_aisle_30.glb",
+      "pass": true,
+      "colliderCount": 21,
+      "seatOrBenchColliders": [],
+      "treads": [
+        {
+          "node": "wedge_aisle_tread_0",
+          "topMm": 225.0
+        },
+        {
+          "node": "wedge_aisle_tread_1",
+          "topMm": 450.0
+        },
+        {
+          "node": "wedge_aisle_tread_2",
+          "topMm": 675.0
+        },
+        {
+          "node": "wedge_aisle_tread_3",
+          "topMm": 900.0
+        },
+        {
+          "node": "wedge_aisle_tread_4",
+          "topMm": 1125.0
+        },
+        {
+          "node": "wedge_aisle_tread_5",
+          "topMm": 1350.0
+        }
+      ]
+    },
+    {
+      "file": "c12_bleacher_wedge_outer_aisle_30.glb",
+      "pass": true,
+      "colliderCount": 21,
+      "seatOrBenchColliders": [],
+      "treads": [
+        {
+          "node": "wedge_aisle_tread_0",
+          "topMm": 225.0
+        },
+        {
+          "node": "wedge_aisle_tread_1",
+          "topMm": 450.0
+        },
+        {
+          "node": "wedge_aisle_tread_2",
+          "topMm": 675.0
+        },
+        {
+          "node": "wedge_aisle_tread_3",
+          "topMm": 900.0
+        },
+        {
+          "node": "wedge_aisle_tread_4",
+          "topMm": 1125.0
+        },
+        {
+          "node": "wedge_aisle_tread_5",
+          "topMm": 1350.0
+        }
+      ]
+    }
+  ],
+  "closedBend": {
+    "pass": true,
+    "errors": [],
+    "sectorSeamsChecked": 36,
+    "maxSeamErrorMm": 0,
+    "tierElevationsMm": [
+      450,
+      900,
+      1350
+    ],
+    "aisleIntermediateElevationsMm": [
+      225,
+      675,
+      1125
+    ],
+    "exposedRailCount": 24,
+    "seatCollidersInAisles": 0
+  },
+  "rectangularGrandstand": {
+    "pass": true,
+    "errors": [],
+    "baySeamDeltaMm": 0,
+    "tierElevationsMm": [
+      450,
+      900,
+      1350
+    ],
+    "exposedRailCount": 7,
+    "internalRailCount": 0,
+    "seatCollidersInAisles": 0,
+    "stockModuleVertexEdits": 0
+  }
+}

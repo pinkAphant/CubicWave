@@ -1,0 +1,18 @@
+== ss_table_lab (station_props, out ss_table_lab_1.2x0.7x0.9.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -600.000,  -325.000) mm -> x (-600)  [err 2.38e-05 mm], z (-325)  [err 1.19e-05 mm]
+     ( -600.000,   325.000) mm -> x (-600)  [err 2.38e-05 mm], z (325)  [err 1.19e-05 mm]
+     ( -540.000,  -350.000) mm -> x (-540)  [err 2.15e-05 mm], z (-350)  [err 5.96e-06 mm]
+     ( -540.000,  -325.000) mm -> x (-540)  [err 2.15e-05 mm], z (-325)  [err 1.19e-05 mm]
+     ( -540.000,  -310.000) mm -> x (-540)  [err 2.15e-05 mm], z (-310)  [err 2.38e-06 mm]
+     ( -540.000,   325.000) mm -> x (-540)  [err 2.15e-05 mm], z (325)  [err 1.19e-05 mm]
+     (  540.000,  -350.000) mm -> x (540)  [err 2.15e-05 mm], z (-350)  [err 5.96e-06 mm]
+     (  540.000,  -325.000) mm -> x (540)  [err 2.15e-05 mm], z (-325)  [err 1.19e-05 mm]
+     (  540.000,  -310.000) mm -> x (540)  [err 2.15e-05 mm], z (-310)  [err 2.38e-06 mm]
+     (  540.000,   325.000) mm -> x (540)  [err 2.15e-05 mm], z (325)  [err 1.19e-05 mm]
+     (  600.000,  -325.000) mm -> x (600)  [err 2.38e-05 mm], z (-325)  [err 1.19e-05 mm]
+     (  600.000,   325.000) mm -> x (600)  [err 2.38e-05 mm], z (325)  [err 1.19e-05 mm]
+   C12 GATE: PASS

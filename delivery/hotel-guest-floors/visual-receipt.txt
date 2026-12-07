@@ -1,0 +1,14 @@
+WO-C12-024 static visual receipt
+
+Source: sand3d/recipes/hotel/guest-floor.json via c12_hotel_guest_review_scene.py.
+Room detail hides one left-side wall for readability. Curtain views pose the existing left/right prismatic joints at 0 and 1350 mm.
+
+Proof images:
+- c12_curtain_closed.png
+- c12_curtain_open.png
+- c12_guest_floor.png
+- c12_guest_room.png
+
+All images are static Sand3D source-assembly renders, 1200 px or larger on both axes.
+Review visibility changes do not alter shipped asset geometry or physics.
+Not live traversal, animated physics sweeps, runtime integration, or central gate evidence.

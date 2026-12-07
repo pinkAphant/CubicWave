@@ -1,0 +1,4 @@
+npm warn Unknown user config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> threejs-khr-world@1.0.0 lint
+> tsc --noEmit

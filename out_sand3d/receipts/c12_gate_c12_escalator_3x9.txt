@@ -1,0 +1,12 @@
+== c12_escalator_3x9 (c12_escalator, out c12_escalator_3x9.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 6 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -4500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-4500)  [err 7.05e-06 mm]
+     (-1500.000, -2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     (-1500.000, -2598.076) mm -> x (-1500)  [err 0.00e+00 mm], z (-3691+631*sqrt(3))  [err 5.25e-05 mm]
+     ( 1500.000, -4500.000) mm -> x (1500)  [err 0.00e+00 mm], z (-4500)  [err 7.05e-06 mm]
+     ( 1500.000, -2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (-1500*sqrt(3))  [err 1.06e-04 mm]
+     ( 1500.000, -2598.076) mm -> x (1500)  [err 0.00e+00 mm], z (-3691+631*sqrt(3))  [err 5.25e-05 mm]
+   C12 GATE: PASS

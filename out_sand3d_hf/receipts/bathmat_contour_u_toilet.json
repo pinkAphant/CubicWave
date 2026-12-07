@@ -1,0 +1,53 @@
+{
+  "id": "bathmat_contour_u_toilet",
+  "prompt": "U-shaped toilet-base contour bathmat 560x520x22mm, open U-notch facing +Y to hug a toilet pedestal, floor z=0. Chamfered plush cotton mat (22mm thick total on 10mm rubber backing, fabric #C7B9A6, rubber #D9D3C8) cut cleanly with a 240mm wide semicircular rear pedestal recess.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "ss_wall_recess",
+    "prop_wooden_loot_crate"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bathmat_contour_u_toilet.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\bathmat_contour_u_toilet.glb",
+  "glb_sha256": "0330d0b467d3aac7583686411177f37803ce03c5e6567b28ae35a47144a84311",
+  "check": {
+    "world_dims_sorted_mm": [
+      22.0,
+      520.0,
+      560.0
+    ],
+    "world_xyz_mm": [
+      560.0,
+      22.0,
+      520.0
+    ],
+    "tris": 64,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\bathmat_contour_u_toilet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 2600,
+      "elapsed_sec": 48.06,
+      "tok_per_sec": 54.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\bathmat_contour_u_toilet.py\", line 119\n    # Y_max\n           ^\nIndentationError: expected an indented block after function definition on line 25"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 588,
+      "elapsed_sec": 10.81,
+      "tok_per_sec": 54.4,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

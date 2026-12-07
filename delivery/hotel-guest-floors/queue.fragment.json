@@ -1,0 +1,204 @@
+[
+  {
+    "dims_mm": [
+      6000,
+      9000,
+      3000
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_hotel_room_standard_6x9",
+    "joints": [
+      "hotel_room_entry",
+      "hotel_bathroom_entry"
+    ],
+    "ok": true,
+    "out": "c12_hotel_room_standard_6x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      9000,
+      3000
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_hotel_room_accessible_6x9",
+    "joints": [
+      "hotel_room_entry",
+      "hotel_bathroom_entry"
+    ],
+    "ok": true,
+    "out": "c12_hotel_room_accessible_6x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      9000,
+      3000
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_hotel_room_adjoining_6x9",
+    "joints": [
+      "hotel_room_entry",
+      "hotel_bathroom_entry",
+      "hotel_adjoining_left",
+      "hotel_adjoining_right"
+    ],
+    "ok": true,
+    "out": "c12_hotel_room_adjoining_6x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5700,
+      160,
+      2300
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_curtain_blackout_3m",
+    "joints": [
+      "curtain_blackout_left",
+      "curtain_blackout_right"
+    ],
+    "ok": true,
+    "out": "c12_curtain_blackout_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5700,
+      160,
+      2300
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_curtain_sheer_3m",
+    "joints": [
+      "curtain_sheer_left",
+      "curtain_sheer_right"
+    ],
+    "ok": true,
+    "out": "c12_curtain_sheer_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  }
+]

@@ -1,0 +1,112 @@
+✔ three-storey rides use real motor targets and measured joint arrivals (1.810208ms)
+✔ direction changes while moving retarget the physical lift without animation state (0.246458ms)
+✔ open doors block travel and only the corresponding landing may open (0.233292ms)
+✔ an unexpected open leaf during travel holds the lift and rearms the request (0.142541ms)
+✔ door targets follow authored left/right limits and joint contracts are validated (0.379166ms)
+✔ exact 30-degree geometry has 6 m slope, 3000sqrt(3) mm run, and equal landings (1.152834ms)
+✔ step visuals stay synchronized and never sink through ramps or landings (3.90675ms)
+✔ a standing rider rides up and down while remaining supported and bounded (2.325125ms)
+✔ visual wrap is separate from rider endpoint clamping (0.220209ms)
+✔ footprint, support, speed, and time inputs are validated (0.387125ms)
+✔ C12 six-triangle socket ring closes with exact equality (8.420458ms)
+✔ house recipe JSON round trip preserves every exact module coordinate (18.4055ms)
+✔ island ring road is closed and its graded terrain agrees with spline elevations (4511.907042ms)
+✔ island berth and full outward channel preserve speedboat clearance (2098.865459ms)
+✔ perpendicular crossroads hit the exact main-road intersection after smoothing (0.754416ms)
+✔ infinite highway climate is deterministic and varies over long drives (0.378792ms)
+✔ user free splines join the render and terrain road network (303.097667ms)
+✔ planet gravity remains finite and continuous through well handoffs (0.449584ms)
+✔ closed road ribbons wrap and carriageway exactly matches collision roadbed (3.472542ms)
+✔ math car torque reaches zero at redline and never resumes above it (460.773792ms)
+✔ highway crossings reuse stable overlapping chunks without changing collision arrays (709.471375ms)
+✔ deferred highway chunk generation keeps road evaluation on the owning thread (1106.260834ms)
+✔ closed proof requires seated leaves, engaged bolts, and a physically open lane barrier (1.58075ms)
+✔ opening closes traffic and withdraws both bolts before commanding either leaf (0.999542ms)
+✔ a stalled leaf cannot engage locks or release traffic (0.572792ms)
+✔ locking waits for coordinate stability before opening the barrier (0.189959ms)
+✔ an opening request can be reversed without releasing the deck (0.153ms)
+✔ detached physics fails closed and invalid configuration or time is rejected (0.414584ms)
+✔ hotel entrance uses the authored joint names and drives both physics leaves (6.312084ms)
+✔ approach sensor fully opens both leaves before an ordinary player reaches the aperture (0.683708ms)
+✔ velocity prediction opens early for a fast actor outside the proximity zone (0.091459ms)
+✔ aperture occupancy holds the door and closing reverses immediately (1.989084ms)
+✔ hold timer expires and both leaves close without an actor (0.176541ms)
+✔ manual accessibility override and disabled interlock are explicit (0.212042ms)
+✔ large frame deltas are integrated in bounded deterministic slices (0.413833ms)
+✔ measured joint translations are authoritative for the fully-open state (0.1275ms)
+✔ invalid or incomplete controller configuration fails before driving a joint (0.133625ms)
+✔ generate is deterministic, exact, furnished, enterable, and mixed-use (101.853708ms)
+✔ scaffold preserves the plan but emits structure only (66.052875ms)
+✔ editing one lot preserves every unrelated lot byte-for-byte (17.293667ms)
+✔ generate commits once and an exact operation replay is idempotent (25.174292ms)
+✔ reusing an operation ID for different input is rejected without mutation (12.73ms)
+✔ stale edits cannot overwrite newer work (60.710625ms)
+✔ invalid asset references fail before scene mutation (26.49475ms)
+✔ overlapping lot edits fail before scene mutation (22.73475ms)
+✔ a no-op edit returns the current recipe without another commit (34.458334ms)
+✔ validate_neighborhood reports access and traversal-contract failures (39.29275ms)
+✔ validate_neighborhood rejects invalid references and duplicate poses (102.894959ms)
+✔ invalid road graph references fail before generation or mutation (0.462833ms)
+✔ exactly requested building count is bounded and a full plan fails cleanly (1.414875ms)
+✔ validation never upgrades static access checks to live traversal proof (15.453542ms)
+✔ recipe parsing rejects a non-C12 yaw instead of silently rotating it (0.290041ms)
+✔ road clearance uses the declared segment rather than twice its length (0.255958ms)
+✔ exact road-node positions support 30-degree frontage without approximate snapping (42.198542ms)
+✔ JSON schemas expose exactly the four explicit neighborhood operations (3.880167ms)
+✔ generation schemas require every planning input and validation requires a recipe (0.187709ms)
+✔ real GLBs create a 16-lot Three scene with eight templates and exact joints (641.32025ms)
+✔ one-lot edit replaces one root and preserves the other fifteen identities (366.744333ms)
+✔ stale, unknown-asset, and overlapping edits preserve the actual scene (237.41525ms)
+✔ a GLB read failure during preparation leaves roots and recipes untouched (44.411208ms)
+✔ scaffold commits real structure without furniture or articulated groups (401.424292ms)
+✔ validate_neighborhood never commits or loads scene assets (15.014458ms)
+✔ dispose and reload cycles keep unique resource counts bounded and empty the registry (965.940541ms)
+✔ the deterministic scaffold plan remains independent from scene loading (7.358ms)
+✔ two real clients converge, deduplicate, reject malformed data, and reconnect (4692.879875ms)
+using deprecated parameters for the initialization function; pass a single object instead
+✔ discovers the 146-asset queue and every declared articulation without substituting mechanism tests (14.607791ms)
+✔ all 174 declared joints resolve to named KHR bodies, colliders, finite physics, limits, and drives (1475.270375ms)
+✔ real revolute and prismatic joints move to measured open and closed coordinates and clean up (124.969417ms)
+using deprecated parameters for the initialization function; pass a single object instead
+✔ real GLB/KHR reloads dispose every geometry, material, and texture across 24 loads (399.904916ms)
+✔ real KHR assets expose finite named bodies, colliders, joint axes, limits, and drives (80.469625ms)
+✔ headless Rapier assembly lifecycle returns all body, collider, and joint counts to zero (59.656833ms)
+✔ real three-storey elevator joint carries dynamic player and luggage with measured door interlocks (551.177792ms)
+✔ real escalator trimesh supports dynamic player and luggage through complete up and down rides (172.895166ms)
+✔ real drawbridge joints fail closed through open, locked close, and a stalled-leaf cycle (2758.668334ms)
+✔ physical control names resolve to elevator, escalator, and drawbridge commands (0.493959ms)
+✔ the real neighborhood operation executes once and commits four furnished enterable infill lots (124.137458ms)
+✔ all authored tower modules and exact local poses survive composition without dyadic-metre loss (32.16325ms)
+✔ hotel, furnished rooms, transport, curtains, court, and street content are all present (19.661167ms)
+✔ every exact module pose and the complete recipe survive serialization and byte-identical reload (213.761625ms)
+✔ invalid yaw and missing required enterable content are rejected (139.6195ms)
+/Users/nate/Documents/GitHub/threejs-khr-world/tests/verticalCityRuntime.test.ts:13
+  runVerticalCityTraversalChecks,
+  ^
+SyntaxError: The requested module '../src/integration/verticalCityRuntime' does not provide an export named 'runVerticalCityTraversalChecks'
+    at #asyncInstantiate (node:internal/modules/esm/module_job:463:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:561:5)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v26.5.1
+✖ tests/verticalCityRuntime.test.ts (1192.518292ms)
+✔ fixed clock produces identical simulated time at 10/30/60/120 FPS (66.3295ms)
+✔ ocean CPU sampler independently inverts steep displaced source positions (1.424334ms)
+✔ inland and spherical CPU equations match their GLSL terms (3.477416ms)
+✔ speedboat stations conserve the integrated hull volume and support the collider mass (0.513834ms)
+✔ boat state is independent of render schedule under identical inputs (74.757958ms)
+ℹ tests 86
+ℹ suites 0
+ℹ pass 85
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9912.51725
+
+✖ failing tests:
+
+test at tests/verticalCityRuntime.test.ts:1:1
+✖ tests/verticalCityRuntime.test.ts (1192.518292ms)
+  'test failed'

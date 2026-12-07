@@ -1,0 +1,18 @@
+== prop_counter_sink (house_props, out prop_counter_sink.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -750.000,  -645.000) mm -> x (-750)  [err 0.00e+00 mm], z (-645)  [err 7.15e-06 mm]
+     ( -750.000,    -5.000) mm -> x (-750)  [err 0.00e+00 mm], z (-5)  [err 7.15e-06 mm]
+     ( -745.000,  -650.000) mm -> x (-745)  [err 4.77e-06 mm], z (-650)  [err 1.19e-05 mm]
+     ( -745.000,    -0.000) mm -> x (-745)  [err 4.77e-06 mm], z (0)  [err 1.19e-05 mm]
+     ( -670.000,   -30.000) mm -> x (-670)  [err 1.67e-05 mm], z (-30)  [err 1.31e-05 mm]
+     ( -670.000,    -0.000) mm -> x (-670)  [err 1.67e-05 mm], z (0)  [err 1.19e-05 mm]
+     (  670.000,   -30.000) mm -> x (670)  [err 1.67e-05 mm], z (-30)  [err 1.31e-05 mm]
+     (  670.000,    -0.000) mm -> x (670)  [err 1.67e-05 mm], z (0)  [err 1.19e-05 mm]
+     (  745.000,  -650.000) mm -> x (745)  [err 4.77e-06 mm], z (-650)  [err 1.19e-05 mm]
+     (  745.000,    -0.000) mm -> x (745)  [err 4.77e-06 mm], z (0)  [err 1.19e-05 mm]
+     (  750.000,  -645.000) mm -> x (750)  [err 0.00e+00 mm], z (-645)  [err 7.15e-06 mm]
+     (  750.000,    -5.000) mm -> x (750)  [err 0.00e+00 mm], z (-5)  [err 7.15e-06 mm]
+   C12 GATE: PASS

@@ -1,0 +1,18 @@
+== vice_awning_striped (vice_pack, out vice_awning_striped.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1250.000,   435.000) mm -> x (-1250)  [err 0.00e+00 mm], z (435)  [err 2.38e-06 mm]
+     (-1250.000,   475.000) mm -> x (-1250)  [err 0.00e+00 mm], z (475)  [err 5.96e-06 mm]
+     ( -750.000,   435.000) mm -> x (-750)  [err 0.00e+00 mm], z (435)  [err 2.38e-06 mm]
+     ( -750.000,   475.000) mm -> x (-750)  [err 0.00e+00 mm], z (475)  [err 5.96e-06 mm]
+     ( -250.000,   435.000) mm -> x (-250)  [err 0.00e+00 mm], z (435)  [err 2.38e-06 mm]
+     ( -250.000,   475.000) mm -> x (-250)  [err 0.00e+00 mm], z (475)  [err 5.96e-06 mm]
+     (  250.000,   435.000) mm -> x (250)  [err 0.00e+00 mm], z (435)  [err 2.38e-06 mm]
+     (  250.000,   475.000) mm -> x (250)  [err 0.00e+00 mm], z (475)  [err 5.96e-06 mm]
+     (  750.000,   435.000) mm -> x (750)  [err 0.00e+00 mm], z (435)  [err 2.38e-06 mm]
+     (  750.000,   475.000) mm -> x (750)  [err 0.00e+00 mm], z (475)  [err 5.96e-06 mm]
+     ( 1250.000,   435.000) mm -> x (1250)  [err 0.00e+00 mm], z (435)  [err 2.38e-06 mm]
+     ( 1250.000,   475.000) mm -> x (1250)  [err 0.00e+00 mm], z (475)  [err 5.96e-06 mm]
+   C12 GATE: PASS

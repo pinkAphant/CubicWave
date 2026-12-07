@@ -1,0 +1,68 @@
+{
+  "id": "c12_rambler_bsmt_wall_egress_3x3",
+  "prompt": "C12 3000x250x3000 mm poured `concrete` (#848582) basement egress wall seated at z=0 built from four separate solid members (left pier, right pier, lower sill wall z=0..1500, upper lintel z=2600..3000) leaving a genuine clear 1200x1100 mm open window aperture at z=1500..2600 mm (open aperture, no sash installed \u2014 receives egress window insert) with a sloped `concrete` (#9a9a95) sill ledge and top `pine` (#c89d66) sill plate.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "ss_wall_door",
+    "wall_apartment_brick_3x3"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_egress_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      250.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      250.0
+    ],
+    "tris": 140,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_sill_plate buried inside bsmt_sill_ledge']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 603,
+      "elapsed_sec": 11.27,
+      "tok_per_sec": 53.5,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-1500.0..1500.0, y=-125.0..125.0, z=0.0..3000.0 mm; gap > 0.5mm): bsmt_lintel(x=-1250..1250, y=-125..125, z=2600..3000), bsmt_sill_plate(x=-1250..1250, y=-125..125, z=2580..2600)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_sill_ledge buried inside bsmt_sill']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1099,
+      "elapsed_sec": 20.16,
+      "tok_per_sec": 54.5,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1026, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_bsmt_wall_egress_3x3.py\", line 37, in <module>\n    \"+X-Z\").min\n            ^^^\nAttributeError: 'Frame' object has no attribute 'min'"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 680,
+      "elapsed_sec": 12.47,
+      "tok_per_sec": 54.5,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['bsmt_sill_plate buried inside bsmt_sill_ledge']"
+      ]
+    }
+  ]
+}

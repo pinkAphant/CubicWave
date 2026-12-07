@@ -1,0 +1,139 @@
+{
+  "id": "c12_log_cabin_3x3_hf",
+  "prompt": "c12 log cabin 3x3",
+  "model": "LoRAs/sand3d_c12_e1_mlx_4bit",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 18, in build\n    log_band = s3d.material(\n        s3d.at(s3d.box(\"log_band\", D, WALL_H + 60, LOG_T), z=0), wood=\"oak\")\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: material() got an unexpected keyword argument 'wood'"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1005,
+      "elapsed_sec": 54.84,
+      "tok_per_sec": 18.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 41\n    materials = {\"base\": *LOG_MAT, \"walls\": *LOG_MAT, \"roof\": *ROOF_MAT}\n                         ^^^^^^^^\nSyntaxError: cannot use a starred expression in a dictionary value"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 883,
+      "elapsed_sec": 46.39,
+      "tok_per_sec": 19.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 33, in build\n    deck = s3d.material(\n        s3d.at(s3d.box(\"floor_deck\", W, D, FLOOR_H - BASE_H), z=BASE_H),\n        *BODY_MAT,\n    )\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named 'glulam_pine'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 1725,
+      "elapsed_sec": 86.28,
+      "tok_per_sec": 20.0,
+      "ok": false,
+      "problems": [
+        "c12_log_cabin_3x3_hf.py\", line 71, in build\n    slab = _slab(\"outsole\", d=90, h=85)           # Z 0..85\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 23, in _slab\n    return s3d.material(s3d.box(name, w, d, h), *s3d.at((0, 0, z), ry=-90))\n                                                 ~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/frames.py\", line 606, in at\n    return _replaced(ob, frame, given)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/frames.py\", line 640, in _replaced\n    kept_frame, values, base = _recalled_value(ob)\n                               ~~~~~~~~~~~~~~~^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/frames.py\", line 662, in _recalled_value\n    base = ob.matrix if isinstance(ob, Placed) else (Matrix.Identity(4) if isinstance(ob, Profile) else _as_path(ob))\n                                                                                                        ~~~~~~~~^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/profile.py\", line 191, in _as_path\n    return Path(list(path))\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/profile.py\", line 80, in __init__\n    self.points = [tuple(float(c) for c in (*p, 0.0)[:3]) if len(p) == 2 else tuple(map(float, p))\n                                                             ~~~^^^\nTypeError: object of type 'int' has no len()"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1359,
+      "elapsed_sec": 76.47,
+      "tok_per_sec": 17.8,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 16, in build\n    sides = [s3d.extrude(f\"side_{i}\", s3d.poly(N, R), 2100 + 18 if i % 2 == 0 else 2040, both=True)\n                                      ~~~~~~~~^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/profile.py\", line 773, in poly\n    return _poly(pts, fillet, chamfer, (\"poly\", \"fillet\"))\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/profile.py\", line 778, in _poly\n    nodes = _outline(pts, \"poly\", POLY_LIFT)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/profile.py\", line 724, in _outline\n    for k, item in enumerate(pts):\n                   ~~~~~~~~~^^^^^\nTypeError: 'int' object is not iterable"
+      ]
+    },
+    {
+      "attempt": 5,
+      "tokens": 1816,
+      "elapsed_sec": 85.9,
+      "tok_per_sec": 21.1,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 17\n    def sand3d.look.with_kind(tag):\n              ^\nSyntaxError: expected '('"
+      ]
+    },
+    {
+      "attempt": 6,
+      "tokens": 2159,
+      "elapsed_sec": 106.76,
+      "tok_per_sec": 20.2,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 72\n    return s3d.group(\"rafters\", *sills, *bands, r for ty in (-1.0, 1.0)\n                                                ^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: Generator expression must be parenthesized"
+      ]
+    },
+    {
+      "attempt": 7,
+      "tokens": 2399,
+      "elapsed_sec": 101.06,
+      "tok_per_sec": 23.7,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 127\n    ))\n     ^\nSyntaxError: closing parenthesis ')' does not match opening parenthesis '[' on line 122"
+      ]
+    },
+    {
+      "attempt": 8,
+      "tokens": 1097,
+      "elapsed_sec": 24.57,
+      "tok_per_sec": 44.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 27\n    45 for _ in range(6))       # real material joins through slopes\n    ^^^^^^^^^^^^^^^^^^^^\nSyntaxError: Generator expression must be parenthesized"
+      ]
+    },
+    {
+      "attempt": 9,
+      "tokens": 806,
+      "elapsed_sec": 18.18,
+      "tok_per_sec": 44.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 31\n    s3d.chamfer(s3d.box(f\"stonework_{x if x > 0 else '-{}'format(abs(x))}\",\n                                                     ^^^^^^^^^^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?"
+      ]
+    },
+    {
+      "attempt": 10,
+      "tokens": 2958,
+      "elapsed_sec": 67.25,
+      "tok_per_sec": 44.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 52, in build\n    tw_l = s3d.material(\n        s3d.at(s3d.box(\"tw_l\", 1820, 500, 2880), x=-1090, y=-700, z=1100), *TIMBER_MAT\n    )\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/materials.py\", line 133, in material\n    raise ValueError(f\"material: no preset named {kind!r}\" + (f\" \u2014 did you mean {' or '.join(map(repr, near))}?\"\n                                                              if near else \"\")\n                     + f\"; the presets: {', '.join(PRESETS)}\")\nValueError: material: no preset named 'wood'; the presets: oak, walnut, pine, birch, steel, brushed_steel, chrome, aluminium, brass, copper, painted_metal, plastic, glossy_plastic, rubber, glass, ceramic, fabric, velvet, leather, marble, concrete, bark, leaf, moss, grass, rock, soil, sand, water, snow, foam, smoke, fog, light"
+      ]
+    },
+    {
+      "attempt": 11,
+      "tokens": 2170,
+      "elapsed_sec": 52.03,
+      "tok_per_sec": 41.7,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 30\n    600, [\"top\", \"bottom\"], on=s3d.bbox(s3d.at(s3d.box(\"body\", w, 120, H), y=-60), z=0)))\n                                                                                        ^\nSyntaxError: unmatched ')'"
+      ]
+    },
+    {
+      "attempt": 12,
+      "tokens": 847,
+      "elapsed_sec": 20.85,
+      "tok_per_sec": 40.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_hf.py\", line 18, in build\n    log_band = s3d.material(\n        s3d.at(s3d.box(\"log_band\", D, WALL_H + 60, LOG_T), z=0), wood=\"oak\")\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\nTypeError: material() got an unexpected keyword argument 'wood'"
+      ]
+    }
+  ]
+}

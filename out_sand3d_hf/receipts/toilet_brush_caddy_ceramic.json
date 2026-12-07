@@ -1,0 +1,50 @@
+{
+  "id": "toilet_brush_caddy_ceramic",
+  "prompt": "Ceramic bathroom toilet brush holder and brush handle 130x130x410mm, floor z=0. 12-facet white cylindrical ceramic holder cup (d=130mm h=170mm, hollowed interior, s3d.facets(12), ceramic #F4F5F6) capped by a stainless splash disc collar (brushed_steel #B2BAC0) and vertical brush handle rod (d=22mm, z=170..410mm).",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\toilet_brush_caddy_ceramic.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\toilet_brush_caddy_ceramic.glb",
+  "glb_sha256": "6cbfbbf6501cb037ac736139cb6d85103562a901d56540ba84a832837e55f23c",
+  "check": {
+    "world_dims_sorted_mm": [
+      134.0,
+      134.0,
+      410.0
+    ],
+    "world_xyz_mm": [
+      134.0,
+      410.0,
+      134.0
+    ],
+    "tris": 184,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\toilet_brush_caddy_ceramic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 438,
+      "elapsed_sec": 7.93,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: brush_handle & splash_collar share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 524,
+      "elapsed_sec": 9.5,
+      "tok_per_sec": 55.2,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

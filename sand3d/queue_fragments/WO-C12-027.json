@@ -1,0 +1,29 @@
+[
+  {"id":"urban_light_pole","family":"urban_props","out":"urban_light_pole.glb","dims_mm":[1750,600,5800],"joints":[],"classification":"metric","socketType":"sidewalk","tri_budget":1000,"ok":true},
+  {"id":"urban_traffic_signal","family":"urban_props","out":"urban_traffic_signal.glb","dims_mm":[1975,450,5400],"joints":[],"classification":"metric","socketType":"curb","tri_budget":1000,"ok":true},
+  {"id":"urban_pedestrian_signal","family":"urban_props","out":"urban_pedestrian_signal.glb","dims_mm":[480,400,3200],"joints":[],"classification":"metric","socketType":"sidewalk","tri_budget":800,"ok":true},
+  {"id":"urban_utility_cabinet","family":"urban_props","out":"urban_utility_cabinet.glb","dims_mm":[1000,600,1450],"joints":[],"classification":"metric","socketType":"sidewalk","tri_budget":800,"ok":true},
+  {"id":"urban_bike_rack","family":"urban_props","out":"urban_bike_rack.glb","dims_mm":[1380,780,800],"joints":[],"colliderMode":"trimesh","classification":"metric","socketType":"sidewalk","tri_budget":1000,"ok":true},
+  {"id":"urban_parking_meter","family":"urban_props","out":"urban_parking_meter.glb","dims_mm":[300,260,1290],"joints":[],"classification":"metric","socketType":"curb","tri_budget":600,"ok":true},
+  {"id":"urban_bollard","family":"urban_props","out":"urban_bollard.glb","dims_mm":[260,260,900],"joints":[],"classification":"metric","socketType":"sidewalk","tri_budget":600,"ok":true},
+  {"id":"urban_waste_pair","family":"urban_props","out":"urban_waste_pair.glb","dims_mm":[1210,630,1000],"joints":[],"classification":"metric","socketType":"sidewalk","tri_budget":600,"ok":true},
+  {
+    "id":"court_strip_3x3","family":"c12_court","out":"court_strip_3x3.glb","dims_mm":[3000,3000,122],"joints":[],"classification":"C12","socketType":"court","tri_budget":500,
+    "sockets":[{"kind":"cell","yaw":0,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":0,"b":0,"k":0},"z_ground":{"a":0,"b":0,"k":0}},"frame":"c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"}],"ok":true
+  },
+  {
+    "id":"court_strip_3x9","family":"c12_court","out":"court_strip_3x9.glb","dims_mm":[3000,9000,122],"joints":[],"classification":"C12","socketType":"court","tri_budget":500,
+    "sockets":[{"kind":"cell","yaw":0,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":0,"b":0,"k":0},"z_ground":{"a":0,"b":0,"k":0}},"frame":"c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"}],"ok":true
+  },
+  {
+    "id":"court_hoop_mount_pad_3x3","family":"c12_court","out":"court_hoop_mount_pad_3x3.glb","dims_mm":[3000,3000,145],"joints":[],"classification":"C12-hybrid","socketType":"court_hoop_mount","tri_budget":876,
+    "sockets":[{"kind":"cell","yaw":0,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":0,"b":0,"k":0},"z_ground":{"a":0,"b":0,"k":0}},"frame":"c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"}],"ok":true
+  },
+  {"id":"court_basketball_hoop","family":"sports_props","out":"court_basketball_hoop.glb","dims_mm":[1880,1595,3950],"joints":[],"colliderMode":"trimesh","classification":"metric","socketType":"court_hoop","tri_budget":8392,"ok":true},
+  {"id":"court_scoreboard","family":"sports_props","out":"court_scoreboard.glb","dims_mm":[2400,247.5,2550],"joints":[],"classification":"metric","socketType":"court","tri_budget":800,"ok":true},
+  {"id":"court_bench","family":"sports_props","out":"court_bench.glb","dims_mm":[1800,585,900],"joints":[],"classification":"metric","socketType":"court","tri_budget":800,"ok":true},
+  {
+    "id":"court_fence_3m","family":"c12_court","out":"court_fence_3m.glb","dims_mm":[3000,90,2400],"joints":[],"classification":"C12","socketType":"court_fence","tri_budget":1000,
+    "sockets":[{"kind":"cell","yaw":0,"mid_mm_exact":{"x":{"a":0,"b":0,"k":0},"up":{"a":0,"b":0,"k":0},"z_ground":{"a":0,"b":0,"k":0}},"frame":"c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"}],"ok":true
+  }
+]

@@ -1,0 +1,16 @@
+== launcher_paintball_marker (c12_launchers, out launcher_paintball_marker.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 10 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (  -35.000,   300.000) mm -> x (-35)  [err 1.49e-07 mm], z (300)  [err 5.48e-06 mm]
+     (  -35.000,   328.000) mm -> x (-35)  [err 1.49e-07 mm], z (328)  [err 6.56e-06 mm]
+     (  -26.000,   138.000) mm -> x (-26)  [err 5.36e-07 mm], z (138)  [err 1.49e-06 mm]
+     (  -26.000,   300.000) mm -> x (-26)  [err 5.36e-07 mm], z (300)  [err 5.48e-06 mm]
+     (  -26.000,   322.000) mm -> x (-26)  [err 5.36e-07 mm], z (322)  [err 5.60e-06 mm]
+     (   26.000,   138.000) mm -> x (26)  [err 5.36e-07 mm], z (138)  [err 1.49e-06 mm]
+     (   26.000,   300.000) mm -> x (26)  [err 5.36e-07 mm], z (300)  [err 5.48e-06 mm]
+     (   26.000,   322.000) mm -> x (26)  [err 5.36e-07 mm], z (322)  [err 5.60e-06 mm]
+     (   35.000,   300.000) mm -> x (35)  [err 1.49e-07 mm], z (300)  [err 5.48e-06 mm]
+     (   35.000,   328.000) mm -> x (35)  [err 1.49e-07 mm], z (328)  [err 6.56e-06 mm]
+   C12 GATE: PASS

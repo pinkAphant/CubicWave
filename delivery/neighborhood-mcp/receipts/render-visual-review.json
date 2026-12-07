@@ -1,0 +1,26 @@
+{
+  "workOrder": "WO-C12-028",
+  "status": "PASS",
+  "reviewedImages": [
+    {
+      "path": "renders/before-edit.png",
+      "bytes": 1522493,
+      "dimensions": [1600, 1100]
+    },
+    {
+      "path": "renders/after-edit.png",
+      "bytes": 1511341,
+      "dimensions": [1600, 1100]
+    }
+  ],
+  "observations": [
+    "Both images show the full street and all 16 building placements with the same orthographic framing and lighting.",
+    "The visible scene change is lot-003: the large warehouse is replaced by the smaller cottage at the same lot pose.",
+    "No clipping of the overall neighborhood, missing GLB buildings, camera shift, or render failure was observed."
+  ],
+  "pixelDifferenceBoundsInOriginalImageCoordinates": [922, 385, 1257, 617],
+  "differenceMeasurement": "Pillow ImageChops.difference on RGB images; bounding box only, not a semantic segmentation proof.",
+  "provenance": "Blender from exact recipes and shipped GLBs",
+  "physicsJointSweepProven": false,
+  "playerTraversalProven": false
+}

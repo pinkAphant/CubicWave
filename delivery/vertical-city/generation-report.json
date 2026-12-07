@@ -1,0 +1,131 @@
+{
+  "workOrder": "WO-C12-029",
+  "generatedAt": "2026-12-01T05:10:57.550Z",
+  "generationPath": {
+    "operation": "generate_neighborhood",
+    "service": "NeighborhoodOperationService",
+    "operationId": "wo-c12-029-generate-vertical-city",
+    "expectedWorldRevision": 0,
+    "committedWorldRevision": 1,
+    "composedCityExpansion": "authored-c12-assemblies"
+  },
+  "sourceLoadMs": 3.121292000000011,
+  "generationMs": 31.962792000000007,
+  "reloadMs": 18.372208999999998,
+  "bytes": 671020,
+  "sha256": "7ea4418a9ceec30fb30de5f0546787477b4a5cea539a18fde2052caa3184ce6a",
+  "counts": {
+    "assemblies": 9,
+    "authoredModules": 621,
+    "uniqueModuleGlbs": 51,
+    "rciLots": 4,
+    "guestRooms": 6,
+    "elevators": 2,
+    "escalators": 2
+  },
+  "rciLots": [
+    {
+      "id": "lot-000",
+      "assetId": "c12_rci_loot_house_6x9",
+      "recipeRef": "delivery/rci-shape-grammar/recipes/residential-expanded.json#c12_rci_loot_house_6x9_medium",
+      "pose": [
+        [
+          [
+            "-67",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "-17",
+            "0",
+            1
+          ]
+        ],
+        6
+      ]
+    },
+    {
+      "id": "lot-001",
+      "assetId": "c12_rci_office_floor_12x12",
+      "recipeRef": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_office_floor_12x12_medium",
+      "pose": [
+        [
+          [
+            "-56",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "-10",
+            "0",
+            0
+          ]
+        ],
+        6
+      ]
+    },
+    {
+      "id": "lot-002",
+      "assetId": "c12_rci_service_frontage_6x3",
+      "recipeRef": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_service_frontage_6x3_medium",
+      "pose": [
+        [
+          [
+            "-45",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "-11",
+            "0",
+            1
+          ]
+        ],
+        6
+      ]
+    },
+    {
+      "id": "lot-003",
+      "assetId": "c12_rci_service_frontage_6x3",
+      "recipeRef": "delivery/rci-shape-grammar/recipes/commercial-expanded.json#c12_rci_service_frontage_6x3_medium",
+      "pose": [
+        [
+          [
+            "-37",
+            "0",
+            0
+          ],
+          [
+            "0",
+            "0",
+            0
+          ],
+          [
+            "-11",
+            "0",
+            1
+          ]
+        ],
+        6
+      ]
+    }
+  ],
+  "neighborhoodSeed": "WO-C12-029-vertical-city-seed",
+  "sourceRecipe": "/Users/nate/Documents/GitHub/CubicWave/sand3d/recipes/vertical-city/vertical-city.json",
+  "deliveryRecipe": "/Users/nate/Documents/GitHub/CubicWave/delivery/vertical-city/vertical-city.json"
+}

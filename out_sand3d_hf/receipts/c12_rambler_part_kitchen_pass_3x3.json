@@ -1,0 +1,67 @@
+{
+  "id": "c12_rambler_part_kitchen_pass_3x3",
+  "prompt": "C12 3000x340x3000 mm contemporary kitchen-to-living breakfast pass-through partition seated at z=0: lower 1020 mm matte `ceramic` (#f0ede5) knee wall, side piers, and upper soffit (z=2150..3000) leaving a wide 1700x1100 mm open serving aperture (explicitly open pass-through, no sash) topped by a 340 mm deep, 40 mm thick bullnose `oak` (#b88854) bar counter at z=1020..1060 mm.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "wall_shopfront_open",
+    "wall_noodle_bar_3x3"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_kitchen_pass_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      345.0,
+      3000.0,
+      3170.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3170.0,
+      345.0
+    ],
+    "tris": 60,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "coplanar overlapping faces causing Z-fighting: kitchen_pier_left & kitchen_soffit share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_pier_right & kitchen_soffit share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 732,
+      "elapsed_sec": 14.31,
+      "tok_per_sec": 51.2,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: counter_top & kitchen_pier_left share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 960,
+      "elapsed_sec": 18.41,
+      "tok_per_sec": 52.2,
+      "ok": false,
+      "problems": [
+        "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_kitchen_pass_3x3.py:55: MissedCut: cut: no tool cuts into 'knee_wall' \u2014 they miss it, or only touch it (its box (-1500, -170, 0) .. (1500, 170, 1020); the tools' (-1500, -210, 1020) .. (200, 210, 2120))\n  knee_wall = s3d.cut(knee_wall, opening)\nTraceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_kitchen_pass_3x3.py\", line 56, in build\n    pier_left = s3d.cut(pier_left, opening)\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\__init__.py\", line 78, in verb\n    _guard.begin(name, args, kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\CubicWave\\.venv-sand3d\\Lib\\site-packages\\sand3d\\_guard.py\", line 165, in begin\n    raise ValueError(f\"{verb}: {gone[1]}\" if gone else f\"{verb}: an object given was removed from the scene\")\nValueError: cut: 'kitchen_opening' was used up by cut(knee_wall, ...) on line 55; a tool is consumed by the boolean. To keep it, pass s3d.copy(kitchen_opening) to cut instead."
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 732,
+      "elapsed_sec": 13.9,
+      "tok_per_sec": 52.7,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: kitchen_pier_left & kitchen_soffit share coplanar outer plane (offset one face by >=4mm or trim cleanly); kitchen_pier_right & kitchen_soffit share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    }
+  ]
+}

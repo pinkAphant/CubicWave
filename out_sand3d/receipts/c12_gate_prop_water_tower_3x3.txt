@@ -1,0 +1,22 @@
+== prop_water_tower_3x3 (c12_skatepark, out prop_water_tower_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1125.000, -1125.000) mm -> x (-1125)  [err 0.00e+00 mm], z (-1125)  [err 0.00e+00 mm]
+     (-1125.000,  -975.000) mm -> x (-1125)  [err 0.00e+00 mm], z (-975)  [err 2.38e-05 mm]
+     (-1125.000,   975.000) mm -> x (-1125)  [err 0.00e+00 mm], z (975)  [err 2.38e-05 mm]
+     (-1125.000,  1125.000) mm -> x (-1125)  [err 0.00e+00 mm], z (1125)  [err 0.00e+00 mm]
+     ( -975.000, -1125.000) mm -> x (-975)  [err 2.38e-05 mm], z (-1125)  [err 0.00e+00 mm]
+     ( -975.000,  -975.000) mm -> x (-975)  [err 2.38e-05 mm], z (-975)  [err 2.38e-05 mm]
+     ( -975.000,   975.000) mm -> x (-975)  [err 2.38e-05 mm], z (975)  [err 2.38e-05 mm]
+     ( -975.000,  1125.000) mm -> x (-975)  [err 2.38e-05 mm], z (1125)  [err 0.00e+00 mm]
+     (  975.000, -1125.000) mm -> x (975)  [err 2.38e-05 mm], z (-1125)  [err 0.00e+00 mm]
+     (  975.000,  -975.000) mm -> x (975)  [err 2.38e-05 mm], z (-975)  [err 2.38e-05 mm]
+     (  975.000,   975.000) mm -> x (975)  [err 2.38e-05 mm], z (975)  [err 2.38e-05 mm]
+     (  975.000,  1125.000) mm -> x (975)  [err 2.38e-05 mm], z (1125)  [err 0.00e+00 mm]
+     ( 1125.000, -1125.000) mm -> x (1125)  [err 0.00e+00 mm], z (-1125)  [err 0.00e+00 mm]
+     ( 1125.000,  -975.000) mm -> x (1125)  [err 0.00e+00 mm], z (-975)  [err 2.38e-05 mm]
+     ( 1125.000,   975.000) mm -> x (1125)  [err 0.00e+00 mm], z (975)  [err 2.38e-05 mm]
+     ( 1125.000,  1125.000) mm -> x (1125)  [err 0.00e+00 mm], z (1125)  [err 0.00e+00 mm]
+   C12 GATE: PASS

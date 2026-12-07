@@ -1,0 +1,23 @@
+== obs_roadwork_sawhorse_barricade (c12_obstacles, out obs_roadwork_sawhorse_barricade.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 17 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -928.000,  -350.000) mm -> x (-928)  [err 2.67e-05 mm], z (-350)  [err 5.96e-06 mm]
+     ( -928.000,   350.000) mm -> x (-928)  [err 2.67e-05 mm], z (350)  [err 5.96e-06 mm]
+     ( -832.000,  -350.000) mm -> x (-832)  [err 1.72e-05 mm], z (-350)  [err 5.96e-06 mm]
+     ( -832.000,   350.000) mm -> x (-832)  [err 1.72e-05 mm], z (350)  [err 5.96e-06 mm]
+     ( -280.000,  -140.000) mm -> x (-280)  [err 1.31e-05 mm], z (-140)  [err 2.98e-06 mm]
+     ( -280.000,   340.000) mm -> x (-280)  [err 1.31e-05 mm], z (340)  [err 1.19e-06 mm]
+     (   80.000,  -220.000) mm -> x (80)  [err 1.34e-06 mm], z (-220)  [err 1.19e-06 mm]
+     (   80.000,  -140.000) mm -> x (80)  [err 1.34e-06 mm], z (-140)  [err 2.98e-06 mm]
+     (   80.000,   340.000) mm -> x (80)  [err 1.34e-06 mm], z (340)  [err 1.19e-06 mm]
+     (  460.000,  -140.000) mm -> x (460)  [err 7.15e-06 mm], z (-140)  [err 2.98e-06 mm]
+     (  460.000,   340.000) mm -> x (460)  [err 7.15e-06 mm], z (340)  [err 1.19e-06 mm]
+     (  560.000,  -220.000) mm -> x (560)  [err 1.31e-05 mm], z (-220)  [err 1.19e-06 mm]
+     (  560.000,   340.000) mm -> x (560)  [err 1.31e-05 mm], z (340)  [err 1.19e-06 mm]
+     (  832.000,  -350.000) mm -> x (832)  [err 1.72e-05 mm], z (-350)  [err 5.96e-06 mm]
+     (  832.000,   350.000) mm -> x (832)  [err 1.72e-05 mm], z (350)  [err 5.96e-06 mm]
+     (  928.000,  -350.000) mm -> x (928)  [err 2.67e-05 mm], z (-350)  [err 5.96e-06 mm]
+     (  928.000,   350.000) mm -> x (928)  [err 2.67e-05 mm], z (350)  [err 5.96e-06 mm]
+   C12 GATE: PASS

@@ -1,0 +1,45 @@
+{
+  "schema": "cubicwave.c12-bridge-core/v1",
+  "units": "mm",
+  "coordinateSpace": "c12-x-up-z_ground",
+  "placementClass": "c12",
+  "span": {
+    "asset": "c12_bridge_deck_3x6",
+    "roadWidthMm": 3000,
+    "lengthMm": 6000,
+    "roadCrownMm": 400,
+    "roadCenterline": { "pointsMm": [[0, 400, -3000], [0, 400, 3000]], "tangent": [0, 0, 1], "consumer": "@khr3/roads" },
+    "edges": [
+      { "side": "left", "sidewalk": "c12_bridge_sidewalk_750x6000", "positionMm": [-1875, 0, 0], "yaw": 6, "fence": "c12_bridge_fence_6m", "fencePositionMm": [-2300, 400, 0] },
+      { "side": "right", "sidewalk": "c12_bridge_sidewalk_750x6000", "positionMm": [1875, 0, 0], "yaw": 0, "fence": "c12_bridge_fence_6m", "fencePositionMm": [2300, 400, 0] }
+    ],
+    "walkingSurfaceMm": 400,
+    "curbTransitionFreeMm": 600,
+    "expansionJointAssets": ["expansion_joint_south", "expansion_joint_north"]
+  },
+  "supportStack": {
+    "cap": { "asset": "c12_bridge_pile_cap_6x3", "positionMm": [0, -800, 0] },
+    "pierCourses": [
+      { "asset": "c12_bridge_pier_3x3", "positionMm": [0, -3800, 0] },
+      { "asset": "c12_bridge_pier_3x3", "positionMm": [0, -6800, 0] }
+    ],
+    "bearings": [
+      { "asset": "c12_bridge_bearing_750", "positionMm": [-1500, -200, 0] },
+      { "asset": "c12_bridge_bearing_750", "positionMm": [1500, -200, 0] }
+    ]
+  },
+  "pylonCourse": {
+    "leg": "c12_bridge_pylon_leg_3x3",
+    "brace": "c12_bridge_pylon_brace_6x3",
+    "cap": "c12_bridge_pylon_cap_6x3",
+    "courseHeightMm": 3000,
+    "mountSockets": ["cable_mount_0", "cable_mount_1", "cable_mount_2"]
+  },
+  "threeSpanAssembly": {
+    "spanCentresMm": [-6000, 0, 6000],
+    "supportStationsMm": [-9000, -3000, 3000, 9000],
+    "roadTangentContinuous": true,
+    "deckSeamElevationMm": 400,
+    "declaredSupportForEverySpan": true
+  }
+}

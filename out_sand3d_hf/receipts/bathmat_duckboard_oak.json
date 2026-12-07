@@ -1,0 +1,70 @@
+{
+  "id": "bathmat_duckboard_oak",
+  "prompt": "Slatted spa-style oak duckboard shower bathmat 720x460x32mm, floor z=0. Three transverse rubber-footed oak cross battens (40x440x16mm at z=0..16mm, rubber #2A2D30 pads underneath) topped by 8 evenly spaced chamfered longitudinal oak slats (720x46x16mm at z=16..32mm, oak #A67846) with crisp 12mm drainage gaps.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "ss_floor_grate",
+    "prop_bookshelf"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\bathmat_duckboard_oak.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      298.0,
+      440.0,
+      780.0
+    ],
+    "world_xyz_mm": [
+      780.0,
+      298.0,
+      440.0
+    ],
+    "tris": 204,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "world sorted extents [298.0, 440.0, 780.0] mm != target [32.0, 460.0, 720.0] mm (tol 120.0 mm)",
+      "duplicate .NNN node names (give each primitive a unique name): ['slat.001']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 658,
+      "elapsed_sec": 25.46,
+      "tok_per_sec": 25.8,
+      "ok": false,
+      "problems": [
+        "world sorted extents [442.0, 483.0, 720.0] mm != target [32.0, 460.0, 720.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 494,
+      "elapsed_sec": 20.83,
+      "tok_per_sec": 23.7,
+      "ok": false,
+      "problems": [
+        "world sorted extents [228.0, 440.0, 720.0] mm != target [32.0, 460.0, 720.0] mm (tol 120.0 mm)",
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-360.0..360.0, y=-220.0..220.0, z=0.0..32.0 mm; gap > 0.5mm): slat.001(x=-360..360, y=-23..23, z=44..60), slat.002(x=-360..360, y=-23..23, z=72..88), slat.003(x=-360..360, y=-23..23, z=100..116), slat.004(x=-360..360, y=-23..23, z=128..144), slat.005(x=-360..360, y=-23..23, z=156..172), slat.006(x=-360..360, y=-23..23, z=184..200), slat.007(x=-360..360, y=-23..23, z=212..228)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 756,
+      "elapsed_sec": 13.96,
+      "tok_per_sec": 54.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [298.0, 440.0, 780.0] mm != target [32.0, 460.0, 720.0] mm (tol 120.0 mm)",
+        "duplicate .NNN node names (give each primitive a unique name): ['slat.001']"
+      ]
+    }
+  ]
+}

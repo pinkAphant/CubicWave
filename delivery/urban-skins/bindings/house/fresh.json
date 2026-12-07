@@ -1,0 +1,143 @@
+{
+  "baked_features": [],
+  "bounds_gltf": {
+    "max": [
+      1.5,
+      1.5,
+      0.09000000357627869
+    ],
+    "min": [
+      -1.5,
+      -1.5,
+      -0.09000000357627869
+    ]
+  },
+  "collider_mode": "box",
+  "family": "house",
+  "generation_method": "procedural",
+  "geometry_policy": "bindings only; no geometry export or source mutation",
+  "id": "urban-skin.house.fresh",
+  "lora_generation": false,
+  "material_only": true,
+  "position_accessors": [
+    {
+      "accessor": 0,
+      "byte_length": 720,
+      "count": 60,
+      "max": [
+        1.5,
+        0.1,
+        0.01
+      ],
+      "mesh": 0,
+      "min": [
+        -1.5,
+        -0.1,
+        -0.01
+      ],
+      "primitive": 0,
+      "sha256": "7c1ceedaf3a24982c25b4db984adbb1672e315ee11bc18450cee5bd11a063cd2"
+    },
+    {
+      "accessor": 4,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.5,
+        0.06,
+        0.01
+      ],
+      "mesh": 1,
+      "min": [
+        -1.5,
+        -0.06,
+        -0.01
+      ],
+      "primitive": 0,
+      "sha256": "360ccabf92cb148bcf47bd8b45e2c61387493dd1ab1d1c61775c0d9fa4ae75ba"
+    },
+    {
+      "accessor": 8,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.5,
+        0.13,
+        0.01
+      ],
+      "mesh": 2,
+      "min": [
+        -1.5,
+        -0.13,
+        -0.01
+      ],
+      "primitive": 0,
+      "sha256": "cba757a642ee04f434e3cded25bf811e13ceef1723022920e972eafe19c97f19"
+    },
+    {
+      "accessor": 12,
+      "byte_length": 432,
+      "count": 36,
+      "max": [
+        1.5,
+        1.5,
+        0.09
+      ],
+      "mesh": 3,
+      "min": [
+        -1.5,
+        -1.5,
+        -0.09
+      ],
+      "primitive": 0,
+      "sha256": "b8669381b41515d26abb86730415dc618c4ffe5b5cc830f092d1e809a48e2eac"
+    }
+  ],
+  "position_sha256": "c10ea7dd3c121c0c5d39e93e47ed87cfe3b5a0acd334267bbf21ed49523feba4",
+  "schema": 1,
+  "semantic_assignments": {
+    "roof": {
+      "material": "rusted_corrugated_steel",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/rusted_corrugated_steel__fresh.png",
+      "tile_sha256": "d42ff44b1a47d806ec0ff2706b1b770bea33557c36ee008df3fa4ff0cff72184",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "trim": {
+      "material": "weathered_clapboard",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/weathered_clapboard__fresh.png",
+      "tile_sha256": "93bf00fdc40705faef5fc7ceca2d3f082630bd055754c50545460ea7b10b0813",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    },
+    "walls": {
+      "material": "cracked_stucco",
+      "sampler": "nearest",
+      "texel_density_px_per_m": 512,
+      "tile": "out/textures/kolmogorov/urban-expansion/rust-long-drive/cracked_stucco__fresh.png",
+      "tile_sha256": "56a203bc94d096a185a47d781f0298f5ac88cf33b16eecc1de6c31751c0422e8",
+      "uv_metres_per_repeat": 1.0,
+      "wrap": "REPEAT"
+    }
+  },
+  "socket_type": "wall",
+  "source_glb": "out_sand3d/wall_stucco_pastel_3x3.glb",
+  "source_glb_sha256": "5c8566ed96e164b7fcaa96ae612d57bf87349088c06c9b94525f11cf1d7ff0dd",
+  "surface_only": true,
+  "target_mm": [
+    3000,
+    200,
+    3000
+  ],
+  "variant": "fresh",
+  "work_order": "WO-C12-012",
+  "world_dims_mm": [
+    200.0,
+    3000.0,
+    3000.0
+  ]
+}

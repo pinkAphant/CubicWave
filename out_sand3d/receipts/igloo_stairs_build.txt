@@ -1,0 +1,31 @@
+piece                    authored mm            nodes  check
+c12_igloo_shell_9m       10000 x 10000 x 5700     145  ok
+c12_igloo_tunnel         2400 x 1700 x 2500         3  ok
+c12_igloo_door           2000 x 202 x 2300          4  ok
+c12_igloo_furniture      5700 x 2500 x 1500         8  ok
+c12_igloo_storage_dome   5000 x 5000 x 2650        73  ok
+c12_igloo_9m             10000 x 10883 x 5700     160  ok
+c12_stone_stair_3x6      3000 x 6000 x 3000        20  ok
+c12_stone_stair_rail     3200 x 6080 x 4060        12  ok
+c12_stone_stair_end_pad  3000 x 1000 x 150          1  ok
+c12_stone_stair_footing  1500 x 1500 x 600          1  ok
+c12_stone_landing_3x3    3000 x 3000 x 600          1  ok
+c12_stone_landing_rail   3000 x 60 x 1060           5  ok
+c12_stone_stair_hill_assembly 6200 x 10040 x 7060      115  ok
+
+Khronos glTF-Validator over /var/folders/zq/5kc4fwxs153c7pk8bwy_w8mh0000gn/T/gltf_validate_only_1kvt9f_6/:
+  VALID    c12_igloo_9m.glb
+  VALID    c12_igloo_door.glb
+  VALID    c12_igloo_furniture.glb
+  VALID    c12_igloo_shell_9m.glb
+  VALID    c12_igloo_storage_dome.glb
+  VALID    c12_igloo_tunnel.glb
+  VALID    c12_stone_landing_3x3.glb
+  VALID    c12_stone_landing_rail.glb
+  VALID    c12_stone_stair_3x6.glb
+  VALID    c12_stone_stair_end_pad.glb
+  VALID    c12_stone_stair_footing.glb
+  VALID    c12_stone_stair_hill_assembly.glb
+  VALID    c12_stone_stair_rail.glb
+
+PASS all 13 pieces: authored dims exact, world dims in metres proven from the files, floors at 0, scale-free nodes, clean names, dual KHR layers, joints exported, Khronos validator VALID

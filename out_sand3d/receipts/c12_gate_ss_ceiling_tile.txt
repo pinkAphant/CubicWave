@@ -1,0 +1,14 @@
+== ss_ceiling_tile (station_structure, out ss_ceiling_tile_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -700.000,  -940.000) mm -> x (-700)  [err 1.19e-05 mm], z (-940)  [err 2.38e-06 mm]
+     ( -700.000,  -860.000) mm -> x (-700)  [err 1.19e-05 mm], z (-860)  [err 1.43e-05 mm]
+     ( -700.000,   860.000) mm -> x (-700)  [err 1.19e-05 mm], z (860)  [err 1.43e-05 mm]
+     ( -700.000,   940.000) mm -> x (-700)  [err 1.19e-05 mm], z (940)  [err 2.38e-06 mm]
+     (  700.000,  -940.000) mm -> x (700)  [err 1.19e-05 mm], z (-940)  [err 2.38e-06 mm]
+     (  700.000,  -860.000) mm -> x (700)  [err 1.19e-05 mm], z (-860)  [err 1.43e-05 mm]
+     (  700.000,   860.000) mm -> x (700)  [err 1.19e-05 mm], z (860)  [err 1.43e-05 mm]
+     (  700.000,   940.000) mm -> x (700)  [err 1.19e-05 mm], z (940)  [err 2.38e-06 mm]
+   C12 GATE: PASS

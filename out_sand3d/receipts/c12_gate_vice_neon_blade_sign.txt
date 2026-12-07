@@ -1,0 +1,10 @@
+== vice_neon_blade_sign (vice_pack, out vice_neon_blade_sign.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 4 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (  -45.000,  -575.000) mm -> x (-45)  [err 1.79e-06 mm], z (-575)  [err 1.19e-05 mm]
+     (  -45.000,   575.000) mm -> x (-45)  [err 1.79e-06 mm], z (575)  [err 1.19e-05 mm]
+     (   45.000,  -575.000) mm -> x (45)  [err 1.79e-06 mm], z (-575)  [err 1.19e-05 mm]
+     (   45.000,   575.000) mm -> x (45)  [err 1.79e-06 mm], z (575)  [err 1.19e-05 mm]
+   C12 GATE: PASS

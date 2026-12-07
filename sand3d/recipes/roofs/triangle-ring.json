@@ -1,0 +1,190 @@
+{
+  "closure": {
+    "adjacentCenterSpacingMmExact": {
+      "a": 0,
+      "b": 1000,
+      "k": 0
+    },
+    "sideMm": 3000,
+    "triangleCount": 6,
+    "zeroDrift": true
+  },
+  "id": "c12-roof-urban-six-triangle-ring",
+  "modules": [
+    {
+      "asset": "c12_roof_urban_triangle_3m",
+      "instanceKey": "shared:c12_roof_urban_triangle_3m",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 0.0,
+        "yaw": 0,
+        "z_ground_mm": 0.0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "triangle-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_triangle_3m",
+      "instanceKey": "shared:c12_roof_urban_triangle_3m",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 1500.0,
+        "yaw": 10,
+        "z_ground_mm": 866.0254037844386
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 1500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 500,
+          "k": 0
+        }
+      },
+      "role": "triangle-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_triangle_3m",
+      "instanceKey": "shared:c12_roof_urban_triangle_3m",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 3000.0,
+        "yaw": 8,
+        "z_ground_mm": 0.0
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        }
+      },
+      "role": "triangle-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_triangle_3m",
+      "instanceKey": "shared:c12_roof_urban_triangle_3m",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 3000.0,
+        "yaw": 6,
+        "z_ground_mm": -1732.0508075688772
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 3000,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": -1000,
+          "k": 0
+        }
+      },
+      "role": "triangle-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_triangle_3m",
+      "instanceKey": "shared:c12_roof_urban_triangle_3m",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 1500.0,
+        "yaw": 4,
+        "z_ground_mm": -2598.076211353316
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 1500,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": -1500,
+          "k": 0
+        }
+      },
+      "role": "triangle-cassette"
+    },
+    {
+      "asset": "c12_roof_urban_triangle_3m",
+      "instanceKey": "shared:c12_roof_urban_triangle_3m",
+      "pose_mm": {
+        "up_mm": 2800,
+        "x_mm": 0.0,
+        "yaw": 2,
+        "z_ground_mm": -1732.0508075688772
+      },
+      "pose_mm_exact": {
+        "up": {
+          "a": 2800,
+          "b": 0,
+          "k": 0
+        },
+        "x": {
+          "a": 0,
+          "b": 0,
+          "k": 0
+        },
+        "z_ground": {
+          "a": 0,
+          "b": -1000,
+          "k": 0
+        }
+      },
+      "role": "triangle-cassette"
+    }
+  ],
+  "name": "Exact six-triangle roof closure",
+  "placementClass": "c12",
+  "resourcePolicy": "Reuse one loaded asset resource per instanceKey; never clone geometry per storey.",
+  "schema": "c12.composed-assembly/v1",
+  "units": "mm",
+  "upAxis": "+Y",
+  "yawSteps": 12
+}

@@ -1,0 +1,81 @@
+{
+  "id": "c12_cobble_alley_straight_3x6",
+  "prompt": "C12 3000x6000x140 mm narrow atmospheric back-alley cobble strip seated at z=0 (runs along Y): dark wet-look `rock` (#595855, #67645f) cobbles sloped gently inward to a recessed central 300 mm concave drainage trough at x=0 (z=85 mm) flanked by raised 350 mm wide, 140 mm tall granite `rock` (#87837b) wheel-guard curbs along \u00b1X.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "sidewalk_driveway_3x6",
+    "road_straight_6x6"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_cobble_alley_straight_3x6.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      385.0,
+      3000.0,
+      6150.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      385.0,
+      6150.0
+    ],
+    "tris": 72,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "world sorted extents [385.0, 3000.0, 6150.0] mm != target [140.0, 3000.0, 6000.0] mm (tol 120.0 mm)",
+      "coplanar overlapping faces causing Z-fighting: drainage_curb_l & drainage_trough share coplanar outer plane (offset one face by >=4mm or trim cleanly); drainage_curb_r & drainage_trough share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 884,
+      "elapsed_sec": 18.64,
+      "tok_per_sec": 47.4,
+      "ok": false,
+      "problems": [
+        "world sorted extents [140.0, 3350.0, 6000.0] mm != target [140.0, 3000.0, 6000.0] mm (tol 120.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: cobble_course & curb_l share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_course & curb_r share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_course_dark & curb_r share coplanar outer plane (offset one face by >=4mm or trim cleanly); cobble_course_dark & curb_l share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 2600,
+      "elapsed_sec": 47.25,
+      "tok_per_sec": 55.0,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\c12_cobble_alley_straight_3x6.py\", line 59\n    # 0.000011920928955078125 mm run at 0.0000000005960464477539062 % crown (z = 85 mm at x = \u00b11500, z =\n                                                                                                        ^\nIndentationError: expected an indented block after function definition on line 22"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 619,
+      "elapsed_sec": 11.21,
+      "tok_per_sec": 55.2,
+      "ok": false,
+      "problems": [
+        "world sorted extents [320.0, 3000.0, 6000.0] mm != target [140.0, 3000.0, 6000.0] mm (tol 120.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: curb_l & drainage_trough share coplanar outer plane (offset one face by >=4mm or trim cleanly); curb_r & drainage_trough share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1120,
+      "elapsed_sec": 20.24,
+      "tok_per_sec": 55.3,
+      "ok": false,
+      "problems": [
+        "world sorted extents [385.0, 3000.0, 6150.0] mm != target [140.0, 3000.0, 6000.0] mm (tol 120.0 mm)",
+        "coplanar overlapping faces causing Z-fighting: drainage_curb_l & drainage_trough share coplanar outer plane (offset one face by >=4mm or trim cleanly); drainage_curb_r & drainage_trough share coplanar outer plane (offset one face by >=4mm or trim cleanly)"
+      ]
+    }
+  ]
+}

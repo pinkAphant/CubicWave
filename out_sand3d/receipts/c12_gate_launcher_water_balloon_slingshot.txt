@@ -1,0 +1,22 @@
+== launcher_water_balloon_slingshot (c12_launchers, out launcher_water_balloon_slingshot.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (  -72.000,   -84.000) mm -> x (-72)  [err 3.10e-06 mm], z (-84)  [err 1.13e-06 mm]
+     (  -72.000,   206.000) mm -> x (-72)  [err 3.10e-06 mm], z (206)  [err 2.38e-07 mm]
+     (  -72.000,   258.000) mm -> x (-72)  [err 3.10e-06 mm], z (258)  [err 1.36e-05 mm]
+     (  -72.000,   264.000) mm -> x (-72)  [err 3.10e-06 mm], z (264)  [err 1.43e-06 mm]
+     (  -56.000,   -84.000) mm -> x (-56)  [err 1.73e-06 mm], z (-84)  [err 1.13e-06 mm]
+     (  -56.000,   264.000) mm -> x (-56)  [err 1.73e-06 mm], z (264)  [err 1.43e-06 mm]
+     (  -19.000,  -115.000) mm -> x (-19)  [err 6.11e-07 mm], z (-115)  [err 4.17e-07 mm]
+     (  -19.000,   -65.000) mm -> x (-19)  [err 6.11e-07 mm], z (-65)  [err 3.40e-06 mm]
+     (   19.000,  -115.000) mm -> x (19)  [err 6.11e-07 mm], z (-115)  [err 4.17e-07 mm]
+     (   19.000,   -65.000) mm -> x (19)  [err 6.11e-07 mm], z (-65)  [err 3.40e-06 mm]
+     (   56.000,   -84.000) mm -> x (56)  [err 1.73e-06 mm], z (-84)  [err 1.13e-06 mm]
+     (   56.000,   264.000) mm -> x (56)  [err 1.73e-06 mm], z (264)  [err 1.43e-06 mm]
+     (   72.000,   -84.000) mm -> x (72)  [err 3.10e-06 mm], z (-84)  [err 1.13e-06 mm]
+     (   72.000,   206.000) mm -> x (72)  [err 3.10e-06 mm], z (206)  [err 2.38e-07 mm]
+     (   72.000,   258.000) mm -> x (72)  [err 3.10e-06 mm], z (258)  [err 1.36e-05 mm]
+     (   72.000,   264.000) mm -> x (72)  [err 3.10e-06 mm], z (264)  [err 1.43e-06 mm]
+   C12 GATE: PASS

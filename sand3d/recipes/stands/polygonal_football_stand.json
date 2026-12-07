@@ -1,0 +1,182 @@
+{
+  "schema": "c12-assembly-recipe/v1",
+  "workOrder": "WO-C12-016",
+  "name": "polygonal_football_stand",
+  "units": "mm exact; exported GLB metres",
+  "frame": "+Y up; yaw 0 faces +Z; yaw indices are exact 30-degree steps",
+  "parameters": {
+    "sides": 6,
+    "stockModulesOnly": true,
+    "interface": "declared straight chords plus triangular infill; no freeform curve claim"
+  },
+  "placements": [
+    {
+      "asset": "c12_bleacher_aisle_3x3",
+      "glb": "c12_bleacher_aisle_3x3.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "1500",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_bench_3x3",
+      "glb": "c12_bleacher_bench_3x3.glb",
+      "classification": "C12",
+      "role": "bench-seats",
+      "pose": {
+        "x": {
+          "a": "4500",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "750",
+          "k": 0
+        },
+        "yaw": 10
+      }
+    },
+    {
+      "asset": "c12_bleacher_bench_3x3",
+      "glb": "c12_bleacher_bench_3x3.glb",
+      "classification": "C12",
+      "role": "bench-seats",
+      "pose": {
+        "x": {
+          "a": "4500",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "-750",
+          "k": 0
+        },
+        "yaw": 8
+      }
+    },
+    {
+      "asset": "c12_bleacher_bench_3x3",
+      "glb": "c12_bleacher_bench_3x3.glb",
+      "classification": "C12",
+      "role": "bench-seats",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "-1500",
+          "k": 0
+        },
+        "yaw": 6
+      }
+    },
+    {
+      "asset": "c12_bleacher_bench_3x3",
+      "glb": "c12_bleacher_bench_3x3.glb",
+      "classification": "C12",
+      "role": "bench-seats",
+      "pose": {
+        "x": {
+          "a": "-4500",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "-750",
+          "k": 0
+        },
+        "yaw": 4
+      }
+    },
+    {
+      "asset": "c12_bleacher_bench_3x3",
+      "glb": "c12_bleacher_bench_3x3.glb",
+      "classification": "C12",
+      "role": "bench-seats",
+      "pose": {
+        "x": {
+          "a": "-4500",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "750",
+          "k": 0
+        },
+        "yaw": 2
+      }
+    },
+    {
+      "asset": "c12_bleacher_triangle_infill_3m",
+      "glb": "c12_bleacher_triangle_infill_3m.glb",
+      "classification": "C12",
+      "role": "triangle-infill",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+== ss_wall_glass (station_rooms, out ss_wall_glass_3x0.2x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     (-1500.000,   100.000) mm -> x (-1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]
+     (-1420.000,  -100.000) mm -> x (-1420)  [err 4.29e-05 mm], z (-100)  [err 1.49e-06 mm]
+     (-1420.000,   100.000) mm -> x (-1420)  [err 4.29e-05 mm], z (100)  [err 1.49e-06 mm]
+     (  -40.000,  -100.000) mm -> x (-40)  [err 8.94e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (  -40.000,   100.000) mm -> x (-40)  [err 8.94e-07 mm], z (100)  [err 1.49e-06 mm]
+     (   40.000,  -100.000) mm -> x (40)  [err 8.94e-07 mm], z (-100)  [err 1.49e-06 mm]
+     (   40.000,   100.000) mm -> x (40)  [err 8.94e-07 mm], z (100)  [err 1.49e-06 mm]
+     ( 1420.000,  -100.000) mm -> x (1420)  [err 4.29e-05 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1420.000,   100.000) mm -> x (1420)  [err 4.29e-05 mm], z (100)  [err 1.49e-06 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 0.00e+00 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1500.000,   100.000) mm -> x (1500)  [err 0.00e+00 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

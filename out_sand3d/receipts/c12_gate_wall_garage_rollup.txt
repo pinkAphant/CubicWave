@@ -1,0 +1,18 @@
+== wall_garage_rollup (industrial_street, out wall_garage_rollup_3x3.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000,  -100.000) mm -> x (-1500)  [err 5.96e-06 mm], z (-100)  [err 1.49e-06 mm]
+     (-1500.000,   100.000) mm -> x (-1500)  [err 5.96e-06 mm], z (100)  [err 1.49e-06 mm]
+     (-1200.000,  -100.000) mm -> x (-1200)  [err 5.96e-06 mm], z (-100)  [err 1.49e-06 mm]
+     (-1200.000,   100.000) mm -> x (-1200)  [err 5.96e-06 mm], z (100)  [err 1.49e-06 mm]
+     (-1190.000,    60.000) mm -> x (-1190)  [err 5.72e-05 mm], z (60)  [err 1.34e-06 mm]
+     (-1190.000,    88.000) mm -> x (-1190)  [err 5.72e-05 mm], z (88)  [err 4.77e-07 mm]
+     ( 1190.000,    60.000) mm -> x (1190)  [err 5.72e-05 mm], z (60)  [err 1.34e-06 mm]
+     ( 1190.000,    88.000) mm -> x (1190)  [err 5.72e-05 mm], z (88)  [err 4.77e-07 mm]
+     ( 1200.000,  -100.000) mm -> x (1200)  [err 5.96e-06 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1200.000,   100.000) mm -> x (1200)  [err 5.96e-06 mm], z (100)  [err 1.49e-06 mm]
+     ( 1500.000,  -100.000) mm -> x (1500)  [err 5.96e-06 mm], z (-100)  [err 1.49e-06 mm]
+     ( 1500.000,   100.000) mm -> x (1500)  [err 5.96e-06 mm], z (100)  [err 1.49e-06 mm]
+   C12 GATE: PASS

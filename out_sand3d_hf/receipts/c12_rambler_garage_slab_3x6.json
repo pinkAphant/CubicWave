@@ -1,0 +1,54 @@
+{
+  "id": "c12_rambler_garage_slab_3x6",
+  "prompt": "C12 3000x6000x200 mm single-bay residential garage floor slab seated at z=0: oil-flecked `concrete` (#858684) slab with subtle drainage chamfer toward front -Y door edge, 140 mm wide recessed steel-grated trench drain (`steel` #595e64) across y=-2400 mm, and a raised 150 mm tall `concrete` (#7a7c7a) tire-stop curb along the rear +Y wall edge.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "sidewalk_driveway_3x6",
+    "sidewalk_hill_slope_3x6"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_garage_slab_3x6.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_garage_slab_3x6.glb",
+  "glb_sha256": "6a4e52663b46b2d0d2ca18a864b816783533ab62f6c0df882faff1000abf223f",
+  "check": {
+    "world_dims_sorted_mm": [
+      200.0,
+      3000.0,
+      6000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      200.0,
+      6000.0
+    ],
+    "tris": 48,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_garage_slab_3x6.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 424,
+      "elapsed_sec": 8.61,
+      "tok_per_sec": 49.2,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: garage_slab & tire_stop_curb share coplanar outer plane (offset one face by >=4mm or trim cleanly); garage_slab & trench_drain share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['tire_stop_curb buried inside garage_slab', 'trench_drain buried inside garage_slab']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 442,
+      "elapsed_sec": 8.46,
+      "tok_per_sec": 52.2,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

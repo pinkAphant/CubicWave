@@ -1,0 +1,14 @@
+== prop_tool_cupboard (house_props, out prop_tool_cupboard.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -500.000,  -596.000) mm -> x (-500)  [err 0.00e+00 mm], z (-596)  [err 3.81e-06 mm]
+     ( -500.000,    -4.000) mm -> x (-500)  [err 0.00e+00 mm], z (-4)  [err 3.81e-06 mm]
+     ( -496.000,  -600.000) mm -> x (-496)  [err 8.11e-06 mm], z (-600)  [err 1.19e-05 mm]
+     ( -496.000,     0.000) mm -> x (-496)  [err 8.11e-06 mm], z (0)  [err 1.19e-05 mm]
+     (  496.000,  -600.000) mm -> x (496)  [err 8.11e-06 mm], z (-600)  [err 1.19e-05 mm]
+     (  496.000,     0.000) mm -> x (496)  [err 8.11e-06 mm], z (0)  [err 1.19e-05 mm]
+     (  500.000,  -596.000) mm -> x (500)  [err 0.00e+00 mm], z (-596)  [err 3.81e-06 mm]
+     (  500.000,    -4.000) mm -> x (500)  [err 0.00e+00 mm], z (-4)  [err 3.81e-06 mm]
+   C12 GATE: PASS

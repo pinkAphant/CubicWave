@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="820" viewBox="0 0 900 820">
+<rect width="100%" height="100%" fill="#f7f5ef"/>
+<text x="55" y="42" font-family="sans-serif" font-size="22" font-weight="700">c12_rci_loading_dock_6x3_medium</text>
+<text x="55" y="67" font-family="sans-serif" font-size="13">Schematic source axonometric · ground-floor furniture · not a GLB render</text>
+<polygon points="350.66,299.12 748.01,528.53 549.34,643.24 151.99,413.82" fill="#d8d4ca" stroke="#35434a" stroke-width="1"/>
+<polygon points="748.01,620.29 549.34,735.00 549.34,643.24 748.01,528.53" fill="#aaa69e" stroke="#35434a" stroke-width="1"/>
+<polygon points="151.99,505.59 549.34,735.00 549.34,643.24 151.99,413.82" fill="#bebaaf" stroke="#35434a" stroke-width="1"/>
+<polygon points="248.01,312.50 367.22,381.32 320.86,408.09 201.65,339.26" fill="#b78555" stroke="#35434a" stroke-width="1"/>
+<polygon points="367.22,450.15 320.86,476.91 320.86,408.09 367.22,381.32" fill="#725538" stroke="#35434a" stroke-width="1"/>
+<polygon points="201.65,408.09 320.86,476.91 320.86,408.09 201.65,339.26" fill="#586f68" stroke="#35434a" stroke-width="1"/>
+<polygon points="383.77,390.88 450.00,429.12 416.89,448.24 350.66,410.00" fill="#b78555" stroke="#35434a" stroke-width="1"/>
+<polygon points="450.00,520.88 416.89,540.00 416.89,448.24 450.00,429.12" fill="#725538" stroke="#35434a" stroke-width="1"/>
+<polygon points="350.66,501.76 416.89,540.00 416.89,448.24 350.66,410.00" fill="#586f68" stroke="#35434a" stroke-width="1"/>
+<polygon points="350.66,85.00 748.01,314.41 549.34,429.12 151.99,199.71" fill="none" stroke="#27363e" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="55" y="785" font-family="sans-serif" font-size="13">Dashed outline: exact roof interface. Doors, apertures, and upper floors are detailed in the plan and recipe.</text>
+</svg>

@@ -1,0 +1,5637 @@
+[
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -1800,
+              -4500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -2350.0,
+              -4600.0,
+              -1250.0,
+              -3400.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1100
+          },
+          {
+            "center_mm": [
+              1200,
+              -4500.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "display_window",
+            "kind": "window",
+            "sill_mm": 600,
+            "u_mm": 1200,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "center_mm": [
+              -3000.0,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1500.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -3000.0,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -1500.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              -1800,
+              4500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -2300.0,
+              3500.0,
+              -1300.0,
+              4600.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              4500.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "stock_window",
+            "kind": "window",
+            "sill_mm": 1200,
+            "u_mm": -1200,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "center_mm": [
+              3000.0,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -1500.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              3000.0,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1500.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "depth_mm": 750,
+        "height_mm": 180,
+        "kind": "awning",
+        "width_mm": 4800
+      },
+      {
+        "height_mm": 500,
+        "kind": "sign",
+        "width_mm": 3600
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          1500,
+          -2500,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          600.0,
+          -2800.0,
+          2400.0,
+          -2200.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -750.0,
+          -425.0,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_2",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          -1350.0,
+          -600.0,
+          -150.0,
+          -250.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_shop_6x9_light",
+    "partitions": [],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -2250.0,
+          -4500.0,
+          -1350.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -2250.0,
+          0,
+          -1350.0,
+          4500.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_shop_6x9",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 500
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        6000,
+        9000
+      ],
+      "yaw": 0,
+      "z_mm": 2800
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "shop_6x9",
+    "size_mm": [
+      6000,
+      9000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#shop_6x9",
+    "stairs": [],
+    "storey_height_mm": 2800,
+    "storeys": 1,
+    "variant": "light",
+    "vehicle_routes": [],
+    "wall_height_mm": 2600,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -1800,
+              -4500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -2350.0,
+              -4600.0,
+              -1250.0,
+              -3400.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1100
+          },
+          {
+            "center_mm": [
+              1200,
+              -4500.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "display_window",
+            "kind": "window",
+            "sill_mm": 600,
+            "u_mm": 1200,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "center_mm": [
+              -3000.0,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1500.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -3000.0,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -1500.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              -1800,
+              4500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -2300.0,
+              3500.0,
+              -1300.0,
+              4600.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              4500.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "stock_window",
+            "kind": "window",
+            "sill_mm": 1200,
+            "u_mm": -1200,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "center_mm": [
+              3000.0,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -1500.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              3000.0,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1500.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "depth_mm": 750,
+        "height_mm": 180,
+        "kind": "awning",
+        "width_mm": 4800
+      },
+      {
+        "height_mm": 500,
+        "kind": "sign",
+        "width_mm": 3600
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          1500,
+          -2500,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          600.0,
+          -2800.0,
+          2400.0,
+          -2200.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          1800,
+          3400,
+          200
+        ],
+        "floor": 0,
+        "id": "cabinet_2",
+        "kind": "cabinet",
+        "loot": true,
+        "plan_size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "rect_mm": [
+          1300.0,
+          3150.0,
+          2300.0,
+          3650.0
+        ],
+        "size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -750.0,
+          -425.0,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_3",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          -1350.0,
+          -600.0,
+          -150.0,
+          -250.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2200,
+          500,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_4",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          1600.0,
+          325.0,
+          2800.0,
+          675.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_shop_6x9_medium",
+    "partitions": [
+      {
+        "at_mm": 2000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "stock_partition",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              -1800,
+              2000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "stock_door",
+            "keep_clear_mm": [
+              -2300.0,
+              1900.0,
+              -1300.0,
+              3000.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1000
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -2250.0,
+          -4500.0,
+          -1350.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -2250.0,
+          0,
+          -1350.0,
+          4500.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_shop_6x9",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 500
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        6000,
+        9000
+      ],
+      "yaw": 0,
+      "z_mm": 3000
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "shop_6x9",
+    "size_mm": [
+      6000,
+      9000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#shop_6x9",
+    "stairs": [],
+    "storey_height_mm": 3000,
+    "storeys": 1,
+    "variant": "medium",
+    "vehicle_routes": [],
+    "wall_height_mm": 2800,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -1800,
+              -4500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -2350.0,
+              -4600.0,
+              -1250.0,
+              -3400.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1100
+          },
+          {
+            "center_mm": [
+              1200,
+              -4500.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "display_window",
+            "kind": "window",
+            "sill_mm": 600,
+            "u_mm": 1200,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "center_mm": [
+              -3000.0,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1500.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -3000.0,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -1500.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              -1800,
+              4500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -2300.0,
+              3500.0,
+              -1300.0,
+              4600.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              4500.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "stock_window",
+            "kind": "window",
+            "sill_mm": 1200,
+            "u_mm": -1200,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "center_mm": [
+              3000.0,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -1500.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              3000.0,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1500.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "depth_mm": 750,
+        "height_mm": 180,
+        "kind": "awning",
+        "width_mm": 4800
+      },
+      {
+        "height_mm": 500,
+        "kind": "sign",
+        "width_mm": 3600
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          1500,
+          -2500,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          600.0,
+          -2800.0,
+          2400.0,
+          -2200.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          1800,
+          3400,
+          200
+        ],
+        "floor": 0,
+        "id": "cabinet_2",
+        "kind": "cabinet",
+        "loot": true,
+        "plan_size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "rect_mm": [
+          1300.0,
+          3150.0,
+          2300.0,
+          3650.0
+        ],
+        "size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -750.0,
+          -425.0,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_3",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          -1350.0,
+          -600.0,
+          -150.0,
+          -250.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2200,
+          500,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_4",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          1600.0,
+          325.0,
+          2800.0,
+          675.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -800.0,
+          3450.0,
+          200
+        ],
+        "floor": 0,
+        "id": "crate_5",
+        "kind": "crate",
+        "loot": true,
+        "plan_size_mm": [
+          600,
+          600,
+          600
+        ],
+        "rect_mm": [
+          -1100.0,
+          3150.0,
+          -500.0,
+          3750.0
+        ],
+        "size_mm": [
+          600,
+          600,
+          600
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_shop_6x9_dense",
+    "partitions": [
+      {
+        "at_mm": 2000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "stock_partition",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              -1800,
+              2000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "stock_door",
+            "keep_clear_mm": [
+              -2300.0,
+              1900.0,
+              -1300.0,
+              3000.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1000
+          }
+        ],
+        "thickness_mm": 100
+      },
+      {
+        "at_mm": 500,
+        "axis": "y",
+        "center_mm": -1500,
+        "floor": 0,
+        "id": "checkout_screen",
+        "length_mm": 2500,
+        "openings": [
+          {
+            "center_mm": [
+              500,
+              -1500
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "checkout_opening",
+            "keep_clear_mm": [
+              -500.0,
+              -2000.0,
+              600.0,
+              -1000.0
+            ],
+            "kind": "open",
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1000
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -2250.0,
+          -4500.0,
+          -1350.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -2250.0,
+          0,
+          -1350.0,
+          4500.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_shop_6x9",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 500
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        6000,
+        9000
+      ],
+      "yaw": 0,
+      "z_mm": 3200
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "shop_6x9",
+    "size_mm": [
+      6000,
+      9000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#shop_6x9",
+    "stairs": [],
+    "storey_height_mm": 3200,
+    "storeys": 1,
+    "variant": "dense",
+    "vehicle_routes": [],
+    "wall_height_mm": 3000,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -3000,
+              -6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -3600.0,
+              -6100.0,
+              -2400.0,
+              -4800.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -3000,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              0,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1500,
+            "id": "front_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 0,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              3200,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1500,
+            "id": "front_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 3200,
+            "width_mm": 1800
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              -4500.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -4500.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -4500.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              3000,
+              6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              2500.0,
+              5000.0,
+              3500.0,
+              6100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -3000,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              -1500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "kitchen_window",
+            "kind": "window",
+            "sill_mm": 1200,
+            "u_mm": 1500,
+            "width_mm": 1800
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              4500.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              4500.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              4500.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "depth_mm": 900,
+        "height_mm": 200,
+        "kind": "awning",
+        "width_mm": 7200
+      },
+      {
+        "height_mm": 650,
+        "kind": "sign",
+        "width_mm": 5400
+      },
+      {
+        "at_mm": [
+          2500,
+          3000
+        ],
+        "kind": "hvac",
+        "size_mm": [
+          2400,
+          1800,
+          900
+        ]
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          -1450.0,
+          -3500.0,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_1",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          -2350.0,
+          -4100.0,
+          -550.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          550.0,
+          -3500.0,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_2",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          -350.0,
+          -4100.0,
+          1450.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2500,
+          -3500,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_3",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          1600.0,
+          -4100.0,
+          3400.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_diner_9x12_light",
+    "partitions": [],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -3450.0,
+          -6000.0,
+          -2550.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          2550.0,
+          0,
+          3450.0,
+          6000.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_diner_9x12",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 550
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        9000,
+        12000
+      ],
+      "yaw": 0,
+      "z_mm": 2800
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "diner_9x12",
+    "size_mm": [
+      9000,
+      12000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#diner_9x12",
+    "stairs": [],
+    "storey_height_mm": 2800,
+    "storeys": 1,
+    "variant": "light",
+    "vehicle_routes": [],
+    "wall_height_mm": 2600,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -3000,
+              -6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -3600.0,
+              -6100.0,
+              -2400.0,
+              -4800.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -3000,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              0,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1500,
+            "id": "front_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 0,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              3200,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1500,
+            "id": "front_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 3200,
+            "width_mm": 1800
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              -4500.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -4500.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -4500.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              3000,
+              6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              2500.0,
+              5000.0,
+              3500.0,
+              6100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -3000,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              -1500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "kitchen_window",
+            "kind": "window",
+            "sill_mm": 1200,
+            "u_mm": 1500,
+            "width_mm": 1800
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              4500.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              4500.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              4500.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "depth_mm": 900,
+        "height_mm": 200,
+        "kind": "awning",
+        "width_mm": 7200
+      },
+      {
+        "height_mm": 650,
+        "kind": "sign",
+        "width_mm": 5400
+      },
+      {
+        "at_mm": [
+          2500,
+          3000
+        ],
+        "kind": "hvac",
+        "size_mm": [
+          2400,
+          1800,
+          900
+        ]
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          -1450.0,
+          -3500.0,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_1",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          -2350.0,
+          -4100.0,
+          -550.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          550.0,
+          -3500.0,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_2",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          -350.0,
+          -4100.0,
+          1450.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2500,
+          -3500,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_3",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          1600.0,
+          -4100.0,
+          3400.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          0,
+          1800,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_4",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          -900.0,
+          1500.0,
+          900.0,
+          2100.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -3000,
+          4800,
+          200
+        ],
+        "floor": 0,
+        "id": "cabinet_5",
+        "kind": "cabinet",
+        "loot": true,
+        "plan_size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "rect_mm": [
+          -3500.0,
+          4550.0,
+          -2500.0,
+          5050.0
+        ],
+        "size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_diner_9x12_medium",
+    "partitions": [
+      {
+        "at_mm": 3000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "kitchen_partition",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              3000,
+              3000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "kitchen_door",
+            "keep_clear_mm": [
+              2500.0,
+              2900.0,
+              3500.0,
+              4000.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 3000,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              0,
+              3000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 1200,
+            "id": "counter_pass",
+            "keep_clear_mm": [
+              -1200.0,
+              2900.0,
+              1200.0,
+              5400.0
+            ],
+            "kind": "open",
+            "sill_mm": 900,
+            "u_mm": 0,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -3450.0,
+          -6000.0,
+          -2550.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          2550.0,
+          0,
+          3450.0,
+          6000.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_diner_9x12",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 550
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        9000,
+        12000
+      ],
+      "yaw": 0,
+      "z_mm": 3000
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "diner_9x12",
+    "size_mm": [
+      9000,
+      12000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#diner_9x12",
+    "stairs": [],
+    "storey_height_mm": 3000,
+    "storeys": 1,
+    "variant": "medium",
+    "vehicle_routes": [],
+    "wall_height_mm": 2800,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -3000,
+              -6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -3600.0,
+              -6100.0,
+              -2400.0,
+              -4800.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -3000,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              0,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1500,
+            "id": "front_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 0,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              3200,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1500,
+            "id": "front_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 3200,
+            "width_mm": 1800
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              -4500.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -4500.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -4500.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              3000,
+              6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              2500.0,
+              5000.0,
+              3500.0,
+              6100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -3000,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              -1500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "kitchen_window",
+            "kind": "window",
+            "sill_mm": 1200,
+            "u_mm": 1500,
+            "width_mm": 1800
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              4500.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              4500.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              4500.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "depth_mm": 900,
+        "height_mm": 200,
+        "kind": "awning",
+        "width_mm": 7200
+      },
+      {
+        "height_mm": 650,
+        "kind": "sign",
+        "width_mm": 5400
+      },
+      {
+        "at_mm": [
+          2500,
+          3000
+        ],
+        "kind": "hvac",
+        "size_mm": [
+          2400,
+          1800,
+          900
+        ]
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          -1450.0,
+          -3500.0,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_1",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          -2350.0,
+          -4100.0,
+          -550.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          550.0,
+          -3500.0,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_2",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          -350.0,
+          -4100.0,
+          1450.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2500,
+          -3500,
+          200
+        ],
+        "floor": 0,
+        "id": "booth_3",
+        "kind": "booth",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "rect_mm": [
+          1600.0,
+          -4100.0,
+          3400.0,
+          -2900.0
+        ],
+        "size_mm": [
+          1800,
+          1200,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          0,
+          1800,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_4",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          -900.0,
+          1500.0,
+          900.0,
+          2100.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2500.0,
+          -475.0,
+          200
+        ],
+        "floor": 0,
+        "id": "table_5",
+        "kind": "table",
+        "loot": false,
+        "plan_size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "rect_mm": [
+          1900.0,
+          -850.0,
+          3100.0,
+          -100.0
+        ],
+        "size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -3000,
+          4800,
+          200
+        ],
+        "floor": 0,
+        "id": "cabinet_6",
+        "kind": "cabinet",
+        "loot": true,
+        "plan_size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "rect_mm": [
+          -3500.0,
+          4550.0,
+          -2500.0,
+          5050.0
+        ],
+        "size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2200.0,
+          4700.0,
+          200
+        ],
+        "floor": 0,
+        "id": "crate_7",
+        "kind": "crate",
+        "loot": true,
+        "plan_size_mm": [
+          600,
+          600,
+          600
+        ],
+        "rect_mm": [
+          1900.0,
+          4400.0,
+          2500.0,
+          5000.0
+        ],
+        "size_mm": [
+          600,
+          600,
+          600
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_diner_9x12_dense",
+    "partitions": [
+      {
+        "at_mm": 3000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "kitchen_partition",
+        "length_mm": 9000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              3000,
+              3000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "kitchen_door",
+            "keep_clear_mm": [
+              2500.0,
+              2900.0,
+              3500.0,
+              4000.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 3000,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              0,
+              3000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 1200,
+            "id": "counter_pass",
+            "keep_clear_mm": [
+              -1200.0,
+              2900.0,
+              1200.0,
+              5400.0
+            ],
+            "kind": "open",
+            "sill_mm": 900,
+            "u_mm": 0,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 100
+      },
+      {
+        "at_mm": -1500,
+        "axis": "y",
+        "center_mm": 4500,
+        "floor": 0,
+        "id": "pantry_divider",
+        "length_mm": 2800,
+        "openings": [
+          {
+            "center_mm": [
+              -1500,
+              4500
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "pantry_opening",
+            "keep_clear_mm": [
+              -2500.0,
+              4000.0,
+              -1400.0,
+              5000.0
+            ],
+            "kind": "open",
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1000
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -3450.0,
+          -6000.0,
+          -2550.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          2550.0,
+          0,
+          3450.0,
+          6000.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_diner_9x12",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 550
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        9000,
+        12000
+      ],
+      "yaw": 0,
+      "z_mm": 3200
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "diner_9x12",
+    "size_mm": [
+      9000,
+      12000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#diner_9x12",
+    "stairs": [],
+    "storey_height_mm": 3200,
+    "storeys": 1,
+    "variant": "dense",
+    "vehicle_routes": [],
+    "wall_height_mm": 3000,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -4500,
+              -6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -5100.0,
+              -6100.0,
+              -3900.0,
+              -4800.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -4500,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              0,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "front_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 0,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              4500,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "front_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 4500,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              -6000.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -6000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -6000.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              0,
+              6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -550.0,
+              4900.0,
+              550.0,
+              6100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          },
+          {
+            "center_mm": [
+              4500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "rear_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": -4500,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              -4500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "rear_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 4500,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              6000.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              6000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              6000.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "at_mm": [
+          3000,
+          3000
+        ],
+        "kind": "hvac",
+        "size_mm": [
+          3000,
+          1800,
+          1000
+        ]
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          -2950.0,
+          -3050.0,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          -3850.0,
+          -3350.0,
+          -2050.0,
+          -2750.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          0,
+          -3000,
+          200
+        ],
+        "floor": 0,
+        "id": "desk_2",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          -700.0,
+          -3350.0,
+          700.0,
+          -2650.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          3500,
+          -3000,
+          200
+        ],
+        "floor": 0,
+        "id": "desk_3",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          2800.0,
+          -3350.0,
+          4200.0,
+          -2650.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_office_floor_12x12_light",
+    "partitions": [],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -4950.0,
+          -6000.0,
+          -4050.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -450.0,
+          0,
+          450.0,
+          6000.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_office_floor_12x12",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 600
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        12000,
+        12000
+      ],
+      "yaw": 0,
+      "z_mm": 2800
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "office_floor_12x12",
+    "size_mm": [
+      12000,
+      12000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#office_floor_12x12",
+    "stairs": [],
+    "storey_height_mm": 2800,
+    "storeys": 1,
+    "variant": "light",
+    "vehicle_routes": [],
+    "wall_height_mm": 2600,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -4500,
+              -6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -5100.0,
+              -6100.0,
+              -3900.0,
+              -4800.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -4500,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              0,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "front_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 0,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              4500,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "front_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 4500,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              -6000.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -6000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -6000.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              0,
+              6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -550.0,
+              4900.0,
+              550.0,
+              6100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          },
+          {
+            "center_mm": [
+              4500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "rear_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": -4500,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              -4500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "rear_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 4500,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              6000.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              6000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              6000.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "at_mm": [
+          3000,
+          3000
+        ],
+        "kind": "hvac",
+        "size_mm": [
+          3000,
+          1800,
+          1000
+        ]
+      }
+    ],
+    "floor_openings": [
+      {
+        "capped": false,
+        "floor": 1,
+        "id": "opening_stair_0_to_1",
+        "kind": "stair",
+        "rect_mm": [
+          -2100.0,
+          -4500,
+          -900.0,
+          250
+        ]
+      }
+    ],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          -2950.0,
+          -4800.0,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          -3850.0,
+          -5100.0,
+          -2050.0,
+          -4500.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          0,
+          -3000,
+          200
+        ],
+        "floor": 0,
+        "id": "desk_2",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          -700.0,
+          -3350.0,
+          700.0,
+          -2650.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          3500,
+          -3000,
+          200
+        ],
+        "floor": 0,
+        "id": "desk_3",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          2800.0,
+          -3350.0,
+          4200.0,
+          -2650.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          4000,
+          4200,
+          200
+        ],
+        "floor": 0,
+        "id": "table_5",
+        "kind": "table",
+        "loot": false,
+        "plan_size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "rect_mm": [
+          3400.0,
+          3825.0,
+          4600.0,
+          4575.0
+        ],
+        "size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          4200,
+          -4200,
+          3200
+        ],
+        "floor": 1,
+        "id": "desk_4",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          3500.0,
+          -4550.0,
+          4900.0,
+          -3850.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          4200,
+          4200,
+          3200
+        ],
+        "floor": 1,
+        "id": "table_6",
+        "kind": "table",
+        "loot": false,
+        "plan_size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "rect_mm": [
+          3600.0,
+          3825.0,
+          4800.0,
+          4575.0
+        ],
+        "size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_office_floor_12x12_medium",
+    "partitions": [
+      {
+        "at_mm": 1000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "office_spine",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              -4500,
+              1000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "reception_door",
+            "keep_clear_mm": [
+              -5050.0,
+              900.0,
+              -3950.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -4500,
+            "width_mm": 1100
+          },
+          {
+            "access": "interior",
+            "center_mm": [
+              -1500,
+              1000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "core_door",
+            "keep_clear_mm": [
+              -2050.0,
+              900.0,
+              -950.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1500,
+            "width_mm": 1100
+          },
+          {
+            "access": "interior",
+            "center_mm": [
+              0,
+              1000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "service_corridor_door",
+            "keep_clear_mm": [
+              -550.0,
+              900.0,
+              550.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          }
+        ],
+        "thickness_mm": 100
+      },
+      {
+        "at_mm": 1000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 1,
+        "id": "upper_office_spine",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              -1500,
+              1000
+            ],
+            "floors": [
+              1
+            ],
+            "height_mm": 2100,
+            "id": "upper_core_door",
+            "keep_clear_mm": [
+              -2050.0,
+              900.0,
+              -950.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1500,
+            "width_mm": 1100
+          },
+          {
+            "access": "interior",
+            "center_mm": [
+              0,
+              1000
+            ],
+            "floors": [
+              1
+            ],
+            "height_mm": 2100,
+            "id": "upper_service_door",
+            "keep_clear_mm": [
+              -550.0,
+              900.0,
+              550.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -4950.0,
+          -6000.0,
+          -4050.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -450.0,
+          0,
+          450.0,
+          6000.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_office_floor_12x12",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 600
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        12000,
+        12000
+      ],
+      "yaw": 0,
+      "z_mm": 6000
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "office_floor_12x12",
+    "size_mm": [
+      12000,
+      12000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#office_floor_12x12",
+    "stairs": [
+      {
+        "base_z_mm": 200,
+        "direction": "y+",
+        "floor": 0,
+        "going_mm": 250,
+        "id": "stair_0_to_1",
+        "landing_rect_mm": [
+          -2100.0,
+          -1000,
+          -900.0,
+          250
+        ],
+        "rect_mm": [
+          -2100.0,
+          -4500,
+          -900.0,
+          -750
+        ],
+        "rise_mm": 200,
+        "risers": 15,
+        "start_mm": [
+          -1500,
+          -4500
+        ],
+        "target_floor": 1,
+        "width_mm": 1200
+      }
+    ],
+    "storey_height_mm": 3000,
+    "storeys": 2,
+    "variant": "medium",
+    "vehicle_routes": [],
+    "wall_height_mm": 2800,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -4500,
+              -6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -5100.0,
+              -6100.0,
+              -3900.0,
+              -4800.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -4500,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              0,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "front_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 0,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              4500,
+              -6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "front_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 4500,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              -6000.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -6000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              -6000.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              0,
+              6000.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2200,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -550.0,
+              4900.0,
+              550.0,
+              6100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          },
+          {
+            "center_mm": [
+              4500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "rear_window_a",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": -4500,
+            "width_mm": 2400
+          },
+          {
+            "center_mm": [
+              -4500,
+              6000.0
+            ],
+            "floors": "all",
+            "height_mm": 1600,
+            "id": "rear_window_b",
+            "kind": "window",
+            "sill_mm": 700,
+            "u_mm": 4500,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "center_mm": [
+              6000.0,
+              -3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -3000.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              6000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_2",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 1200
+          },
+          {
+            "center_mm": [
+              6000.0,
+              3000.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_3",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 3000.0,
+            "width_mm": 1200
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "at_mm": [
+          3000,
+          3000
+        ],
+        "kind": "hvac",
+        "size_mm": [
+          3000,
+          1800,
+          1000
+        ]
+      }
+    ],
+    "floor_openings": [
+      {
+        "capped": false,
+        "floor": 1,
+        "id": "opening_stair_0_to_1",
+        "kind": "stair",
+        "rect_mm": [
+          -2100.0,
+          -4500,
+          -900.0,
+          500
+        ]
+      },
+      {
+        "capped": false,
+        "floor": 2,
+        "id": "opening_stair_1_to_2",
+        "kind": "stair",
+        "rect_mm": [
+          -2100.0,
+          -4500,
+          -900.0,
+          500
+        ]
+      }
+    ],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          -2950.0,
+          -4800.0,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          -3850.0,
+          -5100.0,
+          -2050.0,
+          -4500.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          0,
+          -3000,
+          200
+        ],
+        "floor": 0,
+        "id": "desk_2",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          -700.0,
+          -3350.0,
+          700.0,
+          -2650.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          3500,
+          -3000,
+          200
+        ],
+        "floor": 0,
+        "id": "desk_3",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          2800.0,
+          -3350.0,
+          4200.0,
+          -2650.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          4000,
+          4200,
+          200
+        ],
+        "floor": 0,
+        "id": "table_6",
+        "kind": "table",
+        "loot": false,
+        "plan_size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "rect_mm": [
+          3400.0,
+          3825.0,
+          4600.0,
+          4575.0
+        ],
+        "size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -4500,
+          4200,
+          200
+        ],
+        "floor": 0,
+        "id": "cabinet_8",
+        "kind": "cabinet",
+        "loot": true,
+        "plan_size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "rect_mm": [
+          -5000.0,
+          3950.0,
+          -4000.0,
+          4450.0
+        ],
+        "size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          4200,
+          -4200,
+          3400
+        ],
+        "floor": 1,
+        "id": "desk_4",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          3500.0,
+          -4550.0,
+          4900.0,
+          -3850.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          4200,
+          4200,
+          3400
+        ],
+        "floor": 1,
+        "id": "table_7",
+        "kind": "table",
+        "loot": false,
+        "plan_size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "rect_mm": [
+          3600.0,
+          3825.0,
+          4800.0,
+          4575.0
+        ],
+        "size_mm": [
+          1200,
+          750,
+          750
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          4200,
+          -4200,
+          6600
+        ],
+        "floor": 2,
+        "id": "desk_5",
+        "kind": "desk",
+        "loot": false,
+        "plan_size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "rect_mm": [
+          3500.0,
+          -4550.0,
+          4900.0,
+          -3850.0
+        ],
+        "size_mm": [
+          1400,
+          700,
+          750
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_office_floor_12x12_dense",
+    "partitions": [
+      {
+        "at_mm": 1000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "office_spine",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              -4500,
+              1000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "reception_door",
+            "keep_clear_mm": [
+              -5050.0,
+              900.0,
+              -3950.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -4500,
+            "width_mm": 1100
+          },
+          {
+            "access": "interior",
+            "center_mm": [
+              -1500,
+              1000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "core_door",
+            "keep_clear_mm": [
+              -2050.0,
+              900.0,
+              -950.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1500,
+            "width_mm": 1100
+          },
+          {
+            "access": "interior",
+            "center_mm": [
+              0,
+              1000
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "service_corridor_door",
+            "keep_clear_mm": [
+              -550.0,
+              900.0,
+              550.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          }
+        ],
+        "thickness_mm": 100
+      },
+      {
+        "at_mm": 1000,
+        "axis": "x",
+        "center_mm": 0,
+        "floor": 1,
+        "id": "upper_office_spine",
+        "length_mm": 12000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              -1500,
+              1000
+            ],
+            "floors": [
+              1
+            ],
+            "height_mm": 2100,
+            "id": "upper_core_door",
+            "keep_clear_mm": [
+              -2050.0,
+              900.0,
+              -950.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1500,
+            "width_mm": 1100
+          },
+          {
+            "access": "interior",
+            "center_mm": [
+              0,
+              1000
+            ],
+            "floors": [
+              1
+            ],
+            "height_mm": 2100,
+            "id": "upper_service_door",
+            "keep_clear_mm": [
+              -550.0,
+              900.0,
+              550.0,
+              2100.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          }
+        ],
+        "thickness_mm": 100
+      },
+      {
+        "at_mm": 1500,
+        "axis": "y",
+        "center_mm": 4500,
+        "floor": 0,
+        "id": "meeting_room_divider",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              1500,
+              4500
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "meeting_room_door",
+            "keep_clear_mm": [
+              400.0,
+              3950.0,
+              1600.0,
+              5050.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1100
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -4950.0,
+          -6000.0,
+          -4050.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -450.0,
+          0,
+          450.0,
+          6000.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_office_floor_12x12",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 600
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        12000,
+        12000
+      ],
+      "yaw": 0,
+      "z_mm": 9600
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "office_floor_12x12",
+    "size_mm": [
+      12000,
+      12000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#office_floor_12x12",
+    "stairs": [
+      {
+        "base_z_mm": 200,
+        "direction": "y+",
+        "floor": 0,
+        "going_mm": 250,
+        "id": "stair_0_to_1",
+        "landing_rect_mm": [
+          -2100.0,
+          -750,
+          -900.0,
+          500
+        ],
+        "rect_mm": [
+          -2100.0,
+          -4500,
+          -900.0,
+          -500
+        ],
+        "rise_mm": 200,
+        "risers": 16,
+        "start_mm": [
+          -1500,
+          -4500
+        ],
+        "target_floor": 1,
+        "width_mm": 1200
+      },
+      {
+        "base_z_mm": 3400,
+        "direction": "y+",
+        "floor": 1,
+        "going_mm": 250,
+        "id": "stair_1_to_2",
+        "landing_rect_mm": [
+          -2100.0,
+          -750,
+          -900.0,
+          500
+        ],
+        "rect_mm": [
+          -2100.0,
+          -4500,
+          -900.0,
+          -500
+        ],
+        "rise_mm": 200,
+        "risers": 16,
+        "start_mm": [
+          -1500,
+          -4500
+        ],
+        "target_floor": 2,
+        "width_mm": 1200
+      }
+    ],
+    "storey_height_mm": 3200,
+    "storeys": 3,
+    "variant": "dense",
+    "vehicle_routes": [],
+    "wall_height_mm": 3000,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -1800,
+              -1500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -2300.0,
+              -1600.0,
+              -1300.0,
+              -500.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "service_window",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1200,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "center_mm": [
+              -3000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 900.0
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              -1800,
+              1500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -2300.0,
+              500.0,
+              -1300.0,
+              1600.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "rear_window",
+            "kind": "window",
+            "sill_mm": 1100,
+            "u_mm": -1200,
+            "width_mm": 1500
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "center_mm": [
+              3000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 900.0
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "height_mm": 450,
+        "kind": "sign",
+        "width_mm": 4200
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          1700,
+          -700,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          800.0,
+          -1000.0,
+          2600.0,
+          -400.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -750.0,
+          325.0,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_2",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          -1350.0,
+          150.0,
+          -150.0,
+          500.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_service_frontage_6x3_light",
+    "partitions": [],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -2250.0,
+          -1500.0,
+          -1350.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -2250.0,
+          0,
+          -1350.0,
+          1500.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_service_frontage_6x3",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 400
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        6000,
+        3000
+      ],
+      "yaw": 0,
+      "z_mm": 2800
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "service_frontage_6x3",
+    "size_mm": [
+      6000,
+      3000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#service_frontage_6x3",
+    "stairs": [],
+    "storey_height_mm": 2800,
+    "storeys": 1,
+    "variant": "light",
+    "vehicle_routes": [],
+    "wall_height_mm": 2600,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -1800,
+              -1500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -2300.0,
+              -1600.0,
+              -1300.0,
+              -500.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "service_window",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1200,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "center_mm": [
+              -3000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 900.0
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              -1800,
+              1500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -2300.0,
+              500.0,
+              -1300.0,
+              1600.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "rear_window",
+            "kind": "window",
+            "sill_mm": 1100,
+            "u_mm": -1200,
+            "width_mm": 1500
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "center_mm": [
+              3000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 900.0
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "height_mm": 450,
+        "kind": "sign",
+        "width_mm": 4200
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          1700,
+          -700,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          800.0,
+          -1000.0,
+          2600.0,
+          -400.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2200,
+          700,
+          200
+        ],
+        "floor": 0,
+        "id": "cabinet_2",
+        "kind": "cabinet",
+        "loot": true,
+        "plan_size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "rect_mm": [
+          1700.0,
+          450.0,
+          2700.0,
+          950.0
+        ],
+        "size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -500.0,
+          825.0,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_3",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          -1100.0,
+          650.0,
+          100.0,
+          1000.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_service_frontage_6x3_medium",
+    "partitions": [
+      {
+        "at_mm": 500,
+        "axis": "y",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "service_divider",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              500,
+              0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "service_inner_door",
+            "keep_clear_mm": [
+              -500.0,
+              -500.0,
+              600.0,
+              500.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1000
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -2250.0,
+          -1500.0,
+          -1350.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -2250.0,
+          0,
+          -1350.0,
+          1500.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_service_frontage_6x3",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 400
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        6000,
+        3000
+      ],
+      "yaw": 0,
+      "z_mm": 3000
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "service_frontage_6x3",
+    "size_mm": [
+      6000,
+      3000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#service_frontage_6x3",
+    "stairs": [],
+    "storey_height_mm": 3000,
+    "storeys": 1,
+    "variant": "medium",
+    "vehicle_routes": [],
+    "wall_height_mm": 2800,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  },
+  {
+    "exterior": {
+      "front": {
+        "edge": "front",
+        "id": "front_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "front",
+            "center_mm": [
+              -1800,
+              -1500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "front_door",
+            "keep_clear_mm": [
+              -2300.0,
+              -1600.0,
+              -1300.0,
+              -500.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": -1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              -1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "service_window",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 1200,
+            "width_mm": 2400
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "left": {
+        "edge": "left",
+        "id": "left_wall",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "center_mm": [
+              -3000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "left_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": -0.0,
+            "width_mm": 900.0
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "rear": {
+        "edge": "rear",
+        "id": "rear_wall",
+        "length_mm": 6000,
+        "openings": [
+          {
+            "access": "service",
+            "center_mm": [
+              -1800,
+              1500.0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "rear_service_door",
+            "keep_clear_mm": [
+              -2300.0,
+              500.0,
+              -1300.0,
+              1600.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 1800,
+            "width_mm": 1000
+          },
+          {
+            "center_mm": [
+              1200,
+              1500.0
+            ],
+            "floors": "all",
+            "height_mm": 1000,
+            "id": "rear_window",
+            "kind": "window",
+            "sill_mm": 1100,
+            "u_mm": -1200,
+            "width_mm": 1500
+          }
+        ],
+        "thickness_mm": 150
+      },
+      "right": {
+        "edge": "right",
+        "id": "right_wall",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "center_mm": [
+              3000.0,
+              0.0
+            ],
+            "floors": "all",
+            "height_mm": 1200,
+            "id": "right_window_1",
+            "kind": "window",
+            "sill_mm": 900,
+            "u_mm": 0.0,
+            "width_mm": 900.0
+          }
+        ],
+        "thickness_mm": 150
+      }
+    },
+    "features": [
+      {
+        "height_mm": 450,
+        "kind": "sign",
+        "width_mm": 4200
+      }
+    ],
+    "floor_openings": [],
+    "foundation_height_mm": 200,
+    "furniture": [
+      {
+        "at_mm": [
+          1700,
+          -700,
+          200
+        ],
+        "floor": 0,
+        "id": "counter_1",
+        "kind": "counter",
+        "loot": false,
+        "plan_size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "rect_mm": [
+          800.0,
+          -1000.0,
+          2600.0,
+          -400.0
+        ],
+        "size_mm": [
+          1800,
+          600,
+          900
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          2150.0,
+          150.0,
+          200
+        ],
+        "floor": 0,
+        "id": "cabinet_2",
+        "kind": "cabinet",
+        "loot": true,
+        "plan_size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "rect_mm": [
+          1650.0,
+          -100.0,
+          2650.0,
+          400.0
+        ],
+        "size_mm": [
+          1000,
+          500,
+          1200
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -500.0,
+          825.0,
+          200
+        ],
+        "floor": 0,
+        "id": "shelf_3",
+        "kind": "shelf",
+        "loot": true,
+        "plan_size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "rect_mm": [
+          -1100.0,
+          650.0,
+          100.0,
+          1000.0
+        ],
+        "size_mm": [
+          1200,
+          350,
+          1800
+        ],
+        "yaw": 0
+      },
+      {
+        "at_mm": [
+          -50.0,
+          -800.0,
+          200
+        ],
+        "floor": 0,
+        "id": "crate_4",
+        "kind": "crate",
+        "loot": true,
+        "plan_size_mm": [
+          600,
+          600,
+          600
+        ],
+        "rect_mm": [
+          -350.0,
+          -1100.0,
+          250.0,
+          -500.0
+        ],
+        "size_mm": [
+          600,
+          600,
+          600
+        ],
+        "yaw": 0
+      }
+    ],
+    "id": "c12_rci_service_frontage_6x3_dense",
+    "partitions": [
+      {
+        "at_mm": 500,
+        "axis": "y",
+        "center_mm": 0,
+        "floor": 0,
+        "id": "service_divider",
+        "length_mm": 3000,
+        "openings": [
+          {
+            "access": "interior",
+            "center_mm": [
+              500,
+              0
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 2100,
+            "id": "service_inner_door",
+            "keep_clear_mm": [
+              -500.0,
+              -500.0,
+              600.0,
+              500.0
+            ],
+            "kind": "door",
+            "leaf": {
+              "axis": "Z",
+              "hinge": "left",
+              "kind": "revolute",
+              "range_mm_or_deg": [
+                0,
+                95
+              ]
+            },
+            "sill_mm": 0,
+            "u_mm": 0,
+            "width_mm": 1000
+          }
+        ],
+        "thickness_mm": 100
+      },
+      {
+        "at_mm": 500,
+        "axis": "x",
+        "center_mm": 1750,
+        "floor": 0,
+        "id": "counter_screen",
+        "length_mm": 2300,
+        "openings": [
+          {
+            "center_mm": [
+              1750,
+              500
+            ],
+            "floors": [
+              0
+            ],
+            "height_mm": 1200,
+            "id": "counter_opening",
+            "keep_clear_mm": [
+              1250.0,
+              400.0,
+              2250.0,
+              1500.0
+            ],
+            "kind": "open",
+            "sill_mm": 900,
+            "u_mm": 0,
+            "width_mm": 1000
+          }
+        ],
+        "thickness_mm": 100
+      }
+    ],
+    "pedestrian_routes": [
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "front_door",
+        "id": "route_front_door",
+        "rect_mm": [
+          -2250.0,
+          -1500.0,
+          -1350.0,
+          0
+        ],
+        "to": "building_center"
+      },
+      {
+        "clear_width_mm": 900,
+        "floor": 0,
+        "from": "rear_service_door",
+        "id": "route_rear_service_door",
+        "rect_mm": [
+          -2250.0,
+          0,
+          -1350.0,
+          1500.0
+        ],
+        "to": "building_center"
+      }
+    ],
+    "placement_class": "c12",
+    "program": "c12_rci_service_frontage_6x3",
+    "roof": {
+      "kind": "flat",
+      "parapet_mm": 400
+    },
+    "roof_interface": {
+      "kind": "cell",
+      "size_mm": [
+        6000,
+        3000
+      ],
+      "yaw": 0,
+      "z_mm": 3200
+    },
+    "route_obstacles": [],
+    "schema": "c12.rci.expanded.v1",
+    "shape_id": "service_frontage_6x3",
+    "size_mm": [
+      6000,
+      3000
+    ],
+    "source": "sand3d/recipes/rci/commercial.json#service_frontage_6x3",
+    "stairs": [],
+    "storey_height_mm": 3200,
+    "storeys": 1,
+    "variant": "dense",
+    "vehicle_routes": [],
+    "wall_height_mm": 3000,
+    "wall_thickness_mm": 150,
+    "zone": "commercial"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "total_examples": 378,
+  "cubicwave_local": 358,
+  "sandflow_hf": 20,
+  "splits": {
+    "train": 341,
+    "valid": 22,
+    "test": 15
+  },
+  "data_dir": "/Users/nate/Documents/GitHub/CubicWave/LoRAs/sand3d_mlx/data"
+}

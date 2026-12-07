@@ -1,0 +1,9715 @@
+[
+  {
+    "id": "found_sq_3x3",
+    "family": "c12_struct",
+    "out": "foundation_square_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "found_tri_3m",
+    "family": "c12_struct",
+    "out": "foundation_triangle_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      200
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "floor_sq_3x3",
+    "family": "c12_struct",
+    "out": "floor_square_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "floor_tri_3m",
+    "family": "c12_struct",
+    "out": "floor_triangle_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      200
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "floor_frame_hatch",
+    "family": "c12_struct",
+    "out": "floor_hatch_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [
+      "hatch_hinge"
+    ],
+    "ok": true
+  },
+  {
+    "id": "half_wall_3x1500",
+    "family": "c12_struct",
+    "out": "wall_half_3x1500x200mm.glb",
+    "dims_mm": [
+      3000,
+      200,
+      1500
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "low_wall_3x900",
+    "family": "c12_struct",
+    "out": "wall_low_3x900x200mm.glb",
+    "dims_mm": [
+      3000,
+      200,
+      900
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "stairs_l_3x3",
+    "family": "c12_struct",
+    "out": "stairs_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "roof_flat_3x3",
+    "family": "c12_struct",
+    "out": "roof_flat_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      300
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "roof_gable_3x3",
+    "family": "c12_struct",
+    "out": "roof_gable_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "roof_tri_3m",
+    "family": "c12_struct",
+    "out": "roof_triangle_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      1500
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "roof_ridge_3m",
+    "family": "c12_struct",
+    "out": "roof_ridge_3m.glb",
+    "dims_mm": [
+      3000,
+      400,
+      300
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "road_straight_6x6",
+    "family": "roads",
+    "out": "R_Straight_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "road_crosswalk_6x6",
+    "family": "roads",
+    "out": "R_Crosswalk_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "road_intersect_6x6",
+    "family": "roads",
+    "out": "R_Intersection_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "sidewalk_3x6",
+    "family": "roads",
+    "out": "S_Straight_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      150
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "sidewalk_ramp_3x6",
+    "family": "roads",
+    "out": "S_AccessibleRamp_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      150
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "sidewalk_corner_r3",
+    "family": "roads",
+    "out": "S_Corner_12gon_R3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      150
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_sofa_3seat",
+    "family": "house_props",
+    "out": "prop_sofa_3seat.glb",
+    "dims_mm": [
+      1800,
+      800,
+      850
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_coffee_table",
+    "family": "house_props",
+    "out": "prop_coffee_table.glb",
+    "dims_mm": [
+      1100,
+      600,
+      450
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_bookshelf",
+    "family": "house_props",
+    "out": "prop_bookshelf.glb",
+    "dims_mm": [
+      1000,
+      400,
+      2000
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_bed_frame",
+    "family": "house_props",
+    "out": "prop_bed_frame.glb",
+    "dims_mm": [
+      1500,
+      2000,
+      750
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_nightstand",
+    "family": "house_props",
+    "out": "prop_nightstand.glb",
+    "dims_mm": [
+      500,
+      450,
+      650
+    ],
+    "joints": [
+      "drawer_slide"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_dresser",
+    "family": "house_props",
+    "out": "prop_dresser.glb",
+    "dims_mm": [
+      1100,
+      500,
+      950
+    ],
+    "joints": [
+      "drawer_top",
+      "drawer_bottom"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_counter_sink",
+    "family": "house_props",
+    "out": "prop_counter_sink.glb",
+    "dims_mm": [
+      1500,
+      650,
+      900
+    ],
+    "joints": [
+      "cabinet_door_l",
+      "cabinet_door_r"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_fridge",
+    "family": "house_props",
+    "out": "prop_fridge.glb",
+    "dims_mm": [
+      800,
+      750,
+      1900
+    ],
+    "joints": [
+      "freezer_door",
+      "fridge_door"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_dining_table",
+    "family": "house_props",
+    "out": "prop_dining_table.glb",
+    "dims_mm": [
+      1200,
+      900,
+      750
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_chair_wood",
+    "family": "house_props",
+    "out": "prop_chair_wood.glb",
+    "dims_mm": [
+      480,
+      500,
+      880
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_office_desk",
+    "family": "house_props",
+    "out": "prop_office_desk.glb",
+    "dims_mm": [
+      1400,
+      700,
+      750
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_office_chair",
+    "family": "house_props",
+    "out": "prop_office_chair.glb",
+    "dims_mm": [
+      560,
+      560,
+      960
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_filing_cabinet",
+    "family": "house_props",
+    "out": "prop_filing_cabinet.glb",
+    "dims_mm": [
+      460,
+      620,
+      1320
+    ],
+    "joints": [
+      "drawer_slide"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_workbench_tier2",
+    "family": "house_props",
+    "out": "prop_workbench_tier2.glb",
+    "dims_mm": [
+      1500,
+      700,
+      1100
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_tool_cupboard",
+    "family": "house_props",
+    "out": "prop_tool_cupboard.glb",
+    "dims_mm": [
+      1000,
+      600,
+      1800
+    ],
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_wooden_loot_crate",
+    "family": "house_props",
+    "out": "prop_wooden_loot_crate.glb",
+    "dims_mm": [
+      800,
+      800,
+      800
+    ],
+    "joints": [
+      "lid_hinge"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_steel_barrel",
+    "family": "house_props",
+    "out": "prop_steel_barrel.glb",
+    "dims_mm": [
+      580,
+      580,
+      880
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_heavy_steel_crate",
+    "family": "house_props",
+    "out": "prop_heavy_steel_crate.glb",
+    "dims_mm": [
+      1000,
+      1000,
+      1000
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_arcade_cabinet",
+    "family": "vice_pack",
+    "out": "prop_arcade_cabinet.glb",
+    "dims_mm": [
+      720,
+      880,
+      1920
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_vending_snack",
+    "family": "vice_pack",
+    "out": "prop_vending_snack.glb",
+    "dims_mm": [
+      950,
+      850,
+      1950
+    ],
+    "joints": [
+      "pickup_flap"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_vending_soda",
+    "family": "vice_pack",
+    "out": "prop_vending_soda.glb",
+    "dims_mm": [
+      950,
+      850,
+      1950
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_checkout_counter",
+    "family": "vice_pack",
+    "out": "prop_checkout_counter.glb",
+    "dims_mm": [
+      1500,
+      700,
+      950
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_display_rack",
+    "family": "vice_pack",
+    "out": "prop_display_rack.glb",
+    "dims_mm": [
+      1200,
+      500,
+      1500
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_vending_cooler",
+    "family": "vice_pack",
+    "out": "prop_vending_cooler.glb",
+    "dims_mm": [
+      900,
+      750,
+      2000
+    ],
+    "joints": [
+      "glass_door"
+    ],
+    "ok": true
+  },
+  {
+    "id": "prop_diner_booth",
+    "family": "vice_pack",
+    "out": "prop_diner_booth.glb",
+    "dims_mm": [
+      1500,
+      950,
+      1000
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_cafe_table",
+    "family": "vice_pack",
+    "out": "prop_cafe_table.glb",
+    "dims_mm": [
+      900,
+      900,
+      750
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "prop_service_counter",
+    "family": "vice_pack",
+    "out": "prop_service_counter.glb",
+    "dims_mm": [
+      1500,
+      700,
+      1050
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "vice_jukebox_neon",
+    "family": "vice_pack",
+    "out": "vice_jukebox_neon.glb",
+    "dims_mm": [
+      900,
+      650,
+      1520
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "vice_palm_planter",
+    "family": "vice_pack",
+    "out": "vice_palm_planter.glb",
+    "dims_mm": [
+      1000,
+      1000,
+      3800
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "vice_neon_blade_sign",
+    "family": "vice_pack",
+    "out": "vice_neon_blade_sign.glb",
+    "dims_mm": [
+      200,
+      1200,
+      1600
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "vice_awning_striped",
+    "family": "vice_pack",
+    "out": "vice_awning_striped.glb",
+    "dims_mm": [
+      3000,
+      950,
+      700
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "vice_dumpster_hinged",
+    "family": "vice_pack",
+    "out": "vice_dumpster_hinged.glb",
+    "dims_mm": [
+      1600,
+      1100,
+      1250
+    ],
+    "joints": [
+      "lid_left",
+      "lid_right"
+    ],
+    "ok": true
+  },
+  {
+    "id": "vice_payphone_booth",
+    "family": "vice_pack",
+    "out": "vice_payphone_booth.glb",
+    "dims_mm": [
+      700,
+      700,
+      2150
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "vice_streetlamp_deco",
+    "family": "vice_pack",
+    "out": "vice_streetlamp_deco.glb",
+    "dims_mm": [
+      450,
+      450,
+      4000
+    ],
+    "joints": [],
+    "ok": true
+  },
+  {
+    "id": "vice_ceiling_fan",
+    "family": "vice_pack",
+    "out": "vice_ceiling_fan.glb",
+    "dims_mm": [
+      1200,
+      1200,
+      450
+    ],
+    "joints": [
+      "fan_spin"
+    ],
+    "ok": true
+  },
+  {
+    "id": "wall_shoji_lattice",
+    "family": "shinobi_edo",
+    "out": "wall_shoji_lattice_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_shoji_sliding_door",
+    "family": "shinobi_edo",
+    "out": "wall_shoji_sliding_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      260,
+      3000
+    ],
+    "joints": [
+      "shoji_slide_l",
+      "shoji_slide_r"
+    ],
+    "mass_kg": {
+      "shoji_slide_l": 16.0,
+      "shoji_slide_r": 16.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_shrine_lacquer",
+    "family": "shinobi_edo",
+    "out": "wall_shrine_lacquer_3x3.glb",
+    "dims_mm": [
+      3000,
+      260,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_obsidian_steel",
+    "family": "shinobi_edo",
+    "out": "wall_obsidian_steel_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_ceramic_subway",
+    "family": "shinobi_edo",
+    "out": "wall_ceramic_subway_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_shinobi_balcony",
+    "family": "shinobi_edo",
+    "out": "wall_shinobi_balcony_3x3.glb",
+    "dims_mm": [
+      3000,
+      700,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_curved_eave_parapet",
+    "family": "shinobi_edo",
+    "out": "wall_curved_eave_parapet_3x3.glb",
+    "dims_mm": [
+      3000,
+      600,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_neon_shrine_gate",
+    "family": "shinobi_edo",
+    "out": "wall_neon_shrine_gate_3x3.glb",
+    "dims_mm": [
+      3000,
+      300,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_curtain_azure",
+    "family": "dreamcast_tower",
+    "out": "wall_curtain_azure_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_brutalist_ribbed",
+    "family": "dreamcast_tower",
+    "out": "wall_brutalist_ribbed_3x3.glb",
+    "dims_mm": [
+      3000,
+      260,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_tower_ribbon_win",
+    "family": "dreamcast_tower",
+    "out": "wall_tower_ribbon_win_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_tower_pilaster",
+    "family": "dreamcast_tower",
+    "out": "wall_tower_pilaster_3x3.glb",
+    "dims_mm": [
+      3000,
+      280,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_skywalk_glass",
+    "family": "dreamcast_tower",
+    "out": "wall_skywalk_glass_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_civic_brick_red",
+    "family": "dreamcast_tower",
+    "out": "wall_civic_brick_red_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_hospital_clean",
+    "family": "dreamcast_tower",
+    "out": "wall_hospital_clean_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_marquee_lobby",
+    "family": "dreamcast_tower",
+    "out": "wall_marquee_lobby_3x3.glb",
+    "dims_mm": [
+      3000,
+      700,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_clapboard_cream",
+    "family": "residential_skins",
+    "out": "wall_clapboard_cream_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_clapboard_window",
+    "family": "residential_skins",
+    "out": "wall_clapboard_window_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_clapboard_doorframe",
+    "family": "residential_skins",
+    "out": "wall_clapboard_doorframe_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_stucco_pastel",
+    "family": "residential_skins",
+    "out": "wall_stucco_pastel_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_barn_board_red",
+    "family": "residential_skins",
+    "out": "wall_barn_board_red_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_interior_wainscot",
+    "family": "residential_skins",
+    "out": "wall_interior_wainscot_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_interior_doorframe",
+    "family": "residential_skins",
+    "out": "wall_interior_doorframe_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [
+      "leaf_hinge"
+    ],
+    "mass_kg": {
+      "leaf_hinge": 24.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_breeze_block",
+    "family": "residential_skins",
+    "out": "wall_breeze_block_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_corrugated_steel",
+    "family": "industrial_street",
+    "out": "wall_corrugated_steel_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_garage_rollup",
+    "family": "industrial_street",
+    "out": "wall_garage_rollup_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "shutter_raise"
+    ],
+    "mass_kg": {
+      "shutter_raise": 48.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_diner_chrome",
+    "family": "industrial_street",
+    "out": "wall_diner_chrome_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_shopfront_open",
+    "family": "industrial_street",
+    "out": "wall_shopfront_open_3x3.glb",
+    "dims_mm": [
+      3000,
+      300,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_alley_service",
+    "family": "industrial_street",
+    "out": "wall_alley_service_3x3.glb",
+    "dims_mm": [
+      3000,
+      300,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_chainlink_security",
+    "family": "industrial_street",
+    "out": "wall_chainlink_security_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_gas_station_bay",
+    "family": "industrial_street",
+    "out": "wall_gas_station_bay_3x3.glb",
+    "dims_mm": [
+      3000,
+      220,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "wall_glass_partition_door",
+    "family": "industrial_street",
+    "out": "wall_glass_partition_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [
+      "leaf_hinge"
+    ],
+    "mass_kg": {
+      "leaf_hinge": 28.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true
+  },
+  {
+    "id": "ss_floor_tile",
+    "family": "station_structure",
+    "out": "ss_floor_tile_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "floor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_ceiling_tile",
+    "family": "station_structure",
+    "out": "ss_ceiling_tile_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "ceiling",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_floor_tri",
+    "family": "station_structure",
+    "out": "ss_floor_tri_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "floor_tri",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_ceiling_tri",
+    "family": "station_structure",
+    "out": "ss_ceiling_tri_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "convexHull",
+    "doorframe": false,
+    "socketType": "ceiling_tri",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_straight",
+    "family": "station_structure",
+    "out": "ss_wall_straight_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_door",
+    "family": "station_structure",
+    "out": "ss_wall_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_window",
+    "family": "station_structure",
+    "out": "ss_wall_window_3x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_corner",
+    "family": "station_structure",
+    "out": "ss_wall_corner_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "trimesh",
+    "doorframe": false,
+    "socketType": "wall_corner",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_tjunction",
+    "family": "station_structure",
+    "out": "ss_wall_tjunction_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "trimesh",
+    "doorframe": false,
+    "socketType": "wall_t",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_hatch_airlock",
+    "family": "station_structure",
+    "out": "ss_hatch_airlock.glb",
+    "dims_mm": [
+      1400,
+      300,
+      2400
+    ],
+    "joints": [
+      "hatch_hinge"
+    ],
+    "mass_kg": {
+      "hatch_hinge": 55.0
+    },
+    "colliderMode": "convexHull",
+    "doorframe": true,
+    "socketType": "door",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_pipe_straight",
+    "family": "station_conduits",
+    "out": "ss_pipe_straight_3m.glb",
+    "dims_mm": [
+      3000,
+      200,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "conduit",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_pipe_elbow",
+    "family": "station_conduits",
+    "out": "ss_pipe_elbow_1x1.glb",
+    "dims_mm": [
+      1000,
+      1000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "convexHull",
+    "doorframe": false,
+    "socketType": "conduit",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_pipe_tee",
+    "family": "station_conduits",
+    "out": "ss_pipe_tee_1x1.glb",
+    "dims_mm": [
+      1000,
+      1000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "convexHull",
+    "doorframe": false,
+    "socketType": "conduit",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_tube_glass",
+    "family": "station_conduits",
+    "out": "ss_tube_glass_3m.glb",
+    "dims_mm": [
+      3000,
+      800,
+      800
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "conduit",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_vent_grille",
+    "family": "station_conduits",
+    "out": "ss_vent_grille_1x1.glb",
+    "dims_mm": [
+      1000,
+      200,
+      1000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "vent",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_crate_small",
+    "family": "station_cargo",
+    "out": "ss_crate_small_1m.glb",
+    "dims_mm": [
+      1000,
+      1000,
+      1000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_crate_large",
+    "family": "station_cargo",
+    "out": "ss_crate_large_1.5m.glb",
+    "dims_mm": [
+      1500,
+      1500,
+      1500
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_container_half",
+    "family": "station_cargo",
+    "out": "ss_container_half_3x1.5.glb",
+    "dims_mm": [
+      3000,
+      1500,
+      1500
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_canister_fuel",
+    "family": "station_cargo",
+    "out": "ss_canister_fuel_1m.glb",
+    "dims_mm": [
+      500,
+      500,
+      1000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "convexHull",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_tank_oxygen",
+    "family": "station_cargo",
+    "out": "ss_tank_oxygen_1.2m.glb",
+    "dims_mm": [
+      400,
+      400,
+      1200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "convexHull",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_jetpack",
+    "family": "station_equipment",
+    "out": "ss_jetpack.glb",
+    "dims_mm": [
+      500,
+      300,
+      700
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_console_terminal",
+    "family": "station_equipment",
+    "out": "ss_console_terminal.glb",
+    "dims_mm": [
+      1400,
+      700,
+      1200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "console",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_locker",
+    "family": "station_equipment",
+    "out": "ss_locker_2m.glb",
+    "dims_mm": [
+      600,
+      500,
+      2000
+    ],
+    "joints": [
+      "locker_hinge"
+    ],
+    "mass_kg": {
+      "locker_hinge": 14.0
+    },
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_ladder",
+    "family": "station_equipment",
+    "out": "ss_ladder_3m.glb",
+    "dims_mm": [
+      600,
+      100,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "ladder",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_light_fixture",
+    "family": "station_equipment",
+    "out": "ss_light_fixture.glb",
+    "dims_mm": [
+      800,
+      200,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "fixture",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_solar_panel",
+    "family": "station_equipment",
+    "out": "ss_solar_panel_3m.glb",
+    "dims_mm": [
+      3000,
+      100,
+      1500
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "panel",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_straight",
+    "family": "station_rooms",
+    "out": "ss_corridor_straight_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_end",
+    "family": "station_rooms",
+    "out": "ss_corridor_end_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_l",
+    "family": "station_rooms",
+    "out": "ss_corridor_l_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_t",
+    "family": "station_rooms",
+    "out": "ss_corridor_t_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_cross",
+    "family": "station_rooms",
+    "out": "ss_corridor_cross_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_door",
+    "family": "station_rooms",
+    "out": "ss_corridor_door_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_window",
+    "family": "station_rooms",
+    "out": "ss_corridor_window_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_cab",
+    "family": "station_rooms",
+    "out": "ss_corridor_cab_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_corridor_service",
+    "family": "station_rooms",
+    "out": "ss_corridor_service_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_floor_ramp",
+    "family": "station_rooms",
+    "out": "ss_floor_ramp_3x3x0.3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      300
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "convexHull",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_stairs",
+    "family": "station_rooms",
+    "out": "ss_stairs_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "convexHull",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_room_cell",
+    "family": "station_rooms",
+    "out": "ss_room_cell_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_room_cell_door",
+    "family": "station_rooms",
+    "out": "ss_room_cell_door_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_room_cell_window",
+    "family": "station_rooms",
+    "out": "ss_room_cell_window_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_room_open",
+    "family": "station_rooms",
+    "out": "ss_room_open_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_room_open_corner",
+    "family": "station_rooms",
+    "out": "ss_room_open_corner_3x3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_pillar",
+    "family": "station_rooms",
+    "out": "ss_wall_pillar_0.4x0.4x3.glb",
+    "dims_mm": [
+      400,
+      400,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_rail",
+    "family": "station_rooms",
+    "out": "ss_wall_rail_3x0.2x1.glb",
+    "dims_mm": [
+      3000,
+      200,
+      1000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_glass",
+    "family": "station_rooms",
+    "out": "ss_wall_glass_3x0.2x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_floor_grate",
+    "family": "station_rooms",
+    "out": "ss_floor_grate_3x3x0.2.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_ceiling_light_grid",
+    "family": "station_rooms",
+    "out": "ss_ceiling_light_grid_3x3x0.2.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_ceiling_hatch",
+    "family": "station_rooms",
+    "out": "ss_ceiling_hatch_3x3x0.2.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_ceiling_duct",
+    "family": "station_rooms",
+    "out": "ss_ceiling_duct_3x3x0.2.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_wall_recess",
+    "family": "station_rooms",
+    "out": "ss_wall_recess_3x0.2x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "corridor",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_bed_bunk_lower",
+    "family": "station_props",
+    "out": "ss_bed_bunk_lower_0.9x2x0.45.glb",
+    "dims_mm": [
+      900,
+      2000,
+      450
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_bed_bunk_frame",
+    "family": "station_props",
+    "out": "ss_bed_bunk_frame_0.9x2x1.8.glb",
+    "dims_mm": [
+      900,
+      2000,
+      1800
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_bed_medic",
+    "family": "station_props",
+    "out": "ss_bed_medic_0.8x2x0.6.glb",
+    "dims_mm": [
+      800,
+      2000,
+      600
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_bed_single",
+    "family": "station_props",
+    "out": "ss_bed_single_0.9x2x0.5.glb",
+    "dims_mm": [
+      900,
+      2000,
+      500
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_table_mess",
+    "family": "station_props",
+    "out": "ss_table_mess_1.5x0.9x0.75.glb",
+    "dims_mm": [
+      1500,
+      900,
+      750
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_table_lab",
+    "family": "station_props",
+    "out": "ss_table_lab_1.2x0.7x0.9.glb",
+    "dims_mm": [
+      1200,
+      700,
+      900
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_table_standup",
+    "family": "station_props",
+    "out": "ss_table_standup_0.7x0.7x1.1.glb",
+    "dims_mm": [
+      700,
+      700,
+      1100
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_table_coffee",
+    "family": "station_props",
+    "out": "ss_table_coffee_0.6x0.4x0.4.glb",
+    "dims_mm": [
+      600,
+      400,
+      400
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_desk_work",
+    "family": "station_props",
+    "out": "ss_desk_work_1.2x0.6x0.75.glb",
+    "dims_mm": [
+      1200,
+      600,
+      750
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_bench",
+    "family": "station_props",
+    "out": "ss_bench_1.2x0.4x0.45.glb",
+    "dims_mm": [
+      1200,
+      400,
+      450
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_console_diag",
+    "family": "station_props",
+    "out": "ss_console_diag_0.6x0.5x1.1.glb",
+    "dims_mm": [
+      600,
+      500,
+      1100
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_console_bedside",
+    "family": "station_props",
+    "out": "ss_console_bedside_0.4x0.3x0.5.glb",
+    "dims_mm": [
+      400,
+      300,
+      500
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_monitor_panel",
+    "family": "station_props",
+    "out": "ss_monitor_panel_0.5x0.08x0.4.glb",
+    "dims_mm": [
+      500,
+      80,
+      400
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_console_wall",
+    "family": "station_props",
+    "out": "ss_console_wall_0.6x0.15x0.9.glb",
+    "dims_mm": [
+      600,
+      150,
+      900
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_console_holo",
+    "family": "station_props",
+    "out": "ss_console_holo_0.5x0.5x1.2.glb",
+    "dims_mm": [
+      500,
+      500,
+      1200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_rack_cargo",
+    "family": "station_props",
+    "out": "ss_rack_cargo_1x0.6x2.glb",
+    "dims_mm": [
+      1000,
+      600,
+      2000
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_rack_food",
+    "family": "station_props",
+    "out": "ss_rack_food_0.6x0.4x1.8.glb",
+    "dims_mm": [
+      600,
+      400,
+      1800
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_rack_tool",
+    "family": "station_props",
+    "out": "ss_rack_tool_0.8x0.15x1.2.glb",
+    "dims_mm": [
+      800,
+      150,
+      1200
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_rack_weapon",
+    "family": "station_props",
+    "out": "ss_rack_weapon_0.6x0.15x1.5.glb",
+    "dims_mm": [
+      600,
+      150,
+      1500
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_rack_pipe",
+    "family": "station_props",
+    "out": "ss_rack_pipe_1.5x0.3x0.5.glb",
+    "dims_mm": [
+      1500,
+      300,
+      500
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_rack_drawer",
+    "family": "station_props",
+    "out": "ss_rack_drawer_0.5x0.6x0.9.glb",
+    "dims_mm": [
+      500,
+      600,
+      900
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_chair",
+    "family": "station_props",
+    "out": "ss_chair_0.45x0.45x0.9.glb",
+    "dims_mm": [
+      450,
+      450,
+      900
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_stool",
+    "family": "station_props",
+    "out": "ss_stool_0.35x0.35x0.6.glb",
+    "dims_mm": [
+      350,
+      350,
+      600
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "ss_plant_hydro",
+    "family": "station_props",
+    "out": "ss_plant_hydro_0.4x0.4x0.8.glb",
+    "dims_mm": [
+      400,
+      400,
+      800
+    ],
+    "joints": [],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "prop",
+    "ok": true,
+    "tri_budget": 1500
+  },
+  {
+    "id": "skate_qp_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_qp_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_qp_tall_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_qp_tall_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_bank_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_bank_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_spine_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_spine_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_bowl_corner_sq_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_bowl_corner_sq_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_bowl_corner_tri_3m",
+    "family": "c12_skatepark",
+    "out": "skate_bowl_corner_tri_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_funbox_ledge_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_funbox_ledge_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      950
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_rail_flat_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_rail_flat_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      680
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "prop_skateboard",
+    "family": "c12_skatepark",
+    "out": "prop_skateboard.glb",
+    "dims_mm": [
+      800,
+      210,
+      130
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 3.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "prop_scooter",
+    "family": "c12_skatepark",
+    "out": "prop_scooter.glb",
+    "dims_mm": [
+      700,
+      360,
+      860
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 4.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "sidewalk_driveway_3x6",
+    "family": "roads",
+    "out": "S_Driveway_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      150
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "light_pole_12gon",
+    "family": "roads",
+    "out": "L_LightPole_12gon.glb",
+    "dims_mm": [
+      600,
+      1400,
+      5400
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 140.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gas_canopy_roof",
+    "family": "industrial_street",
+    "out": "gas-canopy-roof.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      4200
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gas_pump_twin",
+    "family": "industrial_street",
+    "out": "gas-pump-twin.glb",
+    "dims_mm": [
+      1200,
+      650,
+      2100
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 135.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "neon_petro_sign",
+    "family": "industrial_street",
+    "out": "neon-petro-sign.glb",
+    "dims_mm": [
+      1800,
+      600,
+      4500
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 210.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_bowl_hip_sq_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_bowl_hip_sq_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_volcano_tri_3m",
+    "family": "c12_skatepark",
+    "out": "skate_volcano_tri_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_stairs_hubba_rail_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_stairs_hubba_rail_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_rollin_channel_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_rollin_channel_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_kinked_rail_table_3x3",
+    "family": "c12_skatepark",
+    "out": "skate_kinked_rail_table_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      850
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "skate_halfpipe_channel_6x3",
+    "family": "c12_skatepark",
+    "out": "skate_halfpipe_channel_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      1500
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "prop_thps_secret_tape",
+    "family": "c12_skatepark",
+    "out": "prop_thps_secret_tape.glb",
+    "dims_mm": [
+      900,
+      300,
+      2400
+    ],
+    "joints": [
+      "tape_spin"
+    ],
+    "mass_kg": {
+      "tape_spin": 4.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "tree_trunk_pillar_3x3",
+    "family": "c12_treefort",
+    "out": "tree_trunk_pillar_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "found_treehouse_deck_3x3",
+    "family": "c12_treefort",
+    "out": "found_treehouse_deck_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      400
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "wall_clubhouse_plank_3x3",
+    "family": "c12_treefort",
+    "out": "wall_clubhouse_plank_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "wall_clubhouse_door_3x3",
+    "family": "c12_treefort",
+    "out": "wall_clubhouse_door_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "leaf_hinge"
+    ],
+    "mass_kg": {
+      "leaf_hinge": 26.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "wall_clubhouse_shutter_3x3",
+    "family": "c12_treefort",
+    "out": "wall_clubhouse_shutter_3x3.glb",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "shutter_flap"
+    ],
+    "mass_kg": {
+      "shutter_flap": 14.0
+    },
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "wall",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "bridge_rope_plank_3x3",
+    "family": "c12_treefort",
+    "out": "bridge_rope_plank_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1100
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "tree_pine_umbrella_3x3",
+    "family": "c12_forest",
+    "out": "tree_pine_umbrella_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      6000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "tree_canopy_umbrella_cap_3x3",
+    "family": "c12_forest",
+    "out": "tree_canopy_umbrella_cap_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1800
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "ladder_rope_3m",
+    "family": "c12_forest",
+    "out": "ladder_rope_3m.glb",
+    "dims_mm": [
+      800,
+      200,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "prop_log_chassis_3m",
+    "family": "c12_forest",
+    "out": "prop_log_chassis_3m.glb",
+    "dims_mm": [
+      3000,
+      560,
+      560
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 180.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "prop_tree_stump_table",
+    "family": "c12_forest",
+    "out": "prop_tree_stump_table.glb",
+    "dims_mm": [
+      1100,
+      1100,
+      750
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 65.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_racer_1p",
+    "family": "c12_derby",
+    "out": "veh_derby_racer_1p.glb",
+    "dims_mm": [
+      1100,
+      2200,
+      950
+    ],
+    "joints": [
+      "steer_spin"
+    ],
+    "mass_kg": {
+      "body": 85.0,
+      "steer_spin": 3.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_racer_2p",
+    "family": "c12_derby",
+    "out": "veh_derby_racer_2p.glb",
+    "dims_mm": [
+      1200,
+      3000,
+      1150
+    ],
+    "joints": [
+      "steer_spin",
+      "brake_lever"
+    ],
+    "mass_kg": {
+      "body": 125.0,
+      "steer_spin": 3.5,
+      "brake_lever": 4.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "derby_start_ramp_3x6",
+    "family": "c12_derby",
+    "out": "derby_start_ramp_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      1500
+    ],
+    "joints": [
+      "gate_drop"
+    ],
+    "mass_kg": {
+      "gate_drop": 18.0
+    },
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "road_hill_slope_6x6",
+    "family": "c12_hill_roads",
+    "out": "R_HillSlope_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      1600
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "road_hill_crest_6x6",
+    "family": "c12_hill_roads",
+    "out": "R_HillCrest_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      1600
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "road_hill_toe_6x6",
+    "family": "c12_hill_roads",
+    "out": "R_HillToe_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      1600
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "sidewalk_hill_slope_3x6",
+    "family": "c12_hill_roads",
+    "out": "S_HillSlope_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      1650
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "derby_finish_arch_6x6",
+    "family": "c12_hill_roads",
+    "out": "derby_finish_arch_6x6.glb",
+    "dims_mm": [
+      6000,
+      1200,
+      4200
+    ],
+    "joints": [
+      "banner_flap"
+    ],
+    "mass_kg": {
+      "banner_flap": 12.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_bathtub_1p",
+    "family": "c12_derby",
+    "out": "veh_derby_bathtub_1p.glb",
+    "dims_mm": [
+      1150,
+      2300,
+      980
+    ],
+    "joints": [
+      "steer_spin"
+    ],
+    "mass_kg": {
+      "body": 92.0,
+      "steer_spin": 3.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_crate_rod_1p",
+    "family": "c12_derby",
+    "out": "veh_derby_crate_rod_1p.glb",
+    "dims_mm": [
+      1100,
+      2400,
+      1050
+    ],
+    "joints": [
+      "steer_spin"
+    ],
+    "mass_kg": {
+      "body": 98.0,
+      "steer_spin": 3.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_firetruck_2p",
+    "family": "c12_derby",
+    "out": "veh_derby_firetruck_2p.glb",
+    "dims_mm": [
+      1250,
+      3000,
+      1250
+    ],
+    "joints": [
+      "steer_spin",
+      "bell_clapper"
+    ],
+    "mass_kg": {
+      "body": 138.0,
+      "steer_spin": 3.5,
+      "bell_clapper": 2.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gadget_pinwheel_spinner",
+    "family": "c12_gadgets",
+    "out": "gadget_pinwheel_spinner.glb",
+    "dims_mm": [
+      500,
+      240,
+      800
+    ],
+    "joints": [
+      "pinwheel_spin"
+    ],
+    "mass_kg": {
+      "body": 2.5,
+      "pinwheel_spin": 1.2
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gadget_kite_ribbon_tail",
+    "family": "c12_gadgets",
+    "out": "gadget_kite_ribbon_tail.glb",
+    "dims_mm": [
+      800,
+      1400,
+      1200
+    ],
+    "joints": [
+      "kite_sway"
+    ],
+    "mass_kg": {
+      "body": 2.0,
+      "kite_sway": 1.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gadget_exhaust_bubbles",
+    "family": "c12_gadgets",
+    "out": "gadget_exhaust_bubbles.glb",
+    "dims_mm": [
+      360,
+      520,
+      780
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 6.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gadget_exhaust_smokestack",
+    "family": "c12_gadgets",
+    "out": "gadget_exhaust_smokestack.glb",
+    "dims_mm": [
+      320,
+      440,
+      1100
+    ],
+    "joints": [
+      "flapper_cap"
+    ],
+    "mass_kg": {
+      "body": 8.0,
+      "flapper_cap": 1.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gadget_lightbar_siren",
+    "family": "c12_gadgets",
+    "out": "gadget_lightbar_siren.glb",
+    "dims_mm": [
+      960,
+      280,
+      320
+    ],
+    "joints": [
+      "beacon_spin"
+    ],
+    "mass_kg": {
+      "body": 5.5,
+      "beacon_spin": 1.2
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gadget_party_disco_neon",
+    "family": "c12_gadgets",
+    "out": "gadget_party_disco_neon.glb",
+    "dims_mm": [
+      480,
+      480,
+      720
+    ],
+    "joints": [
+      "disco_spin"
+    ],
+    "mass_kg": {
+      "body": 4.5,
+      "disco_spin": 2.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "gadget_wheel_spike_hub",
+    "family": "c12_gadgets",
+    "out": "gadget_wheel_spike_hub.glb",
+    "dims_mm": [
+      380,
+      320,
+      320
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 7.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "derby_winners_podium_3x3",
+    "family": "c12_derby",
+    "out": "derby_winners_podium_3x3.glb",
+    "dims_mm": [
+      3000,
+      1500,
+      1200
+    ],
+    "joints": [
+      "trophy_spin"
+    ],
+    "mass_kg": {
+      "trophy_spin": 4.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "launcher_potato_cannon",
+    "family": "c12_launchers",
+    "out": "launcher_potato_cannon.glb",
+    "dims_mm": [
+      180,
+      960,
+      320
+    ],
+    "joints": [
+      "pump_slide"
+    ],
+    "mass_kg": {
+      "body": 3.8,
+      "pump_slide": 0.6
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "launcher_paintball_marker",
+    "family": "c12_launchers",
+    "out": "launcher_paintball_marker.glb",
+    "dims_mm": [
+      140,
+      680,
+      380
+    ],
+    "joints": [
+      "bolt_slide"
+    ],
+    "mass_kg": {
+      "body": 2.4,
+      "bolt_slide": 0.3
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "launcher_water_balloon_slingshot",
+    "family": "c12_launchers",
+    "out": "launcher_water_balloon_slingshot.glb",
+    "dims_mm": [
+      280,
+      540,
+      360
+    ],
+    "joints": [
+      "pouch_pull"
+    ],
+    "mass_kg": {
+      "body": 1.6,
+      "pouch_pull": 0.3
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "obs_banana_crate_spill",
+    "family": "c12_obstacles",
+    "out": "obs_banana_crate_spill.glb",
+    "dims_mm": [
+      1400,
+      1200,
+      520
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 24.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "obs_fire_hydrant_geyser",
+    "family": "c12_obstacles",
+    "out": "obs_fire_hydrant_geyser.glb",
+    "dims_mm": [
+      520,
+      520,
+      920
+    ],
+    "joints": [
+      "cap_spin"
+    ],
+    "mass_kg": {
+      "body": 68.0,
+      "cap_spin": 3.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "obs_lemonade_stand_destructible",
+    "family": "c12_obstacles",
+    "out": "obs_lemonade_stand_destructible.glb",
+    "dims_mm": [
+      1800,
+      900,
+      1950
+    ],
+    "joints": [
+      "sign_swing"
+    ],
+    "mass_kg": {
+      "body": 42.0,
+      "sign_swing": 4.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "obs_shopping_cart_rogue",
+    "family": "c12_obstacles",
+    "out": "obs_shopping_cart_rogue.glb",
+    "dims_mm": [
+      620,
+      1050,
+      960
+    ],
+    "joints": [
+      "gate_flap"
+    ],
+    "mass_kg": {
+      "body": 26.0,
+      "gate_flap": 2.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "obs_manhole_pop_hazard",
+    "family": "c12_obstacles",
+    "out": "obs_manhole_pop_hazard.glb",
+    "dims_mm": [
+      1100,
+      1100,
+      880
+    ],
+    "joints": [
+      "lid_pop"
+    ],
+    "mass_kg": {
+      "body": 45.0,
+      "lid_pop": 32.0
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "obs_roadwork_sawhorse_barricade",
+    "family": "c12_obstacles",
+    "out": "obs_roadwork_sawhorse_barricade.glb",
+    "dims_mm": [
+      2200,
+      700,
+      1050
+    ],
+    "joints": [
+      "beacon_flash"
+    ],
+    "mass_kg": {
+      "body": 28.0,
+      "beacon_flash": 1.5
+    },
+    "colliderMode": "box",
+    "socketType": "floor",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_radio_wagon_1p",
+    "family": "c12_derby",
+    "out": "veh_derby_radio_wagon_1p.glb",
+    "dims_mm": [
+      960,
+      1800,
+      880
+    ],
+    "joints": [
+      "steer_spin"
+    ],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "mass_kg": {
+      "body": 64.0,
+      "steer_spin": 3.0
+    },
+    "tri_budget": 2400,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_cardboard_rocket_1p",
+    "family": "c12_derby",
+    "out": "veh_derby_cardboard_rocket_1p.glb",
+    "dims_mm": [
+      1180,
+      2500,
+      1100
+    ],
+    "joints": [
+      "steer_spin"
+    ],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "mass_kg": {
+      "body": 74.0,
+      "steer_spin": 3.2
+    },
+    "tri_budget": 2400,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_viking_keg_1p",
+    "family": "c12_derby",
+    "out": "veh_derby_viking_keg_1p.glb",
+    "dims_mm": [
+      1320,
+      2600,
+      1180
+    ],
+    "joints": [
+      "steer_spin"
+    ],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "mass_kg": {
+      "body": 165.0,
+      "steer_spin": 4.2
+    },
+    "tri_budget": 2400,
+    "ok": true
+  },
+  {
+    "id": "veh_derby_shopping_trolley_2p",
+    "family": "c12_derby",
+    "out": "veh_derby_shopping_trolley_2p.glb",
+    "dims_mm": [
+      1220,
+      2800,
+      1200
+    ],
+    "joints": [
+      "steer_spin",
+      "tailgate_drop"
+    ],
+    "colliderMode": "box",
+    "socketType": "floor",
+    "mass_kg": {
+      "body": 118.0,
+      "steer_spin": 3.5,
+      "tailgate_drop": 3.5
+    },
+    "tri_budget": 2400,
+    "ok": true
+  },
+  {
+    "id": "ss_door_hobbit",
+    "family": "station_doors",
+    "out": "ss_door_hobbit_3x0.2x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [
+      "hobbit_hinge"
+    ],
+    "mass_kg": {
+      "hobbit_hinge": 35.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true,
+    "tri_budget": 500
+  },
+  {
+    "id": "ss_door_z",
+    "family": "station_doors",
+    "out": "ss_door_z_3x0.2x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [
+      "z_slide_l",
+      "z_slide_r"
+    ],
+    "mass_kg": {
+      "z_slide_l": 30.0,
+      "z_slide_r": 30.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true,
+    "tri_budget": 500
+  },
+  {
+    "id": "ss_door_double",
+    "family": "station_doors",
+    "out": "ss_door_double_3x0.2x3.glb",
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "joints": [
+      "gala_hinge_l",
+      "gala_hinge_r"
+    ],
+    "mass_kg": {
+      "gala_hinge_l": 28.0,
+      "gala_hinge_r": 28.0
+    },
+    "colliderMode": "box",
+    "doorframe": true,
+    "socketType": "wall",
+    "ok": true,
+    "tri_budget": 500
+  },
+  {
+    "id": "sidewalk_storm_drain_3x6",
+    "family": "roads",
+    "out": "S_StormDrain_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      150
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "road",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "sidewalk_corner_3x3",
+    "family": "roads",
+    "out": "S_Corner_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      150
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "road",
+    "tri_budget": 160,
+    "ok": true
+  },
+  {
+    "id": "road_manhole_6x6",
+    "family": "roads",
+    "out": "R_Manhole_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "road",
+    "tri_budget": 240,
+    "ok": true
+  },
+  {
+    "id": "road_overpass_rail_6x3",
+    "family": "roads",
+    "out": "R_OverpassRail_6x3.glb",
+    "dims_mm": [
+      6000,
+      300,
+      1200
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "road",
+    "tri_budget": 600,
+    "ok": true
+  },
+  {
+    "id": "prop_bus_shelter",
+    "family": "vice_pack",
+    "out": "prop_bus_shelter.glb",
+    "dims_mm": [
+      3000,
+      1500,
+      2400
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 240.0
+    },
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 1500,
+    "ok": true
+  },
+  {
+    "id": "prop_park_bench_wood",
+    "family": "vice_pack",
+    "out": "prop_park_bench_wood.glb",
+    "dims_mm": [
+      1600,
+      650,
+      820
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 38.0
+    },
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 400,
+    "ok": true
+  },
+  {
+    "id": "prop_trash_can_mesh",
+    "family": "vice_pack",
+    "out": "prop_trash_can_mesh.glb",
+    "dims_mm": [
+      550,
+      550,
+      950
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 18.0
+    },
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "prop_newspaper_bundle",
+    "family": "vice_pack",
+    "out": "prop_newspaper_bundle.glb",
+    "dims_mm": [
+      420,
+      340,
+      240
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 4.5
+    },
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 240,
+    "ok": true
+  },
+  {
+    "id": "facade_bodega_3x3",
+    "family": "industrial_street",
+    "out": "facade_bodega_3x3.glb",
+    "dims_mm": [
+      3000,
+      300,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "wall",
+    "tri_budget": 1600,
+    "ok": true
+  },
+  {
+    "id": "facade_used_books_3x3",
+    "family": "industrial_street",
+    "out": "facade_used_books_3x3.glb",
+    "dims_mm": [
+      3000,
+      300,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "wall",
+    "tri_budget": 2400,
+    "ok": true
+  },
+  {
+    "id": "prop_fruit_crate_stand",
+    "family": "vice_pack",
+    "out": "prop_fruit_crate_stand.glb",
+    "dims_mm": [
+      1100,
+      650,
+      950
+    ],
+    "joints": [],
+    "mass_kg": {
+      "body": 32.0
+    },
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "prop_water_tower_3x3",
+    "family": "c12_skatepark",
+    "out": "prop_water_tower_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      6000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "roof",
+    "tri_budget": 600,
+    "ok": true
+  },
+  {
+    "id": "prop_skate_floodlight",
+    "family": "c12_skatepark",
+    "out": "prop_skate_floodlight.glb",
+    "dims_mm": [
+      600,
+      600,
+      4800
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 240,
+    "ok": true
+  },
+  {
+    "id": "skyline_tower_6x6",
+    "family": "dreamcast_tower",
+    "out": "skyline_tower_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      18000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "foundation",
+    "tri_budget": 240,
+    "ok": true
+  },
+  {
+    "id": "c12_fae_stalk_crown",
+    "family": "fae",
+    "out": "c12_fae_stalk_crown.glb",
+    "dims_mm": [
+      6346.41,
+      5596.153,
+      2598.076
+    ],
+    "joints": [],
+    "tri_budget": 400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 1,
+        "mid_mm_exact": {
+          "x": {
+            "a": 2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 3,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 5,
+        "mid_mm_exact": {
+          "x": {
+            "a": -2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 7,
+        "mid_mm_exact": {
+          "x": {
+            "a": -2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 9,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -1500,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 11,
+        "mid_mm_exact": {
+          "x": {
+            "a": 2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "top",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ]
+  },
+  {
+    "id": "c12_fae_cap",
+    "family": "fae",
+    "out": "c12_fae_cap.glb",
+    "dims_mm": [
+      6000,
+      5286.153,
+      2500
+    ],
+    "joints": [],
+    "tri_budget": 700,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 1,
+        "mid_mm_exact": {
+          "x": {
+            "a": 2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 3,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 5,
+        "mid_mm_exact": {
+          "x": {
+            "a": -2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 7,
+        "mid_mm_exact": {
+          "x": {
+            "a": -2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 9,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -1500,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 11,
+        "mid_mm_exact": {
+          "x": {
+            "a": 2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "top",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 2450,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ]
+  },
+  {
+    "id": "c12_fae_door",
+    "family": "fae",
+    "out": "c12_fae_door.glb",
+    "dims_mm": [
+      1400,
+      200,
+      1750
+    ],
+    "joints": [
+      "leaf_hinge"
+    ],
+    "tri_budget": 1000,
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "tri_budget_receipt": "WO-FAE-007 (2026-11-30): raised 900 -> 1000. The door is the house's hero interactive piece; the 833 tris are functional silhouette (5 hand-cut planks, 5 stepped arch courses for the round top, 2 ledges, knob) that reads at gameplay distance and the stepped corbelled arch was the specced design. Revision recorded before any further detail is added, per C12 rule 2. 93% occupancy left no headroom for the arch trim the concept sheet implies."
+  },
+  {
+    "id": "c12_fae_window",
+    "family": "fae",
+    "out": "c12_fae_window.glb",
+    "dims_mm": [
+      560,
+      200,
+      660
+    ],
+    "joints": [],
+    "tri_budget": 600,
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ]
+  },
+  {
+    "id": "c12_fae_collar",
+    "family": "fae",
+    "out": "c12_fae_collar.glb",
+    "dims_mm": [
+      6000,
+      5196.152,
+      2598.076
+    ],
+    "joints": [],
+    "tri_budget": 400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 1,
+        "mid_mm_exact": {
+          "x": {
+            "a": 2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 3,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 1500,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 5,
+        "mid_mm_exact": {
+          "x": {
+            "a": -2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 7,
+        "mid_mm_exact": {
+          "x": {
+            "a": -2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 9,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": -1500,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 11,
+        "mid_mm_exact": {
+          "x": {
+            "a": 2250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": -750,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "top",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 1500,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ]
+  },
+  {
+    "id": "fae_prop_snail_mailbox",
+    "family": "fae_prop",
+    "out": "fae_prop_snail_mailbox.glb",
+    "dims_mm": [
+      866.096,
+      412.148,
+      1585
+    ],
+    "joints": [],
+    "tri_budget": 600
+  },
+  {
+    "id": "dock_foundation_3x3",
+    "family": "marine_docks",
+    "out": "dock_foundation_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      2800
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "dock",
+    "tri_budget": 1800,
+    "placementClass": "c12-hybrid",
+    "structuralPileCount": 4,
+    "ok": true
+  },
+  {
+    "id": "dock_foundation_3x6",
+    "family": "marine_docks",
+    "out": "dock_foundation_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      2800
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "dock",
+    "tri_budget": 2200,
+    "placementClass": "c12-hybrid",
+    "structuralPileCount": 4,
+    "ok": true
+  },
+  {
+    "id": "dock_deck_3x3",
+    "family": "marine_docks",
+    "out": "dock_deck_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "socketType": "dock",
+    "tri_budget": 500,
+    "placementClass": "c12-hybrid",
+    "ok": true
+  },
+  {
+    "id": "dock_deck_3x6",
+    "family": "marine_docks",
+    "out": "dock_deck_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      200
+    ],
+    "joints": [],
+    "socketType": "dock",
+    "tri_budget": 700,
+    "placementClass": "c12-hybrid",
+    "ok": true
+  },
+  {
+    "id": "dock_end_3x3",
+    "family": "marine_docks",
+    "out": "dock_end_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3100
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "dock",
+    "tri_budget": 2600,
+    "placementClass": "c12-hybrid",
+    "structuralPileCount": 4,
+    "ok": true
+  },
+  {
+    "id": "dock_finger_3x6",
+    "family": "marine_docks",
+    "out": "dock_finger_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "dock",
+    "tri_budget": 3200,
+    "placementClass": "c12-hybrid",
+    "structuralPileCount": 4,
+    "ok": true
+  },
+  {
+    "id": "dock_t_junction_6x3",
+    "family": "marine_docks",
+    "out": "dock_t_junction_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "dock",
+    "tri_budget": 3200,
+    "placementClass": "c12-hybrid",
+    "structuralPileCount": 4,
+    "ok": true
+  },
+  {
+    "id": "dock_shore_root",
+    "family": "marine_docks",
+    "out": "dock_shore_root.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "joints": [],
+    "socketType": "dock_root",
+    "tri_budget": 300,
+    "placementClass": "c12-hybrid",
+    "c12Scope": "landward-root-only",
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 6,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 200,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": -1500,
+            "b": 0,
+            "k": 0
+          }
+        }
+      },
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 200,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 1500,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "dock_gangway_1500x3000",
+    "family": "marine_docks",
+    "out": "dock_gangway_1500x3000.glb",
+    "dims_mm": [
+      1500,
+      3019.612,
+      1700
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "dock_transition",
+    "tri_budget": 600,
+    "placementClass": "metric-transition",
+    "endpointTopsMm": [
+      200,
+      800
+    ],
+    "ok": true
+  },
+  {
+    "id": "dock_cleat",
+    "family": "marine_docks",
+    "out": "dock_cleat.glb",
+    "dims_mm": [
+      420,
+      140,
+      190
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "dock_hardware",
+    "tri_budget": 100,
+    "placementClass": "metric",
+    "ok": true
+  },
+  {
+    "id": "dock_ladder",
+    "family": "marine_docks",
+    "out": "dock_ladder.glb",
+    "dims_mm": [
+      670,
+      420,
+      2400
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "dock_hardware",
+    "tri_budget": 400,
+    "placementClass": "metric",
+    "ok": true
+  },
+  {
+    "id": "dock_bumper",
+    "family": "marine_docks",
+    "out": "dock_bumper.glb",
+    "dims_mm": [
+      260,
+      200,
+      800
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "dock_hardware",
+    "tri_budget": 150,
+    "placementClass": "metric",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_deck_3x6",
+    "family": "c12_bridge",
+    "out": "c12_bridge_deck_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      400
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "road",
+    "tri_budget": 900,
+    "placementClass": "c12",
+    "roadCenterline": {
+      "axis": "+Y",
+      "crownMm": 400,
+      "consumer": "@khr3/roads"
+    },
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 6,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 400,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": -3000,
+            "b": 0,
+            "k": 0
+          }
+        }
+      },
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 400,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 3000,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_sidewalk_750x6000",
+    "family": "c12_bridge",
+    "out": "c12_bridge_sidewalk_750x6000.glb",
+    "dims_mm": [
+      750,
+      6000,
+      520
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "sidewalk",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "walkingTopMm": 400,
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_fence_6m",
+    "family": "c12_bridge",
+    "out": "c12_bridge_fence_6m.glb",
+    "dims_mm": [
+      150,
+      6000,
+      1200
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "fence",
+    "tri_budget": 700,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_curb_transition_750x1500",
+    "family": "c12_bridge",
+    "out": "c12_bridge_curb_transition_750x1500.glb",
+    "dims_mm": [
+      750,
+      1500,
+      520
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "sidewalk",
+    "tri_budget": 200,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_pier_3x3",
+    "family": "c12_bridge",
+    "out": "c12_bridge_pier_3x3.glb",
+    "dims_mm": [
+      1600,
+      1600,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "bridge_support",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_pile_cap_6x3",
+    "family": "c12_bridge",
+    "out": "c12_bridge_pile_cap_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      600
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "bridge_support",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_bearing_750",
+    "family": "c12_bridge",
+    "out": "c12_bridge_bearing_750.glb",
+    "dims_mm": [
+      750,
+      750,
+      200
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "bridge_bearing",
+    "tri_budget": 150,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_pylon_leg_3x3",
+    "family": "c12_bridge",
+    "out": "c12_bridge_pylon_leg_3x3.glb",
+    "dims_mm": [
+      1400,
+      1400,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "bridge_pylon",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_pylon_brace_6x3",
+    "family": "c12_bridge",
+    "out": "c12_bridge_pylon_brace_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "convexHull",
+    "socketType": "bridge_pylon",
+    "tri_budget": 500,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_pylon_cap_6x3",
+    "family": "c12_bridge",
+    "out": "c12_bridge_pylon_cap_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      800
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "bridge_pylon",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "mountSockets": [
+      "cable_mount_0",
+      "cable_mount_1",
+      "cable_mount_2"
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_abutment_6x3",
+    "family": "c12_bridge",
+    "out": "c12_bridge_abutment_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "bridge_abutment",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_foot_deck_1500x6000",
+    "family": "c12_bridge",
+    "out": "c12_bridge_foot_deck_1500x6000.glb",
+    "dims_mm": [
+      1500,
+      6000,
+      400
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 400,
+    "placementClass": "c12",
+    "traffic": "pedestrian-only",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_creek_abutment_6x3",
+    "family": "c12_bridge_creek",
+    "out": "c12_bridge_creek_abutment_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "bridge_abutment",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "materialLanguage": "timber-stone",
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_creek_approach_6x1500",
+    "family": "c12_bridge_creek",
+    "out": "c12_bridge_creek_approach_6x1500.glb",
+    "dims_mm": [
+      4500,
+      1500,
+      520
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "road",
+    "tri_budget": 900,
+    "placementClass": "c12",
+    "roadTopMm": 400,
+    "sidewalkTopMm": 400,
+    "roadCenterline": {
+      "axis": "+Y",
+      "crownMm": 400,
+      "consumer": "@khr3/roads"
+    },
+    "ok": true
+  },
+  {
+    "id": "c12_bridge_river_approach_6x6",
+    "family": "c12_bridge_river",
+    "out": "c12_bridge_river_approach_6x6.glb",
+    "dims_mm": [
+      4500,
+      6000,
+      520
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "socketType": "road",
+    "tri_budget": 1300,
+    "placementClass": "c12",
+    "roadTopMm": 400,
+    "sidewalkTopMm": 400,
+    "roadCenterline": {
+      "axis": "+Y",
+      "crownMm": 400,
+      "consumer": "@khr3/roads"
+    },
+    "ok": true
+  },
+  {
+    "id": "c12_drawbridge_leaf_3x6",
+    "family": "c12_drawbridge",
+    "out": "c12_drawbridge_leaf_3x6.glb",
+    "dims_mm": [
+      4750,
+      7000,
+      6000
+    ],
+    "joints": [
+      "drawbridge_leaf_hinge"
+    ],
+    "colliderMode": "trimesh",
+    "socketType": "road",
+    "tri_budget": 3200,
+    "mass_kg": {
+      "drawbridge_leaf_hinge": 24000.0
+    },
+    "placementClass": "c12",
+    "mechanism": "single-bascule-with-counterweights",
+    "ok": true
+  },
+  {
+    "id": "c12_drawbridge_locking_rest",
+    "family": "c12_drawbridge",
+    "out": "c12_drawbridge_locking_rest.glb",
+    "dims_mm": [
+      750,
+      1000,
+      1000
+    ],
+    "joints": [
+      "drawbridge_lock_bolt"
+    ],
+    "colliderMode": "box",
+    "socketType": "bridge_lock",
+    "tri_budget": 400,
+    "mass_kg": {
+      "drawbridge_lock_bolt": 12.0
+    },
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_drawbridge_pylon_sheave",
+    "family": "c12_drawbridge",
+    "out": "c12_drawbridge_pylon_sheave.glb",
+    "dims_mm": [
+      1500,
+      400,
+      1600
+    ],
+    "joints": [
+      "drawbridge_sheave_spin"
+    ],
+    "colliderMode": "convexHull",
+    "socketType": "bridge_pylon",
+    "tri_budget": 400,
+    "mass_kg": {
+      "drawbridge_sheave_spin": 85.0
+    },
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_toll_booth_3x3",
+    "family": "c12_toll",
+    "out": "c12_toll_booth_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "toll_door_hinge",
+      "toll_window_slide"
+    ],
+    "colliderMode": "trimesh",
+    "socketType": "building",
+    "tri_budget": 1200,
+    "mass_kg": {
+      "toll_door_hinge": 32.0,
+      "toll_window_slide": 18.0
+    },
+    "placementClass": "c12",
+    "enterable": true,
+    "doorApertureMm": [
+      900,
+      2100
+    ],
+    "serviceApertureMm": [
+      1400,
+      900
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_toll_lane_barrier_6m",
+    "family": "c12_toll",
+    "out": "c12_toll_lane_barrier_6m.glb",
+    "dims_mm": [
+      6000,
+      400,
+      1600
+    ],
+    "joints": [
+      "toll_barrier_hinge"
+    ],
+    "colliderMode": "box",
+    "socketType": "lane_barrier",
+    "tri_budget": 700,
+    "mass_kg": {
+      "toll_barrier_hinge": 48.0
+    },
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_toll_lane_island_1500x6000",
+    "family": "c12_toll",
+    "out": "c12_toll_lane_island_1500x6000.glb",
+    "dims_mm": [
+      1500,
+      6000,
+      200
+    ],
+    "joints": [],
+    "colliderMode": "box",
+    "socketType": "sidewalk",
+    "tri_budget": 300,
+    "placementClass": "c12",
+    "ok": true
+  },
+  {
+    "id": "c12_elevator_3x3",
+    "family": "c12_elevator",
+    "out": "c12_elevator_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      9000
+    ],
+    "joints": [
+      "elevator_lift",
+      "landing_0_door_left_slide",
+      "landing_0_door_right_slide",
+      "landing_1_door_left_slide",
+      "landing_1_door_right_slide",
+      "landing_2_door_left_slide",
+      "landing_2_door_right_slide",
+      "lift_cab_back_lock",
+      "lift_cab_door_left_slide",
+      "lift_cab_door_right_slide",
+      "lift_cab_front_left_lock",
+      "lift_cab_front_right_lock",
+      "lift_cab_left_lock",
+      "lift_cab_right_lock",
+      "lift_cab_roof_lock"
+    ],
+    "tri_budget": 2500,
+    "ok": true
+  },
+  {
+    "id": "c12_elevator_6x6",
+    "family": "c12_elevator",
+    "out": "c12_elevator_6x6.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      9000
+    ],
+    "joints": [
+      "elevator_lift",
+      "landing_0_door_left_slide",
+      "landing_0_door_right_slide",
+      "landing_1_door_left_slide",
+      "landing_1_door_right_slide",
+      "landing_2_door_left_slide",
+      "landing_2_door_right_slide",
+      "lift_cab_back_lock",
+      "lift_cab_door_left_slide",
+      "lift_cab_door_right_slide",
+      "lift_cab_front_left_lock",
+      "lift_cab_front_right_lock",
+      "lift_cab_left_lock",
+      "lift_cab_right_lock",
+      "lift_cab_roof_lock"
+    ],
+    "tri_budget": 2500,
+    "ok": true
+  },
+  {
+    "id": "c12_escalator_3x9",
+    "family": "c12_escalator",
+    "out": "c12_escalator_3x9.glb",
+    "dims_mm": [
+      3000,
+      9000,
+      4340
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 1800,
+    "ok": true
+  },
+  {
+    "id": "c12_escalator_3x9_landing",
+    "family": "c12_escalator",
+    "out": "c12_escalator_3x9_landing.glb",
+    "dims_mm": [
+      3000,
+      1901.924,
+      1340
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "c12_escalator_3x9_balustrade",
+    "family": "c12_escalator",
+    "out": "c12_escalator_3x9_balustrade.glb",
+    "dims_mm": [
+      3000,
+      5196.152,
+      4340
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 500,
+    "ok": true
+  },
+  {
+    "id": "c12_rci_shack_3x6",
+    "program": "c12_rci_shack_3x6",
+    "family": "rci_residential",
+    "out": "c12_rci_shack_3x6.glb",
+    "dims_mm": [
+      3000.0,
+      6000.0,
+      3900.0
+    ],
+    "joints": [
+      "shack_3x6_front_door_hinge",
+      "shack_3x6_rear_door_hinge",
+      "shack_3x6_sleeping_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_cottage_6x6",
+    "program": "c12_rci_cottage_6x6",
+    "family": "rci_residential",
+    "out": "c12_rci_cottage_6x6.glb",
+    "dims_mm": [
+      6000.0,
+      6600.0,
+      4200.0
+    ],
+    "joints": [
+      "cottage_6x6_front_door_hinge",
+      "cottage_6x6_rear_door_hinge",
+      "cottage_6x6_bedroom_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1200,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_loot_house_6x9",
+    "program": "c12_rci_loot_house_6x9",
+    "family": "rci_residential",
+    "out": "c12_rci_loot_house_6x9.glb",
+    "dims_mm": [
+      6000.0,
+      9000.0,
+      4350.0
+    ],
+    "joints": [
+      "loot_house_6x9_front_door_hinge",
+      "loot_house_6x9_rear_door_hinge",
+      "loot_house_6x9_bedroom_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_row_house_3x6",
+    "program": "c12_rci_row_house_3x6",
+    "family": "rci_residential",
+    "out": "c12_rci_row_house_3x6.glb",
+    "dims_mm": [
+      3000.0,
+      6000.0,
+      6650.0
+    ],
+    "joints": [
+      "row_house_3x6_front_door_hinge",
+      "row_house_3x6_rear_door_hinge",
+      "row_house_3x6_service_door_hinge",
+      "row_house_3x6_landing_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2200,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_apartment_core_12x12",
+    "program": "c12_rci_apartment_core_12x12",
+    "family": "rci_residential",
+    "out": "c12_rci_apartment_core_12x12.glb",
+    "dims_mm": [
+      12000.0,
+      12000.0,
+      7325.0
+    ],
+    "joints": [
+      "apartment_core_12x12_front_door_hinge",
+      "apartment_core_12x12_rear_door_hinge",
+      "apartment_core_12x12_front_unit_door_hinge",
+      "apartment_core_12x12_core_door_hinge",
+      "apartment_core_12x12_rear_unit_door_hinge",
+      "apartment_core_12x12_upper_core_door_hinge",
+      "apartment_core_12x12_upper_rear_unit_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 3900,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_shop_6x9",
+    "program": "c12_rci_shop_6x9",
+    "family": "rci_commercial",
+    "out": "c12_rci_shop_6x9.glb",
+    "dims_mm": [
+      6000.0,
+      9750.0,
+      3700.0
+    ],
+    "joints": [
+      "shop_6x9_front_door_hinge",
+      "shop_6x9_rear_service_door_hinge",
+      "shop_6x9_stock_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_diner_9x12",
+    "program": "c12_rci_diner_9x12",
+    "family": "rci_commercial",
+    "out": "c12_rci_diner_9x12.glb",
+    "dims_mm": [
+      9000.0,
+      12900.0,
+      4325.0
+    ],
+    "joints": [
+      "diner_9x12_front_door_hinge",
+      "diner_9x12_rear_service_door_hinge",
+      "diner_9x12_kitchen_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_office_floor_12x12",
+    "program": "c12_rci_office_floor_12x12",
+    "family": "rci_commercial",
+    "out": "c12_rci_office_floor_12x12.glb",
+    "dims_mm": [
+      12000.0,
+      12000.0,
+      7425.0
+    ],
+    "joints": [
+      "office_floor_12x12_front_door_hinge",
+      "office_floor_12x12_rear_service_door_hinge",
+      "office_floor_12x12_reception_door_hinge",
+      "office_floor_12x12_core_door_hinge",
+      "office_floor_12x12_service_corridor_door_hinge",
+      "office_floor_12x12_upper_core_door_hinge",
+      "office_floor_12x12_upper_service_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 4000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_service_frontage_6x3",
+    "program": "c12_rci_service_frontage_6x3",
+    "family": "rci_commercial",
+    "out": "c12_rci_service_frontage_6x3.glb",
+    "dims_mm": [
+      6000.0,
+      3200.0,
+      3600.0
+    ],
+    "joints": [
+      "service_frontage_6x3_front_door_hinge",
+      "service_frontage_6x3_rear_service_door_hinge",
+      "service_frontage_6x3_service_inner_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_workshop_9x12",
+    "program": "c12_rci_workshop_9x12",
+    "family": "rci_industrial",
+    "out": "c12_rci_workshop_9x12.glb",
+    "dims_mm": [
+      9000.0,
+      12200.0,
+      5620.0
+    ],
+    "joints": [
+      "workshop_9x12_front_rollup_raise",
+      "workshop_9x12_front_door_hinge",
+      "workshop_9x12_rear_service_door_hinge",
+      "workshop_9x12_tool_room_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_warehouse_12x18",
+    "program": "c12_rci_warehouse_12x18",
+    "family": "rci_industrial",
+    "out": "c12_rci_warehouse_12x18.glb",
+    "dims_mm": [
+      12000.0,
+      18180.0,
+      5725.0
+    ],
+    "joints": [
+      "warehouse_12x18_front_rollup_raise",
+      "warehouse_12x18_front_door_hinge",
+      "warehouse_12x18_rear_service_door_hinge",
+      "warehouse_12x18_dispatch_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2400,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_loading_dock_6x3",
+    "program": "c12_rci_loading_dock_6x3",
+    "family": "rci_industrial",
+    "out": "c12_rci_loading_dock_6x3.glb",
+    "dims_mm": [
+      9000.0,
+      9000.0,
+      5000.0
+    ],
+    "joints": [
+      "loading_dock_6x3_front_rollup_raise",
+      "loading_dock_6x3_front_door_hinge",
+      "loading_dock_6x3_rear_service_door_hinge",
+      "loading_dock_6x3_dock_office_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 1100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_utility_pad_6x6",
+    "program": "c12_rci_utility_pad_6x6",
+    "family": "rci_industrial",
+    "out": "c12_rci_utility_pad_6x6.glb",
+    "dims_mm": [
+      6000.0,
+      6960.0,
+      3550.0
+    ],
+    "joints": [
+      "utility_pad_6x6_front_gate_hinge",
+      "utility_pad_6x6_rear_service_gate_hinge",
+      "utility_pad_6x6_control_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 3300,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_silo_service_corner_6x6",
+    "program": "c12_rci_silo_service_corner_6x6",
+    "family": "rci_industrial",
+    "out": "c12_rci_silo_service_corner_6x6.glb",
+    "dims_mm": [
+      6000.0,
+      6000.0,
+      7300.0
+    ],
+    "joints": [
+      "silo_service_corner_6x6_front_door_hinge",
+      "silo_service_corner_6x6_rear_service_door_hinge",
+      "silo_service_corner_6x6_control_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "building",
+    "ok": true,
+    "tri_budget": 2700,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_residential",
+    "program": "c12_rci_residential",
+    "family": "rci_scene",
+    "out": "c12_rci_residential.glb",
+    "dims_mm": [
+      30000.0,
+      27000.0,
+      7325.0
+    ],
+    "joints": [
+      "shack_front_door_hinge",
+      "shack_rear_door_hinge",
+      "shack_sleeping_door_hinge",
+      "cottage_front_door_hinge",
+      "cottage_rear_door_hinge",
+      "cottage_bedroom_door_hinge",
+      "loot_house_front_door_hinge",
+      "loot_house_rear_door_hinge",
+      "loot_house_bedroom_door_hinge",
+      "row_a_front_door_hinge",
+      "row_a_rear_door_hinge",
+      "row_a_service_door_hinge",
+      "row_a_landing_door_hinge",
+      "row_b_front_door_hinge",
+      "row_b_rear_door_hinge",
+      "row_b_service_door_hinge",
+      "row_b_landing_door_hinge",
+      "apartment_front_door_hinge",
+      "apartment_rear_door_hinge",
+      "apartment_front_unit_door_hinge",
+      "apartment_core_door_hinge",
+      "apartment_rear_unit_door_hinge",
+      "apartment_upper_core_door_hinge",
+      "apartment_upper_rear_unit_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "scene",
+    "ok": true,
+    "tri_budget": 11600,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_commercial",
+    "program": "c12_rci_commercial",
+    "family": "rci_scene",
+    "out": "c12_rci_commercial.glb",
+    "dims_mm": [
+      28500.0,
+      25950.0,
+      7425.0
+    ],
+    "joints": [
+      "shop_front_door_hinge",
+      "shop_rear_service_door_hinge",
+      "shop_stock_door_hinge",
+      "diner_front_door_hinge",
+      "diner_rear_service_door_hinge",
+      "diner_kitchen_door_hinge",
+      "office_front_door_hinge",
+      "office_rear_service_door_hinge",
+      "office_reception_door_hinge",
+      "office_core_door_hinge",
+      "office_service_corridor_door_hinge",
+      "office_upper_core_door_hinge",
+      "office_upper_service_door_hinge",
+      "service_front_door_hinge",
+      "service_rear_service_door_hinge",
+      "service_service_inner_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "scene",
+    "ok": true,
+    "tri_budget": 8500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_rci_industrial",
+    "program": "c12_rci_industrial",
+    "family": "rci_scene",
+    "out": "c12_rci_industrial.glb",
+    "dims_mm": [
+      33000.0,
+      32070.0,
+      7300.0
+    ],
+    "joints": [
+      "workshop_front_rollup_raise",
+      "workshop_front_door_hinge",
+      "workshop_rear_service_door_hinge",
+      "workshop_tool_room_door_hinge",
+      "warehouse_front_rollup_raise",
+      "warehouse_front_door_hinge",
+      "warehouse_rear_service_door_hinge",
+      "warehouse_dispatch_door_hinge",
+      "loading_dock_front_rollup_raise",
+      "loading_dock_front_door_hinge",
+      "loading_dock_rear_service_door_hinge",
+      "loading_dock_dock_office_door_hinge",
+      "utility_front_gate_hinge",
+      "utility_rear_service_gate_hinge",
+      "utility_control_door_hinge",
+      "silo_front_door_hinge",
+      "silo_rear_service_door_hinge",
+      "silo_control_door_hinge"
+    ],
+    "mass_kg": {},
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "scene",
+    "ok": true,
+    "tri_budget": 11700,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "c12_bleacher_bench_3x3",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_bench_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      2130
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher",
+    "tri_budget": 3000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_seat_3x3",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_seat_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      2200
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher",
+    "tri_budget": 4000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_aisle_3x3",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_aisle_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1350
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher_aisle",
+    "tri_budget": 2000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_accessible_deck_3x3",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_accessible_deck_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      452
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher_accessible",
+    "tri_budget": 1000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_frame_3x3",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_frame_3x3.glb",
+    "dims_mm": [
+      2960,
+      2800,
+      1230
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher_frame",
+    "tri_budget": 2000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_triangle_infill_3m",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_triangle_infill_3m.glb",
+    "dims_mm": [
+      3000,
+      2598.076,
+      450
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "C12",
+    "socketType": "floor_tri",
+    "tri_budget": 500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_rail_3m",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_rail_3m.glb",
+    "dims_mm": [
+      3000,
+      80,
+      1100
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher_rail",
+    "tri_budget": 500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_rail_side_3m",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_rail_side_3m.glb",
+    "dims_mm": [
+      70,
+      3000,
+      2450
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher_rail",
+    "tri_budget": 1000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_wedge_inner_30",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_wedge_inner_30.glb",
+    "dims_mm": [
+      3120,
+      3401.924,
+      2110
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "C12",
+    "socketType": "bleacher_wedge_30",
+    "tri_budget": 3000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_wedge_inner_aisle_30",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_wedge_inner_aisle_30.glb",
+    "dims_mm": [
+      3120,
+      3401.924,
+      1350
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "C12",
+    "socketType": "bleacher_wedge_aisle_30",
+    "tri_budget": 2500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_wedge_outer_30",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_wedge_outer_30.glb",
+    "dims_mm": [
+      4620,
+      3803.848,
+      2110
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "C12",
+    "socketType": "bleacher_wedge_30",
+    "tri_budget": 3500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_wedge_outer_aisle_30",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_wedge_outer_aisle_30.glb",
+    "dims_mm": [
+      4620,
+      3803.848,
+      1350
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "C12",
+    "socketType": "bleacher_wedge_aisle_30",
+    "tri_budget": 3000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_rail_wedge_inner_30",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_rail_wedge_inner_30.glb",
+    "dims_mm": [
+      1580,
+      481.924,
+      1100
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "bleacher_rail_wedge_30",
+    "tri_budget": 800,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_bleacher_rail_wedge_outer_30",
+    "family": "c12_bleachers",
+    "out": "c12_bleacher_rail_wedge_outer_30.glb",
+    "dims_mm": [
+      4580,
+      1285.771,
+      1100
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "C12",
+    "socketType": "bleacher_rail_wedge_30",
+    "tri_budget": 800,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "urban_light_pole",
+    "family": "urban_props",
+    "out": "urban_light_pole.glb",
+    "dims_mm": [
+      1750,
+      600,
+      5800
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "sidewalk",
+    "tri_budget": 1000,
+    "ok": true
+  },
+  {
+    "id": "urban_traffic_signal",
+    "family": "urban_props",
+    "out": "urban_traffic_signal.glb",
+    "dims_mm": [
+      1975,
+      450,
+      5400
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "curb",
+    "tri_budget": 1000,
+    "ok": true
+  },
+  {
+    "id": "urban_pedestrian_signal",
+    "family": "urban_props",
+    "out": "urban_pedestrian_signal.glb",
+    "dims_mm": [
+      480,
+      400,
+      3200
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "sidewalk",
+    "tri_budget": 800,
+    "ok": true
+  },
+  {
+    "id": "urban_utility_cabinet",
+    "family": "urban_props",
+    "out": "urban_utility_cabinet.glb",
+    "dims_mm": [
+      1000,
+      600,
+      1450
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "sidewalk",
+    "tri_budget": 800,
+    "ok": true
+  },
+  {
+    "id": "urban_bike_rack",
+    "family": "urban_props",
+    "out": "urban_bike_rack.glb",
+    "dims_mm": [
+      1380,
+      780,
+      800
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "metric",
+    "socketType": "sidewalk",
+    "tri_budget": 1000,
+    "ok": true
+  },
+  {
+    "id": "urban_parking_meter",
+    "family": "urban_props",
+    "out": "urban_parking_meter.glb",
+    "dims_mm": [
+      300,
+      260,
+      1290
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "curb",
+    "tri_budget": 600,
+    "ok": true
+  },
+  {
+    "id": "urban_bollard",
+    "family": "urban_props",
+    "out": "urban_bollard.glb",
+    "dims_mm": [
+      260,
+      260,
+      900
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "sidewalk",
+    "tri_budget": 600,
+    "ok": true
+  },
+  {
+    "id": "urban_waste_pair",
+    "family": "urban_props",
+    "out": "urban_waste_pair.glb",
+    "dims_mm": [
+      1210,
+      630,
+      1000
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "sidewalk",
+    "tri_budget": 600,
+    "ok": true
+  },
+  {
+    "id": "court_strip_3x3",
+    "family": "c12_court",
+    "out": "court_strip_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      122
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "court",
+    "tri_budget": 500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "court_strip_3x9",
+    "family": "c12_court",
+    "out": "court_strip_3x9.glb",
+    "dims_mm": [
+      3000,
+      9000,
+      122
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "court",
+    "tri_budget": 500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "court_hoop_mount_pad_3x3",
+    "family": "c12_court",
+    "out": "court_hoop_mount_pad_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      145
+    ],
+    "joints": [],
+    "classification": "C12-hybrid",
+    "socketType": "court_hoop_mount",
+    "tri_budget": 876,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "court_basketball_hoop",
+    "family": "sports_props",
+    "out": "court_basketball_hoop.glb",
+    "dims_mm": [
+      1880,
+      1595,
+      3950
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "classification": "metric",
+    "socketType": "court_hoop",
+    "tri_budget": 8392,
+    "ok": true
+  },
+  {
+    "id": "court_scoreboard",
+    "family": "sports_props",
+    "out": "court_scoreboard.glb",
+    "dims_mm": [
+      2400,
+      247.5,
+      2550
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "court",
+    "tri_budget": 800,
+    "ok": true
+  },
+  {
+    "id": "court_bench",
+    "family": "sports_props",
+    "out": "court_bench.glb",
+    "dims_mm": [
+      1800,
+      585,
+      900
+    ],
+    "joints": [],
+    "classification": "metric",
+    "socketType": "court",
+    "tri_budget": 800,
+    "ok": true
+  },
+  {
+    "id": "court_fence_3m",
+    "family": "c12_court",
+    "out": "court_fence_3m.glb",
+    "dims_mm": [
+      3000,
+      90,
+      2400
+    ],
+    "joints": [],
+    "classification": "C12",
+    "socketType": "court_fence",
+    "tri_budget": 1000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_igloo_shell_9m",
+    "family": "c12_igloo",
+    "out": "c12_igloo_shell_9m.glb",
+    "dims_mm": [
+      10000,
+      10000,
+      5700
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 4000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps"
+      },
+      {
+        "kind": "edge",
+        "yaw": 1,
+        "mid_mm_exact": {
+          "x": {
+            "a": 2500,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 2500,
+            "k": 0
+          }
+        },
+        "frame": "entry aperture, 1800 x 2400 mm"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_igloo_tunnel",
+    "family": "c12_igloo",
+    "out": "c12_igloo_tunnel.glb",
+    "dims_mm": [
+      2400,
+      1700,
+      2500
+    ],
+    "joints": [],
+    "tri_budget": 200,
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 6,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "inner connection; local +Y"
+      },
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 1700,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "outer connection; local -Y"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_igloo_door",
+    "family": "c12_igloo",
+    "out": "c12_igloo_door.glb",
+    "dims_mm": [
+      2000,
+      202.5,
+      2300
+    ],
+    "joints": [
+      "inner_door_hinge"
+    ],
+    "tri_budget": 500,
+    "doorframe": true,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "door origin at aperture centre"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_igloo_furniture",
+    "family": "c12_igloo",
+    "out": "c12_igloo_furniture.glb",
+    "dims_mm": [
+      5700,
+      2500,
+      1500
+    ],
+    "joints": [],
+    "tri_budget": 300,
+    "ok": true
+  },
+  {
+    "id": "c12_igloo_storage_dome",
+    "family": "c12_igloo",
+    "out": "c12_igloo_storage_dome.glb",
+    "dims_mm": [
+      5000,
+      5000,
+      2650
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 2500,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12 storage-dome origin"
+      },
+      {
+        "kind": "edge",
+        "yaw": 1,
+        "mid_mm_exact": {
+          "x": {
+            "a": 1250,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 1250,
+            "k": 0
+          }
+        },
+        "frame": "open entry, 1400 x 2100 mm"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_igloo_9m",
+    "family": "c12_igloo",
+    "out": "c12_igloo_9m.glb",
+    "dims_mm": [
+      10000,
+      10882.755,
+      5700
+    ],
+    "joints": [
+      "inner_door_hinge"
+    ],
+    "colliderMode": "trimesh",
+    "tri_budget": 5000,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "c12 igloo_9m chamber origin"
+      },
+      {
+        "kind": "edge",
+        "yaw": 1,
+        "mid_mm_exact": {
+          "x": {
+            "a": 3050,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 3050,
+            "k": 0
+          }
+        },
+        "frame": "outer tunnel entry; 1800 x 2200 mm clear"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_stone_stair_3x6",
+    "family": "c12_beach_stairs",
+    "out": "c12_stone_stair_3x6.glb",
+    "dims_mm": [
+      3000,
+      6000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 400,
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 3000,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "bottom circulation, authored (0,-3000,0)"
+      },
+      {
+        "kind": "edge",
+        "yaw": 6,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 3000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": -3000,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "top circulation, authored (0,3000,3000)"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_stone_stair_rail",
+    "family": "c12_beach_stairs",
+    "out": "c12_stone_stair_rail.glb",
+    "dims_mm": [
+      3200,
+      6080,
+      4060
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 300,
+    "ok": true
+  },
+  {
+    "id": "c12_stone_stair_end_pad",
+    "family": "c12_beach_stairs",
+    "out": "c12_stone_stair_end_pad.glb",
+    "dims_mm": [
+      3000,
+      1000,
+      150
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 100,
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 1000,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "ground end, zero lip"
+      },
+      {
+        "kind": "edge",
+        "yaw": 6,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 150,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "first tread end, 150 mm"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_stone_stair_footing",
+    "family": "c12_beach_stairs",
+    "out": "c12_stone_stair_footing.glb",
+    "dims_mm": [
+      1500,
+      1500,
+      600
+    ],
+    "joints": [],
+    "tri_budget": 100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "stack bottom"
+      },
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 600,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "stack top"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_stone_landing_3x3",
+    "family": "c12_beach_stairs",
+    "out": "c12_stone_landing_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      600
+    ],
+    "joints": [],
+    "tri_budget": 100,
+    "sockets": [
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "landing underside"
+      },
+      {
+        "kind": "cell",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 600,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "landing walking surface"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "id": "c12_stone_landing_rail",
+    "family": "c12_beach_stairs",
+    "out": "c12_stone_landing_rail.glb",
+    "dims_mm": [
+      3000,
+      60,
+      1060
+    ],
+    "joints": [],
+    "tri_budget": 150,
+    "ok": true
+  },
+  {
+    "id": "c12_stone_stair_hill_assembly",
+    "family": "c12_beach_stairs",
+    "out": "c12_stone_stair_hill_assembly.glb",
+    "dims_mm": [
+      6200,
+      10040,
+      7060
+    ],
+    "joints": [],
+    "colliderMode": "trimesh",
+    "tri_budget": 3000,
+    "sockets": [
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 4000,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "parking-lot ground entry"
+      },
+      {
+        "kind": "edge",
+        "yaw": 0,
+        "mid_mm_exact": {
+          "x": {
+            "a": 3000,
+            "b": 0,
+            "k": 0
+          },
+          "up": {
+            "a": 6000,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 3000,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "frame": "beach landing exit, 6 m rise"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_square_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_square_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      2598.076,
+      200
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_triangle_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_triangle_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      200,
+      1000
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_parapet_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_parapet_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      280,
+      80
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_coping_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_coping_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      1000,
+      70
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_walkway_3x1",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_walkway_3x1.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      450
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_hvac_curb_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_hvac_curb_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      2500,
+      2500,
+      1295
+    ],
+    "family": "metric_prop",
+    "id": "c12_roof_urban_hvac_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_hvac_3x3.glb",
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      560
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_skylight_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_skylight_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_hatch_3x3",
+    "joints": [
+      "roof_hatch_hinge"
+    ],
+    "ok": true,
+    "out": "c12_roof_urban_hatch_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      6000
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_access_3x3",
+    "joints": [
+      "roof_access_door"
+    ],
+    "ok": true,
+    "out": "c12_roof_urban_access_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      300,
+      300,
+      205
+    ],
+    "family": "metric_prop",
+    "id": "c12_roof_urban_drain",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_drain.glb",
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      9000,
+      9000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_9x9",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_9x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_stair_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_stair_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_floor_void_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_floor_void_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      600,
+      600,
+      2850
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_column_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_column_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      600
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_transfer_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_transfer_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      600
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_foundation_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_foundation_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      1280,
+      3000,
+      4100
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_stair_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_stair_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_curtain_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_curtain_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      210,
+      3000
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_service_door_3x3",
+    "joints": [
+      "tower_service_door"
+    ],
+    "ok": true,
+    "out": "c12_tower_service_door_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      210,
+      3000
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_curtain_door_3x3",
+    "joints": [
+      "tower_lobby_door"
+    ],
+    "ok": true,
+    "out": "c12_tower_curtain_door_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      6000,
+      800
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_setback_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_setback_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      1500
+    ],
+    "family": "c12_tower_structure",
+    "id": "c12_tower_crown_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_crown_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5600,
+      5450,
+      2760
+    ],
+    "family": "c12_tower_interior",
+    "id": "c12_tower_interior_open_office_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_interior_open_office_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5600,
+      5525,
+      3000
+    ],
+    "family": "c12_tower_interior",
+    "id": "c12_tower_interior_cellular_office_6x6",
+    "joints": [
+      "cell_door_south",
+      "cell_door_north"
+    ],
+    "ok": true,
+    "out": "c12_tower_interior_cellular_office_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3600,
+      4300,
+      2760
+    ],
+    "family": "c12_tower_interior",
+    "id": "c12_tower_interior_meeting_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_interior_meeting_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      4400,
+      4300,
+      2760
+    ],
+    "family": "c12_tower_interior",
+    "id": "c12_tower_interior_lobby_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_interior_lobby_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      2500,
+      3000
+    ],
+    "family": "c12_tower_interior",
+    "id": "c12_tower_interior_restroom_3x3",
+    "joints": [
+      "restroom_door"
+    ],
+    "ok": true,
+    "out": "c12_tower_interior_restroom_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      2750,
+      3000
+    ],
+    "family": "c12_tower_interior",
+    "id": "c12_tower_interior_utility_3x3",
+    "joints": [
+      "utility_door"
+    ],
+    "ok": true,
+    "out": "c12_tower_interior_utility_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5800,
+      6000,
+      2760
+    ],
+    "family": "c12_tower_interior",
+    "id": "c12_tower_interior_mechanical_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_tower_interior_mechanical_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      9000,
+      200
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_floor_6x9",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_floor_6x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      200,
+      3000
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_window_6x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_window_6x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      350,
+      3000
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_entrance_auto_6x3",
+    "joints": [
+      "hotel_entry_left",
+      "hotel_entry_right"
+    ],
+    "ok": true,
+    "out": "c12_hotel_entrance_auto_6x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      200,
+      3000
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_service_door_3x3",
+    "joints": [
+      "hotel_service_door"
+    ],
+    "ok": true,
+    "out": "c12_hotel_service_door_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      9000,
+      9000,
+      4500
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_porte_cochere_9x9",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_porte_cochere_9x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      9000,
+      380,
+      900
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_fascia_identity_a_9m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_fascia_identity_a_9m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      9000,
+      380,
+      900
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_fascia_identity_b_9m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_fascia_identity_b_9m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5200,
+      2450,
+      2350
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_reception_6x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_reception_6x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5200,
+      4200,
+      2760
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_lounge_6x6",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_lounge_6x6.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      800,
+      1200,
+      1600
+    ],
+    "family": "metric_prop",
+    "id": "c12_hotel_luggage_cart",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_luggage_cart.glb",
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      2450,
+      3000
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_restroom_3x3",
+    "joints": [
+      "hotel_restroom_door"
+    ],
+    "ok": true,
+    "out": "c12_hotel_restroom_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      1400,
+      9000,
+      2760
+    ],
+    "family": "c12_hotel_shell",
+    "id": "c12_hotel_corridor_3x9",
+    "joints": [],
+    "ok": true,
+    "out": "c12_hotel_corridor_3x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      9000,
+      3000
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_hotel_room_standard_6x9",
+    "joints": [
+      "hotel_room_entry",
+      "hotel_bathroom_entry"
+    ],
+    "ok": true,
+    "out": "c12_hotel_room_standard_6x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      9000,
+      3000
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_hotel_room_accessible_6x9",
+    "joints": [
+      "hotel_room_entry",
+      "hotel_bathroom_entry"
+    ],
+    "ok": true,
+    "out": "c12_hotel_room_accessible_6x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      6000,
+      9000,
+      3000
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_hotel_room_adjoining_6x9",
+    "joints": [
+      "hotel_room_entry",
+      "hotel_bathroom_entry",
+      "hotel_adjoining_left",
+      "hotel_adjoining_right"
+    ],
+    "ok": true,
+    "out": "c12_hotel_room_adjoining_6x9.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5700,
+      160,
+      2300
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_curtain_blackout_3m",
+    "joints": [
+      "curtain_blackout_left",
+      "curtain_blackout_right"
+    ],
+    "ok": true,
+    "out": "c12_curtain_blackout_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      5700,
+      160,
+      2300
+    ],
+    "family": "c12_hotel_guest",
+    "id": "c12_curtain_sheer_3m",
+    "joints": [
+      "curtain_sheer_left",
+      "curtain_sheer_right"
+    ],
+    "ok": true,
+    "out": "c12_curtain_sheer_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "id": "sf_landing_pad",
+    "family": "sf_hangar",
+    "out": "sf_landing_pad.glb",
+    "dims_mm": [
+      6000,
+      6000,
+      1230
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 800
+  },
+  {
+    "id": "sf_arwing_hull",
+    "family": "sf_hangar",
+    "out": "sf_arwing_hull.glb",
+    "dims_mm": [
+      4800,
+      3600,
+      1200
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 1400
+  },
+  {
+    "id": "sf_hangar_gantry",
+    "family": "sf_hangar",
+    "out": "sf_hangar_gantry.glb",
+    "dims_mm": [
+      6000,
+      1200,
+      3600
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 1200
+  },
+  {
+    "id": "sf_fuel_tank",
+    "family": "sf_hangar",
+    "out": "sf_fuel_tank.glb",
+    "dims_mm": [
+      2400,
+      1200,
+      1800
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 900
+  },
+  {
+    "id": "sf_radar_dish",
+    "family": "sf_hangar",
+    "out": "sf_radar_dish.glb",
+    "dims_mm": [
+      2400,
+      2400,
+      3000
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 1000
+  },
+  {
+    "id": "sf_blast_door",
+    "family": "sf_hangar",
+    "out": "sf_blast_door.glb",
+    "dims_mm": [
+      4800,
+      600,
+      3600
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 1000
+  },
+  {
+    "id": "sf_turret_single",
+    "family": "sf_hangar",
+    "out": "sf_turret_single.glb",
+    "dims_mm": [
+      600,
+      900,
+      480
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 700
+  },
+  {
+    "id": "sf_turret_double",
+    "family": "sf_hangar",
+    "out": "sf_turret_double.glb",
+    "dims_mm": [
+      900,
+      1200,
+      540
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 900
+  },
+  {
+    "id": "sf_turret_quad",
+    "family": "sf_hangar",
+    "out": "sf_turret_quad.glb",
+    "dims_mm": [
+      1200,
+      1500,
+      720
+    ],
+    "joints": [],
+    "ok": false,
+    "tri_budget": 1100
+  },
+  {
+    "id": "veh_crown_vic_98",
+    "family": "vehicle",
+    "out": "veh_crown_vic_98.glb",
+    "dims_mm": [
+      1980,
+      5380,
+      1440
+    ],
+    "tri_budget": 2400,
+    "joints": []
+  },
+  {
+    "id": "veh_coupe_group_b",
+    "family": "vehicle",
+    "out": "veh_coupe_group_b.glb",
+    "dims_mm": [
+      1840,
+      4160,
+      1360
+    ],
+    "tri_budget": 8000,
+    "joints": [
+      "hood",
+      "door_fl",
+      "door_fr",
+      "trunk"
+    ]
+  },
+  {
+    "id": "veh_pickup_4x4",
+    "family": "vehicle",
+    "out": "veh_pickup_4x4.glb",
+    "dims_mm": [
+      1920,
+      4760,
+      1760
+    ],
+    "tri_budget": 8000,
+    "joints": [
+      "hood",
+      "door_fl",
+      "door_fr",
+      "tailgate"
+    ]
+  },
+  {
+    "id": "c12_log_cabin_3x3",
+    "family": "c12_timber",
+    "out": "c12_log_cabin_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3800
+    ],
+    "joints": [],
+    "tri_budget": 6000,
+    "ok": false
+  },
+  {
+    "id": "c12_log_cabin_porch_3x3",
+    "family": "c12_timber",
+    "out": "c12_log_cabin_porch_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3375
+    ],
+    "joints": [],
+    "tri_budget": 6000,
+    "ok": false
+  },
+  {
+    "id": "c12_a_frame_cabin_3x3",
+    "family": "c12_timber",
+    "out": "c12_a_frame_cabin_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      3300
+    ],
+    "joints": [],
+    "tri_budget": 4000,
+    "ok": false
+  },
+  {
+    "id": "c12_timber_barn_6x3",
+    "family": "c12_timber",
+    "out": "c12_timber_barn_6x3.glb",
+    "dims_mm": [
+      6000,
+      3000,
+      4225
+    ],
+    "joints": [],
+    "tri_budget": 5000,
+    "ok": false
+  },
+  {
+    "id": "c12_stilt_cabin_3x3",
+    "family": "c12_timber",
+    "out": "c12_stilt_cabin_3x3.glb",
+    "dims_mm": [
+      3000,
+      2920,
+      4300
+    ],
+    "joints": [],
+    "tri_budget": 6000,
+    "ok": false
+  },
+  {
+    "id": "c12_sauna_cabin_3x3",
+    "family": "c12_timber",
+    "out": "c12_sauna_cabin_3x3.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      2500
+    ],
+    "joints": [],
+    "tri_budget": 6000,
+    "ok": false
+  }
+]

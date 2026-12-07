@@ -1,0 +1,2300 @@
+{
+  "scope": "source geometry and exact plan rectangles; not runtime physics",
+  "reports": [
+    {
+      "id": "c12_rci_shack_3x6_light",
+      "source": "sand3d/recipes/rci/residential.json#shack_3x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1200.0,
+            -3000.0,
+            -300.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -1200.0,
+            0,
+            -300.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_shack_3x6_medium",
+      "source": "sand3d/recipes/rci/residential.json#shack_3x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1200.0,
+            -3000.0,
+            -300.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -1200.0,
+            0,
+            -300.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_shack_3x6_dense",
+      "source": "sand3d/recipes/rci/residential.json#shack_3x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1200.0,
+            -3000.0,
+            -300.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -1200.0,
+            0,
+            -300.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_cottage_6x6_light",
+      "source": "sand3d/recipes/rci/residential.json#cottage_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1950.0,
+            -3000.0,
+            -1050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -1950.0,
+            0,
+            -1050.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_cottage_6x6_medium",
+      "source": "sand3d/recipes/rci/residential.json#cottage_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1950.0,
+            -3000.0,
+            -1050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -1950.0,
+            0,
+            -1050.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_cottage_6x6_dense",
+      "source": "sand3d/recipes/rci/residential.json#cottage_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 5,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1950.0,
+            -3000.0,
+            -1050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -1950.0,
+            0,
+            -1050.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_loot_house_6x9_light",
+      "source": "sand3d/recipes/rci/residential.json#loot_house_6x9",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -4500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            4500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_loot_house_6x9_medium",
+      "source": "sand3d/recipes/rci/residential.json#loot_house_6x9",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 5,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -4500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            4500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_loot_house_6x9_dense",
+      "source": "sand3d/recipes/rci/residential.json#loot_house_6x9",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 7,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -4500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            4500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_row_house_3x6_light",
+      "source": "sand3d/recipes/rci/residential.json#row_house_3x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1300.0,
+            -3000.0,
+            -400.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            400.0,
+            0,
+            1300.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_row_house_3x6_medium",
+      "source": "sand3d/recipes/rci/residential.json#row_house_3x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 4,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1300.0,
+            -3000.0,
+            -400.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            400.0,
+            0,
+            1300.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [
+        {
+          "id": "stair_0_to_1",
+          "floor": 0,
+          "target_floor": 1,
+          "start_mm": [
+            -850,
+            -1900
+          ],
+          "direction": "y+",
+          "risers": 15,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 900,
+          "rect_mm": [
+            -1300.0,
+            -1900,
+            -400.0,
+            1850
+          ],
+          "landing_rect_mm": [
+            -1300.0,
+            1600,
+            -400.0,
+            2750
+          ],
+          "base_z_mm": 200
+        }
+      ],
+      "floor_openings": [
+        {
+          "id": "opening_stair_0_to_1",
+          "kind": "stair",
+          "floor": 1,
+          "rect_mm": [
+            -1300.0,
+            -1900,
+            -400.0,
+            2750
+          ],
+          "capped": false
+        }
+      ]
+    },
+    {
+      "id": "c12_rci_row_house_3x6_dense",
+      "source": "sand3d/recipes/rci/residential.json#row_house_3x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 4,
+      "furniture_count": 6,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -1300.0,
+            -3000.0,
+            -400.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            400.0,
+            0,
+            1300.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [
+        {
+          "id": "stair_0_to_1",
+          "floor": 0,
+          "target_floor": 1,
+          "start_mm": [
+            -850,
+            -1900
+          ],
+          "direction": "y+",
+          "risers": 16,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 900,
+          "rect_mm": [
+            -1300.0,
+            -1900,
+            -400.0,
+            2100
+          ],
+          "landing_rect_mm": [
+            -1300.0,
+            1850,
+            -400.0,
+            3000
+          ],
+          "base_z_mm": 200
+        },
+        {
+          "id": "stair_1_to_2",
+          "floor": 1,
+          "target_floor": 2,
+          "start_mm": [
+            -850,
+            -1900
+          ],
+          "direction": "y+",
+          "risers": 16,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 900,
+          "rect_mm": [
+            -1300.0,
+            -1900,
+            -400.0,
+            2100
+          ],
+          "landing_rect_mm": [
+            -1300.0,
+            1850,
+            -400.0,
+            3000
+          ],
+          "base_z_mm": 3400
+        }
+      ],
+      "floor_openings": [
+        {
+          "id": "opening_stair_0_to_1",
+          "kind": "stair",
+          "floor": 1,
+          "rect_mm": [
+            -1300.0,
+            -1900,
+            -400.0,
+            3000
+          ],
+          "capped": false
+        },
+        {
+          "id": "opening_stair_1_to_2",
+          "kind": "stair",
+          "floor": 2,
+          "rect_mm": [
+            -1300.0,
+            -1900,
+            -400.0,
+            3000
+          ],
+          "capped": false
+        }
+      ]
+    },
+    {
+      "id": "c12_rci_apartment_core_12x12_light",
+      "source": "sand3d/recipes/rci/residential.json#apartment_core_12x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -4950.0,
+            -6000.0,
+            -4050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -450.0,
+            0,
+            450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_apartment_core_12x12_medium",
+      "source": "sand3d/recipes/rci/residential.json#apartment_core_12x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 7,
+      "furniture_count": 5,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -4950.0,
+            -6000.0,
+            -4050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -450.0,
+            0,
+            450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [
+        {
+          "id": "stair_0_to_1",
+          "floor": 0,
+          "target_floor": 1,
+          "start_mm": [
+            -1500,
+            -4500
+          ],
+          "direction": "y+",
+          "risers": 15,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 1200,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            -750
+          ],
+          "landing_rect_mm": [
+            -2100.0,
+            -1000,
+            -900.0,
+            250
+          ],
+          "base_z_mm": 200
+        }
+      ],
+      "floor_openings": [
+        {
+          "id": "opening_stair_0_to_1",
+          "kind": "stair",
+          "floor": 1,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            250
+          ],
+          "capped": false
+        }
+      ]
+    },
+    {
+      "id": "c12_rci_apartment_core_12x12_dense",
+      "source": "sand3d/recipes/rci/residential.json#apartment_core_12x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 7,
+      "furniture_count": 7,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -4950.0,
+            -6000.0,
+            -4050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_door",
+          "floor": 0,
+          "rect_mm": [
+            -450.0,
+            0,
+            450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [
+        {
+          "id": "stair_0_to_1",
+          "floor": 0,
+          "target_floor": 1,
+          "start_mm": [
+            -1500,
+            -4500
+          ],
+          "direction": "y+",
+          "risers": 16,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 1200,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            -500
+          ],
+          "landing_rect_mm": [
+            -2100.0,
+            -750,
+            -900.0,
+            500
+          ],
+          "base_z_mm": 200
+        },
+        {
+          "id": "stair_1_to_2",
+          "floor": 1,
+          "target_floor": 2,
+          "start_mm": [
+            -1500,
+            -4500
+          ],
+          "direction": "y+",
+          "risers": 16,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 1200,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            -500
+          ],
+          "landing_rect_mm": [
+            -2100.0,
+            -750,
+            -900.0,
+            500
+          ],
+          "base_z_mm": 3400
+        }
+      ],
+      "floor_openings": [
+        {
+          "id": "opening_stair_0_to_1",
+          "kind": "stair",
+          "floor": 1,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            500
+          ],
+          "capped": false
+        },
+        {
+          "id": "opening_stair_1_to_2",
+          "kind": "stair",
+          "floor": 2,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            500
+          ],
+          "capped": false
+        }
+      ]
+    },
+    {
+      "id": "c12_rci_shop_6x9_light",
+      "source": "sand3d/recipes/rci/commercial.json#shop_6x9",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -4500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            4500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_shop_6x9_medium",
+      "source": "sand3d/recipes/rci/commercial.json#shop_6x9",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -4500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            4500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_shop_6x9_dense",
+      "source": "sand3d/recipes/rci/commercial.json#shop_6x9",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 5,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -4500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            4500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_diner_9x12_light",
+      "source": "sand3d/recipes/rci/commercial.json#diner_9x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -3450.0,
+            -6000.0,
+            -2550.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            0,
+            3450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_diner_9x12_medium",
+      "source": "sand3d/recipes/rci/commercial.json#diner_9x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 5,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -3450.0,
+            -6000.0,
+            -2550.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            0,
+            3450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_diner_9x12_dense",
+      "source": "sand3d/recipes/rci/commercial.json#diner_9x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 7,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -3450.0,
+            -6000.0,
+            -2550.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            0,
+            3450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_office_floor_12x12_light",
+      "source": "sand3d/recipes/rci/commercial.json#office_floor_12x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -4950.0,
+            -6000.0,
+            -4050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -450.0,
+            0,
+            450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_office_floor_12x12_medium",
+      "source": "sand3d/recipes/rci/commercial.json#office_floor_12x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 7,
+      "furniture_count": 6,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -4950.0,
+            -6000.0,
+            -4050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -450.0,
+            0,
+            450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [
+        {
+          "id": "stair_0_to_1",
+          "floor": 0,
+          "target_floor": 1,
+          "start_mm": [
+            -1500,
+            -4500
+          ],
+          "direction": "y+",
+          "risers": 15,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 1200,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            -750
+          ],
+          "landing_rect_mm": [
+            -2100.0,
+            -1000,
+            -900.0,
+            250
+          ],
+          "base_z_mm": 200
+        }
+      ],
+      "floor_openings": [
+        {
+          "id": "opening_stair_0_to_1",
+          "kind": "stair",
+          "floor": 1,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            250
+          ],
+          "capped": false
+        }
+      ]
+    },
+    {
+      "id": "c12_rci_office_floor_12x12_dense",
+      "source": "sand3d/recipes/rci/commercial.json#office_floor_12x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 8,
+      "furniture_count": 8,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -4950.0,
+            -6000.0,
+            -4050.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -450.0,
+            0,
+            450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [
+        {
+          "id": "stair_0_to_1",
+          "floor": 0,
+          "target_floor": 1,
+          "start_mm": [
+            -1500,
+            -4500
+          ],
+          "direction": "y+",
+          "risers": 16,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 1200,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            -500
+          ],
+          "landing_rect_mm": [
+            -2100.0,
+            -750,
+            -900.0,
+            500
+          ],
+          "base_z_mm": 200
+        },
+        {
+          "id": "stair_1_to_2",
+          "floor": 1,
+          "target_floor": 2,
+          "start_mm": [
+            -1500,
+            -4500
+          ],
+          "direction": "y+",
+          "risers": 16,
+          "rise_mm": 200,
+          "going_mm": 250,
+          "width_mm": 1200,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            -500
+          ],
+          "landing_rect_mm": [
+            -2100.0,
+            -750,
+            -900.0,
+            500
+          ],
+          "base_z_mm": 3400
+        }
+      ],
+      "floor_openings": [
+        {
+          "id": "opening_stair_0_to_1",
+          "kind": "stair",
+          "floor": 1,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            500
+          ],
+          "capped": false
+        },
+        {
+          "id": "opening_stair_1_to_2",
+          "kind": "stair",
+          "floor": 2,
+          "rect_mm": [
+            -2100.0,
+            -4500,
+            -900.0,
+            500
+          ],
+          "capped": false
+        }
+      ]
+    },
+    {
+      "id": "c12_rci_service_frontage_6x3_light",
+      "source": "sand3d/recipes/rci/commercial.json#service_frontage_6x3",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -1500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            1500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_service_frontage_6x3_medium",
+      "source": "sand3d/recipes/rci/commercial.json#service_frontage_6x3",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -1500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            1500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_service_frontage_6x3_dense",
+      "source": "sand3d/recipes/rci/commercial.json#service_frontage_6x3",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -1500.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            1500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_workshop_9x12_light",
+      "source": "sand3d/recipes/rci/industrial.json#workshop_9x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -3600.0,
+            -6000.0,
+            0.0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            -6000.0,
+            3450.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            0,
+            3450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "workshop_vehicle_approach",
+          "rect_mm": [
+            -3600,
+            -16000,
+            0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "clear_height_mm": 3000,
+          "approach_depth_mm": 10000,
+          "dock_edge_y_mm": -6000,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_workshop_9x12_medium",
+      "source": "sand3d/recipes/rci/industrial.json#workshop_9x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 4,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -3600.0,
+            -6000.0,
+            0.0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            -6000.0,
+            3450.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            0,
+            3450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "workshop_vehicle_approach",
+          "rect_mm": [
+            -3600,
+            -16000,
+            0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "clear_height_mm": 3000,
+          "approach_depth_mm": 10000,
+          "dock_edge_y_mm": -6000,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_workshop_9x12_dense",
+      "source": "sand3d/recipes/rci/industrial.json#workshop_9x12",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 4,
+      "furniture_count": 5,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -3600.0,
+            -6000.0,
+            0.0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            -6000.0,
+            3450.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            2550.0,
+            0,
+            3450.0,
+            6000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "workshop_vehicle_approach",
+          "rect_mm": [
+            -3600,
+            -16000,
+            0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "clear_height_mm": 3000,
+          "approach_depth_mm": 10000,
+          "dock_edge_y_mm": -6000,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_warehouse_12x18_light",
+      "source": "sand3d/recipes/rci/industrial.json#warehouse_12x18",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -5000.0,
+            -9000.0,
+            -1000.0,
+            0
+          ],
+          "clear_width_mm": 4000,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            4050.0,
+            -9000.0,
+            4950.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            4050.0,
+            0,
+            4950.0,
+            9000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "warehouse_vehicle_approach",
+          "rect_mm": [
+            -5000,
+            -23000,
+            -1000,
+            0
+          ],
+          "clear_width_mm": 4000,
+          "clear_height_mm": 3200,
+          "approach_depth_mm": 14000,
+          "dock_edge_y_mm": -9000,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_warehouse_12x18_medium",
+      "source": "sand3d/recipes/rci/industrial.json#warehouse_12x18",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 4,
+      "furniture_count": 5,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -5000.0,
+            -9000.0,
+            -1000.0,
+            0
+          ],
+          "clear_width_mm": 4000,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            4050.0,
+            -9000.0,
+            4950.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            4050.0,
+            0,
+            4950.0,
+            9000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "warehouse_vehicle_approach",
+          "rect_mm": [
+            -5000,
+            -23000,
+            -1000,
+            0
+          ],
+          "clear_width_mm": 4000,
+          "clear_height_mm": 3200,
+          "approach_depth_mm": 14000,
+          "dock_edge_y_mm": -9000,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_warehouse_12x18_dense",
+      "source": "sand3d/recipes/rci/industrial.json#warehouse_12x18",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 5,
+      "furniture_count": 7,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -5000.0,
+            -9000.0,
+            -1000.0,
+            0
+          ],
+          "clear_width_mm": 4000,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            4050.0,
+            -9000.0,
+            4950.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            4050.0,
+            0,
+            4950.0,
+            9000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "warehouse_vehicle_approach",
+          "rect_mm": [
+            -5000,
+            -23000,
+            -1000,
+            0
+          ],
+          "clear_width_mm": 4000,
+          "clear_height_mm": 3200,
+          "approach_depth_mm": 14000,
+          "dock_edge_y_mm": -9000,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_loading_dock_6x3_light",
+      "source": "sand3d/recipes/rci/industrial.json#loading_dock_6x3",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -2900.0,
+            -1500.0,
+            700.0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            1750.0,
+            -1500.0,
+            2650.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            1750.0,
+            0,
+            2650.0,
+            1500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "dock_vehicle_approach",
+          "rect_mm": [
+            -2900,
+            -10500,
+            700,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "clear_height_mm": 3000,
+          "approach_depth_mm": 9000,
+          "dock_edge_y_mm": -1500,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_loading_dock_6x3_medium",
+      "source": "sand3d/recipes/rci/industrial.json#loading_dock_6x3",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 4,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -2900.0,
+            -1500.0,
+            700.0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            1750.0,
+            -1500.0,
+            2650.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            1750.0,
+            0,
+            2650.0,
+            1500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "dock_vehicle_approach",
+          "rect_mm": [
+            -2900,
+            -10500,
+            700,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "clear_height_mm": 3000,
+          "approach_depth_mm": 9000,
+          "dock_edge_y_mm": -1500,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_loading_dock_6x3_dense",
+      "source": "sand3d/recipes/rci/industrial.json#loading_dock_6x3",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 4,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_rollup",
+          "floor": 0,
+          "rect_mm": [
+            -2900.0,
+            -1500.0,
+            700.0,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "from": "front_rollup",
+          "to": "building_center"
+        },
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            1750.0,
+            -1500.0,
+            2650.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            1750.0,
+            0,
+            2650.0,
+            1500.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [
+        {
+          "id": "dock_vehicle_approach",
+          "rect_mm": [
+            -2900,
+            -10500,
+            700,
+            0
+          ],
+          "clear_width_mm": 3600,
+          "clear_height_mm": 3000,
+          "approach_depth_mm": 9000,
+          "dock_edge_y_mm": -1500,
+          "floor": 0
+        }
+      ],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_utility_pad_6x6_light",
+      "source": "sand3d/recipes/rci/industrial.json#utility_pad_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_gate",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -3000.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_gate",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_gate",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_gate",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_utility_pad_6x6_medium",
+      "source": "sand3d/recipes/rci/industrial.json#utility_pad_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_gate",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -3000.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_gate",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_gate",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_gate",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_utility_pad_6x6_dense",
+      "source": "sand3d/recipes/rci/industrial.json#utility_pad_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_gate",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -3000.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_gate",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_gate",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_gate",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_silo_service_corner_6x6_light",
+      "source": "sand3d/recipes/rci/industrial.json#silo_service_corner_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 2,
+      "furniture_count": 2,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -3000.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_silo_service_corner_6x6_medium",
+      "source": "sand3d/recipes/rci/industrial.json#silo_service_corner_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 3,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -3000.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    },
+    {
+      "id": "c12_rci_silo_service_corner_6x6_dense",
+      "source": "sand3d/recipes/rci/industrial.json#silo_service_corner_6x6",
+      "source_level_status": "PASS",
+      "problems": [],
+      "runtime_physics_status": "NOT_RUN",
+      "articulated_openings": 3,
+      "furniture_count": 4,
+      "pedestrian_routes": [
+        {
+          "id": "route_front_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            -3000.0,
+            -1350.0,
+            0
+          ],
+          "clear_width_mm": 900,
+          "from": "front_door",
+          "to": "building_center"
+        },
+        {
+          "id": "route_rear_service_door",
+          "floor": 0,
+          "rect_mm": [
+            -2250.0,
+            0,
+            -1350.0,
+            3000.0
+          ],
+          "clear_width_mm": 900,
+          "from": "rear_service_door",
+          "to": "building_center"
+        }
+      ],
+      "vehicle_routes": [],
+      "stairs": [],
+      "floor_openings": []
+    }
+  ]
+}

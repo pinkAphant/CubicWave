@@ -1,0 +1,52 @@
+[
+  {
+    "id": "c12_elevator_3x3",
+    "family": "c12_elevator",
+    "out": "c12_elevator_3x3.glb",
+    "dims_mm": [3000, 3000, 9000],
+    "joints": [
+      "elevator_lift",
+      "landing_0_door_left_slide",
+      "landing_0_door_right_slide",
+      "landing_1_door_left_slide",
+      "landing_1_door_right_slide",
+      "landing_2_door_left_slide",
+      "landing_2_door_right_slide",
+      "lift_cab_back_lock",
+      "lift_cab_door_left_slide",
+      "lift_cab_door_right_slide",
+      "lift_cab_front_left_lock",
+      "lift_cab_front_right_lock",
+      "lift_cab_left_lock",
+      "lift_cab_right_lock",
+      "lift_cab_roof_lock"
+    ],
+    "tri_budget": 2500,
+    "ok": true
+  },
+  {
+    "id": "c12_elevator_6x6",
+    "family": "c12_elevator",
+    "out": "c12_elevator_6x6.glb",
+    "dims_mm": [6000, 6000, 9000],
+    "joints": [
+      "elevator_lift",
+      "landing_0_door_left_slide",
+      "landing_0_door_right_slide",
+      "landing_1_door_left_slide",
+      "landing_1_door_right_slide",
+      "landing_2_door_left_slide",
+      "landing_2_door_right_slide",
+      "lift_cab_back_lock",
+      "lift_cab_door_left_slide",
+      "lift_cab_door_right_slide",
+      "lift_cab_front_left_lock",
+      "lift_cab_front_right_lock",
+      "lift_cab_left_lock",
+      "lift_cab_right_lock",
+      "lift_cab_roof_lock"
+    ],
+    "tri_budget": 2500,
+    "ok": true
+  }
+]

@@ -1,0 +1,22 @@
+== ss_light_fixture (station_equipment, out ss_light_fixture.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 16 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -400.000,   -92.000) mm -> x (-400)  [err 5.96e-06 mm], z (-92)  [err 1.79e-07 mm]
+     ( -400.000,    92.000) mm -> x (-400)  [err 5.96e-06 mm], z (92)  [err 1.79e-07 mm]
+     ( -392.000,  -100.000) mm -> x (-392)  [err 1.03e-05 mm], z (-100)  [err 1.49e-06 mm]
+     ( -392.000,   100.000) mm -> x (-392)  [err 1.03e-05 mm], z (100)  [err 1.49e-06 mm]
+     ( -382.000,   -82.000) mm -> x (-382)  [err 7.15e-07 mm], z (-82)  [err 2.26e-06 mm]
+     ( -382.000,    82.000) mm -> x (-382)  [err 7.15e-07 mm], z (82)  [err 2.26e-06 mm]
+     ( -380.000,   -70.000) mm -> x (-380)  [err 4.77e-06 mm], z (-70)  [err 2.98e-07 mm]
+     ( -380.000,    70.000) mm -> x (-380)  [err 4.77e-06 mm], z (70)  [err 2.98e-07 mm]
+     (  380.000,   -70.000) mm -> x (380)  [err 4.77e-06 mm], z (-70)  [err 2.98e-07 mm]
+     (  380.000,    70.000) mm -> x (380)  [err 4.77e-06 mm], z (70)  [err 2.98e-07 mm]
+     (  382.000,   -82.000) mm -> x (382)  [err 7.15e-07 mm], z (-82)  [err 2.26e-06 mm]
+     (  382.000,    82.000) mm -> x (382)  [err 7.15e-07 mm], z (82)  [err 2.26e-06 mm]
+     (  392.000,  -100.000) mm -> x (392)  [err 1.03e-05 mm], z (-100)  [err 1.49e-06 mm]
+     (  392.000,   100.000) mm -> x (392)  [err 1.03e-05 mm], z (100)  [err 1.49e-06 mm]
+     (  400.000,   -92.000) mm -> x (400)  [err 5.96e-06 mm], z (-92)  [err 1.79e-07 mm]
+     (  400.000,    92.000) mm -> x (400)  [err 5.96e-06 mm], z (92)  [err 1.79e-07 mm]
+   C12 GATE: PASS

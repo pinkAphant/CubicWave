@@ -1,0 +1,10 @@
+== ss_console_diag (station_props, out ss_console_diag_0.6x0.5x1.1.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 4 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -300.000,  -250.000) mm -> x (-300)  [err 1.19e-05 mm], z (-250)  [err 5.96e-07 mm]
+     ( -300.000,   220.000) mm -> x (-300)  [err 1.19e-05 mm], z (220)  [err 5.96e-07 mm]
+     (  300.000,  -250.000) mm -> x (300)  [err 1.19e-05 mm], z (-250)  [err 5.96e-07 mm]
+     (  300.000,   220.000) mm -> x (300)  [err 1.19e-05 mm], z (220)  [err 5.96e-07 mm]
+   C12 GATE: PASS

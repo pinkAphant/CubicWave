@@ -1,0 +1,365 @@
+[
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_square_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_square_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      2598.076,
+      200
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_triangle_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_triangle_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      200,
+      1000
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_parapet_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_parapet_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      280,
+      80
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_coping_3m",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_coping_3m.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      1000,
+      70
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_walkway_3x1",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_walkway_3x1.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      450
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_hvac_curb_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_hvac_curb_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      2500,
+      2500,
+      1295
+    ],
+    "family": "metric_prop",
+    "id": "c12_roof_urban_hvac_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_hvac_3x3.glb",
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      560
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_skylight_3x3",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_skylight_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      200
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_hatch_3x3",
+    "joints": [
+      "roof_hatch_hinge"
+    ],
+    "ok": true,
+    "out": "c12_roof_urban_hatch_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      3000,
+      3000,
+      6000
+    ],
+    "family": "c12_roof_urban",
+    "id": "c12_roof_urban_access_3x3",
+    "joints": [
+      "roof_access_door"
+    ],
+    "ok": true,
+    "out": "c12_roof_urban_access_3x3.glb",
+    "sockets": [
+      {
+        "frame": "c12: +Y up, yaw 0 faces +Z, 30-degree yaw steps",
+        "kind": "cell",
+        "mid_mm_exact": {
+          "up": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "x": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          },
+          "z_ground": {
+            "a": 0,
+            "b": 0,
+            "k": 0
+          }
+        },
+        "yaw": 0
+      }
+    ],
+    "tri_budget": 2000
+  },
+  {
+    "dims_mm": [
+      300,
+      300,
+      205
+    ],
+    "family": "metric_prop",
+    "id": "c12_roof_urban_drain",
+    "joints": [],
+    "ok": true,
+    "out": "c12_roof_urban_drain.glb",
+    "tri_budget": 2000
+  }
+]

@@ -1,0 +1,14 @@
+== launcher_potato_cannon (c12_launchers, out launcher_potato_cannon.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (  -72.000,  -102.000) mm -> x (-72)  [err 3.10e-06 mm], z (-102)  [err 3.46e-06 mm]
+     (  -72.000,   -58.000) mm -> x (-72)  [err 3.10e-06 mm], z (-58)  [err 3.70e-06 mm]
+     (  -72.000,   328.000) mm -> x (-72)  [err 3.10e-06 mm], z (328)  [err 3.70e-06 mm]
+     (  -72.000,   372.000) mm -> x (-72)  [err 3.10e-06 mm], z (372)  [err 3.46e-06 mm]
+     (   72.000,  -102.000) mm -> x (72)  [err 3.10e-06 mm], z (-102)  [err 3.46e-06 mm]
+     (   72.000,   -58.000) mm -> x (72)  [err 3.10e-06 mm], z (-58)  [err 3.70e-06 mm]
+     (   72.000,   328.000) mm -> x (72)  [err 3.10e-06 mm], z (328)  [err 3.70e-06 mm]
+     (   72.000,   372.000) mm -> x (72)  [err 3.10e-06 mm], z (372)  [err 3.46e-06 mm]
+   C12 GATE: PASS

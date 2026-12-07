@@ -1,0 +1,63 @@
+{
+  "id": "decor_candlestick_brass",
+  "prompt": "Classic turned brass (#D9AC4C) chamber candlestick holder (134 x 114 x 310 mm, 12-gon): wide dished saucer drip pan at z=0 with side thumb ring handle, turned candlestick cup holding a tall chunky crimson matte plastic (#C6332D) taper candle (28 mm dia x 210 mm), and a glowing warm amber light (#FFD052) flame cone.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "light_pole_12gon",
+    "gadget_wheel_spike_hub"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\decor_candlestick_brass.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\decor_candlestick_brass.glb",
+  "glb_sha256": "f3e25ccb9193e672c61e4db32339acce9390ad5432af3344908c015b6c3b830d",
+  "check": {
+    "world_dims_sorted_mm": [
+      114.0,
+      114.0,
+      362.0
+    ],
+    "world_xyz_mm": [
+      114.0,
+      362.0,
+      114.0
+    ],
+    "tris": 160,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\decor_candlestick_brass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 911,
+      "elapsed_sec": 18.12,
+      "tok_per_sec": 50.3,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-0.0..100.0, y=-99.0..-15.0, z=0.0..92.0 mm): body(x=-0..24, y=-109..-5, z=108..212), body#island1(x=-0..24, y=-3..33, z=142..178), candle(x=-105..105, y=-71..-43, z=146..174), candle_glow(x=-105..35, y=-69..-45, z=148..172)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 801,
+      "elapsed_sec": 16.2,
+      "tok_per_sec": 49.4,
+      "ok": false,
+      "problems": [
+        "world sorted extents [127.79, 127.79, 470.0] mm != target [114.0, 134.0, 310.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 776,
+      "elapsed_sec": 14.79,
+      "tok_per_sec": 52.5,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

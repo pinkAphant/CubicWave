@@ -1,0 +1,13 @@
+== c12_tower_stair_3x3 (c12_tower_structure, out c12_tower_stair_3x3.glb)
+   manifest: PASS
+   footprint: 8 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1280.000,  1420.000) mm -> x (-1280)  [err 6.71e-07 mm], z (1420)  [err 6.71e-07 mm]
+     (-1280.000,  1480.000) mm -> x (-1280)  [err 6.71e-07 mm], z (1480)  [err 6.71e-07 mm]
+     (-1220.000,  1420.000) mm -> x (-1220)  [err 6.71e-07 mm], z (1420)  [err 6.71e-07 mm]
+     (-1220.000,  1480.000) mm -> x (-1220)  [err 6.71e-07 mm], z (1480)  [err 6.71e-07 mm]
+     (-1200.000,  1200.000) mm -> x (-1200)  [err 2.38e-05 mm], z (1200)  [err 5.96e-06 mm]
+     (-1200.000,  1500.000) mm -> x (-1200)  [err 2.38e-05 mm], z (1500)  [err 5.96e-06 mm]
+     (    0.000,  1200.000) mm -> x (0)  [err 2.38e-05 mm], z (1200)  [err 5.96e-06 mm]
+     (    0.000,  1500.000) mm -> x (0)  [err 2.38e-05 mm], z (1500)  [err 5.96e-06 mm]
+   C12 GATE: PASS

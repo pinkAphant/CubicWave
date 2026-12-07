@@ -1,0 +1,747 @@
+{
+  "workOrder": "WO-C12-028",
+  "provenance": "Blender from exact recipes and shipped GLBs",
+  "blenderVersion": "5.2.0 LTS",
+  "blenderBuildHash": "fbe6228777e7",
+  "command": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "--background",
+    "--python",
+    "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/render_neighborhood_proof.py",
+    "--",
+    "--before",
+    "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/recipes/before-edit.json",
+    "--after",
+    "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/recipes/after-edit.json",
+    "--asset-root",
+    "/Users/nate/Documents/GitHub/CubicWave/out_sand3d",
+    "--out-dir",
+    "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/renders",
+    "--report",
+    "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/receipts/blender-render-proof.json"
+  ],
+  "renderEngine": "BLENDER_EEVEE",
+  "before": {
+    "recipePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/recipes/before-edit.json",
+    "recipeSha256": "154964cacaca7a0a1815a37376840555e9bbbaf241f3238cc43a1dc96465c7a7",
+    "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/renders/before-edit.png",
+    "imageBytes": 1522493,
+    "resolution": [
+      1600,
+      1100
+    ],
+    "lotCount": 16,
+    "uniqueAssetIds": [
+      "c12_rci_cottage_6x6",
+      "c12_rci_diner_9x12",
+      "c12_rci_loading_dock_6x3",
+      "c12_rci_row_house_3x6",
+      "c12_rci_service_frontage_6x3",
+      "c12_rci_shack_3x6",
+      "c12_rci_silo_service_corner_6x6",
+      "c12_rci_warehouse_12x18"
+    ],
+    "lots": [
+      {
+        "lotId": "lot-000",
+        "assetId": "c12_rci_diner_9x12",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_diner_9x12.glb",
+        "c12PositionMetres": [
+          10.0,
+          0.0,
+          6.5
+        ],
+        "blenderLocationMetres": [
+          10.0,
+          -6.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 124,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-001",
+        "assetId": "c12_rci_row_house_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_row_house_3x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          14.5
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -14.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 137,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-002",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          21.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -21.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-003",
+        "assetId": "c12_rci_warehouse_12x18",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_warehouse_12x18.glb",
+        "c12PositionMetres": [
+          13.0,
+          0.0,
+          32.0
+        ],
+        "blenderLocationMetres": [
+          13.0,
+          -32.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 149,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-004",
+        "assetId": "c12_rci_cottage_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_cottage_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          43.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -43.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 73,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-005",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          51.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -51.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-006",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          59.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -59.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-007",
+        "assetId": "c12_rci_shack_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_shack_3x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          65.5
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -65.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 65,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-008",
+        "assetId": "c12_rci_service_frontage_6x3",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_service_frontage_6x3.glb",
+        "c12PositionMetres": [
+          5.5,
+          0.0,
+          72.0
+        ],
+        "blenderLocationMetres": [
+          5.5,
+          -72.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 70,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-009",
+        "assetId": "c12_rci_cottage_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_cottage_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          80.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -80.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 73,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-010",
+        "assetId": "c12_rci_row_house_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_row_house_3x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          86.5
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -86.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 137,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-011",
+        "assetId": "c12_rci_loading_dock_6x3",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_loading_dock_6x3.glb",
+        "c12PositionMetres": [
+          -5.5,
+          0.0,
+          5.0
+        ],
+        "blenderLocationMetres": [
+          -5.5,
+          -5.0,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 61,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-012",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          -7.0,
+          0.0,
+          13.0
+        ],
+        "blenderLocationMetres": [
+          -7.0,
+          -13.0,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-013",
+        "assetId": "c12_rci_shack_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_shack_3x6.glb",
+        "c12PositionMetres": [
+          -7.0,
+          0.0,
+          19.5
+        ],
+        "blenderLocationMetres": [
+          -7.0,
+          -19.5,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 65,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-014",
+        "assetId": "c12_rci_warehouse_12x18",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_warehouse_12x18.glb",
+        "c12PositionMetres": [
+          -13.0,
+          0.0,
+          29.0
+        ],
+        "blenderLocationMetres": [
+          -13.0,
+          -29.0,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 149,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-015",
+        "assetId": "c12_rci_row_house_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_row_house_3x6.glb",
+        "c12PositionMetres": [
+          -7.0,
+          0.0,
+          38.5
+        ],
+        "blenderLocationMetres": [
+          -7.0,
+          -38.5,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 137,
+        "importedTopLevelCount": 5
+      }
+    ],
+    "meshObjectCount": 1532,
+    "sceneObjectCount": 1551,
+    "camera": {
+      "type": "ORTHO",
+      "location": [
+        72.0,
+        -132.0,
+        88.0
+      ],
+      "target": [
+        0,
+        -48,
+        0
+      ],
+      "rotationEulerRadians": [
+        0.8988593816757202,
+        9.534094402852133e-09,
+        0.7086262106895447
+      ],
+      "orthoScale": 124.0,
+      "lensMm": 45.0,
+      "clipStart": 0.10000000149011612,
+      "clipEnd": 500.0
+    }
+  },
+  "after": {
+    "recipePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/recipes/after-edit.json",
+    "recipeSha256": "ae555972f12277ac9fbd2d4c248fa5d2661bc82c6b6d0ca3a52b43ac818ec77f",
+    "imagePath": "/Users/nate/Documents/GitHub/CubicWave/delivery/neighborhood-mcp/renders/after-edit.png",
+    "imageBytes": 1511341,
+    "resolution": [
+      1600,
+      1100
+    ],
+    "lotCount": 16,
+    "uniqueAssetIds": [
+      "c12_rci_cottage_6x6",
+      "c12_rci_diner_9x12",
+      "c12_rci_loading_dock_6x3",
+      "c12_rci_row_house_3x6",
+      "c12_rci_service_frontage_6x3",
+      "c12_rci_shack_3x6",
+      "c12_rci_silo_service_corner_6x6",
+      "c12_rci_warehouse_12x18"
+    ],
+    "lots": [
+      {
+        "lotId": "lot-000",
+        "assetId": "c12_rci_diner_9x12",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_diner_9x12.glb",
+        "c12PositionMetres": [
+          10.0,
+          0.0,
+          6.5
+        ],
+        "blenderLocationMetres": [
+          10.0,
+          -6.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 124,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-001",
+        "assetId": "c12_rci_row_house_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_row_house_3x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          14.5
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -14.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 137,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-002",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          21.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -21.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-003",
+        "assetId": "c12_rci_cottage_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_cottage_6x6.glb",
+        "c12PositionMetres": [
+          13.0,
+          0.0,
+          32.0
+        ],
+        "blenderLocationMetres": [
+          13.0,
+          -32.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 73,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-004",
+        "assetId": "c12_rci_cottage_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_cottage_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          43.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -43.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 73,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-005",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          51.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -51.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-006",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          59.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -59.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-007",
+        "assetId": "c12_rci_shack_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_shack_3x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          65.5
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -65.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 65,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-008",
+        "assetId": "c12_rci_service_frontage_6x3",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_service_frontage_6x3.glb",
+        "c12PositionMetres": [
+          5.5,
+          0.0,
+          72.0
+        ],
+        "blenderLocationMetres": [
+          5.5,
+          -72.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 70,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-009",
+        "assetId": "c12_rci_cottage_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_cottage_6x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          80.0
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -80.0,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 73,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-010",
+        "assetId": "c12_rci_row_house_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_row_house_3x6.glb",
+        "c12PositionMetres": [
+          7.0,
+          0.0,
+          86.5
+        ],
+        "blenderLocationMetres": [
+          7.0,
+          -86.5,
+          0.0
+        ],
+        "c12YawSteps": 3,
+        "blenderYawRadians": 1.5707963705062866,
+        "importedObjectCount": 137,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-011",
+        "assetId": "c12_rci_loading_dock_6x3",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_loading_dock_6x3.glb",
+        "c12PositionMetres": [
+          -5.5,
+          0.0,
+          5.0
+        ],
+        "blenderLocationMetres": [
+          -5.5,
+          -5.0,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 61,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-012",
+        "assetId": "c12_rci_silo_service_corner_6x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_silo_service_corner_6x6.glb",
+        "c12PositionMetres": [
+          -7.0,
+          0.0,
+          13.0
+        ],
+        "blenderLocationMetres": [
+          -7.0,
+          -13.0,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 72,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-013",
+        "assetId": "c12_rci_shack_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_shack_3x6.glb",
+        "c12PositionMetres": [
+          -7.0,
+          0.0,
+          19.5
+        ],
+        "blenderLocationMetres": [
+          -7.0,
+          -19.5,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 65,
+        "importedTopLevelCount": 4
+      },
+      {
+        "lotId": "lot-014",
+        "assetId": "c12_rci_warehouse_12x18",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_warehouse_12x18.glb",
+        "c12PositionMetres": [
+          -13.0,
+          0.0,
+          29.0
+        ],
+        "blenderLocationMetres": [
+          -13.0,
+          -29.0,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 149,
+        "importedTopLevelCount": 5
+      },
+      {
+        "lotId": "lot-015",
+        "assetId": "c12_rci_row_house_3x6",
+        "sourceGlb": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d/c12_rci_row_house_3x6.glb",
+        "c12PositionMetres": [
+          -7.0,
+          0.0,
+          38.5
+        ],
+        "blenderLocationMetres": [
+          -7.0,
+          -38.5,
+          0.0
+        ],
+        "c12YawSteps": 9,
+        "blenderYawRadians": 4.71238899230957,
+        "importedObjectCount": 137,
+        "importedTopLevelCount": 5
+      }
+    ],
+    "meshObjectCount": 1456,
+    "sceneObjectCount": 1475,
+    "camera": {
+      "type": "ORTHO",
+      "location": [
+        72.0,
+        -132.0,
+        88.0
+      ],
+      "target": [
+        0,
+        -48,
+        0
+      ],
+      "rotationEulerRadians": [
+        0.8988593816757202,
+        9.534094402852133e-09,
+        0.7086262106895447
+      ],
+      "orthoScale": 124.0,
+      "lensMm": 45.0,
+      "clipStart": 0.10000000149011612,
+      "clipEnd": 500.0
+    }
+  },
+  "changedLots": [
+    {
+      "lotId": "lot-003",
+      "previousAssetId": "c12_rci_warehouse_12x18",
+      "afterAssetId": "c12_rci_cottage_6x6",
+      "previousPalette": "kolmogorov-daylight",
+      "afterPalette": "kolmogorov-edited-lot",
+      "poseUnchanged": true
+    }
+  ],
+  "sameCamera": true,
+  "blendFileSaved": false,
+  "physicsJointSweepProven": false,
+  "playerTraversalProven": false,
+  "protectedEcsIntegrationProven": false,
+  "presentationOnlyObjects": [
+    "Presentation_Ground",
+    "Presentation_Main_Street_6m",
+    "Presentation_Curb_L",
+    "Presentation_Curb_R"
+  ]
+}

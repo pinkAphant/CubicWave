@@ -1,0 +1,130 @@
+{
+  "defaults": {
+    "steps": 8,
+    "cfg": 1.0,
+    "lora_scale": 1.15,
+    "width": 1024,
+    "height": 1024,
+    "seeds_per_item": 2,
+    "base_seed": 42000,
+    "style_tail": "Low-poly real-time 3D game screenshot with blunt faceted geometry, dense chunky point-sampled pixel textures on every surface, hard aliased edges and bright clear light."
+  },
+  "jobs": [
+    {
+      "id": "car_taxi_checker",
+      "deck": "cars",
+      "prompt": "A boxy rusty yellow city taxi with a black-and-white checkered side stripe and roof sign, three-quarter front view on clean flat grey concrete, full vehicle clearly visible, no background clutter."
+    },
+    {
+      "id": "car_kei_truck",
+      "deck": "cars",
+      "prompt": "A compact white Japanese kei utility pickup truck with weathered teal doors, wooden bed slats, and steel wheels, three-quarter front view on clean flat asphalt, full vehicle visible."
+    },
+    {
+      "id": "car_police_cruiser",
+      "deck": "cars",
+      "prompt": "A 1990s black-and-white boxy police cruiser sedan with red-and-blue roof lightbar and steel push bumper, three-quarter front view on clean flat asphalt, full vehicle visible."
+    },
+    {
+      "id": "car_rally_hatch",
+      "deck": "cars",
+      "prompt": "A compact 90s turbo rally hatchback in chipped teal and orange livery with mud flaps, roof scoop, and fog lamps, three-quarter front view on clean flat gravel pad."
+    },
+    {
+      "id": "car_scrap_buggy",
+      "deck": "cars",
+      "prompt": "A weld-patched tubular steel desert dune buggy with exposed rear engine, knobby tires, and rusted sheet-metal panels, three-quarter front view on hardpacked dirt."
+    },
+    {
+      "id": "car_delivery_van",
+      "deck": "cars",
+      "prompt": "A boxy step-side city delivery van with faded cream paint, sliding side doors, roof rack, and dented chrome bumper, three-quarter front view on clean flat concrete."
+    },
+    {
+      "id": "car_muscle_coupe",
+      "deck": "cars",
+      "prompt": "A wedge-nosed 1980s street muscle coupe in faded cherry red with black hood louvers and deep dish 5-spoke wheels, three-quarter front view on clean flat asphalt."
+    },
+    {
+      "id": "car_garbage_truck",
+      "deck": "cars",
+      "prompt": "A heavy municipal rear-loader garbage truck in worn municipal green and safety yellow stripes, three-quarter front view on clean flat concrete."
+    },
+    {
+      "id": "car_ambulance_box",
+      "deck": "cars",
+      "prompt": "A square-bodied city ambulance van in white and orange reflective stripes with boxy rear medical module, three-quarter front view on clean flat asphalt."
+    },
+    {
+      "id": "car_city_bus",
+      "deck": "cars",
+      "prompt": "A transit city bus in weathered cream and blue stripes with destination sign and folding glass doors, three-quarter front view on clean flat asphalt."
+    },
+    {
+      "id": "ppl_base_male_tpose",
+      "deck": "people",
+      "prompt": "An average-build street man in plain grey athletic shorts, barefoot, standing in a clean symmetrical T-pose with arms straight out horizontally, front view, plain neutral grey backdrop, full body head to toe."
+    },
+    {
+      "id": "ppl_base_female_tpose",
+      "deck": "people",
+      "prompt": "An average-build street woman in plain grey sports top and athletic shorts, barefoot, standing in a clean symmetrical T-pose with arms straight out horizontally, front view, plain neutral grey backdrop, full body head to toe."
+    },
+    {
+      "id": "ppl_bouncer_tpose",
+      "deck": "people",
+      "prompt": "A heavy-set thick-bellied bouncer man in a tight grey t-shirt, dark blue jeans, and work boots, clean symmetrical T-pose with arms out horizontally, front view, plain neutral grey backdrop, full body head to toe."
+    },
+    {
+      "id": "ppl_mechanic_tpose",
+      "deck": "people",
+      "prompt": "A woman garage mechanic in grease-stained blue coveralls with goggles on her forehead and leather tool belt, clean symmetrical T-pose, front view, plain neutral grey backdrop, full body head to toe."
+    },
+    {
+      "id": "ppl_street_skater_tpose",
+      "deck": "people",
+      "prompt": "A 90s street skater in baggy cargo pants, striped oversized t-shirt, backwards cap, and chunky sneakers, symmetrical T-pose, front view, plain neutral grey backdrop, full body head to toe."
+    },
+    {
+      "id": "ppl_courier_jacket_tpose",
+      "deck": "people",
+      "prompt": "A city courier in a weathered orange high-vis utility jacket, olive cargo trousers, and fingerless gloves, symmetrical T-pose, front view, plain neutral grey backdrop, full body head to toe."
+    },
+    {
+      "id": "ppl_diner_cook_tpose",
+      "deck": "people",
+      "prompt": "A burly roadside diner line cook in a stained white apron over aringer tee, checkered trousers, and paper chef hat, symmetrical T-pose, front view, plain neutral grey backdrop, full body head to toe."
+    },
+    {
+      "id": "ppl_tv_anchor_bust",
+      "deck": "people",
+      "prompt": "A deadpan retro local news anchor in a loud teal blazer and orange tie sitting square to camera behind a wooden news desk, front bust portrait."
+    },
+    {
+      "id": "ppl_tv_pitchman_bust",
+      "deck": "people",
+      "prompt": "A manic late-night TV pitchman with a mustache in a loud yellow plaid suit jacket pointing straight at the camera, front bust portrait."
+    },
+    {
+      "id": "tex_asphalt_cracked",
+      "deck": "world",
+      "width": 512,
+      "height": 512,
+      "prompt": "A seamless tileable orthographic texture sheet of weathered dark grey street asphalt with subtle tar crack seals and coarse aggregate, uniform flat lighting, no perspective, no border, no shadows."
+    },
+    {
+      "id": "tex_red_brick",
+      "deck": "world",
+      "width": 512,
+      "height": 512,
+      "prompt": "A seamless tileable orthographic texture sheet of worn urban red-brown clay brickwork with recessed mortar lines and light soot weathering, uniform flat lighting, no perspective, no border, no shadows."
+    },
+    {
+      "id": "tex_concrete_panels",
+      "deck": "world",
+      "width": 512,
+      "height": 512,
+      "prompt": "A seamless tileable orthographic texture sheet of Brutalist precast concrete wall panels with tie-rod holes and subtle rain streaks, uniform flat lighting, no perspective, no border, no shadows."
+    }
+  ]
+}

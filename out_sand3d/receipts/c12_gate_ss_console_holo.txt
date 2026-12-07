@@ -1,0 +1,14 @@
+== ss_console_holo (station_props, out ss_console_holo_0.5x0.5x1.2.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 8 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -150.000,     0.000) mm -> x (-150)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+     ( -106.066,  -106.066) mm -> x (-2356+1299*sqrt(3))  [err 2.47e-06 mm], z (-2356+1299*sqrt(3))  [err 2.47e-06 mm]
+     ( -106.066,   106.066) mm -> x (-2356+1299*sqrt(3))  [err 2.47e-06 mm], z (2356-1299*sqrt(3))  [err 2.47e-06 mm]
+     (    0.000,  -150.000) mm -> x (0)  [err 0.00e+00 mm], z (-150)  [err 5.96e-06 mm]
+     (    0.000,   150.000) mm -> x (0)  [err 0.00e+00 mm], z (150)  [err 5.96e-06 mm]
+     (  106.066,  -106.066) mm -> x (2356-1299*sqrt(3))  [err 2.47e-06 mm], z (-2356+1299*sqrt(3))  [err 2.47e-06 mm]
+     (  106.066,   106.066) mm -> x (2356-1299*sqrt(3))  [err 2.47e-06 mm], z (2356-1299*sqrt(3))  [err 2.47e-06 mm]
+     (  150.000,     0.000) mm -> x (150)  [err 5.96e-06 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

@@ -1,0 +1,25 @@
+{
+  "scope": "Focused temporary exports only; shared build gate and manifest were not used.",
+  "results": [
+    {
+      "id": "c12_rci_row_house_3x6",
+      "bytes": 321700,
+      "physics_joint_count": 4,
+      "queue_joint_names_match": true,
+      "glb_parse_errors": [],
+      "numeric_node_name_suffixes": 0
+    },
+    {
+      "id": "c12_rci_workshop_9x12",
+      "bytes": 321892,
+      "physics_joint_count": 4,
+      "queue_joint_names_match": true,
+      "glb_parse_errors": [],
+      "numeric_node_name_suffixes": 0
+    }
+  ],
+  "khronos_validation": "NOT_RUN",
+  "c12_glb_gate": "NOT_RUN",
+  "khr3_reload": "NOT_RUN",
+  "temporary_glbs_retained": false
+}

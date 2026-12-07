@@ -1,0 +1,50 @@
+{
+  "id": "hf_7b_v4_bench_prop",
+  "prompt": "Wooden park picnic table: 1800x1500x750 mm total, pine tabletop planks resting on two sturdy A-frame walnut leg assemblies seated at z=0, with two side bench planks resting on the lower crossbars, all parts physically touching.",
+  "model": "LoRAs/sand3d_7b_v4_mlx_4bit",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_7b_v4_bench_prop.py",
+  "glb_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_7b_v4_bench_prop.glb",
+  "glb_sha256": "3dc67290432049d80696872bd79dc45d564897b4a33a0b4407ba1ccc48438178",
+  "check": {
+    "world_dims_sorted_mm": [
+      1100.0,
+      1500.0,
+      1700.0
+    ],
+    "world_xyz_mm": [
+      1700.0,
+      1100.0,
+      1500.0
+    ],
+    "tris": 72,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_7b_v4_bench_prop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 2500,
+      "elapsed_sec": 142.25,
+      "tok_per_sec": 17.6,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1019, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1157, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1087, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hf_7b_v4_bench_prop.py\", line 86\n    # pine tabletop planks resting on two sturdy A-frame walnut leg assemblies seated at z=0\n                                                                                            ^\nIndentationError: expected an indented block after function definition on line 18"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 681,
+      "elapsed_sec": 37.1,
+      "tok_per_sec": 18.4,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

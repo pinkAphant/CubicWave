@@ -1,0 +1,35 @@
+== sidewalk_hill_slope_3x6 (c12_hill_roads, out S_HillSlope_3x6.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 29 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1500.000, -3000.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]
+     (-1500.000, -1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1500.000,     0.000) mm -> x (-1500)  [err 0.00e+00 mm], z (0)  [err 0.00e+00 mm]
+     (-1500.000,  1500.000) mm -> x (-1500)  [err 0.00e+00 mm], z (1500)  [err 0.00e+00 mm]
+     (-1500.000,  3000.000) mm -> x (-1500)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+     (-1445.974,  1753.247) mm -> x (-4652+1851*sqrt(3))  [err 3.72e-05 mm], z (5058-1908*sqrt(3))  [err 3.65e-05 mm]
+     (-1435.000,  1500.000) mm -> x (-1435)  [err 5.72e-05 mm], z (1500)  [err 0.00e+00 mm]
+     (-1391.948,   506.493) mm -> x (929-1340*sqrt(3))  [err 9.74e-05 mm], z (3063-1476*sqrt(3))  [err 3.57e-05 mm]
+     (-1370.000,     0.000) mm -> x (-1370)  [err 4.77e-06 mm], z (0)  [err 0.00e+00 mm]
+     (-1337.922,  -740.260) mm -> x (-2223+511*sqrt(3))  [err 6.03e-05 mm], z (79-473*sqrt(3))  [err 2.70e-05 mm]
+     (-1305.000, -1500.000) mm -> x (-1305)  [err 5.25e-05 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1283.896, -1987.013) mm -> x (-333-549*sqrt(3))  [err 7.60e-05 mm], z (-2905+530*sqrt(3))  [err 8.96e-05 mm]
+     (-1240.000, -3000.000) mm -> x (-1240)  [err 9.54e-06 mm], z (-3000)  [err 0.00e+00 mm]
+     (-1240.000, -1781.250) mm -> x (-1240)  [err 9.54e-06 mm], z (-2119+195*sqrt(3))  [err 9.25e-05 mm]
+     (-1240.000, -1500.000) mm -> x (-1240)  [err 9.54e-06 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1240.000,  -281.250) mm -> x (-1240)  [err 9.54e-06 mm], z (-619+195*sqrt(3))  [err 9.25e-05 mm]
+     (-1240.000,     0.000) mm -> x (-1240)  [err 9.54e-06 mm], z (0)  [err 0.00e+00 mm]
+     (-1240.000,  1500.000) mm -> x (-1240)  [err 9.54e-06 mm], z (1500)  [err 0.00e+00 mm]
+     (-1240.000,  3000.000) mm -> x (-1240)  [err 9.54e-06 mm], z (3000)  [err 0.00e+00 mm]
+     (-1180.000, -3000.000) mm -> x (-1180)  [err 5.25e-05 mm], z (-3000)  [err 0.00e+00 mm]
+     (-1180.000, -1500.000) mm -> x (-1180)  [err 5.25e-05 mm], z (-1500)  [err 0.00e+00 mm]
+     (-1180.000,     0.000) mm -> x (-1180)  [err 5.25e-05 mm], z (0)  [err 0.00e+00 mm]
+     (-1180.000,  1500.000) mm -> x (-1180)  [err 5.25e-05 mm], z (1500)  [err 0.00e+00 mm]
+     (-1180.000,  3000.000) mm -> x (-1180)  [err 5.25e-05 mm], z (3000)  [err 0.00e+00 mm]
+     ( 1000.000,  3000.000) mm -> x (1000)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+     ( 1240.000, -3000.000) mm -> x (1240)  [err 9.54e-06 mm], z (-3000)  [err 0.00e+00 mm]
+     ( 1240.000,  3000.000) mm -> x (1240)  [err 9.54e-06 mm], z (3000)  [err 0.00e+00 mm]
+     ( 1500.000, -3000.000) mm -> x (1500)  [err 0.00e+00 mm], z (-3000)  [err 0.00e+00 mm]
+     ( 1500.000,  3000.000) mm -> x (1500)  [err 0.00e+00 mm], z (3000)  [err 0.00e+00 mm]
+   C12 GATE: PASS

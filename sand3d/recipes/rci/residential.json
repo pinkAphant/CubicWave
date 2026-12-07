@@ -1,0 +1,194 @@
+{
+  "schema": "c12.rci.grammar.v1",
+  "zone": "residential",
+  "units": "mm",
+  "shapes": [
+    {
+      "id": "shack_3x6",
+      "size_mm": [3000, 6000],
+      "storeys": 1,
+      "roof": {"kind": "gable", "rise_mm": 900},
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -750, "width_mm": 900, "height_mm": 2100, "access": "front"},
+          {"id": "front_window", "kind": "window", "u_mm": 750, "width_mm": 900, "height_mm": 1000, "sill_mm": 1000}
+        ],
+        "rear": [
+          {"id": "rear_door", "kind": "door", "u_mm": 750, "width_mm": 900, "height_mm": 2100, "access": "rear"},
+          {"id": "rear_window", "kind": "window", "u_mm": -750, "width_mm": 900, "height_mm": 1000, "sill_mm": 1000}
+        ]
+      },
+      "partitions": [
+        {"id": "sleeping_partition", "axis": "x", "at_mm": 750, "center_mm": 0, "length_mm": 3000,
+         "openings": [{"id": "sleeping_door", "kind": "door", "u_mm": -750, "width_mm": 900, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "storage_screen", "axis": "x", "at_mm": -750, "center_mm": 800, "length_mm": 1400,
+         "openings": [{"id": "storage_opening", "kind": "open", "u_mm": 0, "width_mm": 900, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "table", "preferred_mm": [750, -1800], "loot": true},
+        {"kind": "bed", "preferred_mm": [750, 1900], "loot": true},
+        {"kind": "shelf", "preferred_mm": [1000, 0], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "crate", "preferred_mm": [1000, 500], "loot": true}],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "cottage_6x6",
+      "size_mm": [6000, 6000],
+      "storeys": 1,
+      "roof": {"kind": "gable", "rise_mm": 1200},
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -1500, "width_mm": 1000, "height_mm": 2100, "access": "front"},
+          {"id": "front_window", "kind": "window", "u_mm": 1250, "width_mm": 1500, "height_mm": 1200, "sill_mm": 900}
+        ],
+        "rear": [
+          {"id": "rear_door", "kind": "door", "u_mm": 1500, "width_mm": 1000, "height_mm": 2100, "access": "rear"},
+          {"id": "rear_window", "kind": "window", "u_mm": -1250, "width_mm": 1500, "height_mm": 1200, "sill_mm": 900}
+        ]
+      },
+      "partitions": [
+        {"id": "bedroom_partition", "axis": "x", "at_mm": 750, "center_mm": 0, "length_mm": 6000,
+         "openings": [{"id": "bedroom_door", "kind": "door", "u_mm": -1500, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "utility_screen", "axis": "x", "at_mm": -500, "center_mm": 1500, "length_mm": 3000,
+         "openings": [{"id": "utility_opening", "kind": "open", "u_mm": 0, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "sofa", "preferred_mm": [0, -2200]},
+        {"kind": "table", "preferred_mm": [1500, -1800], "loot": true},
+        {"kind": "bed", "preferred_mm": [1600, 1900]},
+        {"kind": "shelf", "preferred_mm": [2200, 0], "loot": true}
+      ],
+      "dense_furniture": [{"kind": "cabinet", "preferred_mm": [-2200, 1800], "loot": true}],
+      "features": [{"kind": "awning", "width_mm": 2200, "depth_mm": 600, "height_mm": 150}],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "loot_house_6x9",
+      "size_mm": [6000, 9000],
+      "storeys": 1,
+      "roof": {"kind": "gable", "rise_mm": 1350},
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -1800, "width_mm": 1000, "height_mm": 2100, "access": "front"},
+          {"id": "front_window", "kind": "window", "u_mm": 1200, "width_mm": 1800, "height_mm": 1200, "sill_mm": 900}
+        ],
+        "rear": [
+          {"id": "rear_door", "kind": "door", "u_mm": 1800, "width_mm": 1000, "height_mm": 2100, "access": "rear"},
+          {"id": "rear_window", "kind": "window", "u_mm": -1200, "width_mm": 1800, "height_mm": 1200, "sill_mm": 900}
+        ]
+      },
+      "side_window_count": 2,
+      "partitions": [
+        {"id": "bedroom_partition", "axis": "x", "at_mm": 1500, "center_mm": 0, "length_mm": 6000,
+         "openings": [{"id": "bedroom_door", "kind": "door", "u_mm": -1800, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "dense_partitions": [
+        {"id": "pantry_screen", "axis": "x", "at_mm": -500, "center_mm": 1500, "length_mm": 3000,
+         "openings": [{"id": "pantry_opening", "kind": "open", "u_mm": 0, "width_mm": 1000, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "sofa", "preferred_mm": [0, -3200]},
+        {"kind": "table", "preferred_mm": [1500, -2300], "loot": true},
+        {"kind": "bed", "preferred_mm": [1600, 3200]},
+        {"kind": "shelf", "preferred_mm": [2200, 200], "loot": true},
+        {"kind": "locker", "preferred_mm": [-2300, 3200], "loot": true}
+      ],
+      "dense_furniture": [
+        {"kind": "crate", "preferred_mm": [1800, 500], "loot": true},
+        {"kind": "cabinet", "preferred_mm": [-2200, -1800], "loot": true}
+      ],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "row_house_3x6",
+      "size_mm": [3000, 6000],
+      "storeys_by_variant": {"light": 1, "medium": 2, "dense": 3},
+      "roof": {"kind": "flat", "parapet_mm": 450},
+      "party_wall_pitch_mm": 3000,
+      "party_wall_sockets_mm": [[-1500, 0], [1500, 0]],
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -850, "width_mm": 900, "height_mm": 2100, "access": "front"},
+          {"id": "front_window", "kind": "window", "u_mm": 650, "width_mm": 900, "height_mm": 1000, "sill_mm": 1000}
+        ],
+        "rear": [
+          {"id": "rear_door", "kind": "door", "u_mm": -850, "width_mm": 900, "height_mm": 2100, "access": "rear"},
+          {"id": "rear_window", "kind": "window", "u_mm": 850, "width_mm": 900, "height_mm": 1000, "sill_mm": 1000}
+        ]
+      },
+      "stairs": {"start_mm": [-850, -1900], "direction": "y+", "width_mm": 900, "going_mm": 250, "rise_mm": 200, "landing_depth_mm": 900},
+      "partitions": [
+        {"id": "ground_service_partition", "floor": 0, "axis": "x", "at_mm": 1000, "center_mm": 0, "length_mm": 3000,
+         "openings": [{"id": "service_door", "kind": "door", "u_mm": 850, "width_mm": 900, "height_mm": 2100}]},
+        {"id": "upper_landing_partition", "floor": 1, "axis": "x", "at_mm": 1000, "center_mm": 0, "length_mm": 3000,
+         "openings": [{"id": "landing_door", "kind": "door", "u_mm": 850, "width_mm": 900, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "table", "preferred_mm": [750, -1800], "loot": true},
+        {"kind": "chair", "preferred_mm": [750, -600]},
+        {"kind": "bed", "floor": 1, "preferred_mm": [750, 1900]},
+        {"kind": "desk", "floor": 1, "preferred_mm": [750, -1900], "loot": true}
+      ],
+      "dense_furniture": [
+        {"kind": "crate", "preferred_mm": [800, 1800], "loot": true},
+        {"kind": "locker", "floor": 2, "preferred_mm": [750, 1800], "loot": true}
+      ],
+      "light_furniture_count": 2
+    },
+    {
+      "id": "apartment_core_12x12",
+      "size_mm": [12000, 12000],
+      "storeys_by_variant": {"light": 1, "medium": 2, "dense": 3},
+      "roof": {"kind": "flat", "parapet_mm": 600},
+      "side_window_count": 3,
+      "exterior": {
+        "front": [
+          {"id": "front_door", "kind": "door", "u_mm": -4500, "width_mm": 1100, "height_mm": 2200, "access": "front"},
+          {"id": "front_window_a", "kind": "window", "u_mm": 0, "width_mm": 1800, "height_mm": 1400, "sill_mm": 900},
+          {"id": "front_window_b", "kind": "window", "u_mm": 4500, "width_mm": 1800, "height_mm": 1400, "sill_mm": 900}
+        ],
+        "rear": [
+          {"id": "rear_door", "kind": "door", "u_mm": 0, "width_mm": 1100, "height_mm": 2200, "access": "rear"},
+          {"id": "rear_window_a", "kind": "window", "u_mm": -4500, "width_mm": 1800, "height_mm": 1400, "sill_mm": 900},
+          {"id": "rear_window_b", "kind": "window", "u_mm": 4500, "width_mm": 1800, "height_mm": 1400, "sill_mm": 900}
+        ]
+      },
+      "stairs": {"start_mm": [-1500, -4500], "direction": "y+", "width_mm": 1200, "going_mm": 250, "rise_mm": 200, "landing_depth_mm": 1000},
+      "partitions": [
+        {"id": "corridor_spine", "floor": 0, "axis": "x", "at_mm": 1000, "center_mm": 0, "length_mm": 12000,
+         "openings": [
+           {"id": "front_unit_door", "kind": "door", "u_mm": -4500, "width_mm": 1000, "height_mm": 2100},
+           {"id": "core_door", "kind": "door", "u_mm": -1500, "width_mm": 1000, "height_mm": 2100},
+           {"id": "rear_unit_door", "kind": "door", "u_mm": 0, "width_mm": 1000, "height_mm": 2100}
+         ]},
+        {"id": "upper_corridor_spine", "floor": 1, "axis": "x", "at_mm": 1000, "center_mm": 0, "length_mm": 12000,
+         "openings": [
+           {"id": "upper_core_door", "kind": "door", "u_mm": -1500, "width_mm": 1000, "height_mm": 2100},
+           {"id": "upper_rear_unit_door", "kind": "door", "u_mm": 0, "width_mm": 1000, "height_mm": 2100}
+         ]}
+      ],
+      "dense_partitions": [
+        {"id": "rear_room_divider", "floor": 0, "axis": "y", "at_mm": 1500, "center_mm": 4500, "length_mm": 3000,
+         "openings": [{"id": "rear_room_opening", "kind": "open", "u_mm": 0, "width_mm": 1100, "height_mm": 2100}]}
+      ],
+      "furniture": [
+        {"kind": "sofa", "preferred_mm": [-4500, 4200]},
+        {"kind": "table", "preferred_mm": [0, -3000], "loot": true},
+        {"kind": "counter", "preferred_mm": [4000, -4000]},
+        {"kind": "bed", "floor": 1, "preferred_mm": [4500, 4500]},
+        {"kind": "desk", "floor": 1, "preferred_mm": [4500, -4500], "loot": true}
+      ],
+      "dense_furniture": [
+        {"kind": "shelf", "preferred_mm": [-4000, -2500], "loot": true},
+        {"kind": "locker", "floor": 2, "preferred_mm": [4500, 4500], "loot": true}
+      ],
+      "features": [{"kind": "hvac", "at_mm": [3000, 3000], "size_mm": [2400, 1800, 900]}],
+      "light_furniture_count": 2
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "schema": "cubicwave.visual-assembly-evidence/v1",
+  "workOrder": "WO-C12-018",
+  "recipe": "sand3d/recipes/bridge/riverCrossing.json",
+  "sceneInput": "rebuilt out_sand3d module GLBs composed from the current delivery recipes",
+  "instanceCoordinateSpace": "Sand3D/Blender Z-up [x,y,z] mm; C12 recipe [x,up,z_ground] converted by c12_position",
+  "sceneBoundsSand3dMm": {
+    "min": [
+      -3000.0,
+      -21000.0,
+      -6800.0
+    ],
+    "max": [
+      3000.0,
+      21000.0,
+      1600.0
+    ]
+  },
+  "centralIntegration": {
+    "status": "reported by central integration for the merged 33 marine/bridge assets",
+    "buildAndKhronos": "PASS 33/33; Khronos VALID 33/33",
+    "c12Gate": "PASS 33/33"
+  },
+  "assemblyGlb": "delivery/creek-river-bridges/river_full_crossing.glb",
+  "instanceCount": 49,
+  "instances": [
+    {
+      "id": "south-approach",
+      "asset": "c12_bridge_river_approach_6x6",
+      "positionSand3dMm": [
+        0,
+        -18000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "north-approach",
+      "asset": "c12_bridge_river_approach_6x6",
+      "positionSand3dMm": [
+        0,
+        18000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "south-abutment",
+      "asset": "c12_bridge_abutment_6x3",
+      "positionSand3dMm": [
+        0,
+        -15000,
+        -3000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "north-abutment",
+      "asset": "c12_bridge_abutment_6x3",
+      "positionSand3dMm": [
+        0,
+        15000,
+        -3000
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "span-0-4",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        -12000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "sidewalk-0-5",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        -12000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "sidewalk-0-6",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        -12000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-0-7",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        -12000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-0-8",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        -12000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "span-1-9",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        -6000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "sidewalk-1-10",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        -6000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "sidewalk-1-11",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        -6000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-1-12",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        -6000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-1-13",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        -6000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "span-2-14",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "sidewalk-2-15",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        0,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "sidewalk-2-16",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        0,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-2-17",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        0,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-2-18",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        0,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "span-3-19",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        6000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "sidewalk-3-20",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        6000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "sidewalk-3-21",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        6000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-3-22",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        6000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-3-23",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        6000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "span-4-24",
+      "asset": "c12_bridge_deck_3x6",
+      "positionSand3dMm": [
+        0,
+        12000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "sidewalk-4-25",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        -1875,
+        12000,
+        0
+      ],
+      "yawDeg": 180
+    },
+    {
+      "id": "sidewalk-4-26",
+      "asset": "c12_bridge_sidewalk_750x6000",
+      "positionSand3dMm": [
+        1875,
+        12000,
+        0
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-4-27",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        -2300,
+        12000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "fence-4-28",
+      "asset": "c12_bridge_fence_6m",
+      "positionSand3dMm": [
+        2300,
+        12000,
+        400
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support--9000-0",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        -9000,
+        -800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support--9000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -9000,
+        -3800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support--9000-2",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -9000,
+        -6800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing--9000-3",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        -1500,
+        -9000,
+        -200
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing--9000-4",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        1500,
+        -9000,
+        -200
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support--3000-0",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        -3000,
+        -800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support--3000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -3000,
+        -3800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support--3000-2",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        -3000,
+        -6800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing--3000-3",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        -1500,
+        -3000,
+        -200
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing--3000-4",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        1500,
+        -3000,
+        -200
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support-3000-0",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        3000,
+        -800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support-3000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        3000,
+        -3800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support-3000-2",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        3000,
+        -6800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing-3000-3",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        -1500,
+        3000,
+        -200
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing-3000-4",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        1500,
+        3000,
+        -200
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support-9000-0",
+      "asset": "c12_bridge_pile_cap_6x3",
+      "positionSand3dMm": [
+        0,
+        9000,
+        -800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support-9000-1",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        9000,
+        -3800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "support-9000-2",
+      "asset": "c12_bridge_pier_3x3",
+      "positionSand3dMm": [
+        0,
+        9000,
+        -6800
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing-9000-3",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        -1500,
+        9000,
+        -200
+      ],
+      "yawDeg": 0
+    },
+    {
+      "id": "bearing-9000-4",
+      "asset": "c12_bridge_bearing_750",
+      "positionSand3dMm": [
+        1500,
+        9000,
+        -200
+      ],
+      "yawDeg": 0
+    }
+  ],
+  "previews": [
+    "river_full_crossing.png",
+    "river_support_underside.png",
+    "river_support_closeup.png"
+  ],
+  "runtimeGaps": [
+    "No live car or player traversal is claimed; traversal rows are analytic source/geometry checks.",
+    "No KHR3 runtime reload, joint-drive, collision, resource-stability, or controller interlock test is claimed.",
+    "Assembly GLBs are visual compositions of shipped modules, not replacements for the bounded module GLBs."
+  ],
+  "sourceAudit": {
+    "spanCount": 5,
+    "spanLengthMm": 6000,
+    "approachCount": 2,
+    "approachLengthMmEach": 6000,
+    "fullRoadLengthMm": 42000,
+    "roadEndpointsYmm": [
+      -21000,
+      21000
+    ],
+    "roadCrownMm": 400,
+    "sidewalkTopMm": 400,
+    "spanTable": [
+      {
+        "span": 0,
+        "centreYmm": -12000,
+        "startYmm": -15000,
+        "endYmm": -9000,
+        "roadStepToNextMm": 0,
+        "sidewalkStepToNextMm": 0
+      },
+      {
+        "span": 1,
+        "centreYmm": -6000,
+        "startYmm": -9000,
+        "endYmm": -3000,
+        "roadStepToNextMm": 0,
+        "sidewalkStepToNextMm": 0
+      },
+      {
+        "span": 2,
+        "centreYmm": 0,
+        "startYmm": -3000,
+        "endYmm": 3000,
+        "roadStepToNextMm": 0,
+        "sidewalkStepToNextMm": 0
+      },
+      {
+        "span": 3,
+        "centreYmm": 6000,
+        "startYmm": 3000,
+        "endYmm": 9000,
+        "roadStepToNextMm": 0,
+        "sidewalkStepToNextMm": 0
+      },
+      {
+        "span": 4,
+        "centreYmm": 12000,
+        "startYmm": 9000,
+        "endYmm": 15000,
+        "roadStepToNextMm": 0,
+        "sidewalkStepToNextMm": 0
+      }
+    ],
+    "internalSupportStationCount": 4,
+    "bankAbutmentCount": 2,
+    "bearingCount": 8,
+    "pierCourseCount": 8,
+    "declaredWaterClearanceBelowDeckMm": 6000,
+    "supportStack": {
+      "capRangeMm": [
+        -800,
+        -200
+      ],
+      "pierCourseRangesMm": [
+        [
+          -3800,
+          -800
+        ],
+        [
+          -6800,
+          -3800
+        ]
+      ]
+    },
+    "supportStackLowestGeometryMm": -6800,
+    "bearingCapOverlapMm": 0,
+    "externallyVisibleBearingHeightMm": 200,
+    "pierCapContactGapMm": 0,
+    "capBearingContactGapMm": 0,
+    "bearingDeckContactGapMm": 0,
+    "assemblyDefects": [],
+    "analyticTraversal": "PASS both directions: five 6 m spans plus two 6 m approaches, 0 mm steps, common tangent; not live car/player proof",
+    "pass": true
+  }
+}

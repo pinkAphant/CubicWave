@@ -1,0 +1,78 @@
+{
+  "id": "c12_log_cabin_3x3_7b_v4",
+  "prompt": "c12 log cabin 3x3",
+  "model": "LoRAs/sand3d_7b_v4_mlx_4bit",
+  "adapter": null,
+  "few_shot_ids": [],
+  "program_path": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_7b_v4.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      3000.0,
+      9660.0,
+      12000.0
+    ],
+    "world_xyz_mm": [
+      12000.0,
+      9660.0,
+      3000.0
+    ],
+    "tris": 128,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "solid un-hollowed block 'log_wall' for a building (98% of AABB): must have cut doorway/aperture and hollow interior, not a solid box",
+      "completely occluded/buried mesh(es) (place outside host volume): ['porch_eave_ridge buried inside porch_roof_ridge', 'porch_roof_ridge buried inside porch_eave_ridge', 'ridge_cap buried inside porch_eave_ridge', 'ridge_cap_detail buried inside porch_eave_ridge', 'ridge_cap_detail_detail buried inside porch_eave_ridge']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 1325,
+      "elapsed_sec": 81.0,
+      "tok_per_sec": 16.4,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 26, in <module>\n    obj = mod.build()\n  File \"/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/c12_log_cabin_3x3_7b_v4.py\", line 80, in build\n    s3d.joint(\"body_spin\", body, on=s3d.bbox(body, \"+Z\"), kind=\"revolute\", axis=\"Z\")\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/__init__.py\", line 79, in verb\n    result = implementation(*args, **kwargs)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/joints.py\", line 296, in joint\n    span = _range(range, kind, verb, follows)\n  File \"/Users/nate/Documents/GitHub/CubicWave/.venv-sand3d/lib/python3.13/site-packages/sand3d/joints.py\", line 160, in _range\n    raise ValueError(f\"{verb}: a {kind} joint needs range=(low, high), in {unit}{hint}\")\nValueError: joint 'body_spin': a revolute joint needs range=(low, high), in degrees \u2014 kind=\"continuous\" turns without end"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1758,
+      "elapsed_sec": 101.88,
+      "tok_per_sec": 17.3,
+      "ok": false,
+      "problems": [
+        "completely occluded/buried mesh(es) (place outside host volume): ['chimney buried inside log_cabin', 'door buried inside log_cabin', 'window_l buried inside log_cabin']",
+        "PIECE_META unused no_collider names: ['porch_roof', 'porch_wall', 'window_r']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 734,
+      "elapsed_sec": 53.86,
+      "tok_per_sec": 13.6,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) not touching main structure (connected AABB x=-600.0..600.0, y=-600.0..600.0, z=0.0..1200.0 mm; gap > 0.5mm): log_wall(x=-1010..-990, y=-500..500, z=1000..1020), log_wall_-2(x=-760..-740, y=-500..500, z=1000..1020), log_wall_1.001(x=740..760, y=-500..500, z=1000..1020), log_wall_2(x=990..1010, y=-500..500, z=1000..1020), ridge_wood(x=-600..600, y=-600..600, z=2900..3000)",
+        "completely occluded/buried mesh(es) (place outside host volume): ['log_wall_-1 buried inside eaves_wood', 'log_wall_1 buried inside eaves_wood']"
+      ]
+    },
+    {
+      "attempt": 4,
+      "tokens": 1061,
+      "elapsed_sec": 70.99,
+      "tok_per_sec": 14.9,
+      "ok": false,
+      "problems": [
+        "solid un-hollowed block 'log_wall' for a building (98% of AABB): must have cut doorway/aperture and hollow interior, not a solid box",
+        "completely occluded/buried mesh(es) (place outside host volume): ['porch_eave_ridge buried inside porch_roof_ridge', 'porch_roof_ridge buried inside porch_eave_ridge', 'ridge_cap buried inside porch_eave_ridge', 'ridge_cap_detail buried inside porch_eave_ridge', 'ridge_cap_detail_detail buried inside porch_eave_ridge']"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "c12_rambler_crawlspace_access_3x1200",
+  "prompt": "C12 3000x250x1200 mm vented crawlspace access stem wall seated at z=0: separate `concrete` (#848582) left/right piers and upper lintel forming a clear 800x650 mm crawl-in opening at z=150..800 mm, steel perimeter frame, and a real side-hinged `painted_metal` (#4a5258) recessed access door with `chrome` turn-latch hinged via `s3d.joint('crawlspace_hatch_hinge', hatch_leaf, kind='revolute', axis='Z', range=(0, 110))`.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "door_hinged_single",
+    "door_hinged_double"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_crawlspace_access_3x1200.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_crawlspace_access_3x1200.glb",
+  "glb_sha256": "9db4faf4af4a14c3fd0dc1eb5a87e7ca7d75fdd12822c8df9241975e3f28b826",
+  "check": {
+    "world_dims_sorted_mm": [
+      250.0,
+      1200.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      1200.0,
+      250.0
+    ],
+    "tris": 72,
+    "nodes": 6,
+    "joints": [
+      "crawlspace_hatch_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_crawlspace_access_3x1200.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 785,
+      "elapsed_sec": 14.62,
+      "tok_per_sec": 53.7,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

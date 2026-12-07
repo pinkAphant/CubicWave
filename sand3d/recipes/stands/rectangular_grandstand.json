@@ -1,0 +1,318 @@
+{
+  "schema": "c12-assembly-recipe/v1",
+  "workOrder": "WO-C12-016",
+  "name": "rectangular_grandstand",
+  "units": "mm exact; exported GLB metres",
+  "frame": "+Y up; yaw 0 faces +Z; yaw indices are exact 30-degree steps",
+  "parameters": {
+    "bayCount": 5,
+    "bayWidthMm": 3000,
+    "bayDepthMm": 3000,
+    "frontEdge": "open circulation; no front guardrail",
+    "rearRailElevationMm": "1350 seating/aisle; 450 accessible deck"
+  },
+  "placements": [
+    {
+      "asset": "c12_bleacher_bench_3x3",
+      "glb": "c12_bleacher_bench_3x3.glb",
+      "classification": "C12",
+      "role": "bench-seats",
+      "pose": {
+        "x": {
+          "a": "-6000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_3m",
+      "glb": "c12_bleacher_rail_3m.glb",
+      "classification": "C12",
+      "role": "exposed-rear-rail",
+      "pose": {
+        "x": {
+          "a": "-6000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "1350",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "1500",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_seat_3x3",
+      "glb": "c12_bleacher_seat_3x3.glb",
+      "classification": "C12",
+      "role": "individual-seats",
+      "pose": {
+        "x": {
+          "a": "-3000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_3m",
+      "glb": "c12_bleacher_rail_3m.glb",
+      "classification": "C12",
+      "role": "exposed-rear-rail",
+      "pose": {
+        "x": {
+          "a": "-3000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "1350",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "1500",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_accessible_deck_3x3",
+      "glb": "c12_bleacher_accessible_deck_3x3.glb",
+      "classification": "C12",
+      "role": "accessible-deck",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_3m",
+      "glb": "c12_bleacher_rail_3m.glb",
+      "classification": "C12",
+      "role": "exposed-rear-rail",
+      "pose": {
+        "x": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "450",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "1500",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_aisle_3x3",
+      "glb": "c12_bleacher_aisle_3x3.glb",
+      "classification": "C12",
+      "role": "aisle",
+      "pose": {
+        "x": {
+          "a": "3000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_3m",
+      "glb": "c12_bleacher_rail_3m.glb",
+      "classification": "C12",
+      "role": "exposed-rear-rail",
+      "pose": {
+        "x": {
+          "a": "3000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "1350",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "1500",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_bench_3x3",
+      "glb": "c12_bleacher_bench_3x3.glb",
+      "classification": "C12",
+      "role": "bench-seats",
+      "pose": {
+        "x": {
+          "a": "6000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_3m",
+      "glb": "c12_bleacher_rail_3m.glb",
+      "classification": "C12",
+      "role": "exposed-rear-rail",
+      "pose": {
+        "x": {
+          "a": "6000",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "1350",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "1500",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_side_3m",
+      "glb": "c12_bleacher_rail_side_3m.glb",
+      "classification": "C12",
+      "role": "exposed-left-rail",
+      "pose": {
+        "x": {
+          "a": "-7500",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    },
+    {
+      "asset": "c12_bleacher_rail_side_3m",
+      "glb": "c12_bleacher_rail_side_3m.glb",
+      "classification": "C12",
+      "role": "exposed-right-rail",
+      "pose": {
+        "x": {
+          "a": "7500",
+          "b": "0",
+          "k": 0
+        },
+        "up": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "z_ground": {
+          "a": "0",
+          "b": "0",
+          "k": 0
+        },
+        "yaw": 0
+      }
+    }
+  ],
+  "audit": {
+    "pass": true,
+    "errors": [],
+    "baySeamDeltaMm": 0,
+    "tierElevationsMm": [
+      450,
+      900,
+      1350
+    ],
+    "exposedRailCount": 7,
+    "internalRailCount": 0,
+    "seatCollidersInAisles": 0,
+    "stockModuleVertexEdits": 0
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "workOrder": "WO-C12-016",
+  "pass": true,
+  "errors": [],
+  "modules": [
+    {
+      "id": "c12_bleacher_bench_3x3",
+      "worldDimsMm": [
+        2130.0,
+        3000.0,
+        3000.0
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_seat_3x3",
+      "worldDimsMm": [
+        2200.0,
+        3000.0,
+        3000.0
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_aisle_3x3",
+      "worldDimsMm": [
+        1350.0,
+        3000.0,
+        3000.0
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_accessible_deck_3x3",
+      "worldDimsMm": [
+        452.0,
+        3000.0,
+        3000.0
+      ],
+      "floorYmm": -7e-06,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_frame_3x3",
+      "worldDimsMm": [
+        1230.0,
+        2800.0,
+        2960.0
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_triangle_infill_3m",
+      "worldDimsMm": [
+        450.0,
+        2598.076,
+        3000.0
+      ],
+      "floorYmm": 6e-06,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_rail_3m",
+      "worldDimsMm": [
+        80.0,
+        1100.0,
+        3000.0
+      ],
+      "floorYmm": -1.2e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_rail_side_3m",
+      "worldDimsMm": [
+        70.0,
+        2450.0,
+        3000.0
+      ],
+      "floorYmm": -2.4e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_wedge_inner_30",
+      "worldDimsMm": [
+        2110.0,
+        3120.0,
+        3401.924
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_wedge_inner_aisle_30",
+      "worldDimsMm": [
+        1350.0,
+        3120.0,
+        3401.924
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_wedge_outer_30",
+      "worldDimsMm": [
+        2110.0,
+        3803.848,
+        4620.0
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_wedge_outer_aisle_30",
+      "worldDimsMm": [
+        1350.0,
+        3803.848,
+        4620.0
+      ],
+      "floorYmm": -1e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_rail_wedge_inner_30",
+      "worldDimsMm": [
+        481.924,
+        1100.0,
+        1580.0
+      ],
+      "floorYmm": -1.2e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    },
+    {
+      "id": "c12_bleacher_rail_wedge_outer_30",
+      "worldDimsMm": [
+        1100.0,
+        1285.771,
+        4580.0
+      ],
+      "floorYmm": -1.2e-05,
+      "latticeFootprintChecked": true,
+      "yawErrors": []
+    }
+  ]
+}

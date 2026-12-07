@@ -1,0 +1,54 @@
+{
+  "schema": "cubicwave.c12-glass-elevator/v1",
+  "workOrder": "WO-C12-025",
+  "units": "m",
+  "coordinateSpace": "khr-y-up-z-front",
+  "placementClass": "composed-c12-vertical-transport",
+  "variants": [
+    {
+      "instance": "compact",
+      "asset": "c12_elevator_3x3",
+      "source": "sand3d/programs/c12_elevator_3x3.py",
+      "shaftWidth": 3,
+      "shaftDepth": 3,
+      "doorOpeningWidth": 1.2
+    },
+    {
+      "instance": "panoramic",
+      "asset": "c12_elevator_6x6",
+      "source": "sand3d/programs/c12_elevator_6x6.py",
+      "shaftWidth": 6,
+      "shaftDepth": 6,
+      "doorOpeningWidth": 2.4
+    }
+  ],
+  "storeys": [
+    { "floor": 0, "landingSurfaceY": 0.2, "liftTarget": 0 },
+    { "floor": 1, "landingSurfaceY": 3.2, "liftTarget": 3 },
+    { "floor": 2, "landingSurfaceY": 6.2, "liftTarget": 6 }
+  ],
+  "mechanism": {
+    "liftJoint": "elevator_lift",
+    "kind": "prismatic",
+    "axis": [0, 1, 0],
+    "limits": [0, 6],
+    "drive": "KHR linear force motor with position targets",
+    "cabCollision": "driven floor plus KHR-latched enclosure lock bodies; no solid cab-sized convex hull",
+    "cabDoors": ["lift_cab_door_left_slide", "lift_cab_door_right_slide"],
+    "landingDoors": [
+      ["landing_0_door_left_slide", "landing_0_door_right_slide"],
+      ["landing_1_door_left_slide", "landing_1_door_right_slide"],
+      ["landing_2_door_left_slide", "landing_2_door_right_slide"]
+    ]
+  },
+  "controls": {
+    "calls": ["call_floor_0", "call_floor_1", "call_floor_2"],
+    "floorSelection": ["cab_floor_0", "cab_floor_1", "cab_floor_2"]
+  },
+  "controller": {
+    "module": "threejs-khr-world/src/core/elevatorController.ts",
+    "motionSource": "JointRuntime.applyTarget and measured getCoordinate",
+    "travelRule": "all cab and landing leaves must have closed targets and measured closed coordinates",
+    "doorRule": "only the measured current landing pair and cab pair may open"
+  }
+}

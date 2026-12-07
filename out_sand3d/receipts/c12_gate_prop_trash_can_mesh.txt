@@ -1,0 +1,18 @@
+== prop_trash_can_mesh (vice_pack, out prop_trash_can_mesh.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 12 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -220.000,     0.000) mm -> x (-220)  [err 1.19e-06 mm], z (0)  [err 0.00e+00 mm]
+     ( -190.526,  -110.000) mm -> x (-1351+670*sqrt(3))  [err 3.48e-05 mm], z (-110)  [err 5.96e-07 mm]
+     ( -190.526,   110.000) mm -> x (-1351+670*sqrt(3))  [err 3.48e-05 mm], z (110)  [err 5.96e-07 mm]
+     ( -110.000,  -190.526) mm -> x (-110)  [err 5.96e-07 mm], z (-1351+670*sqrt(3))  [err 3.48e-05 mm]
+     ( -110.000,   190.526) mm -> x (-110)  [err 5.96e-07 mm], z (1351-670*sqrt(3))  [err 3.48e-05 mm]
+     (    0.000,  -220.000) mm -> x (0)  [err 0.00e+00 mm], z (-220)  [err 1.19e-06 mm]
+     (    0.000,   220.000) mm -> x (0)  [err 0.00e+00 mm], z (220)  [err 1.19e-06 mm]
+     (  110.000,  -190.526) mm -> x (110)  [err 5.96e-07 mm], z (-1351+670*sqrt(3))  [err 3.48e-05 mm]
+     (  110.000,   190.526) mm -> x (110)  [err 5.96e-07 mm], z (1351-670*sqrt(3))  [err 3.48e-05 mm]
+     (  190.526,  -110.000) mm -> x (1351-670*sqrt(3))  [err 3.48e-05 mm], z (-110)  [err 5.96e-07 mm]
+     (  190.526,   110.000) mm -> x (1351-670*sqrt(3))  [err 3.48e-05 mm], z (110)  [err 5.96e-07 mm]
+     (  220.000,     0.000) mm -> x (220)  [err 1.19e-06 mm], z (0)  [err 0.00e+00 mm]
+   C12 GATE: PASS

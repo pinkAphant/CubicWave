@@ -1,0 +1,43 @@
+{
+  "id": "c12_rambler_garage_side_wall_3x3",
+  "prompt": "C12 3000x220x3000 mm attached garage exterior sidewall seated at z=0: lower 500 mm poured `concrete` (#848683) curb stem, exterior horizontal `pine` (#d6d1c6) lap siding bands, and interior unfinished exposed `pine` (#c99f68) vertical wall studs spaced at 600 mm centers with mid-height fire-blocking.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "wall_clapboard_cream",
+    "wall_brutalist_ribbed"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_garage_side_wall_3x3.py",
+  "glb_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_garage_side_wall_3x3.glb",
+  "glb_sha256": "5852ed21f100782ccac3759029b842a3805a50abd033c9295a68e4b3cc899c30",
+  "check": {
+    "world_dims_sorted_mm": [
+      226.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      226.0
+    ],
+    "tris": 132,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_garage_side_wall_3x3.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 816,
+      "elapsed_sec": 15.74,
+      "tok_per_sec": 51.8,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

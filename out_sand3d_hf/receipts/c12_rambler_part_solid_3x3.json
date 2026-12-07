@@ -1,0 +1,74 @@
+{
+  "id": "c12_rambler_part_solid_3x3",
+  "prompt": "C12 3000x140x3000 mm residential interior drywall partition wall seated at z=0: 120 mm core in matte warm white `ceramic` (#f0ede5) with 120 mm tall, 10 mm proud white `birch` (#f7f5f0) baseboards and 75 mm crown molding strips on both \u00b1Y faces.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "wall_stucco_pastel",
+    "wall_interior_wainscot"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\c12_rambler_part_solid_3x3.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "world_dims_sorted_mm": [
+      232.0,
+      3000.0,
+      3000.0
+    ],
+    "world_xyz_mm": [
+      3000.0,
+      3000.0,
+      232.0
+    ],
+    "tris": 60,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": null,
+    "problems": [
+      "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1500.0..1500.0, y=-92.0..70.0, z=0.0..3000.0 mm): molding_l(x=-1500..1500, y=-162..-150, z=2925..3000), molding_r(x=-1500..1500, y=-162..-150, z=2925..3000)",
+      "coplanar overlapping faces causing Z-fighting: molding_l & molding_r share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+      "enclosed mesh(es) require placement on the outer surface of host volume: ['molding_l buried inside molding_r', 'molding_r buried inside molding_l']"
+    ],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 614,
+      "elapsed_sec": 12.11,
+      "tok_per_sec": 50.7,
+      "ok": false,
+      "problems": [
+        "coplanar overlapping faces causing Z-fighting: baseboard_l & core_wall share coplanar outer plane (offset one face by >=4mm or trim cleanly); baseboard_r & core_wall share coplanar outer plane (offset one face by >=4mm or trim cleanly); core_wall & molding_l share coplanar outer plane (offset one face by >=4mm or trim cleanly); core_wall & molding_r share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['baseboard_l buried inside core_wall', 'baseboard_r buried inside core_wall']"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 568,
+      "elapsed_sec": 10.68,
+      "tok_per_sec": 53.2,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1500.0..1500.0, y=-90.0..70.0, z=0.0..3000.0 mm): molding_l(x=-1500..1500, y=-160..-150, z=2925..3000), molding_r(x=-1500..1500, y=-160..-150, z=2925..3000)",
+        "coplanar overlapping faces causing Z-fighting: molding_l & molding_r share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['molding_l buried inside molding_r', 'molding_r buried inside molding_l']"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 566,
+      "elapsed_sec": 10.71,
+      "tok_per_sec": 52.9,
+      "ok": false,
+      "problems": [
+        "disconnected floating mesh(es) require flush 0mm contact with main structure (connected AABB x=-1500.0..1500.0, y=-92.0..70.0, z=0.0..3000.0 mm): molding_l(x=-1500..1500, y=-162..-150, z=2925..3000), molding_r(x=-1500..1500, y=-162..-150, z=2925..3000)",
+        "coplanar overlapping faces causing Z-fighting: molding_l & molding_r share coplanar outer plane (offset one face by >=4mm or trim cleanly)",
+        "enclosed mesh(es) require placement on the outer surface of host volume: ['molding_l buried inside molding_r', 'molding_r buried inside molding_l']"
+      ]
+    }
+  ]
+}

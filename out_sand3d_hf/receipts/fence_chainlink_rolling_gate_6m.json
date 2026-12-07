@@ -1,0 +1,52 @@
+{
+  "id": "fence_chainlink_rolling_gate_6m",
+  "prompt": "C12 6000mm industrial rolling cantilever chainlink driveway gate at z=0 (6000x320x2450mm). Low concrete-embedded galvanized steel V-track rail (z=0..40) spanning the driveway, twin steel guide-roller receiver posts at x=+-2940 (z=0..2450) with upper rubber guide rollers and yellow painted_metal warning stripes. Heavy 5700mm-wide rolling steel-frame chainlink gate leaf with bottom steel V-groove wheels and top barbed-wire rail mounted on a real prismatic slide joint (joint gate_slide, prismatic axis X, range 0..5200 mm). Materials: concrete, steel, rubber, painted_metal.",
+  "model": "cubicwave-sand3d",
+  "adapter": null,
+  "few_shot_ids": [
+    "window_sash",
+    "c12_igloo_door"
+  ],
+  "program_path": "D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_rolling_gate_6m.py",
+  "glb_path": null,
+  "glb_sha256": null,
+  "check": {
+    "ok": false,
+    "stage": "sand3d_compile",
+    "problems": [
+      "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_rolling_gate_6m.py\", line 21\n    def build():\n    ^^^\nSyntaxError: invalid syntax"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tokens": 932,
+      "elapsed_sec": 17.45,
+      "tok_per_sec": 53.4,
+      "ok": false,
+      "problems": [
+        "world sorted extents [360.0, 2550.0, 6200.0] mm != target [320.0, 2450.0, 6000.0] mm (tol 120.0 mm)"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 1108,
+      "elapsed_sec": 20.42,
+      "tok_per_sec": 54.3,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_rolling_gate_6m.py\", line 18\n    PIECE_META = {\"roles\": {\"driveway_gate_post_l\": \"gate\", \"driveway_gate_post_r\": \"gate\",\n                 ^\nSyntaxError: '{' was never closed"
+      ]
+    },
+    {
+      "attempt": 3,
+      "tokens": 2600,
+      "elapsed_sec": 48.22,
+      "tok_per_sec": 53.9,
+      "ok": false,
+      "problems": [
+        "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n    spec.loader.exec_module(mod)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1160, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1090, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"D:\\CubicWave\\out_sand3d_hf\\fence_chainlink_rolling_gate_6m.py\", line 21\n    def build():\n    ^^^\nSyntaxError: invalid syntax"
+      ]
+    }
+  ]
+}

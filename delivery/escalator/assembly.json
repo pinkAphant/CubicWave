@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "workOrder": "WO-C12-026",
+  "name": "Exact C12 3 m × 9 m escalator",
+  "units": "m",
+  "up": "+Y",
+  "directionUp": "+Z",
+  "asset": "c12_escalator_3x9.glb",
+  "program": "../../sand3d/programs/c12_escalator_3x9.py",
+  "variants": [
+    "c12_escalator_3x9_landing.glb",
+    "c12_escalator_3x9_balustrade.glb"
+  ],
+  "geometry": {
+    "width": 3,
+    "horizontalLength": 9,
+    "floorToFloorRise": 3,
+    "angleDegrees": 30,
+    "inclineSlopeLength": 6,
+    "inclineHorizontalRunExact": "3000*sqrt(3) mm",
+    "inclineHorizontalRun": 5.196152422706632,
+    "landingLengthExact": "(9000-3000*sqrt(3))/2 mm",
+    "landingLength": 1.901923788646368,
+    "conveyorPathLength": 9.803847577292736,
+    "lowerDeckY": 0.2,
+    "upperDeckY": 3.2,
+    "lowerCombTopY": 0.22,
+    "upperCombTopY": 3.22
+  },
+  "collision": {
+    "mode": "trimesh",
+    "support": "landing decks and exact central incline",
+    "steps": "named visual nodes without colliders",
+    "sideFallProtection": "glass balustrades with continuous handrails"
+  },
+  "controller": {
+    "module": "threejs-khr-world/src/core/escalatorController.ts",
+    "stepVisualPrefix": "escalator_step_",
+    "stepVisualCount": 24,
+    "directionControls": ["escalator_direction_up", "escalator_direction_down"],
+    "supportOriginOffsetY": -0.22
+  },
+  "placement": {
+    "origin": "footprint-center-at-lower-structural-underside",
+    "snap": "exact 3 m × 9 m; no approximate scaling",
+    "nodeScale": [1, 1, 1]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "workOrder": "WO-C12-027",
+  "pass": true,
+  "errors": [],
+  "moduleCount": 15,
+  "modules": [
+    {
+      "id": "urban_light_pole",
+      "dimsMm": [
+        1750.0,
+        600.0,
+        5800.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "urban_traffic_signal",
+      "dimsMm": [
+        1975.0,
+        450.0,
+        5400.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "urban_pedestrian_signal",
+      "dimsMm": [
+        480.0,
+        400.0,
+        3200.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "urban_utility_cabinet",
+      "dimsMm": [
+        1000.0,
+        600.0,
+        1450.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "urban_bike_rack",
+      "dimsMm": [
+        1380.0,
+        780.0,
+        800.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "urban_parking_meter",
+      "dimsMm": [
+        300.0,
+        260.0,
+        1290.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "urban_bollard",
+      "dimsMm": [
+        260.0,
+        260.0,
+        900.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "urban_waste_pair",
+      "dimsMm": [
+        1210.0,
+        630.0,
+        1000.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "court_strip_3x3",
+      "dimsMm": [
+        3000.0,
+        3000.0,
+        122.0
+      ],
+      "classification": "C12"
+    },
+    {
+      "id": "court_strip_3x9",
+      "dimsMm": [
+        3000.0,
+        9000.0,
+        122.0
+      ],
+      "classification": "C12"
+    },
+    {
+      "id": "court_hoop_mount_pad_3x3",
+      "dimsMm": [
+        3000.0,
+        3000.0,
+        145.0
+      ],
+      "classification": "C12-hybrid"
+    },
+    {
+      "id": "court_basketball_hoop",
+      "dimsMm": [
+        1880.0,
+        1595.0,
+        3950.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "court_scoreboard",
+      "dimsMm": [
+        2400.0,
+        247.5,
+        2550.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "court_bench",
+      "dimsMm": [
+        1800.0,
+        585.0,
+        900.0
+      ],
+      "classification": "metric"
+    },
+    {
+      "id": "court_fence_3m",
+      "dimsMm": [
+        3000.0,
+        90.0,
+        2400.0
+      ],
+      "classification": "C12"
+    }
+  ],
+  "measuredHoopGeometryMm": {
+    "rimCenterHeightMm": 3050.0,
+    "rimOuterDiameterMm": 490.0,
+    "rimClearInnerDiameterMm": 450.0,
+    "backboardWidthMm": 1800.0,
+    "backboardHeightMm": 1050.0,
+    "backboardBottomMm": 2900.0,
+    "rimCenterYmm": -400.0
+  },
+  "fullCourt": {
+    "pass": true,
+    "errors": [],
+    "courtTileCount": 33,
+    "continuousPaint": "clipped from shared global line rectangles",
+    "maxCoplanarPaintOverlapMm2": 0.0,
+    "paintHeightDeltaAboveSlabMm": 2,
+    "rimCenterAbovePlayingSurfaceMm": 3050,
+    "rimClearInnerDiameterMm": 450,
+    "underHoopOversizedBoxColliders": 0,
+    "courtDimensionsMm": [
+      15000,
+      27000
+    ]
+  },
+  "halfCourt": {
+    "pass": true,
+    "errors": [],
+    "courtTileCount": 21,
+    "continuousPaint": "clipped from shared global line rectangles",
+    "maxCoplanarPaintOverlapMm2": 0.0,
+    "paintHeightDeltaAboveSlabMm": 2,
+    "rimCenterAbovePlayingSurfaceMm": 3050,
+    "rimClearInnerDiameterMm": 450,
+    "underHoopOversizedBoxColliders": 0,
+    "courtDimensionsMm": [
+      15000,
+      15000
+    ]
+  },
+  "streetPropCount": 11,
+  "classificationCounts": {
+    "C12": 3,
+    "C12-hybrid": 1,
+    "metric": 11
+  },
+  "centralIntegration": "not run; shared queue/manifest integration remains a later gate",
+  "officialKhronosValidator": "PASS: all 15 owned module GLBs VALID, zero errors/warnings",
+  "visualAndRuntimeReceipts": "not claimed: renders, player traversal, and runtime reload tests remain"
+}

@@ -1,0 +1,38 @@
+== prop_dining_table (house_props, out prop_dining_table.glb)
+   manifest: PASS
+   note: no sockets declared -> legacy integer-mm contract (integer mm is (a + 0*sqrt(3))/2^0, exactly representable)
+   footprint: 32 unique verts at y <= 0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     ( -560.000,  -405.000) mm -> x (-560)  [err 2.38e-06 mm], z (-405)  [err 1.19e-06 mm]
+     ( -560.000,  -335.000) mm -> x (-560)  [err 2.38e-06 mm], z (-335)  [err 8.34e-06 mm]
+     ( -560.000,   335.000) mm -> x (-560)  [err 2.38e-06 mm], z (335)  [err 8.34e-06 mm]
+     ( -560.000,   405.000) mm -> x (-560)  [err 2.38e-06 mm], z (405)  [err 1.19e-06 mm]
+     ( -555.000,  -410.000) mm -> x (-555)  [err 7.15e-06 mm], z (-410)  [err 3.58e-06 mm]
+     ( -555.000,  -330.000) mm -> x (-555)  [err 7.15e-06 mm], z (-330)  [err 1.31e-05 mm]
+     ( -555.000,   330.000) mm -> x (-555)  [err 7.15e-06 mm], z (330)  [err 1.31e-05 mm]
+     ( -555.000,   410.000) mm -> x (-555)  [err 7.15e-06 mm], z (410)  [err 3.58e-06 mm]
+     ( -485.000,  -410.000) mm -> x (-485)  [err 1.43e-05 mm], z (-410)  [err 3.58e-06 mm]
+     ( -485.000,  -330.000) mm -> x (-485)  [err 1.43e-05 mm], z (-330)  [err 1.31e-05 mm]
+     ( -485.000,   330.000) mm -> x (-485)  [err 1.43e-05 mm], z (330)  [err 1.31e-05 mm]
+     ( -485.000,   410.000) mm -> x (-485)  [err 1.43e-05 mm], z (410)  [err 3.58e-06 mm]
+     ( -480.000,  -405.000) mm -> x (-480)  [err 1.07e-05 mm], z (-405)  [err 1.19e-06 mm]
+     ( -480.000,  -335.000) mm -> x (-480)  [err 1.07e-05 mm], z (-335)  [err 8.34e-06 mm]
+     ( -480.000,   335.000) mm -> x (-480)  [err 1.07e-05 mm], z (335)  [err 8.34e-06 mm]
+     ( -480.000,   405.000) mm -> x (-480)  [err 1.07e-05 mm], z (405)  [err 1.19e-06 mm]
+     (  480.000,  -405.000) mm -> x (480)  [err 1.07e-05 mm], z (-405)  [err 1.19e-06 mm]
+     (  480.000,  -335.000) mm -> x (480)  [err 1.07e-05 mm], z (-335)  [err 8.34e-06 mm]
+     (  480.000,   335.000) mm -> x (480)  [err 1.07e-05 mm], z (335)  [err 8.34e-06 mm]
+     (  480.000,   405.000) mm -> x (480)  [err 1.07e-05 mm], z (405)  [err 1.19e-06 mm]
+     (  485.000,  -410.000) mm -> x (485)  [err 1.43e-05 mm], z (-410)  [err 3.58e-06 mm]
+     (  485.000,  -330.000) mm -> x (485)  [err 1.43e-05 mm], z (-330)  [err 1.31e-05 mm]
+     (  485.000,   330.000) mm -> x (485)  [err 1.43e-05 mm], z (330)  [err 1.31e-05 mm]
+     (  485.000,   410.000) mm -> x (485)  [err 1.43e-05 mm], z (410)  [err 3.58e-06 mm]
+     (  555.000,  -410.000) mm -> x (555)  [err 7.15e-06 mm], z (-410)  [err 3.58e-06 mm]
+     (  555.000,  -330.000) mm -> x (555)  [err 7.15e-06 mm], z (-330)  [err 1.31e-05 mm]
+     (  555.000,   330.000) mm -> x (555)  [err 7.15e-06 mm], z (330)  [err 1.31e-05 mm]
+     (  555.000,   410.000) mm -> x (555)  [err 7.15e-06 mm], z (410)  [err 3.58e-06 mm]
+     (  560.000,  -405.000) mm -> x (560)  [err 2.38e-06 mm], z (-405)  [err 1.19e-06 mm]
+     (  560.000,  -335.000) mm -> x (560)  [err 2.38e-06 mm], z (-335)  [err 8.34e-06 mm]
+     (  560.000,   335.000) mm -> x (560)  [err 2.38e-06 mm], z (335)  [err 8.34e-06 mm]
+     (  560.000,   405.000) mm -> x (560)  [err 2.38e-06 mm], z (405)  [err 1.19e-06 mm]
+   C12 GATE: PASS

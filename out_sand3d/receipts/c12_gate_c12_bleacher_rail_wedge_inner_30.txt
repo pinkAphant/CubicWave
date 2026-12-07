@@ -1,0 +1,13 @@
+== c12_bleacher_rail_wedge_inner_30 (c12_bleachers, out c12_bleacher_rail_wedge_inner_30.glb)
+   manifest: PASS
+   footprint: 8 unique verts at y <= -0.0000 mm
+   resolved forms: closest sparse exact (a + b*sqrt(3))/2^k representation within float32 noise (1 ulp32 ~ 2.4e-4 mm at 3 m scale)
+     (-1540.000, -2638.076) mm -> x (-1540)  [err 8.94e-07 mm], z (-3731+631*sqrt(3))  [err 5.87e-05 mm]
+     (-1540.000, -2558.076) mm -> x (-1540)  [err 8.94e-07 mm], z (-3651+631*sqrt(3))  [err 6.05e-05 mm]
+     (-1460.000, -2638.076) mm -> x (-1460)  [err 8.94e-07 mm], z (-3731+631*sqrt(3))  [err 5.87e-05 mm]
+     (-1460.000, -2558.076) mm -> x (-1460)  [err 8.94e-07 mm], z (-3651+631*sqrt(3))  [err 6.05e-05 mm]
+     (  -40.000, -3040.000) mm -> x (-40)  [err 8.94e-07 mm], z (-3040)  [err 8.94e-07 mm]
+     (  -40.000, -2960.000) mm -> x (-40)  [err 8.94e-07 mm], z (-2960)  [err 8.94e-07 mm]
+     (   40.000, -3040.000) mm -> x (40)  [err 8.94e-07 mm], z (-3040)  [err 8.94e-07 mm]
+     (   40.000, -2960.000) mm -> x (40)  [err 8.94e-07 mm], z (-2960)  [err 8.94e-07 mm]
+   C12 GATE: PASS
