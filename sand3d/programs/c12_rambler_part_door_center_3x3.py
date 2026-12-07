@@ -38,11 +38,10 @@ def build():
     jd = 100
     left_jamb = box("left_jamb", 40, jd, oh, BIRCH, x=-(ow//2+20), y=-20)
     right_jamb = box("right_jamb", 40, jd, oh, BIRCH, x=(ow//2+20), y=-20)
-    head_jamb = box("head_jamb", ow, jd, 40, BIRCH, x=0, y=-20, z=oh)
-    parts += [left_jamb, right_jamb, head_jamb]
+    parts += [left_jamb, right_jamb]
     dw, dh = 820, 2040
     door = box("door_leaf", dw, 40, dh, OAK, x=-20, y=-40, z=20)
-    handle = box("lever", 150, 30, 35, BRUSHED_STEEL, x=300, y=-60, z=1050)
+    handle = box("lever", 150, 20, 35, BRUSHED_STEEL, x=300, y=-55, z=1050)
     leaf = s3d.group("int_center_door_leaf", door, handle)
     s3d.joint("int_door_center_hinge", leaf, on=s3d.bbox(left_jamb, "+X-Z"),
               kind="revolute", axis="Z", range=(0, 100))

@@ -29,11 +29,11 @@ def cyl(name, d, h, material, x=0, y=0, z=0, facets=None, **kwargs):
     return s3d.material(ob, *material, **kwargs)
 
 def build():
-    parts = [box("core", 3000, 120, 3000, CERAMIC, z=1500)]
-    # baseboards and crown on both faces, proud 10 mm
-    for y in (-70, 70):
-        parts.append(box("baseboard", 3000, 20, 120, BIRCH, y=y, z=60))
-        parts.append(box("crown", 3000, 20, 74, BIRCH, y=y, z=2926))
+    parts = [box("core", 3000, 120, 3000, CERAMIC, z=0)]
+    # baseboards and crown on both faces, proud 10 mm but staying inside 140 mm total depth
+    for y in (-65, 65):
+        parts.append(box("baseboard", 3000, 10, 120, BIRCH, y=y, z=0))
+        parts.append(box("crown", 3000, 10, 74, BIRCH, y=y, z=2926))
     return s3d.assembly("c12_rambler_part_solid_3x3", *parts)
 
 

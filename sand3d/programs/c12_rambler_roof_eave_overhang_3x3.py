@@ -29,13 +29,13 @@ def cyl(name, d, h, material, x=0, y=0, z=0, facets=None, **kwargs):
     return s3d.material(ob, *material, **kwargs)
 
 def build():
-    # profile in YZ: 500 flat eave + sloped 6:12 over 3000
-    roof = profile("roof_deck", [(-500,0),(0,0),(3000,1500),(3000,1540),(0,40),(-500,40)], 3000,
+    # profile in YZ: 500 mm flat eave + 6:12 slope over 3000 mm, total depth 3500 mm, height 1500 mm
+    roof = profile("roof_deck", [(-500,0),(0,0),(3000,1460),(3000,1500),(0,40),(-500,40)], 3000,
                    ("painted_metal", "#373e45"))
-    # fascia / soffit board at front eave
+    # fascia and gutter stay within the 3500 mm depth
     parts = [roof,
-             box("fascia", 3000, 40, 150, BIRCH, y=-520),
-             box("gutter", 3000, 80, 80, ALUMINIUM, y=-540)]
+             box("fascia", 3000, 40, 150, BIRCH, y=-480),
+             box("gutter", 3000, 80, 80, ALUMINIUM, y=-460)]
     return s3d.assembly("c12_rambler_roof_eave_overhang_3x3", *parts)
 
 
