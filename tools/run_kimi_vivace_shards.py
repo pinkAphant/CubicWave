@@ -293,7 +293,13 @@ def cmd_verify_batch(args: argparse.Namespace) -> int:
     return 0
 
 
-def build_shard_prompt(shard_tag: str, items: list[dict[str, Any]], thinking: str, sand3d_py: str) -> str:
+def build_shard_prompt(
+    shard_tag: str,
+    items: list[dict[str, Any]],
+    thinking: str,
+    sand3d_py: str,
+    queue_path: Path = QUEUE_PATH,
+) -> str:
     specs_block = "\n".join(
         json.dumps(
             {
@@ -309,6 +315,13 @@ def build_shard_prompt(shard_tag: str, items: list[dict[str, Any]], thinking: st
     )
     id_args = " ".join(it["id"] for it in items)
     sheet_tag = f"shard_{shard_tag}"
+    queue_flag = ""
+    if queue_path.resolve() != QUEUE_PATH.resolve():
+        try:
+            rel_q = queue_path.resolve().relative_to(ROOT.resolve()).as_posix()
+        except ValueError:
+            rel_q = str(queue_path)
+        queue_flag = f'--queue "{rel_q}" '
 
     return f"""[Thinking effort target: {thinking}. Native Windows workspace in D:\\CubicWave — invoke Python via .py files or `{sand3d_py}`.]
 Build all {len(items)} game-ready KHR `.glb` assets below into `out_sand3d_hf/<id>.py`.
@@ -319,7 +332,7 @@ Build all {len(items)} game-ready KHR `.glb` assets below into `out_sand3d_hf/<i
    - 3D symmetry & booleans: `s3d.transform(s3d.copy(part), mirror="x")`, `s3d.cut(host, fresh_cutter)`, `s3d.shell(host, wall_t, open="+Z")`, `s3d.hole`, `s3d.chamfer`, `s3d.fillet`, and `with s3d.facets(12):`.
    - Geometry contract: integer mm, Z-up, seat lowest floor surface at `z = 0`, minimum solid thickness >= 10 mm, assign explicit `s3d.material(part, kind, color="#RRGGBB")` on every solid, step parallel trim faces by at least 4 mm, group multi-part moving leaves with `s3d.group(...)`, declare exact `s3d.joint(...)` names anchored on stationary parent solids, build open frames with separate piers and lintels, and define `def build():` returning `s3d.assembly("<id>", *parts)`.
 3. Write all {len(items)} files (`out_sand3d_hf/<id>.py`), then compile and render all {len(items)} in ONE batch command:
-   `"{sand3d_py}" tools/run_kimi_vivace_shards.py verify-batch --sheet-name {sheet_tag} {id_args}`
+   `"{sand3d_py}" tools/run_kimi_vivace_shards.py {queue_flag}verify-batch --sheet-name {sheet_tag} {id_args}`
 4. Inspect the JSON output AND view the single stitched `out_sand3d_hf/contact_sheets/sheet_{sheet_tag}.png` image to verify every passing piece visually matches its prompt (real open legs, cavities, curves, upright orientation, clean proportions).
 5. Repair any failed or visually weak `<id>.py` (up to 2 repair passes, re-running `verify-batch` only on the edited IDs). For any piece still failing after 2 repairs, remove its `out_sand3d_hf/<id>.py` and append its `<id>` to `out_sand3d_hf/escalate_k31.txt`.
 
@@ -353,6 +366,7 @@ def _run_one_shard(
     model: str,
     thinking: str,
     sand3d_py: str,
+    queue_path: Path = QUEUE_PATH,
 ) -> dict[str, Any]:
     t0 = time.monotonic()
     # Dynamic pre-flight filter with atomic lockfiles so parallel pools never duplicate work
@@ -378,7 +392,7 @@ def _run_one_shard(
         }
 
     try:
-        prompt = build_shard_prompt(shard_tag, live_items, thinking, sand3d_py)
+        prompt = build_shard_prompt(shard_tag, live_items, thinking, sand3d_py, queue_path=queue_path)
         log_dir = OUT_DIR / "shard_logs"
         log_dir.mkdir(parents=True, exist_ok=True)
         log_file = log_dir / f"shard_{shard_tag}.log"
@@ -495,12 +509,12 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     if args.dry_run:
         print(f"\n--- SAMPLE SHARD {first_tag} PROMPT ---\n")
-        print(build_shard_prompt(first_tag, shards[0], args.thinking, sand3d_py))
+        print(build_shard_prompt(first_tag, shards[0], args.thinking, sand3d_py, queue_path=args.queue))
         return 0
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.concurrency) as ex:
         futs = [
-            ex.submit(_run_one_shard, f"{prefix}{base_idx + idx:03d}", sh, kimi_bin, args.model, args.thinking, sand3d_py)
+            ex.submit(_run_one_shard, f"{prefix}{base_idx + idx:03d}", sh, kimi_bin, args.model, args.thinking, sand3d_py, args.queue)
             for idx, sh in enumerate(shards)
         ]
         for fut in concurrent.futures.as_completed(futs):

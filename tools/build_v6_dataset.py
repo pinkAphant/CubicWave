@@ -698,6 +698,13 @@ def build_stage2(benchmark_ids: set[str]) -> tuple[list[dict], list[dict], list[
                 row = json.loads(ln)
                 if row.get("id"):
                     master_q_by_id[row["id"]] = row
+    mega_q_path = ROOT / "docs" / "metropolis-work-orders" / "mega_wishlist_queue.jsonl"
+    if mega_q_path.is_file():
+        for ln in mega_q_path.read_text(encoding="utf-8").splitlines():
+            if ln.strip():
+                row = json.loads(ln)
+                if row.get("id"):
+                    master_q_by_id.setdefault(row["id"], row)
 
     # Exclude any human/verifier-flagged visual duds from training even if numerically valid
     VISUAL_DUD_IDS = {
