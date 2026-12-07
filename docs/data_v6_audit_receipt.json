@@ -1,0 +1,192 @@
+{
+  "receipt": {
+    "version": "v6",
+    "elapsed_sec": 559.8,
+    "synthetic_slop_rows": 0,
+    "held_out_benchmark_ids": 50,
+    "positive_prose_verified_system_and_user": true,
+    "grpo_prompts_total": 788,
+    "grpo_prompts_stage2": 388,
+    "grpo_prompts_stage1": 400,
+    "pulled_by_repo": {
+      "sand3d-articraft": 1481,
+      "sand3d-simready": 813,
+      "sand3d-nature": 426
+    },
+    "nature_ground_tagged_candidates": 212,
+    "stage1_candidates_checked": 2720,
+    "stage1_clean_kept": 2031,
+    "stage1_train_rows": 1930,
+    "stage1_valid_rows": 101,
+    "stage1_kept_by_repo": {
+      "sand3d-articraft": 1330,
+      "sand3d-simready": 281,
+      "sand3d-nature": 420
+    },
+    "stage1_jointed_kept": 1395,
+    "stage1_jointed_by_repo": {
+      "sand3d-articraft": 1330,
+      "sand3d-simready": 65
+    },
+    "stage1_khr_clean": 649,
+    "stage1_with_s3d_local": 1486,
+    "stage1_nature_ground_tagged_kept": 208,
+    "stage2_candidates_checked": 475,
+    "stage2_skipped_over_16k_chars": 2,
+    "stage2_clean_unique_programs": 445,
+    "stage2_by_source": {
+      "cubicwave_inlined": 438,
+      "verified_7b": 7
+    },
+    "stage2_jointed_unique": 88,
+    "stage2_lock_joint_pieces": 3,
+    "stage2_train_rows": 1777,
+    "stage2_valid_rows": 81,
+    "stage2_test_rows": 51,
+    "stage2_single_turn_repair_rows": 776,
+    "stage2_fail_reasons": {
+      "kit_default material": 29,
+      "bbox() got an unexpected keyword argument 'y'": 1
+    },
+    "stage2_has_c12_elevator_3x3": true,
+    "stage2_has_c12_hotel_entrance_auto_6x3": true,
+    "out_dir": "D:\\CubicWave\\LoRAs\\sand3d_mlx\\data_v6",
+    "uploaded_to_hf": false
+  },
+  "samples_for_audit": [
+    {
+      "audit_slot": "1_sand3d_articraft_jointed_s3d_local",
+      "id": "sf_articraft_traditional_ceiling_fan_c54ccb",
+      "source": "sand3d-articraft",
+      "dims_mm": [
+        354.0,
+        1188.2,
+        1245.9
+      ],
+      "joints": [
+        "housing_to_hub_spin",
+        "hub_to_blade_iron_0",
+        "hub_to_blade_iron_1",
+        "hub_to_blade_iron_2",
+        "hub_to_blade_iron_3",
+        "hub_to_blade_iron_4"
+      ],
+      "part_count": 43,
+      "tri_count": 6770,
+      "fill_ratio": 0.0226,
+      "code_lines": 171,
+      "code_chars": 5560,
+      "has_s3d_local": true,
+      "has_nature_ground_tag": false,
+      "user_prompt": "Piece ID: `sf_articraft_traditional_ceiling_fan_c54ccb`\nBrief: traditional ceiling fan\nTarget bounding-box extents (sorted mm): 354 x 1188.200 x 1245.900 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): housing_to_hub_spin, hub_to_blade_iron_0, hub_to_blade_iron_1, hub_to_blade_iron_2, hub_to_blade_iron_3, hub_to_blade_iron_4\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "import math\nimport sand3d as s3d\n\n\ndef build():\n    canopy = s3d.group(\n        \"canopy\",\n        s3d.material(\n            s3d.revolve(\n                \"canopy_shell\",\n                [\n                    (30, 0),\n                    (40, 10),\n                    (58, 28),\n                    (72, 54),\n                    (76, 72),\n                    (68, 68),\n                    (62, 54),\n                    (46, 28),\n                    (28, 10),\n                    (22, 0),\n                ],\n            ),\n            \"steel\",\n            color=\"#69573f\",\n        ),\n        s3d.material(\n            s3d.at(s3d.extrude(\"canopy_top_plate\", s3d.circle(140), 4, both=True), z=70),\n            \"steel\",\n            color=\"#69573f\",\n        ),\n        s3d.material(\n            s3d.at(s3d.extrude(\"hanger_socket\", s3d.circle(48), 18, both=True), z=59),\n            \"steel\",\n            color=\"#69573f\",",
+      "code_tail": "                    x=180,\n                    z=-14,\n                ),\n                \"oak\",\n                color=\"#784f30\",\n            ),\n        )\n        f = s3d.local(hub, 65 * math.cos(a), 65 * math.sin(a), 4, rz=math.degrees(a))\n        blade = s3d.at(blade, on=f)\n        jf = s3d.local(hub, 65 * math.cos(a), 65 * math.sin(a), 4, rx=-90, rz=math.degrees(a))\n        s3d.joint(\n            f\"hub_to_blade_iron_{i}\",\n            blade,\n            jf,\n            kind=\"revolute\",\n            axis=\"normal\",\n            range=(-0.08 * 180 / math.pi, 0.14 * 180 / math.pi),\n        )\n        blades.append(blade)\n    return s3d.assembly(\"traditional_ceiling_fan\", canopy, adapter, motor, hub, *blades)"
+    },
+    {
+      "audit_slot": "2_sand3d_simready_or_automate",
+      "id": "sf_simready_refrigerator_95703c",
+      "source": "sand3d-simready",
+      "dims_mm": [
+        673.0,
+        751.0,
+        2025.0
+      ],
+      "joints": [
+        "joint_box_01_joint_00",
+        "joint_door_01_joint_00",
+        "joint_door_02_joint_00"
+      ],
+      "part_count": 25,
+      "tri_count": 2932,
+      "fill_ratio": 0.356,
+      "code_lines": 75,
+      "code_chars": 3970,
+      "has_s3d_local": true,
+      "has_nature_ground_tag": false,
+      "user_prompt": "Piece ID: `sf_simready_refrigerator_95703c`\nBrief: home appliance: refrigerator\nTarget bounding-box extents (sorted mm): 673 x 751 x 2025 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): joint_box_01_joint_00, joint_door_01_joint_00, joint_door_02_joint_00\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "import sand3d as s3d\n\n\ndef build():\n    base = s3d.at(cabinet(), x=310, y=-8)\n    return s3d.assembly('refrigerator', base)\n\n\ndef cabinet(w=566, d=750, h=1990, bottom=35, wall=45, shelf_t=6):\n    outer = s3d.at(s3d.box('cabinet_shell', w=w, d=d, h=h), x=-22, y=8, z=bottom)\n    cavity = s3d.at(s3d.box('interior', w=w, d=d-2*wall, h=h-2*wall), x=wall/2, y=8, z=bottom+wall)\n    outer = s3d.cut(outer, cavity)\n    s3d.material(outer, 'painted_metal', color='#d4d7d9')\n    shelves=[]\n    for level in (380, 550, 720, 1135, 1365, 1610, 1790):\n        shelf=s3d.at(s3d.box('glass_shelf', w=w-wall, d=d-2*wall, h=shelf_t), x=wall/2, y=8, z=level)\n        s3d.material(shelf, 'glass', color='#d6e5e6')\n        shelves.append(shelf)\n    divider=s3d.at(s3d.box('divider', w=w, d=d, h=35), x=-22, y=8, z=850)\n    s3d.material(divider, 'plastic', color='#e4e5e5')\n    feet=s3d.at(s3d.cylinder('foot', d=72, h=bottom+2), on=s3d.grid(nx=2, ny=2, px=438, py=625), x=-22, y=8)\n    s3d.material(feet, 'rubber', color='#343638')\n    lower=s3d.at(freezer_door(), x=310, y=9, z=34)\n    upper=s3d.at(refrigerator_door(), x=310, y=9, z=892)\n    drawer=s3d.at(storage_drawer(), x=-129.5, y=8, z=100)\n    s3d.joint('joint_door_02_joint_00', lower, on=s3d.local(outer, x=313, y=-345, z=817), kind='revolute', axis='+Z', range=(-150,0))\n    s3d.joint('joint_door_01_joint_00', upper, on=s3d.local(outer, x=313, y=-345, z=879), kind='revolute', axis='+Z', range=(-150,0))\n    s3d.joint('joint_box_01_joint_00', drawer, on=s3d.local(outer, x=-73, y=0, z=263), kind='prismatic', axis='+X', range=(0,450))\n    return s3d.group('cabinet', outer, shelves, divider, feet, lower, upper, drawer)\n\n\ndef freezer_door(w=84, d=750, h=845, handle_h=350, handle_y=285, handle_z=445):\n    panel=door_panel('lower_panel', w=w, d=d, h=h)\n    s3d.material(panel, 'painted_metal', color='#b9bec1')\n    handle=s3d.at(s3d.extrude('handle', s3d.rect(w=20, d=27, r=8), h=handle_h), x=w/2+6, y=handle_y, z=handle_z)",
+      "code_tail": "        s3d.material(tray, 'plastic', color='#e1e6e7')\n        bins.append(tray)\n    tray=s3d.shell(s3d.box('bottle_bin', w=bin_depth, d=d-90, h=bin_h), t=t, open='top')\n    tray=s3d.at(tray, x=-w/2-bin_depth/2+t, z=40)\n    s3d.material(tray, 'plastic', color='#e1e6e7')\n    liner=s3d.at(s3d.box('liner', w=24, d=d-40, h=h-40), x=-w/2, z=20)\n    recess=s3d.at(s3d.box('liner_recess', w=35, d=d-90, h=h-100), x=-w/2-10, z=50)\n    liner=s3d.cut(liner,recess)\n    s3d.material(liner, 'plastic', color='#e4e6e7')\n    return s3d.group('refrigerator_door', panel, handle, liner, tray, bins)\n\n\ndef storage_drawer(w=271, d=620, h=255, t=5):\n    drawer=s3d.box('drawer', w=w-t, d=d-t, h=h-t)\n    drawer=s3d.fillet(drawer, r=10)\n    lid=s3d.at(s3d.extrude('lid', s3d.rect(w=w, d=d, r=t), h=t*2), z=h-t*2)\n    tab=s3d.at(s3d.box('pull', w=t*2, d=80, h=95), x=w/2-t, z=h-95)\n    drawer=s3d.join(drawer,lid,tab)\n    s3d.material(drawer, 'plastic', color='#d2dadd')\n    return s3d.group('storage_drawer', drawer)"
+    },
+    {
+      "audit_slot": "3_sand3d_nature_ground_tagged",
+      "id": "sf_nature_blueberry_cluster_10e13e",
+      "source": "sand3d-nature",
+      "dims_mm": [
+        9.0,
+        18.1,
+        20.5
+      ],
+      "joints": [],
+      "part_count": 11,
+      "tri_count": 1390,
+      "fill_ratio": 0.3325,
+      "code_lines": 80,
+      "code_chars": 4212,
+      "has_s3d_local": false,
+      "has_nature_ground_tag": true,
+      "user_prompt": "Piece ID: `sf_nature_blueberry_cluster_10e13e`\nBrief: Blueberry cluster in irregular sizes and orientations, with flat angular forms on a little patch of bare ground. Make it stylized. Include a matching low-poly terrain ground base patch seated at z = 0 underneath the subject.\nTarget bounding-box extents (sorted mm): 9 x 18.100 x 20.500 mm (floor seated at z = 0)\nArticulation: static rigid assembly\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "import sand3d as s3d\nimport numpy as np\nimport random\n\n\ndef build(seed=0):\n    ground = ground_patch(seed=seed + 1)\n    berries = berry_arrangement(ground, seed=seed + 10)\n    return s3d.assembly(\"blueberry_cluster\", ground, berries)\n\n\ndef ground_patch(seed=1, width=20, depth=18, thickness=0.8, relief=0.17, step=2.4):\n    with s3d.facets(10, smooth=False):\n        outline = s3d.ring(13, width / 2).jitter(x=0.65, y=0.65, seed=seed)\n        points = [(f.origin.x, f.origin.y * depth / width) for f in outline]\n        soil = s3d.extrude(\"bare_earth\", s3d.poly(points), thickness)\n        soil = s3d.displace(soil, relief, size=4, seed=seed + 1, direction=\"+Z\", faces=\"top\", step=step)\n        def earth_color(x, y, z):\n            # Broad earth patches, between dark umber and dry brown soil.\n            patch = s3d.noise(x / 4, y / 4, z / 4, seed=seed + 2)\n            t = np.clip(0.5 + patch, 0, 1)\n            dark = np.array([0.20, 0.11, 0.06])\n            light = np.array([0.37, 0.24, 0.14])\n            return dark + t[..., None] * (light - dark)\n        s3d.material(soil, \"soil\", color=earth_color, roughness=1)\n        return soil\n\n\ndef berry_arrangement(ground, seed=10):\n    layout = [\n        (0.8, -3.5, 8.8, 8.2, 8.4, 12, -9, 18),\n        (-3.8, 3.1, 8.2, 7.8, 7.6, -17, -14, 49),\n        (3.7, 3.4, 7.2, 7.0, 6.8, -10, 23, 11),\n        (-5.7, -3.4, 6.5, 6.2, 5.8, 26, -22, 35),\n        (6.4, -1.5, 5.8, 5.6, 5.2, 30, 28, 67)",
+      "code_tail": "        def bloom_color(x, y, z, n):\n            # Indigo skin and dusty blue wax bloom, in broad unlit patches.\n            patch = s3d.noise(x / (width * 0.75), y / (depth * 0.75), z / (height * 0.75), seed=seed + 1)\n            # Wax bloom is broader and heavier near the blossom shoulder, not a lighting term.\n            t = np.clip(0.5 + (z / height - 0.5) * 0.65 + patch * 1.3, 0, 1)\n            deep = np.array([0.08, 0.10, 0.24])\n            bloom = np.array([0.38, 0.46, 0.62])\n            skin_rgb = deep + t[..., None] * (bloom - deep)\n            # Vertical faces above the recess floor are authored cut-calyx walls.\n            crown_wall = (z >= height * recess) & (np.abs(n[2]) < 0.10)\n            return np.where(crown_wall[..., None], np.array([0.055, 0.07, 0.14]), skin_rgb)\n        s3d.material(skin, \"plastic\", color=bloom_color, roughness=0.92)\n        floor = s3d.at(s3d.extrude(\"dark_recessed_calyx\", star_outline(width * crown_radius * 0.97, width * crown_inner * 0.97), 0.035), z=height * recess)\n        s3d.material(floor, \"leaf\", color=\"#141a37\", roughness=1)\n        return s3d.group(\"blueberry\", skin, floor)\n\n\ndef star_outline(outer_radius, inner_radius):\n    frames = s3d.ring(10, 1, start=90)\n    return s3d.poly([(f.origin.x * (outer_radius if i % 2 == 0 else inner_radius), f.origin.y * (outer_radius if i % 2 == 0 else inner_radius)) for i, f in enumerate(frames)])"
+    },
+    {
+      "audit_slot": "4_cubicwave_inlined_elevator_lock_joints",
+      "id": "c12_elevator_3x3",
+      "source": "cubicwave_inlined",
+      "dims_mm": [
+        3000.0,
+        3000.0,
+        9000.0
+      ],
+      "joints": [
+        "elevator_lift",
+        "landing_0_door_left_slide",
+        "landing_0_door_right_slide",
+        "landing_1_door_left_slide",
+        "landing_1_door_right_slide",
+        "landing_2_door_left_slide",
+        "landing_2_door_right_slide",
+        "lift_cab_back_lock",
+        "lift_cab_door_left_slide",
+        "lift_cab_door_right_slide",
+        "lift_cab_front_left_lock",
+        "lift_cab_front_right_lock",
+        "lift_cab_left_lock",
+        "lift_cab_right_lock",
+        "lift_cab_roof_lock"
+      ],
+      "part_count": 63,
+      "tri_count": 756,
+      "fill_ratio": 0.1349,
+      "code_lines": 109,
+      "code_chars": 8764,
+      "has_s3d_local": false,
+      "has_nature_ground_tag": false,
+      "user_prompt": "Piece ID: `c12_elevator_3x3`\nBrief: Compact 3 m \u00d7 3 m, three-storey glass-shaft KHR physics elevator.\nTarget bounding-box extents (sorted mm): 3000 x 3000 x 9000 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): elevator_lift, landing_0_door_left_slide, landing_0_door_right_slide, landing_1_door_left_slide, landing_1_door_right_slide, landing_2_door_left_slide, landing_2_door_right_slide, lift_cab_back_lock, lift_cab_door_left_slide, lift_cab_door_right_slide, lift_cab_front_left_lock, lift_cab_front_right_lock, lift_cab_left_lock, lift_cab_right_lock, lift_cab_roof_lock\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "\"\"\"Compact 3 m \u00d7 3 m, three-storey glass-shaft KHR physics elevator.\"\"\"\nimport math\nimport sand3d as s3d\n\nSTOREYS_MM = (0, 3000, 6000)\nSHAFT_HEIGHT = 9000\nCAB_DOOR_HEIGHT = 2200\nCAB_ENCLOSURE_HEIGHT = 2500\nLOCK_TRAVEL_MM = 1\nSTEEL = ('brushed_steel', '#31445c')\nDARK_STEEL = ('steel', '#152238')\nGLASS = ('glass', '#78ddef')\nCAB_GLASS = ('glass', '#b5f2ff')\nCONTROL = ('light', '#ffbf47')\ndef _box(name, w, d, h, x=0, y=0, z=0, material=STEEL, **mat_kwargs):\n    ob = s3d.at(s3d.box(name, w, d, h), x=x, y=y, z=z)\n    return s3d.material(ob, *material, **mat_kwargs)\ndef _lock(name, child, cab_floor):\n    return s3d.joint(name, child, on=s3d.bbox(cab_floor, '+Z'), kind='prismatic', axis='Z', range=(0, LOCK_TRAVEL_MM))\ndef _slide(name, child, parent, axis, travel):\n    return s3d.joint(name, child, on=s3d.bbox(parent, '+Z'), kind='prismatic', axis=axis, range=(0, travel))\ndef joint_names():\n    names = ['elevator_lift']\n    names += [f'landing_{floor}_door_{side}_slide' for floor in range(3) for side in ('left', 'right')]\n    names += ['lift_cab_back_lock', 'lift_cab_door_left_slide', 'lift_cab_door_right_slide', 'lift_cab_front_left_lock', 'lift_cab_front_right_lock', 'lift_cab_left_lock', 'lift_cab_right_lock', 'lift_cab_roof_lock']\n    return names\ndef piece_meta(size):\n    opening = 1200 if size == 3000 else 2400\n    cab = size - 500\n    masses = {'elevator_lift': 520.0 if size == 3000 else 940.0, 'lift_cab_back_lock': 170.0 if size == 3000 else 300.0, 'lift_cab_left_lock': 150.0 if size == 3000 else 270.0, 'lift_cab_right_lock': 150.0 if size == 3000 else 270.0, 'lift_cab_roof_lock': 130.0 if size == 3000 else 260.0, 'lift_cab_front_left_lock': 60.0, 'lift_cab_front_right_lock': 60.0, 'lift_cab_door_left_slide': 42.0 if size == 3000 else 76.0, 'lift_cab_door_right_slide': 42.0 if size == 3000 else 76.0}\n    for floor in range(3):\n        for side in ('left', 'right'):\n            masses[f'landing_{floor}_door_{side}_slide'] = 38.0 if size == 3000 else 68.0\n    roles = {'elevator_lift': 'elevator_cab_floor'}\n    for name in joint_names()[1:]:",
+      "code_tail": "    enclosure = []\n    enclosure.append(_lock('lift_cab_back_lock', _box('cab_back_glass', cab - 120, 60, 2300, y=cab_half - 60, z=200, material=CAB_GLASS, opacity=0.36), cab_floor))\n    enclosure.append(_lock('lift_cab_left_lock', _box('cab_left_glass', 60, cab - 120, 2300, x=-cab_half + 60, z=200, material=CAB_GLASS, opacity=0.36), cab_floor))\n    right_wall = _box('cab_right_glass', 60, cab - 120, 2300, x=cab_half - 60, z=200, material=CAB_GLASS, opacity=0.36)\n    buttons = []\n    for floor in range(3):\n        buttons.append(_box(f'cab_floor_{floor}', 35, 90, 90, x=cab_half - 95, y=-cab_half + 300, z=1050 + floor * 160, material=CONTROL, emission=0.8))\n    right_wall = s3d.group('cab_right_wall', right_wall, *buttons)\n    enclosure.append(_lock('lift_cab_right_lock', right_wall, cab_floor))\n    enclosure.append(_lock('lift_cab_roof_lock', _box('cab_roof', cab, cab, 100, z=2400, material=STEEL), cab_floor))\n    front_side = (cab - opening) / 2\n    enclosure.append(_lock('lift_cab_front_left_lock', _box('cab_front_left', front_side, 60, CAB_ENCLOSURE_HEIGHT, x=-(opening / 2 + front_side / 2), y=-cab_half + 170, z=200, material=CAB_GLASS, opacity=0.4), cab_floor))\n    enclosure.append(_lock('lift_cab_front_right_lock', _box('cab_front_right', front_side, 60, CAB_ENCLOSURE_HEIGHT, x=opening / 2 + front_side / 2, y=-cab_half + 170, z=200, material=CAB_GLASS, opacity=0.4), cab_floor))\n    cab_doors = _door_pair('lift_cab_door', 200, opening, -cab_half + 80, cab_floor, cab=True)\n    return s3d.assembly(name, *statics, cab_floor, *enclosure, *cab_doors)\nSIZE = 3000\nJOINTS = joint_names()\nPIECE_META = piece_meta(SIZE)\ndef build():\n    return build_elevator(SIZE, 'c12_elevator_3x3')"
+    },
+    {
+      "audit_slot": "5_cubicwave_c12_architectural_door",
+      "id": "c12_fae_door",
+      "source": "cubicwave_inlined",
+      "dims_mm": [
+        200.0,
+        1400.0,
+        1750.0
+      ],
+      "joints": [
+        "leaf_hinge"
+      ],
+      "part_count": 14,
+      "tri_count": 834,
+      "fill_ratio": 0.5309,
+      "code_lines": 54,
+      "code_chars": 2480,
+      "has_s3d_local": false,
+      "has_nature_ground_tag": false,
+      "user_prompt": "Piece ID: `c12_fae_door`\nBrief: Fae mushroom-house door: 1100 x 1600 round-top plank leaf in a corbelled arch.  The round top is built the house's own way \u2014 100 mm staircase courses quantised\nTarget bounding-box extents (sorted mm): 200 x 1400 x 1750 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): leaf_hinge\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "\"\"\"Fae mushroom-house door: 1100 x 1600 round-top plank leaf in a corbelled arch.\n\nThe round top is built the house's own way \u2014 100 mm staircase courses quantised\nto whole millimetres (gate_arch's trick), 4 mm of air between leaf and frame.\nFive hand-cut planks with alternating depth, two hammered ledges, one brass\nknob. Leaf swings on the left post's inner face, quarter turns only.\"\"\"\nimport math\nimport sand3d as s3d\n\nOW, OH, SPRING, R = (1100, 1600, 1050, 550)\nFW, FT, FRAME_H = (1400, 200, 1750)\nLEAF_T, COURSE, MARGIN = (60, 100, 4)\nWOOD = ('walnut', '#8A5A33')\nOAK = ('oak', '#A9713F')\nBRASS = ('brass', '#D8A84E')\ndef leaf():\n    \"\"\"Five planks + stepped round top + two ledges + knob; one named part.\"\"\"\n    part = None\n    pw = OW / 5\n    for i in range(5):\n        xi = -OW / 2 + pw * (i + 0.5)\n        top = round(SPRING + math.sqrt(max(0.0, R * R - xi * xi)))\n        plank = s3d.at(s3d.box('plank', pw, LEAF_T - 8, top), x=xi, y=4 if i % 2 else -4)\n        part = plank if part is None else s3d.join(part, plank)\n    for j in range(5):\n        zc = SPRING + COURSE * (j + 0.5) - SPRING\n        hw = round(math.sqrt(max(0.0, R * R - zc * zc))) - 2\n        course = s3d.at(s3d.box('leaf_course', 2 * hw, LEAF_T, COURSE), z=SPRING + j * COURSE)\n        part = s3d.join(part, course)\n    for zc in (400, 850):\n        part = s3d.join(part, s3d.at(s3d.box('ledge', OW, 74, 90), z=zc))\n    part = s3d.join(part, s3d.at(s3d.box('knob', 40, 68, 40), x=410, y=50, z=900))\n    return s3d.at(part, z=0)\ndef build():\n    post_l = s3d.at(s3d.box('post_left', 150, FT, SPRING), x=-(OW / 2 + 75))",
+      "code_tail": "    post_l = s3d.at(s3d.box('post_left', 150, FT, SPRING), x=-(OW / 2 + 75))\n    s3d.material(post_l, *OAK)\n    post_r = s3d.at(s3d.box('post_right', 150, FT, SPRING), x=+(OW / 2 + 75))\n    s3d.material(post_r, *OAK)\n    frame = [post_l, post_r]\n    for j in range(5):\n        zc = SPRING + COURSE * (j + 0.5) - SPRING\n        hw = round(math.sqrt(max(0.0, R * R - zc * zc))) + MARGIN\n        span = FW / 2 - hw\n        for sign in (-1, 1):\n            c = s3d.at(s3d.box('frame_course', span, FT, COURSE), x=sign * (hw + span / 2), z=SPRING + j * COURSE)\n            s3d.material(c, *OAK)\n            frame.append(c)\n    head = s3d.at(s3d.box('head', FW, FT, FRAME_H - (SPRING + 5 * COURSE)), z=SPRING + 5 * COURSE)\n    s3d.material(head, *OAK)\n    frame.append(head)\n    door = leaf()\n    s3d.material(door, *WOOD)\n    s3d.joint('leaf_hinge', door, on=s3d.bbox(post_l, '+X-Z'), axis='Z', range=(0, 90))\n    return s3d.assembly('c12_fae_door', *frame, door)"
+    }
+  ]
+}

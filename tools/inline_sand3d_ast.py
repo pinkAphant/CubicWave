@@ -38,6 +38,8 @@ ALLOWED_EXTERNAL_MODULES = {
     "collections",
     "dataclasses",
     "typing",
+    "json",
+    "re",
     "bpy",
     "bmesh",
     "mathutils",
@@ -56,10 +58,28 @@ STRIP_CLI_MODULES = {
     "pathlib",
     "sys",
     "os",
-    "json",
     "importlib",
     "time",
 }
+
+SCENE_OR_RECIPE_PATTERNS = (
+    "scene",
+    "audit",
+    "ring_town",
+    "review",
+    "_assembly",
+    "_crossing",
+)
+
+
+def is_single_piece_program(prog_path: Path) -> bool:
+    """True for single-piece CAD programs (excludes full-city scene composers and external-JSON RCI engines)."""
+    stem = prog_path.stem.lower()
+    if stem.startswith("c12_rci_") or stem.endswith("_common") or stem.endswith("_kit") or stem.startswith("_"):
+        return False
+    if any(tok in stem for tok in SCENE_OR_RECIPE_PATTERNS):
+        return False
+    return True
 
 
 def resolve_local_module(mod_name: str) -> Path | None:
@@ -141,11 +161,14 @@ def extract_needed_from_local_module(
     needed_symbols: set[str],
     prefix: str = "",
     visited_stack: frozenset[Path] = frozenset(),
+    emitted: dict[tuple[Path, str], set[int]] | None = None,
 ) -> tuple[list[str], list[ast.stmt]]:
     """Recursively extract & dead-code-prune only `needed_symbols` (+ transitive deps) from `mod_path`."""
     if mod_path in visited_stack:
         return [], []
     visited_stack = visited_stack | {mod_path}
+    if emitted is None:
+        emitted = {}
 
     code = mod_path.read_text(encoding="utf-8")
     tree = ast.parse(code)
@@ -245,7 +268,9 @@ def extract_needed_from_local_module(
     collected_stmts: list[ast.stmt] = []
     # 1. Upstream local imports first
     for loc_p, orig_names in needed_from_imports.items():
-        sub_imp, sub_stmts = extract_needed_from_local_module(loc_p, orig_names, prefix="", visited_stack=visited_stack)
+        sub_imp, sub_stmts = extract_needed_from_local_module(
+            loc_p, orig_names, prefix="", visited_stack=visited_stack, emitted=emitted
+        )
         ext_imports.extend(sub_imp)
         collected_stmts.extend(sub_stmts)
         # Handle alias renames (`from x import foo as bar`)
@@ -254,11 +279,18 @@ def extract_needed_from_local_module(
                 collected_stmts.append(ast.parse(f"{local_al} = {orig_n}").body[0])
 
     for (loc_p, pref), orig_attrs in needed_prefixed_mods.items():
-        sub_imp, sub_stmts = extract_needed_from_local_module(loc_p, orig_attrs, prefix=pref, visited_stack=visited_stack)
+        sub_imp, sub_stmts = extract_needed_from_local_module(
+            loc_p, orig_attrs, prefix=pref, visited_stack=visited_stack, emitted=emitted
+        )
         ext_imports.extend(sub_imp)
         collected_stmts.extend(sub_stmts)
 
-    # 2. Kept statements in original declaration order (with optional prefix renaming)
+    # 2. Kept statements in original declaration order (deduped across diamond imports)
+    mod_key = (mod_path, prefix)
+    already_emitted = emitted.setdefault(mod_key, set())
+    emit_indices = [idx for idx in sorted(keep_indices) if idx not in already_emitted]
+    already_emitted.update(emit_indices)
+
     defined_set = {dn for idx in keep_indices for dn in defs_in_order[idx][0]}
     if prefix:
         class _PrefixRenamer(ast.NodeTransformer):
@@ -280,10 +312,10 @@ def extract_needed_from_local_module(
                 return n
 
         ren = _PrefixRenamer()
-        for idx in sorted(keep_indices):
+        for idx in emit_indices:
             collected_stmts.append(ren.visit(defs_in_order[idx][1]))
     else:
-        for idx in sorted(keep_indices):
+        for idx in emit_indices:
             collected_stmts.append(defs_in_order[idx][1])
 
     return ext_imports, collected_stmts
@@ -373,9 +405,10 @@ def inline_cubicwave_program(prog_path: Path) -> str | None:
             needed_by_path.setdefault(loc_p, set()).add(orig_n)
 
     inlined_stmts: list[ast.stmt] = []
+    emitted: dict[tuple[Path, str], set[int]] = {}
     for loc_p, orig_names in needed_by_path.items():
         sub_imp, sub_stmts = extract_needed_from_local_module(
-            loc_p, orig_names, prefix="", visited_stack=frozenset({prog_path})
+            loc_p, orig_names, prefix="", visited_stack=frozenset({prog_path}), emitted=emitted
         )
         ext_imports.extend(sub_imp)
         inlined_stmts.extend(sub_stmts)
@@ -388,7 +421,7 @@ def inline_cubicwave_program(prog_path: Path) -> str | None:
         used = {r[len(pref) :] for r in all_refs if r.startswith(pref)}
         if used:
             sub_imp, sub_stmts = extract_needed_from_local_module(
-                loc_p, used, prefix=pref, visited_stack=frozenset({prog_path})
+                loc_p, used, prefix=pref, visited_stack=frozenset({prog_path}), emitted=emitted
             )
             ext_imports.extend(sub_imp)
             inlined_stmts.extend(sub_stmts)
@@ -417,7 +450,7 @@ def inline_cubicwave_program(prog_path: Path) -> str | None:
     for st in body_stmts:
         out_lines.append(ast.unparse(st))
 
-    result = "\n\n".join(out_lines[:1]) + "\n" if False else "\n".join(out_lines).rstrip() + "\n"
+    result = "\n".join(out_lines).rstrip() + "\n"
     ast.parse(result)
     return result
 

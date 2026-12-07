@@ -1,0 +1,380 @@
+#!/usr/bin/env python3
+"""Unattended `kimi -p` Vivace Shard Runner + 1-Shot Batch Verifier & Contact-Sheet Builder
+for all assets in `docs/metropolis-work-orders/master_queue.jsonl`.
+
+Fixes applied for native Windows `kimi.exe`:
+- Invokes `kimi.exe -p` without `--auto` (`kimi.exe` rejects combining `--prompt` with `--auto`;
+  `-p` already executes non-interactively in Print mode).
+- Auto-discovers `C:\\Users\\<user>\\.kimi-code\\bin\\kimi.exe` when `kimi` is not on PATH.
+- Treats an item as completed if it already exists and passes in EITHER `out_sand3d_hf/` OR
+  `sand3d/programs/` + `out_sand3d/<id>.glb`, preventing duplicate work across queues.
+- Uses 100% affirmative positive-prose shard prompts and stitches passing previews into one
+  labeled 4x3 PNG contact sheet so K2.8 Preview / K3.1 Pro vision audits 12 pieces in 1 read.
+
+Usage (from `D:\\CubicWave`):
+  # 0. Check queue progress anytime:
+  .venv-sand3d\\Scripts\\python.exe tools/run_kimi_vivace_shards.py status
+
+  # 1. Smoke-test ONE 12-item shard on K2.8 Preview (`kimi-code/kimi-for-coding`):
+  .venv-sand3d\\Scripts\\python.exe tools/run_kimi_vivace_shards.py run --limit 12 --concurrency 1
+
+  # 2. Bust out pending items with 3 parallel stateless `kimi -p` workers on K2.8 Preview:
+  .venv-sand3d\\Scripts\\python.exe tools/run_kimi_vivace_shards.py run --concurrency 3 --model kimi-code/kimi-for-coding
+
+  # 3. Surgeon pass on remaining hard multi-joint items using standard K3.1 Pro:
+  .venv-sand3d\\Scripts\\python.exe tools/run_kimi_vivace_shards.py run --concurrency 2 --model kimi-code/k3.1-pro --thinking high
+"""
+from __future__ import annotations
+
+import argparse
+import concurrent.futures
+import json
+import math
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent.parent
+QUEUE_PATH = ROOT / "docs" / "metropolis-work-orders" / "master_queue.jsonl"
+PROGRAMS_DIR = ROOT / "sand3d" / "programs"
+MAIN_OUT_DIR = ROOT / "out_sand3d"
+OUT_DIR = ROOT / "out_sand3d_hf"
+RECEIPTS_DIR = OUT_DIR / "receipts"
+SHEETS_DIR = OUT_DIR / "contact_sheets"
+
+sys.path.insert(0, str(ROOT / "tools"))
+
+
+def load_queue(queue_path: Path = QUEUE_PATH) -> list[dict[str, Any]]:
+    return [
+        json.loads(line)
+        for line in queue_path.read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+
+
+def is_item_done(piece_id: str) -> bool:
+    # 1. Already built & validated in main CubicWave pipeline
+    if (PROGRAMS_DIR / f"{piece_id}.py").is_file() and (MAIN_OUT_DIR / f"{piece_id}.glb").is_file():
+        return True
+    # 2. Already built & verified in out_sand3d_hf shard pipeline
+    glb = OUT_DIR / f"{piece_id}.glb"
+    py = OUT_DIR / f"{piece_id}.py"
+    rec = RECEIPTS_DIR / f"{piece_id}.json"
+    if not (glb.is_file() and py.is_file() and rec.is_file()):
+        return False
+    try:
+        data = json.loads(rec.read_text(encoding="utf-8"))
+        return bool((data.get("check") or data).get("ok"))
+    except Exception:
+        return False
+
+
+def pending_items(
+    queue: list[dict[str, Any]],
+    tier_filter: str = "all",
+) -> list[dict[str, Any]]:
+    out = []
+    for row in queue:
+        if tier_filter != "all" and row.get("tier") != tier_filter:
+            continue
+        if not is_item_done(row["id"]):
+            out.append(row)
+    return out
+
+
+def _detect_kimi_bin(hint: str) -> str:
+    found = shutil.which(hint)
+    if found:
+        return found
+    home_cand = Path.home() / ".kimi-code" / "bin" / ("kimi.exe" if os.name == "nt" else "kimi")
+    if home_cand.is_file():
+        return str(home_cand)
+    return hint
+
+
+def _detect_sand3d_py() -> str:
+    win_py = ROOT / ".venv-sand3d" / "Scripts" / "python.exe"
+    posix_py = ROOT / ".venv-sand3d" / "bin" / "python"
+    if win_py.exists():
+        return str(win_py)
+    if posix_py.exists():
+        return str(posix_py)
+    return sys.executable
+
+
+def _build_contact_sheet(rendered_items: list[tuple[str, Path]], sheet_path: Path, cols: int = 4) -> Path | None:
+    if not rendered_items:
+        return None
+    try:
+        from PIL import Image, ImageDraw
+    except ImportError:
+        return None
+
+    cell_w, cell_h, label_h = 360, 360, 32
+    rows = math.ceil(len(rendered_items) / cols)
+    canvas = Image.new("RGB", (cols * cell_w, rows * (cell_h + label_h)), (14, 15, 19))
+    draw = ImageDraw.Draw(canvas)
+
+    for idx, (pid, png_p) in enumerate(rendered_items):
+        r, c = divmod(idx, cols)
+        x0 = c * cell_w
+        y0 = r * (cell_h + label_h)
+        try:
+            im = Image.open(png_p).convert("RGB")
+            im.thumbnail((cell_w - 8, cell_h - 8))
+            ox = x0 + (cell_w - im.width) // 2
+            oy = y0 + (cell_h - im.height) // 2
+            canvas.paste(im, (ox, oy))
+        except Exception:
+            pass
+        draw.rectangle([x0, y0 + cell_h, x0 + cell_w - 1, y0 + cell_h + label_h - 1], fill=(24, 25, 32))
+        draw.text((x0 + 8, y0 + cell_h + 8), pid[:42], fill=(235, 238, 245))
+
+    sheet_path.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(sheet_path)
+    return sheet_path
+
+
+def cmd_verify_batch(args: argparse.Namespace) -> int:
+    import kolmogorov_mini3d as m3d
+
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    RECEIPTS_DIR.mkdir(parents=True, exist_ok=True)
+
+    q_by_id = {r["id"]: r for r in load_queue(args.queue)}
+    passed_pngs: list[tuple[str, Path]] = []
+    report: list[dict[str, Any]] = []
+
+    for pid in args.ids:
+        spec = q_by_id.get(pid, {})
+        py_path = OUT_DIR / f"{pid}.py"
+        glb_path = OUT_DIR / f"{pid}.glb"
+        png_path = OUT_DIR / f"{pid}.png"
+        rec_path = RECEIPTS_DIR / f"{pid}.json"
+
+        if not py_path.is_file():
+            report.append({"id": pid, "ok": False, "problems": [f"missing {py_path}"]})
+            continue
+
+        res = m3d.run_compile_check(
+            py_path,
+            glb_path,
+            dims_mm=spec.get("dims_mm"),
+            joints=spec.get("joints") or [],
+            tri_budget=spec.get("tri_budget"),
+        )
+        if res.get("ok"):
+            rec_payload = {
+                "id": pid,
+                "prompt": spec.get("prompt", ""),
+                "tier": spec.get("tier", ""),
+                "check": res,
+            }
+            rec_path.write_text(json.dumps(rec_payload, indent=2) + "\n", encoding="utf-8")
+            if png_path.is_file():
+                passed_pngs.append((pid, png_path))
+            report.append(
+                {
+                    "id": pid,
+                    "ok": True,
+                    "dims_mm": res.get("world_dims_sorted_mm"),
+                    "joints": res.get("joints", []),
+                    "tris": res.get("tris"),
+                }
+            )
+        else:
+            for stale in (glb_path, png_path, rec_path):
+                if stale.exists():
+                    stale.unlink()
+            report.append({"id": pid, "ok": False, "problems": res.get("problems", ["compile_failed"])})
+
+    sheet_out = SHEETS_DIR / f"sheet_{args.sheet_name}.png"
+    built_sheet = _build_contact_sheet(passed_pngs, sheet_out)
+
+    summary = {
+        "checked": len(args.ids),
+        "passed": sum(1 for r in report if r["ok"]),
+        "contact_sheet": str(built_sheet) if built_sheet else None,
+        "results": report,
+    }
+    print(json.dumps(summary, indent=2), flush=True)
+    return 0
+
+
+def build_shard_prompt(shard_idx: int, items: list[dict[str, Any]], thinking: str, sand3d_py: str) -> str:
+    specs_block = "\n".join(
+        json.dumps(
+            {
+                "id": it["id"],
+                "dims_mm": it.get("dims_mm"),
+                "joints": it.get("joints") or [],
+                "tri_budget": it.get("tri_budget"),
+                "prompt": it["prompt"],
+            },
+            ensure_ascii=False,
+        )
+        for it in items
+    )
+    id_args = " ".join(it["id"] for it in items)
+    sheet_tag = f"shard_{shard_idx:03d}"
+
+    return f"""[Thinking effort target: {thinking}. Native Windows workspace in D:\\CubicWave — invoke Python via .py files or `{sand3d_py}`.]
+Build all {len(items)} game-ready KHR `.glb` assets below into `out_sand3d_hf/<id>.py`.
+
+1. Read `prompts/sand3d-kolmogorov-system.md` ONCE at the start of this run.
+2. Use the FULL expressive `sand3d` 1.7.0 geometry vocabulary so every piece has authentic silhouette, cavities, and curves:
+   - 2D profiles & sweeps: `s3d.poly(pts, fillet=..., chamfer=...)`, `s3d.mirror(half_profile, flip="x")`, `s3d.wrap(...)`, `s3d.slot(l, d)`, `s3d.text(label, size)`, `s3d.extrude`, `s3d.revolve` (bowls, bottles, columns, lamps), `s3d.loft` (cushions, organic tapers), and `s3d.wire` (tubular handles, pipes, rails).
+   - 3D symmetry & booleans: `s3d.transform(s3d.copy(part), mirror="x")`, `s3d.cut(host, fresh_cutter)`, `s3d.shell(host, wall_t, open="+Z")`, `s3d.hole`, `s3d.chamfer`, `s3d.fillet`, and `with s3d.facets(12):`.
+   - Geometry contract: integer mm, Z-up, seat lowest floor surface at `z = 0`, minimum solid thickness >= 10 mm, assign explicit `s3d.material(part, kind, color="#RRGGBB")` on every solid, step parallel trim faces by at least 4 mm, group multi-part moving leaves with `s3d.group(...)`, declare exact `s3d.joint(...)` names anchored on stationary parent solids, build open frames with separate piers and lintels, and define `def build():` returning `s3d.assembly("<id>", *parts)`.
+3. Write all {len(items)} files (`out_sand3d_hf/<id>.py`), then compile and render all {len(items)} in ONE batch command:
+   `"{sand3d_py}" tools/run_kimi_vivace_shards.py verify-batch --sheet-name {sheet_tag} {id_args}`
+4. Inspect the JSON output AND view the single stitched `out_sand3d_hf/contact_sheets/sheet_{sheet_tag}.png` image to verify every passing piece visually matches its prompt (real open legs, cavities, curves, upright orientation, clean proportions).
+5. Repair any failed or visually weak `<id>.py` (up to 2 repair passes, re-running `verify-batch` only on the edited IDs). For any piece still failing after 2 repairs, remove its `out_sand3d_hf/<id>.py` and append its `<id>` to `out_sand3d_hf/escalate_k31.txt`.
+
+SHARD {shard_idx:03d} WORK ORDERS ({len(items)} ITEMS):
+{specs_block}
+"""
+
+
+def _run_one_shard(
+    shard_idx: int,
+    items: list[dict[str, Any]],
+    kimi_bin: str,
+    model: str,
+    thinking: str,
+    sand3d_py: str,
+) -> dict[str, Any]:
+    t0 = time.monotonic()
+    prompt = build_shard_prompt(shard_idx, items, thinking, sand3d_py)
+    log_dir = OUT_DIR / "shard_logs"
+    log_dir.mkdir(parents=True, exist_ok=True)
+    log_file = log_dir / f"shard_{shard_idx:03d}.log"
+
+    # Print mode (`-p`) runs unattended; omit `--auto` because kimi.exe rejects combining them.
+    cmd = [kimi_bin]
+    if model:
+        cmd.extend(["-m", model])
+    cmd.extend(["--output-format", "stream-json", "-p", prompt])
+
+    env = {**os.environ, "KIMI_CODE_PERMISSION_MODE_REMINDER": "0"}
+    proc = subprocess.run(
+        cmd,
+        cwd=ROOT,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    log_file.write_text(
+        f"=== CMD: {' '.join(cmd[:5])} ===\n=== STDOUT ===\n{proc.stdout}\n=== STDERR ===\n{proc.stderr}\n",
+        encoding="utf-8",
+    )
+    built_now = sum(1 for it in items if is_item_done(it["id"]))
+    return {
+        "shard": shard_idx,
+        "rc": proc.returncode,
+        "built": built_now,
+        "total": len(items),
+        "elapsed_s": round(time.monotonic() - t0, 1),
+        "log": str(log_file),
+    }
+
+
+def cmd_status(args: argparse.Namespace) -> int:
+    q = load_queue(args.queue)
+    done = [r for r in q if is_item_done(r["id"])]
+    pend = [r for r in q if not is_item_done(r["id"])]
+    print(
+        json.dumps(
+            {
+                "queue_total": len(q),
+                "completed_verified": len(done),
+                "pending_total": len(pend),
+                "pending_7b_auto": sum(1 for r in pend if r.get("tier") == "7b-auto"),
+                "pending_hero": sum(1 for r in pend if r.get("tier") == "hero-gemini"),
+                "pending_jointed": sum(1 for r in pend if r.get("joints")),
+            },
+            indent=2,
+        )
+    )
+    return 0
+
+
+def cmd_run(args: argparse.Namespace) -> int:
+    kimi_bin = _detect_kimi_bin(args.kimi_bin)
+    q = load_queue(args.queue)
+    todo = pending_items(q, tier_filter=args.tier)
+    if args.limit > 0:
+        todo = todo[: args.limit]
+
+    if not todo:
+        print("[vivace-shards] 0 pending items matching filter — queue complete!", flush=True)
+        return 0
+
+    shards = [todo[i : i + args.shard_size] for i in range(0, len(todo), args.shard_size)]
+    sand3d_py = _detect_sand3d_py()
+    print(
+        f"[vivace-shards] Dispatching {len(todo)} items across {len(shards)} stateless `kimi -p` shards "
+        f"(shard_size={args.shard_size}, concurrency={args.concurrency}, model={args.model or 'default'}, thinking={args.thinking}, kimi={kimi_bin})",
+        flush=True,
+    )
+
+    if args.dry_run:
+        print("\n--- SAMPLE SHARD 000 PROMPT ---\n")
+        print(build_shard_prompt(0, shards[0], args.thinking, sand3d_py))
+        return 0
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.concurrency) as ex:
+        futs = [
+            ex.submit(_run_one_shard, idx, sh, kimi_bin, args.model, args.thinking, sand3d_py)
+            for idx, sh in enumerate(shards)
+        ]
+        for fut in concurrent.futures.as_completed(futs):
+            res = fut.result()
+            print(
+                f"[vivace-shards] Shard {res['shard']:03d} done: {res['built']}/{res['total']} verified in {res['elapsed_s']}s (rc={res['rc']}, log={res['log']})",
+                flush=True,
+            )
+
+    return cmd_status(args)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--queue", type=Path, default=QUEUE_PATH)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    sub.add_parser("status", help="Show verified vs pending Metropolis queue counts")
+
+    vb = sub.add_parser("verify-batch", help="Compile a shard of IDs via .venv-sand3d and stitch one 4x3 PNG contact sheet")
+    vb.add_argument("--sheet-name", default="batch")
+    vb.add_argument("ids", nargs="+")
+
+    rn = sub.add_parser("run", help="Run unattended stateless `kimi -p` shards on your Vivace subscription")
+    rn.add_argument("--kimi-bin", default="kimi")
+    rn.add_argument(
+        "--model",
+        default="kimi-code/kimi-for-coding",
+        help="Kimi Code model alias (e.g. kimi-code/kimi-for-coding [K2.8 Preview] or kimi-code/k3.1-pro)",
+    )
+    rn.add_argument("--thinking", default="low", choices=("off", "low", "medium", "high", "max"))
+    rn.add_argument("--tier", default="all", choices=("all", "7b-auto", "hero-gemini"))
+    rn.add_argument("--shard-size", type=int, default=12)
+    rn.add_argument("--concurrency", type=int, default=3)
+    rn.add_argument("--limit", type=int, default=0, help="Cap total items (e.g. --limit 12 for 1 smoke shard)")
+    rn.add_argument("--dry-run", action="store_true", help="Print shard 000 prompt without invoking kimi")
+
+    args = ap.parse_args()
+    if args.cmd == "status":
+        return cmd_status(args)
+    if args.cmd == "verify-batch":
+        return cmd_verify_batch(args)
+    return cmd_run(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
