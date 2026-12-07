@@ -7,8 +7,8 @@ STEEL = ("brushed_steel", "#A8B0B7")
 
 def build():
     with s3d.facets(10):
-        sec1 = s3d.at(s3d.polygon(8, 190), z=0)
-        sec2 = s3d.at(s3d.polygon(8, 160), z=670)
+        sec1 = s3d.at(s3d.polygon(8, 176), x=90, y=90, z=0)
+        sec2 = s3d.at(s3d.polygon(8, 148), x=90, y=90, z=670)
         leg = s3d.loft("corner_pedestal_leg", sec1, sec2)
         s3d.material(leg, *CERAMIC)
 

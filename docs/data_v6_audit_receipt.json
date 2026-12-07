@@ -1,52 +1,53 @@
 {
   "receipt": {
     "version": "v6",
-    "elapsed_sec": 559.8,
+    "elapsed_sec": 575.4,
     "synthetic_slop_rows": 0,
     "held_out_benchmark_ids": 50,
     "positive_prose_verified_system_and_user": true,
-    "grpo_prompts_total": 788,
-    "grpo_prompts_stage2": 388,
+    "grpo_prompts_total": 1700,
+    "grpo_prompts_stage2": 1300,
     "grpo_prompts_stage1": 400,
     "pulled_by_repo": {
       "sand3d-articraft": 1481,
       "sand3d-simready": 813,
-      "sand3d-nature": 426
+      "sand3d-nature": 303
     },
-    "nature_ground_tagged_candidates": 212,
-    "stage1_candidates_checked": 2720,
-    "stage1_clean_kept": 2031,
-    "stage1_train_rows": 1930,
-    "stage1_valid_rows": 101,
+    "nature_ground_tagged_candidates": 141,
+    "stage1_candidates_checked": 2597,
+    "stage1_clean_kept": 1910,
+    "stage1_train_rows": 1815,
+    "stage1_valid_rows": 95,
     "stage1_kept_by_repo": {
-      "sand3d-articraft": 1330,
-      "sand3d-simready": 281,
-      "sand3d-nature": 420
+      "sand3d-articraft": 1335,
+      "sand3d-simready": 278,
+      "sand3d-nature": 297
     },
-    "stage1_jointed_kept": 1395,
+    "stage1_jointed_kept": 1404,
     "stage1_jointed_by_repo": {
-      "sand3d-articraft": 1330,
-      "sand3d-simready": 65
+      "sand3d-articraft": 1335,
+      "sand3d-simready": 69
     },
-    "stage1_khr_clean": 649,
-    "stage1_with_s3d_local": 1486,
-    "stage1_nature_ground_tagged_kept": 208,
-    "stage2_candidates_checked": 475,
+    "stage1_khr_clean": 519,
+    "stage1_with_s3d_local": 1463,
+    "stage1_nature_ground_tagged_kept": 137,
+    "stage2_candidates_checked": 1522,
     "stage2_skipped_over_16k_chars": 2,
-    "stage2_clean_unique_programs": 445,
+    "stage2_clean_unique_programs": 1493,
     "stage2_by_source": {
-      "cubicwave_inlined": 438,
-      "verified_7b": 7
+      "cubicwave_inlined": 459,
+      "metropolis_hero_gemini": 268,
+      "metropolis_7b_auto": 760,
+      "metropolis_verified": 6
     },
-    "stage2_jointed_unique": 88,
+    "stage2_jointed_unique": 436,
     "stage2_lock_joint_pieces": 3,
-    "stage2_train_rows": 1777,
-    "stage2_valid_rows": 81,
-    "stage2_test_rows": 51,
-    "stage2_single_turn_repair_rows": 776,
+    "stage2_train_rows": 5724,
+    "stage2_valid_rows": 255,
+    "stage2_test_rows": 156,
+    "stage2_single_turn_repair_rows": 2600,
     "stage2_fail_reasons": {
-      "kit_default material": 29,
-      "bbox() got an unexpected keyword argument 'y'": 1
+      "kit_default material": 29
     },
     "stage2_has_c12_elevator_3x3": true,
     "stage2_has_c12_hotel_entrance_auto_6x3": true,
@@ -56,77 +57,70 @@
   "samples_for_audit": [
     {
       "audit_slot": "1_sand3d_articraft_jointed_s3d_local",
-      "id": "sf_articraft_traditional_ceiling_fan_c54ccb",
+      "id": "sf_articraft_screw_in_light_bulb_0fea89",
       "source": "sand3d-articraft",
       "dims_mm": [
-        354.0,
-        1188.2,
-        1245.9
+        60.0,
+        60.0,
+        153.0
       ],
       "joints": [
-        "housing_to_hub_spin",
-        "hub_to_blade_iron_0",
-        "hub_to_blade_iron_1",
-        "hub_to_blade_iron_2",
-        "hub_to_blade_iron_3",
-        "hub_to_blade_iron_4"
+        "bulb_spin"
       ],
-      "part_count": 43,
-      "tri_count": 6770,
-      "fill_ratio": 0.0226,
-      "code_lines": 171,
-      "code_chars": 5560,
+      "part_count": 7,
+      "tri_count": 5276,
+      "fill_ratio": 0.1803,
+      "code_lines": 113,
+      "code_chars": 3088,
       "has_s3d_local": true,
       "has_nature_ground_tag": false,
-      "user_prompt": "Piece ID: `sf_articraft_traditional_ceiling_fan_c54ccb`\nBrief: traditional ceiling fan\nTarget bounding-box extents (sorted mm): 354 x 1188.200 x 1245.900 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): housing_to_hub_spin, hub_to_blade_iron_0, hub_to_blade_iron_1, hub_to_blade_iron_2, hub_to_blade_iron_3, hub_to_blade_iron_4\nWrite the complete `sand3d` Python module defining `def build():`.",
-      "code_head": "import math\nimport sand3d as s3d\n\n\ndef build():\n    canopy = s3d.group(\n        \"canopy\",\n        s3d.material(\n            s3d.revolve(\n                \"canopy_shell\",\n                [\n                    (30, 0),\n                    (40, 10),\n                    (58, 28),\n                    (72, 54),\n                    (76, 72),\n                    (68, 68),\n                    (62, 54),\n                    (46, 28),\n                    (28, 10),\n                    (22, 0),\n                ],\n            ),\n            \"steel\",\n            color=\"#69573f\",\n        ),\n        s3d.material(\n            s3d.at(s3d.extrude(\"canopy_top_plate\", s3d.circle(140), 4, both=True), z=70),\n            \"steel\",\n            color=\"#69573f\",\n        ),\n        s3d.material(\n            s3d.at(s3d.extrude(\"hanger_socket\", s3d.circle(48), 18, both=True), z=59),\n            \"steel\",\n            color=\"#69573f\",",
-      "code_tail": "                    x=180,\n                    z=-14,\n                ),\n                \"oak\",\n                color=\"#784f30\",\n            ),\n        )\n        f = s3d.local(hub, 65 * math.cos(a), 65 * math.sin(a), 4, rz=math.degrees(a))\n        blade = s3d.at(blade, on=f)\n        jf = s3d.local(hub, 65 * math.cos(a), 65 * math.sin(a), 4, rx=-90, rz=math.degrees(a))\n        s3d.joint(\n            f\"hub_to_blade_iron_{i}\",\n            blade,\n            jf,\n            kind=\"revolute\",\n            axis=\"normal\",\n            range=(-0.08 * 180 / math.pi, 0.14 * 180 / math.pi),\n        )\n        blades.append(blade)\n    return s3d.assembly(\"traditional_ceiling_fan\", canopy, adapter, motor, hub, *blades)"
+      "user_prompt": "Piece ID: `sf_articraft_screw_in_light_bulb_0fea89`\nBrief: screwin light bulb with socket: screw in light bulb\nTarget bounding-box extents (sorted mm): 60 x 60 x 153 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): bulb_spin\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "import sand3d as s3d\n\n\ndef build():\n    socket = socket_part()\n    bulb = bulb_part()\n    f = s3d.local(socket, 0, 0, 0, 0, 0, 0)\n    bulb = s3d.at(bulb, on=f)\n    s3d.joint(\"bulb_spin\", bulb, f, kind=\"continuous\", axis=\"+Z\")\n    return s3d.assembly(\"screw_in_light_bulb\", socket, bulb)\n\n\ndef socket_part():\n    body = s3d.revolve(\n        \"socket_body_shell\",\n        s3d.poly(\n            [\n                (15, -45),\n                (22, -41),\n                (22, -14),\n                (21, 0),\n                (19, 8),\n                (15.4, 6),\n                (16.2, 2),\n                (16.2, -10),\n                (15.8, -30),\n                (7, -41),\n                (7, -45),\n            ]\n        ),\n    )\n    s3d.material(body, \"plastic\", color=\"#241a14\")\n    collar = s3d.revolve(\n        \"threaded_collar\",\n        s3d.poly(",
+      "code_tail": "                (5.2, -26),\n                (10.2, -24.8),\n                (12.2, -22.3),\n                (13.2, -19.4),\n                (12, -15.8),\n                (13.1, -12.2),\n                (12, -8.6),\n                (13, -5),\n                (11.6, -1),\n                (10.6, 3.8),\n                (9.1, 8.8),\n                (7.8, 12),\n                (0, 12),\n            ]\n        ),\n    )\n    s3d.material(base, \"aluminium\", color=\"#b3b5bd\")\n    button = s3d.at(s3d.extrude(\"contact_button\", s3d.circle(9.2), 4, both=True), z=-27)\n    s3d.material(button, \"brass\", color=\"#b89447\")\n    return s3d.group(\"bulb\", glass, base, button)"
     },
     {
       "audit_slot": "2_sand3d_simready_or_automate",
-      "id": "sf_simready_refrigerator_95703c",
+      "id": "sf_simready_inline_tool_f14a79",
       "source": "sand3d-simready",
       "dims_mm": [
-        673.0,
-        751.0,
-        2025.0
+        40.0,
+        54.0,
+        296.0
       ],
       "joints": [
-        "joint_box_01_joint_00",
-        "joint_door_01_joint_00",
-        "joint_door_02_joint_00"
+        "joint_lever_01_joint_00"
       ],
-      "part_count": 25,
-      "tri_count": 2932,
-      "fill_ratio": 0.356,
-      "code_lines": 75,
-      "code_chars": 3970,
+      "part_count": 13,
+      "tri_count": 4000,
+      "fill_ratio": 0.4447,
+      "code_lines": 44,
+      "code_chars": 3748,
       "has_s3d_local": true,
       "has_nature_ground_tag": false,
-      "user_prompt": "Piece ID: `sf_simready_refrigerator_95703c`\nBrief: home appliance: refrigerator\nTarget bounding-box extents (sorted mm): 673 x 751 x 2025 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): joint_box_01_joint_00, joint_door_01_joint_00, joint_door_02_joint_00\nWrite the complete `sand3d` Python module defining `def build():`.",
-      "code_head": "import sand3d as s3d\n\n\ndef build():\n    base = s3d.at(cabinet(), x=310, y=-8)\n    return s3d.assembly('refrigerator', base)\n\n\ndef cabinet(w=566, d=750, h=1990, bottom=35, wall=45, shelf_t=6):\n    outer = s3d.at(s3d.box('cabinet_shell', w=w, d=d, h=h), x=-22, y=8, z=bottom)\n    cavity = s3d.at(s3d.box('interior', w=w, d=d-2*wall, h=h-2*wall), x=wall/2, y=8, z=bottom+wall)\n    outer = s3d.cut(outer, cavity)\n    s3d.material(outer, 'painted_metal', color='#d4d7d9')\n    shelves=[]\n    for level in (380, 550, 720, 1135, 1365, 1610, 1790):\n        shelf=s3d.at(s3d.box('glass_shelf', w=w-wall, d=d-2*wall, h=shelf_t), x=wall/2, y=8, z=level)\n        s3d.material(shelf, 'glass', color='#d6e5e6')\n        shelves.append(shelf)\n    divider=s3d.at(s3d.box('divider', w=w, d=d, h=35), x=-22, y=8, z=850)\n    s3d.material(divider, 'plastic', color='#e4e5e5')\n    feet=s3d.at(s3d.cylinder('foot', d=72, h=bottom+2), on=s3d.grid(nx=2, ny=2, px=438, py=625), x=-22, y=8)\n    s3d.material(feet, 'rubber', color='#343638')\n    lower=s3d.at(freezer_door(), x=310, y=9, z=34)\n    upper=s3d.at(refrigerator_door(), x=310, y=9, z=892)\n    drawer=s3d.at(storage_drawer(), x=-129.5, y=8, z=100)\n    s3d.joint('joint_door_02_joint_00', lower, on=s3d.local(outer, x=313, y=-345, z=817), kind='revolute', axis='+Z', range=(-150,0))\n    s3d.joint('joint_door_01_joint_00', upper, on=s3d.local(outer, x=313, y=-345, z=879), kind='revolute', axis='+Z', range=(-150,0))\n    s3d.joint('joint_box_01_joint_00', drawer, on=s3d.local(outer, x=-73, y=0, z=263), kind='prismatic', axis='+X', range=(0,450))\n    return s3d.group('cabinet', outer, shelves, divider, feet, lower, upper, drawer)\n\n\ndef freezer_door(w=84, d=750, h=845, handle_h=350, handle_y=285, handle_z=445):\n    panel=door_panel('lower_panel', w=w, d=d, h=h)\n    s3d.material(panel, 'painted_metal', color='#b9bec1')\n    handle=s3d.at(s3d.extrude('handle', s3d.rect(w=20, d=27, r=8), h=handle_h), x=w/2+6, y=handle_y, z=handle_z)",
-      "code_tail": "        s3d.material(tray, 'plastic', color='#e1e6e7')\n        bins.append(tray)\n    tray=s3d.shell(s3d.box('bottle_bin', w=bin_depth, d=d-90, h=bin_h), t=t, open='top')\n    tray=s3d.at(tray, x=-w/2-bin_depth/2+t, z=40)\n    s3d.material(tray, 'plastic', color='#e1e6e7')\n    liner=s3d.at(s3d.box('liner', w=24, d=d-40, h=h-40), x=-w/2, z=20)\n    recess=s3d.at(s3d.box('liner_recess', w=35, d=d-90, h=h-100), x=-w/2-10, z=50)\n    liner=s3d.cut(liner,recess)\n    s3d.material(liner, 'plastic', color='#e4e6e7')\n    return s3d.group('refrigerator_door', panel, handle, liner, tray, bins)\n\n\ndef storage_drawer(w=271, d=620, h=255, t=5):\n    drawer=s3d.box('drawer', w=w-t, d=d-t, h=h-t)\n    drawer=s3d.fillet(drawer, r=10)\n    lid=s3d.at(s3d.extrude('lid', s3d.rect(w=w, d=d, r=t), h=t*2), z=h-t*2)\n    tab=s3d.at(s3d.box('pull', w=t*2, d=80, h=95), x=w/2-t, z=h-95)\n    drawer=s3d.join(drawer,lid,tab)\n    s3d.material(drawer, 'plastic', color='#d2dadd')\n    return s3d.group('storage_drawer', drawer)"
+      "user_prompt": "Piece ID: `sf_simready_inline_tool_f14a79`\nBrief: power tool: inline tool\nTarget bounding-box extents (sorted mm): 40 x 54 x 296 mm (floor seated at z = 0)\nRequired named joints (`s3d.joint`): joint_lever_01_joint_00\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "import sand3d as s3d\n\n\ndef build():\n    body = s3d.at(body_01(), x=-38.43, y=-37.36, z=0)\n    lever = s3d.at(lever_01(), x=-38.43, y=49, z=29)\n    s3d.joint('joint_lever_01_joint_00', lever, on=s3d.local(body, x=0.43, y=136.36, z=31), kind='revolute', axis='+X', range=(0, 5))\n    return s3d.assembly('inline_tool', body, lever)\n\n\ndef body_01(w=40, h=40, c=37.36, main_start=-17, main_end=71, sleeve_start=-96, sleeve_end=-37, sleeve_w=37, sleeve_h=37, r=8, nose_end=104, nose_w=32, boss_d=18, boss_l=7, blade_end=-186, blade_h=9, blade_t=1, blade_z=26, guard_w=15, guard_end=-133, guard_top=-125, guard_h=37, wire_d=3, core_w=21, rail_z=14, rail_h=13, neck_l=7, shoulder_y=-112, shoulder_z=13, boss_depth=11):\n    main = s3d.at(s3d.extrude('rounded_housing', s3d.rect(w=w, d=h, r=r), h=main_end-main_start), y=main_end+c, z=h/2, rx=90)\n    sleeve = s3d.at(s3d.box('sleeve', w=sleeve_w, d=sleeve_end-sleeve_start+1, h=sleeve_h), y=(sleeve_start+sleeve_end)/2+c)\n    s3d.fillet(sleeve, r=1, edges='all')\n    transition = s3d.at(s3d.loft('shoulder', s3d.station(z=0, w=w, d=h, n=4), s3d.station(z=main_start-sleeve_end+1, w=sleeve_w, d=sleeve_h, n=5)), y=main_start+c, z=h/2, rx=90)\n    sleeve = s3d.join(sleeve, transition)\n    nose = s3d.box('end_core', w=core_w, d=nose_end-main_end, h=h-2)\n    s3d.hole(nose, d=boss_d-wire_d*2, on=nose.face('+Y').move(y=h/2-1), depth=boss_depth)\n    nose = s3d.at(nose, y=(nose_end+main_end)/2+c, z=1)\n    rails = s3d.at(s3d.box('end_rails', w=nose_w, d=nose_end-main_end, h=rail_h), y=(nose_end+main_end)/2+c, z=rail_z)\n    neck = s3d.at(s3d.extrude('neck', s3d.rect(w=nose_w+wire_d, d=h, r=r), h=neck_l), y=main_end+neck_l+c, z=h/2, rx=90)\n    boss = s3d.at(s3d.tube('boss', d=boss_d, d_in=boss_d-wire_d*2, h=boss_l), y=nose_end+c-1, z=h/2, rx=-90)\n    nose = s3d.join(nose, rails, neck, boss)\n    blade = s3d.at(s3d.extrude('blade', s3d.poly(pts=[(blade_end,blade_z+blade_h/2),(sleeve_start+1,blade_z+blade_h/2),(sleeve_start+1,shoulder_z),(shoulder_y,shoulder_z),(shoulder_y-blade_h,blade_z-blade_h/2),(blade_end+blade_h,blade_z-blade_h/2)]), h=blade_t), x=-blade_t/2, y=c, rx=90, rz=90)\n    guard = s3d.wire('guard', path=[(-guard_w/2,sleeve_start+c,wire_d),(-guard_w/2,guard_end+c,wire_d),(-guard_w/2,guard_top+c,guard_h),(guard_w/2,guard_top+c,guard_h),(guard_w/2,guard_end+c,wire_d),(guard_w/2,sleeve_start+c,wire_d)], d=wire_d, fillet=wire_d)\n    projections = s3d.at(s3d.cylinder('end_projection', d=wire_d*2, h=wire_d), on=s3d.grid(nx=2, ny=2, px=nose_w-wire_d*2, py=h-r*2))\n    projections = s3d.transform(projections, y=main_end+neck_l+c-1, z=h/2, rx=-90)\n    result = s3d.group('body_01', main, sleeve, nose, blade, guard, projections)\n    s3d.material(result, kind='aluminium', color='#85898b')\n    return result\n\n\ndef lever_01(w=23, length=108, t=1, strip_w=18, slope=6, top=17.5, slot_w=9, slot_l=17, slot_y=-36, ear_l=15, ear_h=13, pin_d=4, latch_y=-29, latch_h=23):\n    strip = s3d.extrude('top_strip', s3d.rect(w=strip_w, d=length, r=strip_w/2), h=t)\n    strip = s3d.pocket(strip, s3d.rect(w=slot_w, d=slot_l), on=strip.face('top').move(y=slot_y))",
+      "code_tail": "    guard = s3d.wire('guard', path=[(-guard_w/2,sleeve_start+c,wire_d),(-guard_w/2,guard_end+c,wire_d),(-guard_w/2,guard_top+c,guard_h),(guard_w/2,guard_top+c,guard_h),(guard_w/2,guard_end+c,wire_d),(guard_w/2,sleeve_start+c,wire_d)], d=wire_d, fillet=wire_d)\n    projections = s3d.at(s3d.cylinder('end_projection', d=wire_d*2, h=wire_d), on=s3d.grid(nx=2, ny=2, px=nose_w-wire_d*2, py=h-r*2))\n    projections = s3d.transform(projections, y=main_end+neck_l+c-1, z=h/2, rx=-90)\n    result = s3d.group('body_01', main, sleeve, nose, blade, guard, projections)\n    s3d.material(result, kind='aluminium', color='#85898b')\n    return result\n\n\ndef lever_01(w=23, length=108, t=1, strip_w=18, slope=6, top=17.5, slot_w=9, slot_l=17, slot_y=-36, ear_l=15, ear_h=13, pin_d=4, latch_y=-29, latch_h=23):\n    strip = s3d.extrude('top_strip', s3d.rect(w=strip_w, d=length, r=strip_w/2), h=t)\n    strip = s3d.pocket(strip, s3d.rect(w=slot_w, d=slot_l), on=strip.face('top').move(y=slot_y))\n    strip = s3d.at(strip, z=top, rx=-slope)\n    ear = s3d.extrude('pivot_ear', s3d.poly(pts=[(length/2-ear_l,top-(length/2-ear_l)/10),(length/2,top-length/20),(length/2-1,0),(length/2-5,0)]), h=t)\n    ear = s3d.at(ear, x=-w/2, rx=90, rz=90)\n    twin = s3d.transform(s3d.copy(ear), mirror='x')\n    latch = s3d.extrude('latch', s3d.poly(pts=[(latch_y-2,4),(latch_y+2,4),(latch_y+2,latch_h-5),(latch_y+7,latch_h),(latch_y+5,latch_h+2),(latch_y-1,latch_h-3)]), h=t)\n    latch = s3d.at(latch, x=-t/2, rx=90, rz=90)\n    result = s3d.group('lever_01', strip, ear, twin, latch)\n    s3d.material(result, kind='steel', color='#717679')\n    return result"
     },
     {
       "audit_slot": "3_sand3d_nature_ground_tagged",
-      "id": "sf_nature_blueberry_cluster_10e13e",
+      "id": "sf_nature_winter_beach_driftwood_bowl_6c0af4",
       "source": "sand3d-nature",
       "dims_mm": [
-        9.0,
-        18.1,
-        20.5
+        149.8,
+        407.2,
+        445.3
       ],
       "joints": [],
-      "part_count": 11,
-      "tri_count": 1390,
-      "fill_ratio": 0.3325,
-      "code_lines": 80,
-      "code_chars": 4212,
+      "part_count": 95,
+      "tri_count": 2044,
+      "fill_ratio": 0.1677,
+      "code_lines": 126,
+      "code_chars": 6201,
       "has_s3d_local": false,
       "has_nature_ground_tag": true,
-      "user_prompt": "Piece ID: `sf_nature_blueberry_cluster_10e13e`\nBrief: Blueberry cluster in irregular sizes and orientations, with flat angular forms on a little patch of bare ground. Make it stylized. Include a matching low-poly terrain ground base patch seated at z = 0 underneath the subject.\nTarget bounding-box extents (sorted mm): 9 x 18.100 x 20.500 mm (floor seated at z = 0)\nArticulation: static rigid assembly\nWrite the complete `sand3d` Python module defining `def build():`.",
-      "code_head": "import sand3d as s3d\nimport numpy as np\nimport random\n\n\ndef build(seed=0):\n    ground = ground_patch(seed=seed + 1)\n    berries = berry_arrangement(ground, seed=seed + 10)\n    return s3d.assembly(\"blueberry_cluster\", ground, berries)\n\n\ndef ground_patch(seed=1, width=20, depth=18, thickness=0.8, relief=0.17, step=2.4):\n    with s3d.facets(10, smooth=False):\n        outline = s3d.ring(13, width / 2).jitter(x=0.65, y=0.65, seed=seed)\n        points = [(f.origin.x, f.origin.y * depth / width) for f in outline]\n        soil = s3d.extrude(\"bare_earth\", s3d.poly(points), thickness)\n        soil = s3d.displace(soil, relief, size=4, seed=seed + 1, direction=\"+Z\", faces=\"top\", step=step)\n        def earth_color(x, y, z):\n            # Broad earth patches, between dark umber and dry brown soil.\n            patch = s3d.noise(x / 4, y / 4, z / 4, seed=seed + 2)\n            t = np.clip(0.5 + patch, 0, 1)\n            dark = np.array([0.20, 0.11, 0.06])\n            light = np.array([0.37, 0.24, 0.14])\n            return dark + t[..., None] * (light - dark)\n        s3d.material(soil, \"soil\", color=earth_color, roughness=1)\n        return soil\n\n\ndef berry_arrangement(ground, seed=10):\n    layout = [\n        (0.8, -3.5, 8.8, 8.2, 8.4, 12, -9, 18),\n        (-3.8, 3.1, 8.2, 7.8, 7.6, -17, -14, 49),\n        (3.7, 3.4, 7.2, 7.0, 6.8, -10, 23, 11),\n        (-5.7, -3.4, 6.5, 6.2, 5.8, 26, -22, 35),\n        (6.4, -1.5, 5.8, 5.6, 5.2, 30, 28, 67)",
-      "code_tail": "        def bloom_color(x, y, z, n):\n            # Indigo skin and dusty blue wax bloom, in broad unlit patches.\n            patch = s3d.noise(x / (width * 0.75), y / (depth * 0.75), z / (height * 0.75), seed=seed + 1)\n            # Wax bloom is broader and heavier near the blossom shoulder, not a lighting term.\n            t = np.clip(0.5 + (z / height - 0.5) * 0.65 + patch * 1.3, 0, 1)\n            deep = np.array([0.08, 0.10, 0.24])\n            bloom = np.array([0.38, 0.46, 0.62])\n            skin_rgb = deep + t[..., None] * (bloom - deep)\n            # Vertical faces above the recess floor are authored cut-calyx walls.\n            crown_wall = (z >= height * recess) & (np.abs(n[2]) < 0.10)\n            return np.where(crown_wall[..., None], np.array([0.055, 0.07, 0.14]), skin_rgb)\n        s3d.material(skin, \"plastic\", color=bloom_color, roughness=0.92)\n        floor = s3d.at(s3d.extrude(\"dark_recessed_calyx\", star_outline(width * crown_radius * 0.97, width * crown_inner * 0.97), 0.035), z=height * recess)\n        s3d.material(floor, \"leaf\", color=\"#141a37\", roughness=1)\n        return s3d.group(\"blueberry\", skin, floor)\n\n\ndef star_outline(outer_radius, inner_radius):\n    frames = s3d.ring(10, 1, start=90)\n    return s3d.poly([(f.origin.x * (outer_radius if i % 2 == 0 else inner_radius), f.origin.y * (outer_radius if i % 2 == 0 else inner_radius)) for i, f in enumerate(frames)])"
+      "user_prompt": "Piece ID: `sf_nature_winter_beach_driftwood_bowl_6c0af4`\nBrief: driftwood bowl, a single object on a little patch of bare ground, with flat, angular forms, beach biome, and winter theme. I'd like a low-poly style; could the bowl's angular shape stand out? Include a matching low-poly terrain ground base patch seated at z = 0 underneath the subject.\nTarget bounding-box extents (sorted mm): 149.800 x 407.200 x 445.300 mm (floor seated at z = 0)\nArticulation: static rigid assembly\nWrite the complete `sand3d` Python module defining `def build():`.",
+      "code_head": "import sand3d as s3d\nimport numpy as np\nimport random\n\n\ndef build(seed=0):\n    ground = bare_beach_patch(seed=seed + 1)\n    bowl = s3d.at(angular_driftwood_bowl(seed=seed + 2), on=ground.face('top'))\n    grain = wood_grain_and_splits(bowl, seed=seed + 3)\n    frost = sparse_rim_frost(bowl, seed=seed + 4)\n    stones = exposed_beach_stones(ground, seed=seed + 5)\n    return s3d.assembly('winter_beach_driftwood_bowl', ground, bowl, grain, frost, stones)\n\n\ndef bare_beach_patch(seed=1, width=460, depth=410, height=10, corners=11):\n    s3d.facets(6, smooth=False)\n    sites = s3d.ring(corners, 1).jitter(x=.06, y=.06, seed=seed)\n    outline = [(f.origin.x * width/2, f.origin.y * depth/2) for f in sites]\n    ground = s3d.extrude('bare_cold_beach_sand', s3d.poly(outline), height)\n    def sand_color(x,y,z):\n        t = .025 * s3d.noise(x/80,y/80,z/80,seed=seed+1)\n        return np.stack((x*0+.43+t, y*0+.46+t, z*0+.47+t),axis=-1)\n    s3d.material(ground, 'sand', color=sand_color, roughness=1)\n    return ground\n\n\ndef angular_driftwood_bowl(seed=2, width=360, depth=310, height=140, floor=28, wall=22, corners=6, jitter=15, chip_width=38, chip_depth=29):\n    rng = random.Random(seed)\n    sites = s3d.ring(corners, 1, start=15)\n    points = [(f.origin.x*width/2+rng.uniform(-jitter,jitter), f.origin.y*depth/2+rng.uniform(-jitter,jitter)) for f in sites]\n    levels = [height*rng.uniform(.69,1) for _ in points]\n    rings = [(0,.44), (height*.23,.75), (height*.54,1)]\n    outer_points = [(x*r, y*r, z) for z,r in rings for x,y in points]\n    outer_points += [(x*.98,y*.98,z) for (x,y),z in zip(points,levels)]\n    outer = s3d.hull('hewn_driftwood_outer', outer_points)",
+      "code_tail": "    return s3d.group('sparse_rim_frost',*flakes)\n\n\ndef exposed_beach_stones(ground, seed=5, count=6, width=23, height=12):\n    sites=s3d.scatter(140,ground,seed=seed+1)\n    kept=[f for f in sites if f.origin.z>9 and (f.origin.x/193)**2+(f.origin.y/166)**2>1]\n    rng=random.Random(seed)\n    rng.shuffle(kept)\n    stones=[s3d.at(beach_stone(seed=seed+100+i,width=width*rng.uniform(.6,1.4),height=height*rng.uniform(.6,1.1)),on=f.offset(-height*.2)) for i,f in enumerate(kept[:count])]\n    return s3d.group('exposed_beach_stones',*stones)\n\n\ndef beach_stone(seed=10, width=23, height=12, depth_ratio=.73):\n    rng=random.Random(seed)\n    sites=s3d.ring(6,1).jitter(x=.15,y=.15,seed=seed)\n    points=[(f.origin.x*width/2,f.origin.y*width*depth_ratio/2,height*rng.uniform(.2,.55)) for f in sites]\n    points += [(-width*.13,0,height),(width*.1,0,0)]\n    stone=s3d.hull('angular_beach_pebble',points)\n    s3d.material(stone,'rock',color=rng.choice(['#606b70','#778080','#8a8d88']),roughness=1)\n    return stone"
     },
     {
       "audit_slot": "4_cubicwave_inlined_elevator_lock_joints",

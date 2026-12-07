@@ -29,6 +29,6 @@ def build():
     wing_x = s3d.at(s3d.extrude("deep_hip_x_transition", s3d.poly(xz_profile), D), rx=90, y=D // 2)
     body = s3d.material(s3d.intersect(wing_y, wing_x), *CONCRETE)
     with s3d.facets(12):
-        coping_y = s3d.material(s3d.wire("mitered_hip_coping_y_run", [(-1500, 300, 2370), (300, 300, 2370)], 60), *CHROME)
-        coping_x = s3d.material(s3d.wire("mitered_hip_coping_x_run", [(300, 300, 2370), (300, -1500, 2370)], 60), *CHROME)
+        coping_y = s3d.material(s3d.wire("mitered_hip_coping_y_run", [(335, 300, 2370), (1470, 300, 2370)], 60), *CHROME)
+        coping_x = s3d.material(s3d.wire("mitered_hip_coping_x_run", [(300, 335, 2370), (300, 1470, 2370)], 60), *CHROME)
     return s3d.assembly("c12_skate_deep_bowl_hip_3x3", body, coping_y, coping_x)

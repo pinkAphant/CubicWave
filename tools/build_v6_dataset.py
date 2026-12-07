@@ -459,28 +459,28 @@ def fetch_stage1_candidates() -> tuple[list[dict], dict]:
     for rid, fam, entry, prog in rows_s:
         _add("sand3d-simready", str(rid), str(fam or ""), str(entry or ""), str(prog), "")
 
-    # 3. Sandflow/sand3d-automate (ALL jointed mechanical assemblies <= 5800 chars)
+    # 3. Sandflow/sand3d-automate (ALL jointed mechanical assemblies <= 5800 chars; f_score is NULL on automate rows)
     aut_url = SANDBOX_PARQUETS["automate"][0]
     print("[v6] Querying Sandflow/sand3d-automate...", flush=True)
     rows_a = con.execute(
         f"""
         SELECT id, family, entry, program
         FROM read_parquet('{aut_url}')
-        WHERE n_joints >= 1 AND f_score >= 0.85 AND length(program) BETWEEN 220 AND 5800
+        WHERE n_joints >= 1 AND COALESCE(f_score, 1.0) >= 0.85 AND length(program) BETWEEN 220 AND 5800
           AND entry IS NOT NULL
         """
     ).fetchall()
     for rid, fam, entry, prog in rows_a:
         _add("sand3d-automate", str(rid), str(fam or "mechanical_assembly"), str(entry or ""), str(prog), "")
 
-    # 4. Sandflow/sand3d-nature (ALL stylized / low-poly / toy-like high-score props <= 4500 tris across BOTH shards!)
+    # 4. Sandflow/sand3d-nature (ALL stylized / low-poly high-score props <= 4500 tris across BOTH shards!)
     nat_urls = ", ".join(f"'{u}'" for u in SANDBOX_PARQUETS["nature"])
-    print("[v6] Querying Sandflow/sand3d-nature (2 shards, stylized/low-poly/toy-like <= 4500 tris)...", flush=True)
+    print("[v6] Querying Sandflow/sand3d-nature (2 shards, stylized/low-poly <= 4500 tris)...", flush=True)
     rows_n = con.execute(
         f"""
         SELECT id, family, entry, program, prompt
         FROM read_parquet([{nat_urls}])
-        WHERE style IN ('low-poly', 'stylized', 'toy-like')
+        WHERE style IN ('low-poly', 'stylized')
           AND semantic_score >= 0.90 AND triangles <= 4500
           AND length(program) BETWEEN 220 AND 6500 AND entry IS NOT NULL
         """
@@ -689,41 +689,60 @@ def build_stage2(benchmark_ids: set[str]) -> tuple[list[dict], list[dict], list[
             }
         )
 
-    # 2. Collect visually verified local 7B programs (strictly excluding benchmark_ids)
+    # 2. Collect ALL compiler- & visually-verified Metropolis out_sand3d_hf programs (strictly excluding benchmark_ids)
+    master_q_by_id: dict[str, dict] = {}
+    mq_path = ROOT / "docs" / "metropolis-work-orders" / "master_queue.jsonl"
+    if mq_path.is_file():
+        for ln in mq_path.read_text(encoding="utf-8").splitlines():
+            if ln.strip():
+                row = json.loads(ln)
+                if row.get("id"):
+                    master_q_by_id[row["id"]] = row
+
+    # Exclude any human/verifier-flagged visual duds from training even if numerically valid
+    VISUAL_DUD_IDS = {
+        "loveseat_roll_arm_fabric",
+        "kit_bowl_mixing_steel",
+    }
+
     hf_candidates: list[dict] = []
-    verified_21_ids = (
-        json.loads(VERIFIED_LOCAL_IDS_PATH.read_text(encoding="utf-8")) if VERIFIED_LOCAL_IDS_PATH.exists() else []
-    )
-    for vid in verified_21_ids:
-        if vid in benchmark_ids or vid in seen_ids:
+    for rec_p in sorted((ROOT / "out_sand3d_hf" / "receipts").glob("*.json")):
+        vid = rec_p.stem
+        if vid in benchmark_ids or vid in seen_ids or vid in VISUAL_DUD_IDS or vid.startswith("_"):
             continue
         py_p = ROOT / "out_sand3d_hf" / f"{vid}.py"
-        rec_p = ROOT / "out_sand3d_hf" / "receipts" / f"{vid}.json"
-        if not py_p.exists():
+        if not py_p.is_file():
             continue
-        code = strip_main(py_p.read_text(encoding="utf-8"))
-        if not is_valid_python(code) or "def build(" not in code:
+        try:
+            rec = json.loads(rec_p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        chk = rec.get("check") or rec
+        if not chk.get("ok"):
+            continue
+        code = strip_main(py_p.read_text(encoding="utf-8", errors="replace"))
+        if not is_valid_python(code) or "def build(" not in code or len(code) > 16000:
             continue
         seen_ids.add(vid)
-        rec = json.loads(rec_p.read_text(encoding="utf-8")) if rec_p.exists() else {}
-        chk = rec.get("check") or {}
-        desc = rec.get("prompt") or m3d.extract_docstring(code) or vid.replace("_", " ")
+        mq = master_q_by_id.get(vid) or {}
+        desc = rec.get("prompt") or mq.get("prompt") or m3d.extract_docstring(code) or vid.replace("_", " ")
+        tier_src = f"metropolis_{mq.get('tier', 'verified').replace('-', '_')}"
         hf_candidates.append(
             {
                 "id": vid,
-                "source": "verified_7b",
-                "family": "verified_7b",
+                "source": tier_src,
+                "family": vid.split("_")[0],
                 "description": sanitize_positive_prose(desc),
-                "dims_mm": chk.get("world_dims_sorted_mm"),
-                "joints": chk.get("joints") or [],
-                "tri_budget": None,
+                "dims_mm": chk.get("world_dims_sorted_mm") or mq.get("dims_mm"),
+                "joints": chk.get("joints") or mq.get("joints") or [],
+                "tri_budget": mq.get("tri_budget"),
                 "code": code,
             }
         )
 
     all_s2 = cw_candidates + hf_candidates
     print(
-        f"[v6] Verifying {len(all_s2)} Stage-2 programs ({len(cw_candidates)} AST-inlined CubicWave [skipped_long={skipped_too_long}] + {len(hf_candidates)} verified_7b)...",
+        f"[v6] Verifying {len(all_s2)} Stage-2 programs ({len(cw_candidates)} AST-inlined CubicWave [skipped_long={skipped_too_long}] + {len(hf_candidates)} verified Metropolis out_sand3d_hf)...",
         flush=True,
     )
     verdicts = parallel_verify(all_s2, mode="stage2", workers=8, chunk_size=40)

@@ -5,16 +5,16 @@
   "check": {
     "world_dims_sorted_mm": [
       180.0,
-      280.0,
+      278.09,
       310.0
     ],
     "world_xyz_mm": [
-      280.0,
+      278.09,
       310.0,
       180.0
     ],
-    "tris": 248,
-    "nodes": 4,
+    "tris": 252,
+    "nodes": 5,
     "joints": [],
     "physics_joints": 0,
     "preview_png": "D:\\CubicWave\\out_sand3d_hf\\litter_plastic_bottle_jug.png",

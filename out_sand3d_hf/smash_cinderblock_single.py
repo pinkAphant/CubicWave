@@ -15,11 +15,9 @@ PIECE_META = {
 
 
 def build():
-    block = s3d.chamfer(s3d.box("cinderblock_body", 400, 200, 200), 8)
+    block = s3d.at(s3d.chamfer(s3d.box("cinderblock_body", 400, 200, 200), 8), z=0)
     for side, cx in (("l", -95), ("r", 95)):
-        core = s3d.box(f"core_cutter_{side}", 130, 120, 240)
-        s3d.at(core, x=cx, z=-20)
+        core = s3d.at(s3d.box(f"core_cutter_{side}", 130, 120, 240), x=cx, z=-20)
         block = s3d.cut(block, core)
     block = s3d.material(block, *CONCRETE)
-    s3d.at(block, z=0)
     return s3d.assembly("smash_cinderblock_single", block)

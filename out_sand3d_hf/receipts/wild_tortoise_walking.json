@@ -6,15 +6,15 @@
     "world_dims_sorted_mm": [
       210.0,
       300.0,
-      440.0
+      442.94
     ],
     "world_xyz_mm": [
       300.0,
       210.0,
-      440.0
+      442.94
     ],
-    "tris": 204,
-    "nodes": 13,
+    "tris": 248,
+    "nodes": 12,
     "joints": [],
     "physics_joints": 0,
     "preview_png": "D:\\CubicWave\\out_sand3d_hf\\wild_tortoise_walking.png",

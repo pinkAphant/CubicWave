@@ -47,6 +47,13 @@ Measured live in `D:\CubicWave` (Windows 11, Ryzen 7 9800X3D, 64 GB DDR5, RTX 40
   - Authored `c12_elevator_common.py` (`c12_elevator_3x3`, `c12_elevator_6x6`): 3-storey, 15-joint glass shaft with analytic `m * 9.81 / 0.05` Rapier spring stiffness and the `1 mm` prismatic `*_lock` joint pattern that preserves walk-in hollow compound colliders instead of player-ejecting convex hulls.
   - Ideal escalation surgeon (`--escalated-only --model kimi-code/k3.1-pro-highspeed`) for rotated trig envelopes, multi-axis linkages, and curved C12 architectural hero pieces.
 - **Tradeoff:** Never run inside a single unbounded `Kimi Work` GUI chat at `max` thinking (where context re-reads multiply cost); dispatch via stateless `tools/run_kimi_vivace_shards.py` shards so every run starts at 0 context tokens inside the 30x Kimi Code pool.
+- **Windows High-Concurrency CLI Tip (`~/.kimi-code/config.toml`):**
+  - Set `[loop_control] max_steps_per_turn = 300` so multi-item hero shards never hit the default 50-step turn cap mid-repair.
+  - Stagger Windows `kimi.exe` process launches by `0.5s` (`_LAUNCH_STAGGER_LOCK` in `tools/run_kimi_vivace_shards.py`) so `~/.kimi-code/projects.json` and its 16-shard `minidb` index never collide on NTFS atomic renames at 20+ concurrency.
+
+### `Gemini 4 Hydrogen Medium` (`/swarm`, 8 Builders + 2 Visual Verifiers)
+- **Empirical Run (`bdbc1af..9f4db23`):** Cleared the final **490 / 1,147** Metropolis assets (`g4h_001..g4h_041` + `rescue_001..rescue_007`) to **1,147 / 1,147 (`100.0%`)** in **33 minutes (`~890 assets/hr`)** using only **~2% of weekly Gemini quota** (`25% -> 23%`).
+- **Why Builder + Verifier Separation Shines:** Pairing 8 parallel 12-item builders with 2 dedicated read-only visual verifiers inspecting every 4x3 contact sheet prevented single-agent blind spots while giving `data_v6` a genuine **multi-teacher prior** (`Sandflow` + `CubicWave` + `Kimi K2.8/K3.1 Pro Highspeed` + `Gemini 4 Hydrogen`).
 
 ---
 

@@ -19,17 +19,15 @@ def build():
     # top arm reaching forward over the carafe bay
     arm = s3d.at(s3d.box("top_brew_arm", 220, 190, 66), y=0, z=264)
     parts.append(s3d.material(arm, *BLACK))
-    # brushed steel front accent face seated on the plinth
-    face = s3d.at(s3d.box("steel_front_face", 210, 10, 210), y=-92, z=36)
+    # brushed steel front control fascia mounted across the upper brew head
+    face = s3d.at(s3d.box("steel_front_face", 208, 10, 52), y=-96, z=271)
     parts.append(s3d.material(face, *STEEL))
     with s3d.facets(16):
         # circular hotplate deck at z=36
         hotplate = s3d.at(s3d.cylinder("hotplate_deck", 170, 12), z=36)
         parts.append(s3d.material(hotplate, *BLACK))
-        # glowing green brew switch on the face plate
-        switch = s3d.at(s3d.cylinder("green_brew_switch", 18, 10),
-                        y=-93, z=130)
-        switch = s3d.at(switch, rx=90)
+        # glowing green brew switch on the upper steel fascia
+        switch = s3d.at(s3d.cylinder("green_brew_switch", 18, 10), rx=90, x=68, y=-97, z=288)
         parts.append(s3d.material(switch, *GREEN))
         # faceted glass carafe half-filled with dark coffee
         carafe = s3d.at(s3d.cone("glass_carafe", 150, 130, d2=110), z=48)
