@@ -1,0 +1,25 @@
+{
+  "id": "cozy_bonsai_cherry_blossom",
+  "prompt": "340x260x360 mm sand3d asset `cozy_bonsai_cherry_blossom` seated at z=0 in mm units (`s3d.facets(8)` to `s3d.facets(12)`): Flowering sakura cherry-blossom bonsai in an oval cream ceramic pot: `ceramic` (#f4efe4) pot, `bark` (#4a2e1b) branching trunk, and clusters of `leaf` (#ff9eb5/#f279a6) blossom clouds. Assemble with `s3d.assembly(\"cozy_bonsai_cherry_blossom\", *parts)`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      260.0,
+      340.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      360.0,
+      260.0
+    ],
+    "tris": 612,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/cozy_bonsai_cherry_blossom.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

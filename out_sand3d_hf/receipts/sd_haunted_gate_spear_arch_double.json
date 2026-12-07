@@ -1,0 +1,28 @@
+{
+  "id": "sd_haunted_gate_spear_arch_double",
+  "prompt": "2200x180x2100 mm haunted wrought-iron double estate gate seated at z=0: twin 220x220x2100 mm `concrete` (#52555A) stone gateposts topped with pyramidal caps, an overhead arched `steel` (#1F2226) scrollwork crest, and two hinged picket leaves (`s3d.joint('gate_left_hinge', ...)` and `s3d.joint('gate_right_hinge', ...)`) with spear-tip finials (`s3d.facets(6)`).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      2100.0,
+      2200.0
+    ],
+    "world_xyz_mm": [
+      2200.0,
+      2100.0,
+      180.0
+    ],
+    "tris": 536,
+    "nodes": 10,
+    "joints": [
+      "gate_left_hinge",
+      "gate_right_hinge"
+    ],
+    "physics_joints": 2,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/sd_haunted_gate_spear_arch_double.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

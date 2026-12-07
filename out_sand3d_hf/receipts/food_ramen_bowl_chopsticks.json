@@ -1,0 +1,25 @@
+{
+  "id": "food_ramen_bowl_chopsticks",
+  "prompt": "195x195x130 mm sand3d asset `food_ramen_bowl_chopsticks` seated at z=0 in mm units (`s3d.facets(8)` to `s3d.facets(12)`): Ceramic ramen noodle bowl with broth, narutomaki, soft egg, and resting chopsticks: `ceramic` (#23262c) flared bowl, `water` (#c87a28) broth, `plastic` (#f4d06f) noodle mound, egg halves, and `oak` (#9c6b3b) chopsticks. Assemble with `s3d.assembly(\"food_ramen_bowl_chopsticks\", *parts)`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      195.0,
+      195.16
+    ],
+    "world_xyz_mm": [
+      195.16,
+      130.0,
+      195.0
+    ],
+    "tris": 524,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/food_ramen_bowl_chopsticks.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

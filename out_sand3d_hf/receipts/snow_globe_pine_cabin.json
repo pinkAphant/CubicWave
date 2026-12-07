@@ -1,0 +1,25 @@
+{
+  "id": "snow_globe_pine_cabin",
+  "prompt": "116x116x148 mm winter pine-cabin snow globe (`s3d.facets(22)`) with turned `walnut` (#5E3D24) plinth, clear `glass` (#EAF5FA) sphere, snow-capped `oak` (#7A5230) log cabin, and two `leaf` (#2D6838) pine trees. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      116.0,
+      116.0,
+      148.0
+    ],
+    "world_xyz_mm": [
+      116.0,
+      148.0,
+      116.0
+    ],
+    "tris": 364,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/snow_globe_pine_cabin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wf_jp_kakigori_ice_stall",
+  "prompt": "1450x820x2150 mm kakigori shaved-ice festival stall seated at z=0: `pine` (#c49b63) timber booth with hand-crank `painted_metal` (#3888c4) ice shaver, 6 colorful syrup bottles, and hanging `fabric` (#f4f4f4) '\u6c37' noren banner.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      820.0,
+      1450.0,
+      2150.0
+    ],
+    "world_xyz_mm": [
+      1450.0,
+      2150.0,
+      820.0
+    ],
+    "tris": 504,
+    "nodes": 28,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/wf_jp_kakigori_ice_stall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

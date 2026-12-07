@@ -1,0 +1,25 @@
+{
+  "id": "alarm_clock_twin_bell",
+  "prompt": "122x64x168 mm classic retro twin-bell analog alarm clock (`s3d.facets(20)`) in `painted_metal` (#C92A34) round drum body, `chrome` (#DCE2E8) top bells and hammer, and cream `fabric` (#F4EED8) dial face. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      67.0,
+      121.18,
+      168.0
+    ],
+    "world_xyz_mm": [
+      121.18,
+      168.0,
+      67.0
+    ],
+    "tris": 360,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/alarm_clock_twin_bell.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

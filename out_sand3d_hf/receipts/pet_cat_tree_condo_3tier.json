@@ -1,0 +1,25 @@
+{
+  "id": "pet_cat_tree_condo_3tier",
+  "prompt": "620x560x1380 mm sand3d asset `pet_cat_tree_condo_3tier` seated at z=0 in mm units (`s3d.facets(8)` to `s3d.facets(12)`): Three-tier plush cat tree tower with sisal scratching posts and cozy condo cube: `fabric` (#d9d2c5) faux-fur platforms, `bark` (#c6935a) sisal-wrapped columns, enclosed hideout box, and hanging pom-pom. Assemble with `s3d.assembly(\"pet_cat_tree_condo_3tier\", *parts)`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      560.0,
+      620.0,
+      1380.0
+    ],
+    "world_xyz_mm": [
+      620.0,
+      1380.0,
+      560.0
+    ],
+    "tris": 564,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/pet_cat_tree_condo_3tier.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

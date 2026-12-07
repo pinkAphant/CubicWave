@@ -1,0 +1,27 @@
+{
+  "id": "part_hydraulic_drift_handbrake",
+  "prompt": "120x340x420 mm vertical hydraulic drift handbrake lever seated at z=0: `steel` (#2c3034) master-cylinder base with tall `painted_metal` (#2e5896) anodized lever and foam grip (`s3d.facets(10)`). Declare exact `s3d.joint` mechanism(s): `lever_pull`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      340.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      120.0,
+      420.0,
+      340.0
+    ],
+    "tris": 368,
+    "nodes": 9,
+    "joints": [
+      "lever_pull"
+    ],
+    "physics_joints": 1,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/part_hydraulic_drift_handbrake.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

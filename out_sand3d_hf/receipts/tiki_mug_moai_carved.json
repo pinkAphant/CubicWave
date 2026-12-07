@@ -1,0 +1,25 @@
+{
+  "id": "tiki_mug_moai_carved",
+  "prompt": "Carved `ceramic` (#784c34) Moai tiki cocktail mug seated at z=0 with prominent brow ridge, nose, and rimmed top opening (`s3d.facets(10)`).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      88.0,
+      88.85,
+      178.0
+    ],
+    "world_xyz_mm": [
+      88.0,
+      178.0,
+      88.85
+    ],
+    "tris": 308,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/tiki_mug_moai_carved.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

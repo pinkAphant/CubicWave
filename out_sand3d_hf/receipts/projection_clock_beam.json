@@ -1,0 +1,27 @@
+{
+  "id": "projection_clock_beam",
+  "prompt": "148x64x96 mm digital bedside clock in `plastic` (#282C34) with pivoting side `light` (#48C8FF) ceiling-projection barrel (`s3d.joint('proj_arm_tilt', ...)`). Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      66.0,
+      96.0,
+      146.0
+    ],
+    "world_xyz_mm": [
+      146.0,
+      96.0,
+      66.0
+    ],
+    "tris": 120,
+    "nodes": 5,
+    "joints": [
+      "proj_arm_tilt"
+    ],
+    "physics_joints": 1,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/projection_clock_beam.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

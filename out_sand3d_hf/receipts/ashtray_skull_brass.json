@@ -1,0 +1,25 @@
+{
+  "id": "ashtray_skull_brass",
+  "prompt": "Cast `brass` (#b89038) skull novelty ashtray seated at z=0 with hollowed cranium ash bowl and twin cheekbone cigarette grooves.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      88.0,
+      136.0,
+      154.0
+    ],
+    "world_xyz_mm": [
+      136.0,
+      88.0,
+      154.0
+    ],
+    "tris": 216,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/ashtray_skull_brass.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

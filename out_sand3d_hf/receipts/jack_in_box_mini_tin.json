@@ -1,0 +1,27 @@
+{
+  "id": "jack_in_box_mini_tin",
+  "prompt": "105x105x195 mm open miniature tin jack-in-the-box (`painted_metal` #C93238 and #F0C432) with hinged lid (`s3d.joint('jack_lid_hinge', ...)`), coiled `steel` (#B6BEC6) neck spring, and jester head. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      105.0,
+      106.0,
+      195.0
+    ],
+    "world_xyz_mm": [
+      106.0,
+      195.0,
+      105.0
+    ],
+    "tris": 200,
+    "nodes": 8,
+    "joints": [
+      "jack_lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/jack_in_box_mini_tin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

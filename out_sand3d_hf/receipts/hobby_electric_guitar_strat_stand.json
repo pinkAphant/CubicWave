@@ -1,0 +1,25 @@
+{
+  "id": "hobby_electric_guitar_strat_stand",
+  "prompt": "340x280x1020 mm sand3d asset `hobby_electric_guitar_strat_stand` seated at z=0 in mm units (`s3d.facets(8)` to `s3d.facets(12)`): Contoured solid-body electric guitar resting on an A-frame steel stand: `painted_metal` (#d42626) double-cutaway body with `plastic` (#f4f4f0) pickguard, 3 slanted single-coil pickups, `maple`/`oak` (#d4a86a) neck with headstock & 6 chrome tuning pegs, `rubber` (#22252a) cushioned cradle arms. Assemble with `s3d.assembly(\"hobby_electric_guitar_strat_stand\", *parts)`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      280.0,
+      340.0,
+      1020.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      1020.0,
+      280.0
+    ],
+    "tris": 580,
+    "nodes": 27,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hobby_electric_guitar_strat_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

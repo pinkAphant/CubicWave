@@ -1,0 +1,25 @@
+{
+  "id": "engine_blower_supercharged_v8",
+  "prompt": "820x880x1080 mm blown drag-race V8 engine seated at z=0: `painted_metal` (#26282c) block topped by a towering `aluminium` (#c8d0d6) Roots supercharger, wide toothed drive belt, and triple-butterfly `chrome` (#cfd6dc) scoop (`s3d.facets(12)`).",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      821.09,
+      880.0,
+      1080.0
+    ],
+    "world_xyz_mm": [
+      821.09,
+      1080.0,
+      880.0
+    ],
+    "tris": 684,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/engine_blower_supercharged_v8.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

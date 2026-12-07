@@ -1,0 +1,25 @@
+{
+  "id": "hobby_potters_wheel_electric",
+  "prompt": "520x620x540 mm sand3d asset `hobby_potters_wheel_electric` seated at z=0 in mm units (`s3d.facets(8)` to `s3d.facets(12)`): Electric tabletop/floor pottery wheel with splash pan and clay vase: `painted_metal` (#2a68c8) housing, `plastic` (#f2f2ee) two-piece splash basin, `aluminium` (#d0d6dc) wheelhead, `ceramic` (#9c5b3b) thrown pot, and foot pedal. Assemble with `s3d.assembly(\"hobby_potters_wheel_electric\", *parts)`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      520.0,
+      540.0,
+      620.0
+    ],
+    "world_xyz_mm": [
+      520.0,
+      540.0,
+      620.0
+    ],
+    "tris": 648,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/hobby_potters_wheel_electric.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

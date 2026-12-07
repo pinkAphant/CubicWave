@@ -1,0 +1,27 @@
+{
+  "id": "part_gated_manual_shifter",
+  "prompt": "160x220x340 mm gated H-pattern manual gear shifter seated at z=0: `aluminium` (#c8d0d6) slotted gate plate, `chrome` (#cfd6dc) shaft, and `glossy_plastic` (#222428) cue-ball shift knob (`s3d.facets(12)`). Declare exact `s3d.joint` mechanism(s): `shifter_tilt`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      220.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      160.0,
+      340.0,
+      220.0
+    ],
+    "tris": 520,
+    "nodes": 7,
+    "joints": [
+      "shifter_tilt"
+    ],
+    "physics_joints": 1,
+    "preview_png": "/Users/nate/Documents/GitHub/CubicWave/out_sand3d_hf/part_gated_manual_shifter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}
