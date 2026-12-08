@@ -10605,5 +10605,53 @@
     ],
     "joints": [],
     "tri_budget": 1140
+  },
+  {
+    "id": "tld_engine_inline",
+    "family": "tld_engine",
+    "out": "tld_engine_inline.glb",
+    "dims_mm": [
+      502,
+      656,
+      566
+    ],
+    "joints": [],
+    "tri_budget": 2000
+  },
+  {
+    "id": "tld_engine_wide",
+    "family": "tld_engine",
+    "out": "tld_engine_wide.glb",
+    "dims_mm": [
+      620,
+      778,
+      396
+    ],
+    "joints": [],
+    "tri_budget": 2000
+  },
+  {
+    "id": "tld_engine_tall",
+    "family": "tld_engine",
+    "out": "tld_engine_tall.glb",
+    "dims_mm": [
+      420,
+      550,
+      788
+    ],
+    "joints": [],
+    "tri_budget": 2000
+  },
+  {
+    "id": "tld_engine_long",
+    "family": "tld_engine",
+    "out": "tld_engine_long.glb",
+    "dims_mm": [
+      435,
+      1180,
+      350
+    ],
+    "joints": [],
+    "tri_budget": 2000
   }
 ]
