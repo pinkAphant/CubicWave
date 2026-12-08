@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Local Gradio app: prompt -> local sand3d v6 model (llama-server) -> build GLB -> reward score -> 3D preview.
-Includes a visual Gallery (gr.Gallery of rendered PNGs -> click to load 3D GLB + code + vote) and Batch controls.
+Includes 2-column Generate tab (with bpy-only Compile Edited Code), visual Gallery tab, and Batch tab.
 
   uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece \
      --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools/sand3d_app.py
@@ -39,6 +39,12 @@ tok = AutoTokenizer.from_pretrained(str(bench.DEFAULT_TOKENIZER), trust_remote_c
 
 _batch_proc: subprocess.Popen | None = None
 
+DEFAULT_PROMPT = (
+    "Weathered oak grandfather clock seated at z=0: `oak` (#5c3a21) tall stepped case with plinth base and arched bonnet, "
+    "`brass` (#d4a843) pendulum bob, weights, and bezel, `glass` (#cfe8f0) dial door. "
+    "Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0."
+)
+
 BUILD = """
 import importlib.util, sys
 sys.path.insert(0, sys.argv[3]); sys.path.insert(0, sys.argv[4])
@@ -55,6 +61,16 @@ def _build_glb(py_path: Path, glb_path: Path) -> str | None:
     return None if glb_path.is_file() else (p.stderr or p.stdout)[-600:]
 
 
+def _initial_state():
+    glbs = sorted(GALLERY.glob("*.glb"), key=lambda p: p.stat().st_mtime, reverse=True)
+    if glbs:
+        g = glbs[0]
+        py_p = GALLERY / f"{g.stem}.py"
+        code = py_p.read_text(encoding="utf-8") if py_p.is_file() else ""
+        return str(g), code, f"Loaded {g.name}", g.stem
+    return None, "", "Ready", ""
+
+
 def generate(prompt: str, w: float, d: float, h: float, tri_budget: int, temperature: float):
     pid = "app_" + uuid.uuid4().hex[:8]
     dims = sorted([w, d, h]) if all((w, d, h)) else None
@@ -69,13 +85,30 @@ def generate(prompt: str, w: float, d: float, h: float, tri_budget: int, tempera
     py_path.write_text(code, encoding="utf-8")
     err = _build_glb(py_path, glb_path)
     glb = str(glb_path) if glb_path.is_file() else None
-    status = f"reward {sc['reward']:.3f} | {resp.get('tokens_predicted')} tok | {time.time()-t0:.0f}s"
+    status = f"reward {sc['reward']:.3f} | {resp.get('tokens_predicted')} tok | {time.time()-t0:.0f}s\n{json.dumps(sc['breakdown'])}"
     if err:
         status += "\nGLB build failed:\n" + err
     with (GALLERY / "gallery.jsonl").open("a", encoding="utf-8") as f:
         f.write(json.dumps({"id": pid, "prompt": prompt, "dims_mm": dims, "reward": sc["reward"], "breakdown": sc["breakdown"],
                             "reasons": sc["reasons"], "glb": bool(glb), "vote": None, "code": code}) + "\n")
-    return glb, code, status + "\n" + json.dumps(sc["breakdown"]), pid
+    return glb, code, status, pid
+
+
+def compile_code(code: str, prompt: str, w: float, d: float, h: float, tri_budget: int):
+    pid = "edit_" + uuid.uuid4().hex[:8]
+    dims = sorted([w, d, h]) if all((w, d, h)) else None
+    r = {"id": pid, "prompt": prompt, "dims_mm": dims, "joints": [], "tri_budget": int(tri_budget) or None}
+    ex = trainer_mod.format_grpo_example(tok, r)
+    t0 = time.time()
+    sc = bench.score_with_breakdown(trainer_mod, grpo_mod, code, ex)
+    py_path, glb_path = GALLERY / f"{pid}.py", GALLERY / f"{pid}.glb"
+    py_path.write_text(code, encoding="utf-8")
+    err = _build_glb(py_path, glb_path)
+    glb = str(glb_path) if glb_path.is_file() else None
+    status = f"bpy-only {sc['reward']:.3f} | {time.time()-t0:.1f}s\n{json.dumps(sc['breakdown'])}"
+    if err:
+        status += "\nGLB build failed:\n" + err
+    return glb, status, pid
 
 
 def queue_to_wishlist(prompt: str, w: float, d: float, h: float, tri_budget: int, item_id: str):
@@ -173,32 +206,40 @@ def batch_status():
     return summary, tail
 
 
+init_glb, init_code, init_status, init_pid = _initial_state()
+
 with gr.Blocks(title="sand3d local") as demo:
-    gr.Markdown("# sand3d v6 — local\nGenerate 3D props, browse visual thumbnails, queue new wishlist items, and start/stop the batch.")
+    gr.Markdown("# sand3d v6 — local\nGenerate 3D props, edit & recompile in ~3s, browse visual thumbnails, or run the wishlist batch.")
     with gr.Tabs():
         with gr.Tab("Generate"):
-            prompt = gr.Textbox(label="Prompt", lines=3, value="Metric 800x800x1800 mm weathered oak grandfather clock seated at z=0: `oak` case, `brass` pendulum, `glass` face.")
             with gr.Row():
-                w, d, h = (gr.Number(label=n, value=v) for n, v in (("W mm", 800), ("D mm", 800), ("H mm", 1800)))
-                tri = gr.Number(label="Tri budget", value=1200)
-                temp = gr.Slider(0, 1, value=0.2, label="Temperature")
-            with gr.Row():
-                go = gr.Button("Generate", variant="primary")
-                q_id = gr.Textbox(label="Optional Wishlist ID", placeholder="custom_clock_01", scale=1)
-                q_btn = gr.Button("Add to Wishlist Queue")
-            model = gr.Model3D(label="Preview", clear_color=(0.1, 0.1, 0.1, 1))
-            status = gr.Textbox(label="Score / Queue", lines=3)
-            code = gr.Code(language="python", label="sand3d program")
-            pid = gr.State("")
-            with gr.Row():
-                up, down = gr.Button("👍"), gr.Button("👎")
-            msg = gr.Markdown()
+                with gr.Column(scale=1):
+                    prompt = gr.Textbox(label="Prompt (W/D/H injected automatically)", lines=3, value=DEFAULT_PROMPT)
+                    with gr.Row():
+                        w, d, h = (gr.Number(label=n, value=v) for n, v in (("W mm", 500), ("D mm", 320), ("H mm", 1950)))
+                        tri = gr.Number(label="Tri budget", value=1200)
+                        temp = gr.Slider(0, 1, value=0.0, label="Temperature")
+                    with gr.Row():
+                        go = gr.Button("Generate", variant="primary")
+                        compile_btn = gr.Button("Compile Edited Code (bpy only)")
+                    with gr.Row():
+                        q_id = gr.Textbox(label="Optional Wishlist ID", placeholder="custom_clock_01", scale=1)
+                        q_btn = gr.Button("Add to Wishlist Queue")
+                    code = gr.Code(language="python", label="sand3d program", value=init_code, lines=18)
+                with gr.Column(scale=1):
+                    model = gr.Model3D(label="Preview", value=init_glb, clear_color=(0.1, 0.1, 0.1, 1))
+                    status = gr.Textbox(label="Score / Breakdown", value=init_status, lines=3)
+                    pid = gr.State(init_pid)
+                    with gr.Row():
+                        up, down = gr.Button("👍"), gr.Button("👎")
+                    msg = gr.Markdown()
             go.click(generate, [prompt, w, d, h, tri, temp], [model, code, status, pid])
+            compile_btn.click(compile_code, [code, prompt, w, d, h, tri], [model, status, pid])
             q_btn.click(queue_to_wishlist, [prompt, w, d, h, tri, q_id], status)
             up.click(lambda p: vote(p, "up"), pid, msg)
             down.click(lambda p: vote(p, "down"), pid, msg)
 
-        with gr.Tab("Gallery"):
+        with gr.Tab("Gallery (Wishlist + App)"):
             with gr.Row():
                 refresh_btn = gr.Button("Refresh Thumbnails")
                 render_btn = gr.Button("Render 24 More Thumbnails", variant="primary")
