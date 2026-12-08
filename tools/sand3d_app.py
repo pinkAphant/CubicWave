@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Local Gradio app: prompt -> local sand3d v6 model (llama-server) -> build GLB -> reward score -> 3D preview.
-Every generation is appended to renders/app_gallery/gallery.jsonl (+ .py/.glb) so the dataset grows organically.
+Includes a Gallery tab to browse/preview/vote on generated & wishlist-accepted assets, and a Batch tab for live progress.
 
   uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece \
      --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools/sand3d_app.py
@@ -24,6 +24,9 @@ from transformers import AutoTokenizer  # noqa: E402
 
 SERVER = "http://127.0.0.1:8080"
 GALLERY = ROOT / "renders" / "app_gallery"
+WISHLIST_ACC = ROOT / "renders" / "wishlist_run" / "accepted"
+WISHLIST_RES = ROOT / "renders" / "wishlist_run" / "results.jsonl"
+WISHLIST_LOG = Path(r"D:\AI\wishlist_run.log")
 GALLERY.mkdir(parents=True, exist_ok=True)
 PY = str(ROOT / ".venv-sand3d" / "Scripts" / "python.exe")
 grpo_mod = __import__("grpo_reward_v6")
@@ -39,6 +42,12 @@ export_piece(m.build(), sys.argv[2], getattr(m, "PIECE_META", None))
 """
 
 
+def _build_glb(py_path: Path, glb_path: Path) -> str | None:
+    p = subprocess.run([PY, "-c", BUILD, str(py_path), str(glb_path), str(ROOT / "sand3d"), str(ROOT)],
+                       capture_output=True, text=True, timeout=60)
+    return None if glb_path.is_file() else (p.stderr or p.stdout)[-600:]
+
+
 def generate(prompt: str, w: float, d: float, h: float, tri_budget: int, temperature: float):
     pid = "app_" + uuid.uuid4().hex[:8]
     dims = sorted([w, d, h]) if all((w, d, h)) else None
@@ -51,12 +60,11 @@ def generate(prompt: str, w: float, d: float, h: float, tri_budget: int, tempera
     sc = bench.score_with_breakdown(trainer_mod, grpo_mod, code, ex)
     py_path, glb_path = GALLERY / f"{pid}.py", GALLERY / f"{pid}.glb"
     py_path.write_text(code, encoding="utf-8")
-    p = subprocess.run([PY, "-c", BUILD, str(py_path), str(glb_path), str(ROOT / "sand3d"), str(ROOT)],
-                       capture_output=True, text=True, timeout=60)
+    err = _build_glb(py_path, glb_path)
     glb = str(glb_path) if glb_path.is_file() else None
     status = f"reward {sc['reward']:.3f} | {resp.get('tokens_predicted')} tok | {time.time()-t0:.0f}s"
-    if not glb:
-        status += "\nGLB build failed:\n" + (p.stderr or p.stdout)[-600:]
+    if err:
+        status += "\nGLB build failed:\n" + err
     with (GALLERY / "gallery.jsonl").open("a", encoding="utf-8") as f:
         f.write(json.dumps({"id": pid, "prompt": prompt, "dims_mm": dims, "reward": sc["reward"], "breakdown": sc["breakdown"],
                             "reasons": sc["reasons"], "glb": bool(glb), "vote": None, "code": code}) + "\n")
@@ -67,27 +75,88 @@ def vote(pid: str, v: str):
     if pid:
         with (GALLERY / "votes.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps({"id": pid, "vote": v}) + "\n")
-    return f"saved {v}"
+    return f"saved {v} for {pid}"
+
+
+def list_items(source: str):
+    if source == "app_gallery":
+        ids = sorted((p.stem for p in GALLERY.glob("*.py")), reverse=True)
+    else:
+        ids = sorted((p.stem for p in WISHLIST_ACC.glob("*.py")), reverse=True) if WISHLIST_ACC.is_dir() else []
+    return gr.Dropdown(choices=ids, value=ids[0] if ids else None)
+
+
+def load_item(source: str, item_id: str):
+    if not item_id:
+        return None, "", "No item selected", ""
+    py_path = (GALLERY if source == "app_gallery" else WISHLIST_ACC) / f"{item_id}.py"
+    glb_path = GALLERY / f"{item_id}.glb"
+    code = py_path.read_text(encoding="utf-8") if py_path.is_file() else ""
+    if not glb_path.is_file() and py_path.is_file():
+        err = _build_glb(py_path, glb_path)
+        if err:
+            return None, code, f"GLB build failed:\n{err}", item_id
+    return (str(glb_path) if glb_path.is_file() else None), code, f"Loaded {item_id}", item_id
+
+
+def batch_status():
+    lines = WISHLIST_RES.read_text(encoding="utf-8").splitlines() if WISHLIST_RES.is_file() else []
+    rows = [json.loads(l) for l in lines if l.strip()]
+    n = len(rows)
+    kept = sum(1 for r in rows if r.get("reward", 0) >= 0.85)
+    zeros = sum(1 for r in rows if r.get("reward", 0) == 0)
+    mean = sum(r.get("reward", 0) for r in rows) / n if n else 0.0
+    summary = f"done={n}/3453  accepted(>=0.85)={kept} ({(100*kept/n if n else 0):.1f}%)  zeros={zeros}  mean={mean:.3f}"
+    tail = "\n".join(WISHLIST_LOG.read_text(encoding="utf-8", errors="replace").splitlines()[-15:]) if WISHLIST_LOG.is_file() else "(no log)"
+    return summary, tail
 
 
 with gr.Blocks(title="sand3d local") as demo:
-    gr.Markdown("# sand3d v6 — local\nDescribe a game prop. Model runs on your own GPU.")
-    prompt = gr.Textbox(label="Prompt", lines=3, value="Metric 800x800x1800 mm weathered oak grandfather clock seated at z=0: `oak` case, `brass` pendulum, `glass` face.")
-    with gr.Row():
-        w, d, h = (gr.Number(label=n, value=v) for n, v in (("W mm", 800), ("D mm", 800), ("H mm", 1800)))
-        tri = gr.Number(label="Tri budget", value=1200)
-        temp = gr.Slider(0, 1, value=0.2, label="Temperature")
-    go = gr.Button("Generate", variant="primary")
-    model = gr.Model3D(label="Preview", clear_color=(0.1, 0.1, 0.1, 1))
-    status = gr.Textbox(label="Score", lines=3)
-    code = gr.Code(language="python", label="sand3d program")
-    pid = gr.State("")
-    with gr.Row():
-        up, down = gr.Button("👍"), gr.Button("👎")
-    msg = gr.Markdown()
-    go.click(generate, [prompt, w, d, h, tri, temp], [model, code, status, pid])
-    up.click(lambda p: vote(p, "up"), pid, msg)
-    down.click(lambda p: vote(p, "down"), pid, msg)
+    gr.Markdown("# sand3d v6 — local\nDescribe a game prop, browse generated assets, or check the wishlist batch.")
+    with gr.Tabs():
+        with gr.Tab("Generate"):
+            prompt = gr.Textbox(label="Prompt", lines=3, value="Metric 800x800x1800 mm weathered oak grandfather clock seated at z=0: `oak` case, `brass` pendulum, `glass` face.")
+            with gr.Row():
+                w, d, h = (gr.Number(label=n, value=v) for n, v in (("W mm", 800), ("D mm", 800), ("H mm", 1800)))
+                tri = gr.Number(label="Tri budget", value=1200)
+                temp = gr.Slider(0, 1, value=0.2, label="Temperature")
+            go = gr.Button("Generate", variant="primary")
+            model = gr.Model3D(label="Preview", clear_color=(0.1, 0.1, 0.1, 1))
+            status = gr.Textbox(label="Score", lines=3)
+            code = gr.Code(language="python", label="sand3d program")
+            pid = gr.State("")
+            with gr.Row():
+                up, down = gr.Button("👍"), gr.Button("👎")
+            msg = gr.Markdown()
+            go.click(generate, [prompt, w, d, h, tri, temp], [model, code, status, pid])
+            up.click(lambda p: vote(p, "up"), pid, msg)
+            down.click(lambda p: vote(p, "down"), pid, msg)
+
+        with gr.Tab("Gallery"):
+            with gr.Row():
+                src = gr.Radio(["wishlist_accepted", "app_gallery"], value="wishlist_accepted", label="Source")
+                refresh_btn = gr.Button("Refresh list")
+            init_ids = sorted((p.stem for p in WISHLIST_ACC.glob("*.py")), reverse=True) if WISHLIST_ACC.is_dir() else []
+            item_dd = gr.Dropdown(choices=init_ids, value=init_ids[0] if init_ids else None, label="Item")
+            load_btn = gr.Button("Load / Build 3D", variant="primary")
+            g_model = gr.Model3D(label="Preview", clear_color=(0.1, 0.1, 0.1, 1))
+            g_status = gr.Textbox(label="Status", lines=2)
+            g_code = gr.Code(language="python", label="sand3d program")
+            g_pid = gr.State("")
+            with gr.Row():
+                g_up, g_down = gr.Button("👍"), gr.Button("👎")
+            g_msg = gr.Markdown()
+            src.change(list_items, src, item_dd)
+            refresh_btn.click(list_items, src, item_dd)
+            load_btn.click(load_item, [src, item_dd], [g_model, g_code, g_status, g_pid])
+            g_up.click(lambda p: vote(p, "up"), g_pid, g_msg)
+            g_down.click(lambda p: vote(p, "down"), g_pid, g_msg)
+
+        with gr.Tab("Batch"):
+            b_btn = gr.Button("Refresh batch status", variant="primary")
+            b_sum = gr.Textbox(label="Summary", lines=1)
+            b_log = gr.Textbox(label="D:\\AI\\wishlist_run.log (tail)", lines=15)
+            b_btn.click(batch_status, None, [b_sum, b_log])
 
 if __name__ == "__main__":
     demo.launch(server_name="127.0.0.1", server_port=7860)
