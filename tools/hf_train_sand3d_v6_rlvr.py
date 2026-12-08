@@ -119,8 +119,15 @@ STAGE_DEFAULTS = {
 
 # Subprocess worker executed in isolated Python/bpy process so CSG crashes or timeouts never poison CUDA state
 _BPY_REWARD_SUBPROCESS = r"""
-import importlib.util, json, sys, tempfile
+import importlib.util, json, signal, sys, tempfile
 from pathlib import Path
+
+def _alarm_handler(signum, frame):
+    raise TimeoutError("per-item 6s bpy timeout")
+
+HAS_ALARM = hasattr(signal, "SIGALRM")
+if HAS_ALARM:
+    signal.signal(signal.SIGALRM, _alarm_handler)
 
 bundle_dir = Path(sys.argv[1])
 in_json = Path(sys.argv[2])
@@ -154,6 +161,8 @@ with tempfile.TemporaryDirectory() as td_s:
         prog_p.write_text(code, encoding="utf-8")
         problems = []
         try:
+            if HAS_ALARM:
+                signal.alarm(6)
             s3d.empty_scene()
             spec = importlib.util.spec_from_file_location(f"r_{idx}", prog_p)
             mod = importlib.util.module_from_spec(spec)
@@ -252,6 +261,8 @@ with tempfile.TemporaryDirectory() as td_s:
         except Exception as exc:
             results.append({"exec_ok": False, "problems": [str(exc).splitlines()[-1][:140]]})
         finally:
+            if HAS_ALARM:
+                signal.alarm(0)
             glb_p.unlink(missing_ok=True)
             prog_p.unlink(missing_ok=True)
 
@@ -275,6 +286,7 @@ def load_model_and_trim_vram(base_repo: str, use_qlora: bool):
     load_kwargs: dict[str, Any] = {
         "trust_remote_code": True,
         "attn_implementation": "sdpa",
+        "low_cpu_mem_usage": True,
     }
     if use_qlora:
         load_kwargs["quantization_config"] = BitsAndBytesConfig(
@@ -285,7 +297,7 @@ def load_model_and_trim_vram(base_repo: str, use_qlora: bool):
         )
         load_kwargs["device_map"] = "auto"
     else:
-        load_kwargs["torch_dtype"] = torch.bfloat16
+        load_kwargs["dtype"] = torch.bfloat16
         if torch.cuda.is_available():
             load_kwargs["device_map"] = {"": 0}
 
@@ -339,7 +351,98 @@ def download_reward_bundle(data_repo: str) -> tuple[Path, Any]:
     return bundle_dir, grpo_mod
 
 
-def make_rlvr_reward_fn(bundle_dir: Path, grpo_mod: Any):
+def encode_chat_ids(tok: Any, messages: list[dict[str, str]], add_generation_prompt: bool) -> list[int]:
+    try:
+        ids = tok.apply_chat_template(
+            messages,
+            tokenize=True,
+            add_generation_prompt=add_generation_prompt,
+            enable_thinking=False,
+        )
+    except TypeError:
+        ids = tok.apply_chat_template(
+            messages,
+            tokenize=True,
+            add_generation_prompt=add_generation_prompt,
+        )
+    if hasattr(ids, "input_ids"):
+        ids = ids["input_ids"]
+    elif isinstance(ids, dict) and "input_ids" in ids:
+        ids = ids["input_ids"]
+    if ids and isinstance(ids[0], list):
+        ids = ids[0]
+    return [int(x) for x in ids]
+
+
+def build_lora_config(stage: str, include_experts: bool) -> LoraConfig:
+    preset = STAGE_DEFAULTS[stage]
+    cfg_kwargs: dict[str, Any] = {
+        "r": 16 if include_experts else preset["lora_r"],
+        "lora_alpha": 32 if include_experts else preset["lora_alpha"],
+        # peft.tuners.lora.layer.ParamWrapper strictly requires lora_dropout == 0.0
+        "lora_dropout": 0.0 if include_experts else 0.05,
+        "bias": "none",
+        "task_type": "CAUSAL_LM",
+        "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "in_proj_qkv",
+            "in_proj_z",
+            "out_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj",
+        ],
+        "exclude_modules": r".*(visual|vision_tower|mtp|indexer|hyper_connection|\bgate\b|shared_expert_gate).*",
+    }
+    if include_experts and stage == "b":
+        cfg_kwargs["target_parameters"] = [
+            "mlp.experts.gate_up_proj",
+            "mlp.experts.down_proj",
+        ]
+    return LoraConfig(**cfg_kwargs)
+
+
+def format_grpo_example(tok: Any, r: dict[str, Any]) -> dict[str, Any]:
+    dims = r.get("dims_mm")
+    joints = r.get("joints") or []
+    tb = r.get("tri_budget")
+    lines = [f"Piece ID: `{r['id']}`"]
+    if dims:
+        lines.append(f"Target sorted bounding box (mm): {[round(float(x), 1) for x in dims]}")
+    if joints:
+        lines.append(f"Required `s3d.joint` names: {joints}")
+    if tb:
+        lines.append(f"Triangle budget: <= {int(tb)} triangles")
+    lines.append(f"Specification: {r['prompt']}")
+    u_txt = "\n".join(lines)
+    msgs = [
+        {"role": "system", "content": LORA_SFT_SYSTEM},
+        {"role": "user", "content": u_txt},
+    ]
+    try:
+        p_str = tok.apply_chat_template(
+            msgs, tokenize=False, add_generation_prompt=True, enable_thinking=False
+        )
+    except TypeError:
+        p_str = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+    return {
+        "prompt": p_str,
+        "raw_prompt_text": r["prompt"],
+        "dims_mm": dims,
+        "joints": joints,
+        "tri_budget": tb,
+        "ref_part_count": r.get("ref_part_count"),
+        "ref_tris": r.get("ref_tris"),
+        "ref_fill_ratio": r.get("ref_fill_ratio"),
+    }
+
+
+def make_rlvr_reward_fn(bundle_dir: Path, grpo_mod: Any, python_exe: str | None = None):
+    py_bin = python_exe or sys.executable
+
     def sand3d_rlvr_reward(completions: list[Any], **kwargs: Any) -> list[float]:
         codes: list[str] = []
         for comp in completions:
@@ -372,15 +475,18 @@ def make_rlvr_reward_fn(bundle_dir: Path, grpo_mod: Any):
             in_p.write_text(json.dumps(batch_payload), encoding="utf-8")
             try:
                 proc = subprocess.run(
-                    [sys.executable, "-c", _BPY_REWARD_SUBPROCESS, str(bundle_dir), str(in_p), str(out_p)],
+                    [py_bin, "-c", _BPY_REWARD_SUBPROCESS, str(bundle_dir), str(in_p), str(out_p)],
                     capture_output=True,
                     text=True,
                     timeout=max(25.0, 6.0 * len(codes)),
                 )
                 if proc.returncode == 0 and out_p.is_file():
                     metrics_list = json.loads(out_p.read_text(encoding="utf-8"))
+                else:
+                    err_tail = (proc.stderr or proc.stdout or "").strip()[-350:]
+                    print(f"[v6-rlvr] subprocess rc={proc.returncode} err={err_tail!r}", flush=True)
             except subprocess.TimeoutExpired:
-                pass
+                print("[v6-rlvr] subprocess batch timeout expired", flush=True)
 
         rewards: list[float] = []
         for i, m in enumerate(metrics_list):
@@ -403,10 +509,61 @@ def make_rlvr_reward_fn(bundle_dir: Path, grpo_mod: Any):
                     pen = 0.20 * len(m.get("problems") or [])
                     two_box = -0.15 if (spec["joints"] and int(m.get("part_count", 0)) <= 2) else 0.0
                     rewards.append(max(0.0, min(1.0, round(1.0 - pen + two_box, 4))))
-        print(f"[v6-rlvr] rollout rewards={rewards}", flush=True)
+        if all(r == 0.0 for r in rewards) and metrics_list:
+            p0 = metrics_list[0].get("problems") or []
+            c0 = (codes[0] or "").strip().splitlines()[:3]
+            print(f"[v6-rlvr] rollout rewards={rewards} (sample0_problems={p0[:2]}, sample0_head={c0})", flush=True)
+        else:
+            print(f"[v6-rlvr] rollout rewards={rewards}", flush=True)
         return rewards
 
     return sand3d_rlvr_reward
+
+
+def ensure_bpy_reward_preflight(bundle_dir: Path, grpo_mod: Any) -> None:
+    """Verify headless bpy + sand3d reward subprocess works in <5s BEFORE loading 111 GB weights."""
+    probe_code = (
+        "```python\nimport sand3d as s3d\n"
+        "def build():\n"
+        "    a = s3d.at(s3d.material(s3d.box('pedestal', 120, 120, 50), 'oak', '#8B5A2B'), z=0)\n"
+        "    b = s3d.at(s3d.material(s3d.box('shaft', 80, 80, 50), 'oak', '#8B5A2B'), z=50)\n"
+        "    c = s3d.at(s3d.material(s3d.box('cap', 100, 100, 50), 'brass', '#D4A843'), z=100)\n"
+        "    return s3d.assembly('probe_pillar', a, b, c)\n```\n"
+    )
+    fn = make_rlvr_reward_fn(bundle_dir, grpo_mod)
+    r = fn([probe_code], dims_mm=[[120.0, 120.0, 150.0]], joints=[[]], raw_prompt_text=["Three-tier oak and brass pillar."])
+    if r and r[0] > 0.5:
+        print(f"[v6-preflight] Headless bpy + sand3d reward preflight OK (score={r[0]})", flush=True)
+        return
+
+    if sys.platform.startswith("linux") and os.geteuid() == 0:
+        print("[v6-preflight] Installing Debian X11/GL shared libraries required by headless bpy...", flush=True)
+        subprocess.run(["apt-get", "update", "-qq"], check=False)
+        subprocess.run(
+            [
+                "apt-get",
+                "install",
+                "-y",
+                "-qq",
+                "--no-install-recommends",
+                "libx11-6",
+                "libxi6",
+                "libxxf86vm1",
+                "libxfixes3",
+                "libxrender1",
+                "libgl1",
+                "libxkbcommon0",
+                "libsm6",
+                "libice6",
+                "libgomp1",
+            ],
+            check=True,
+        )
+        r2 = fn([probe_code], dims_mm=[[120.0, 120.0, 150.0]], joints=[[]], raw_prompt_text=["Three-tier oak and brass pillar."])
+        if r2 and r2[0] > 0.5:
+            print(f"[v6-preflight] Headless bpy + sand3d reward preflight OK after apt-get (score={r2[0]})", flush=True)
+            return
+    raise RuntimeError(f"Headless bpy reward preflight failed (scores={r}); aborting before loading GPU weights!")
 
 
 def main() -> int:
@@ -420,6 +577,7 @@ def main() -> int:
     ap.add_argument("--qlora", action="store_true", default=os.environ.get("QLORA") == "1")
     ap.add_argument("--sft-only", action="store_true")
     ap.add_argument("--grpo-only", action="store_true")
+    ap.add_argument("--preflight-only", action="store_true")
     ap.add_argument("--resume-lora", default="")
     ap.add_argument("--adapt-experts", action="store_true", help="Also adapt 3D MoE expert parameters (mlp.experts.gate_up_proj/down_proj) during SFT, then merge before Dr.GRPO")
     ap.add_argument("--merge-bf16", action="store_true")
@@ -429,16 +587,39 @@ def main() -> int:
     args = ap.parse_args()
 
     preset = STAGE_DEFAULTS[args.stage]
-    base_repo = args.base or preset["base"]
+    canonical_base = preset["base"]
+    base_repo = args.base or canonical_base
     out_repo = args.out or preset["out"]
     pub_repo = args.public_model or preset["public_model"]
     grpo_steps = 2 if args.smoke else (args.grpo_steps or preset["grpo_steps"])
+
+    api = HfApi()
+    try:
+        base_sha = api.model_info(canonical_base).sha
+    except Exception:
+        base_sha = "unknown"
+
+    def _fix_adapter_base_path(adapter_dir: str) -> None:
+        cfg_p = Path(adapter_dir) / "adapter_config.json"
+        if cfg_p.is_file():
+            data = json.loads(cfg_p.read_text(encoding="utf-8"))
+            if data.get("base_model_name_or_path") != canonical_base:
+                data["base_model_name_or_path"] = canonical_base
+                cfg_p.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+        rm_p = Path(adapter_dir) / "README.md"
+        rm_p.write_text(
+            f"---\nlibrary_name: peft\nlicense: apache-2.0\nbase_model: {canonical_base}\n---\n\n"
+            f"# Sand3D-KHR v6 LoRA Adapter (`{canonical_base}` @ `{base_sha[:10]}`)\n",
+            encoding="utf-8",
+        )
 
     print(
         json.dumps(
             {
                 "stage": args.stage,
                 "base": base_repo,
+                "canonical_base": canonical_base,
+                "base_sha": base_sha,
                 "data": args.data,
                 "out": out_repo,
                 "smoke": args.smoke,
@@ -453,103 +634,73 @@ def main() -> int:
         flush=True,
     )
 
+    bundle_dir = None
+    grpo_mod = None
+    if not args.sft_only or args.preflight_only:
+        bundle_dir, grpo_mod = download_reward_bundle(args.data)
+        ensure_bpy_reward_preflight(bundle_dir, grpo_mod)
+        if args.preflight_only:
+            print("[v6-preflight] PREFLIGHT-ONLY COMPLETE!", flush=True)
+            return 0
+
     tok = AutoTokenizer.from_pretrained(base_repo, trust_remote_code=True)
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
 
-    ds = load_dataset(
-        args.data,
-        data_files={
-            "s1": "data/stage1_train.jsonl",
-            "s2_train": "data/stage2_train.jsonl",
-            "s2_valid": "data/stage2_valid.jsonl",
-        },
-    )
+    s1_ds = s2_train_ds = s2_valid_ds = None
+    if not args.grpo_only:
+        ds = load_dataset(
+            args.data,
+            data_files={
+                "s1": "data/stage1_train.jsonl",
+                "s2_train": "data/stage2_train.jsonl",
+                "s2_valid": "data/stage2_valid.jsonl",
+            },
+        )
 
-    def _encode_chat(messages: list[dict[str, str]], add_generation_prompt: bool) -> list[int]:
-        try:
-            ids = tok.apply_chat_template(
-                messages,
-                tokenize=True,
-                add_generation_prompt=add_generation_prompt,
-                enable_thinking=False,
-            )
-        except TypeError:
-            ids = tok.apply_chat_template(
-                messages,
-                tokenize=True,
-                add_generation_prompt=add_generation_prompt,
-            )
-        if hasattr(ids, "input_ids"):
-            ids = ids["input_ids"]
-        elif isinstance(ids, dict) and "input_ids" in ids:
-            ids = ids["input_ids"]
-        if ids and isinstance(ids[0], list):
-            ids = ids[0]
-        return [int(x) for x in ids]
+        def _to_pretokenized(max_len: int):
+            def _fn(row: dict[str, Any]) -> dict[str, Any]:
+                m = row["messages"]
+                p_ids = encode_chat_ids(tok, m[:-1], add_generation_prompt=True)
+                full_ids = encode_chat_ids(tok, m, add_generation_prompt=False)
+                if len(full_ids) > max_len:
+                    full_ids = full_ids[:max_len]
+                plen = min(len(p_ids), len(full_ids))
+                mask = [0] * plen + [1] * (len(full_ids) - plen)
+                return {"input_ids": full_ids, "completion_mask": mask}
+            return _fn
 
-    def _to_pretokenized(max_len: int):
-        def _fn(row: dict[str, Any]) -> dict[str, Any]:
-            m = row["messages"]
-            p_ids = _encode_chat(m[:-1], add_generation_prompt=True)
-            full_ids = _encode_chat(m, add_generation_prompt=False)
-            if len(full_ids) > max_len:
-                full_ids = full_ids[:max_len]
-            plen = min(len(p_ids), len(full_ids))
-            mask = [0] * plen + [1] * (len(full_ids) - plen)
-            return {"input_ids": full_ids, "completion_mask": mask}
-        return _fn
-
-    s1_ds = ds["s1"].map(_to_pretokenized(4096), remove_columns=["messages"])
-    s2_train_ds = ds["s2_train"].map(_to_pretokenized(5120), remove_columns=["messages"])
-    s2_valid_ds = ds["s2_valid"].map(_to_pretokenized(5120), remove_columns=["messages"])
-    print(
-        json.dumps(
-            {
-                "s1_rows": len(s1_ds),
-                "s2_train_rows": len(s2_train_ds),
-                "s2_valid_rows": len(s2_valid_ds),
-                "sample_s1_len": len(s1_ds[0]["input_ids"]),
-                "sample_s1_comp_tokens": sum(s1_ds[0]["completion_mask"]),
-            }
-        ),
-        flush=True,
-    )
+        s1_ds = ds["s1"].map(_to_pretokenized(4096), remove_columns=["messages"])
+        s2_train_ds = ds["s2_train"].map(_to_pretokenized(5120), remove_columns=["messages"])
+        s2_valid_ds = ds["s2_valid"].map(_to_pretokenized(5120), remove_columns=["messages"])
+        print(
+            json.dumps(
+                {
+                    "s1_rows": len(s1_ds),
+                    "s2_train_rows": len(s2_train_ds),
+                    "s2_valid_rows": len(s2_valid_ds),
+                    "sample_s1_len": len(s1_ds[0]["input_ids"]),
+                    "sample_s1_comp_tokens": sum(s1_ds[0]["completion_mask"]),
+                }
+            ),
+            flush=True,
+        )
 
     model = load_model_and_trim_vram(base_repo, use_qlora=args.qlora)
-
-    def _make_lora_cfg(include_experts: bool) -> LoraConfig:
-        cfg_kwargs: dict[str, Any] = {
-            "r": 16 if include_experts else preset["lora_r"],
-            "lora_alpha": 32 if include_experts else preset["lora_alpha"],
-            "lora_dropout": 0.05,
-            "bias": "none",
-            "task_type": "CAUSAL_LM",
-            "target_modules": [
-                "q_proj",
-                "k_proj",
-                "v_proj",
-                "o_proj",
-                "in_proj_qkv",
-                "in_proj_z",
-                "out_proj",
-                "gate_proj",
-                "up_proj",
-                "down_proj",
-            ],
-            "exclude_modules": r".*(visual|vision_tower|mtp|indexer|hyper_connection|\bgate\b|shared_expert_gate).*",
-        }
-        if include_experts and args.stage == "b":
-            cfg_kwargs["target_parameters"] = [
-                "mlp.experts.gate_up_proj",
-                "mlp.experts.down_proj",
-            ]
-        return LoraConfig(**cfg_kwargs)
+    model.config._name_or_path = canonical_base
+    if hasattr(model, "name_or_path"):
+        try:
+            model.name_or_path = canonical_base
+        except Exception:
+            pass
 
     if args.resume_lora:
-        model = PeftModel.from_pretrained(model, args.resume_lora, is_trainable=True)
+        need_merge_before_grpo = bool(args.adapt_experts and args.stage == "b" and args.grpo_only and not args.qlora)
+        model = PeftModel.from_pretrained(model, args.resume_lora, is_trainable=not need_merge_before_grpo)
     else:
-        model = get_peft_model(model, _make_lora_cfg(include_experts=args.adapt_experts and not args.grpo_only))
+        model = get_peft_model(
+            model, build_lora_config(stage=args.stage, include_experts=args.adapt_experts and not args.grpo_only)
+        )
     model.print_trainable_parameters()
 
     api = HfApi()
@@ -569,7 +720,7 @@ def main() -> int:
             warmup_steps=2 if args.smoke else 20,
             optim="paged_adamw_8bit",
             bf16=True,
-            gradient_checkpointing=True,
+            activation_checkpointing=True,
             logging_steps=2 if args.smoke else 15,
             eval_strategy="no",
             save_strategy="no",
@@ -578,8 +729,15 @@ def main() -> int:
         )
         s1_trainer = SFTTrainer(model=model, args=s1_cfg, train_dataset=s1_ds, processing_class=tok)
         s1_trainer.train()
+        model = s1_trainer.model
+        del s1_trainer
+        gc.collect()
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
 
         print("[v6] === STAGE 2: Multi-Teacher CubicWave + Metropolis KHR + Repair ===", flush=True)
+        if not args.smoke:
+            api.create_repo(out_repo + "-sft-lora", private=True, exist_ok=True)
         s2_cfg = SFTConfig(
             output_dir="/tmp/v6_stage2",
             max_length=5120,
@@ -592,16 +750,20 @@ def main() -> int:
             warmup_steps=2 if args.smoke else 25,
             optim="paged_adamw_8bit",
             bf16=True,
-            gradient_checkpointing=True,
+            activation_checkpointing=True,
             logging_steps=2 if args.smoke else 15,
             eval_strategy="steps",
-            eval_steps=4 if args.smoke else 50,
+            eval_steps=4 if args.smoke else 200,
             save_strategy="steps",
-            save_steps=4 if args.smoke else 50,
+            save_steps=4 if args.smoke else 200,
             save_total_limit=2,
             load_best_model_at_end=not args.smoke,
             metric_for_best_model="eval_loss",
             greater_is_better=False,
+            push_to_hub=not args.smoke,
+            hub_model_id=(out_repo + "-sft-lora") if not args.smoke else None,
+            hub_strategy="every_save",
+            hub_private_repo=True,
             report_to="none",
             completion_only_loss=True,
         )
@@ -615,17 +777,22 @@ def main() -> int:
         s2_trainer.train()
         metrics = s2_trainer.evaluate()
         model = s2_trainer.model
+        del s2_trainer
+        gc.collect()
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
         print("[v6] SFT eval metrics:", json.dumps(metrics), flush=True)
 
         if not args.smoke:
             Path("/tmp/v6_sft_lora").mkdir(parents=True, exist_ok=True)
             model.save_pretrained("/tmp/v6_sft_lora")
+            _fix_adapter_base_path("/tmp/v6_sft_lora")
             tok.save_pretrained("/tmp/v6_sft_lora")
             api.create_repo(out_repo + "-sft-lora", private=True, exist_ok=True)
             api.upload_folder(
                 repo_id=out_repo + "-sft-lora",
                 folder_path="/tmp/v6_sft_lora",
-                commit_message=f"v6 SFT LoRA on {base_repo} (eval_loss={metrics.get('eval_loss', 0.0):.4f})",
+                commit_message=f"v6 SFT LoRA on {canonical_base}@{base_sha[:10]} (eval_loss={metrics.get('eval_loss', 0.0):.4f})",
             )
             print("[v6] PUSHED SFT LORA CHECKPOINT:", out_repo + "-sft-lora", flush=True)
 
@@ -633,70 +800,65 @@ def main() -> int:
         # Per HF PEFT MoE docs: unmerged 3D `target_parameters` LoRA materializes all 256 experts on
         # autoregressive decode. Merging the SFT expert adapters into BF16 before attaching a lightweight
         # RLVR LoRA keeps full 256-expert SFT adaptation with zero decode slowdown during Dr.GRPO!
-        if args.adapt_experts and args.stage == "b" and not args.grpo_only and not args.qlora:
+        if args.adapt_experts and args.stage == "b" and (not args.grpo_only or bool(args.resume_lora)) and not args.qlora:
             print("[v6] Merging 256-expert SFT LoRA into BF16 base before Stage-3 Dr.GRPO rollouts...", flush=True)
             model = model.merge_and_unload()
             gc.collect()
             if torch.cuda.is_available():
                 torch.cuda.empty_cache()
-            model = get_peft_model(model, _make_lora_cfg(include_experts=False))
+            model = get_peft_model(model, build_lora_config(stage=args.stage, include_experts=False))
             model.print_trainable_parameters()
 
         print("[v6] === STAGE 3: Anti-Reward-Hacking Dr.GRPO RLVR (Headless bpy + sand3d 1.7.0) ===", flush=True)
-        bundle_dir, grpo_mod = download_reward_bundle(args.data)
+        if bundle_dir is None:
+            bundle_dir, grpo_mod = download_reward_bundle(args.data)
+            ensure_bpy_reward_preflight(bundle_dir, grpo_mod)
         grpo_raw = load_dataset(args.data, data_files={"grpo": "data/grpo_prompts_v6.jsonl"})["grpo"]
         if args.smoke:
             grpo_raw = grpo_raw.select(range(min(8, len(grpo_raw))))
 
-        def format_grpo_row(r: dict[str, Any]) -> dict[str, Any]:
-            dims = r.get("dims_mm")
-            joints = r.get("joints") or []
-            tb = r.get("tri_budget")
-            lines = [f"Piece ID: `{r['id']}`"]
-            if dims:
-                lines.append(f"Target sorted bounding box (mm): {[round(float(x), 1) for x in dims]}")
-            if joints:
-                lines.append(f"Required `s3d.joint` names: {joints}")
-            if tb:
-                lines.append(f"Triangle budget: <= {int(tb)} triangles")
-            lines.append(f"Specification: {r['prompt']}")
-            u_txt = "\n".join(lines)
-            msgs = [
-                {"role": "system", "content": LORA_SFT_SYSTEM},
-                {"role": "user", "content": u_txt},
-            ]
-            try:
-                p_str = tok.apply_chat_template(
-                    msgs, tokenize=False, add_generation_prompt=True, enable_thinking=False
-                )
-            except TypeError:
-                p_str = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
-            return {
-                "prompt": p_str,
-                "raw_prompt_text": r["prompt"],
-            }
-
-        grpo_ds = grpo_raw.map(format_grpo_row)
+        grpo_ds = grpo_raw.map(lambda r: format_grpo_example(tok, r))
         reward_fn = make_rlvr_reward_fn(bundle_dir, grpo_mod)
+
+        # Re-enable KV cache for autoregressive Dr.GRPO rollout generation!
+        # TRL's `_unwrap_model_for_generation` toggles activation_checkpointing off during `.generate()`,
+        # and does NOT flip `model.config.use_cache` back to True if it was set to False for SFT.
+        model.config.use_cache = True
+        if hasattr(model, "generation_config") and model.generation_config is not None:
+            model.generation_config.use_cache = True
+
+        if not args.smoke:
+            api.create_repo(out_repo + "-lora", private=True, exist_ok=True)
 
         grpo_cfg = GRPOConfig(
             output_dir="/tmp/v6_grpo",
             loss_type="dr_grpo",
+            scale_rewards="none",
+            mask_truncated_completions=True,
             max_steps=grpo_steps,
             per_device_train_batch_size=1,
             gradient_accumulation_steps=4,
             num_generations=4,
-            max_completion_length=1536 if args.smoke else 2560,
+            max_completion_length=1536,
+            temperature=0.7,
+            top_p=0.80,
+            top_k=20,
+            repetition_penalty=1.05,
+            generation_kwargs={"use_cache": True},
             learning_rate=preset["grpo_lr"],
             lr_scheduler_type="cosine",
             warmup_steps=1 if args.smoke else 8,
             beta=0.02,
             optim="paged_adamw_8bit",
             bf16=True,
-            gradient_checkpointing=True,
+            activation_checkpointing=True,
             logging_steps=1 if args.smoke else 5,
             save_strategy="no" if args.smoke else "steps",
             save_steps=25,
+            push_to_hub=not args.smoke,
+            hub_model_id=(out_repo + "-lora") if not args.smoke else None,
+            hub_strategy="every_save",
+            hub_private_repo=True,
             report_to="none",
         )
         grpo_trainer = GRPOTrainer(
@@ -720,12 +882,13 @@ def main() -> int:
     # Push final v6 LoRA (SFT + Dr.GRPO)
     Path("/tmp/v6_final_lora").mkdir(parents=True, exist_ok=True)
     model.save_pretrained("/tmp/v6_final_lora")
+    _fix_adapter_base_path("/tmp/v6_final_lora")
     tok.save_pretrained("/tmp/v6_final_lora")
     api.create_repo(out_repo + "-lora", private=True, exist_ok=True)
     api.upload_folder(
         repo_id=out_repo + "-lora",
         folder_path="/tmp/v6_final_lora",
-        commit_message=f"v6 Final SFT + Dr.GRPO LoRA on {base_repo}",
+        commit_message=f"v6 Final SFT + Dr.GRPO LoRA on {canonical_base}@{base_sha[:10]}",
     )
     print("[v6] PUSHED FINAL LORA:", out_repo + "-lora", flush=True)
 
@@ -738,10 +901,10 @@ def main() -> int:
         tok.save_pretrained("/tmp/v6_merged")
 
         card = (
-            f"---\nlibrary_name: transformers\nlicense: apache-2.0\nbase_model: {base_repo}\n"
+            f"---\nlibrary_name: transformers\nlicense: apache-2.0\nbase_model: {canonical_base}\n"
             "tags:\n  - sand3d\n  - cad\n  - gltf\n  - khronos\n  - dr-grpo\n---\n\n"
             f"# {pub_repo.split('/')[-1]} (v6 SFT + Dr.GRPO)\n\n"
-            f"Multi-teacher compiler-verified 2-stage LoRA + 5-stage anti-reward-hacking `Dr.GRPO` fine-tune of `{base_repo}` "
+            f"Multi-teacher compiler-verified 2-stage LoRA + 5-stage anti-reward-hacking `Dr.GRPO` fine-tune of `{canonical_base}` "
             "for deterministic `sand3d` 1.7.0 procedural CAD -> Khronos-valid KHR physics `.glb` generation.\n\n"
             f"## Affirmative System Prompt\n```text\n{LORA_SFT_SYSTEM}\n```\n"
         )

@@ -747,9 +747,37 @@ def build_stage2(benchmark_ids: set[str]) -> tuple[list[dict], list[dict], list[
             }
         )
 
-    all_s2 = cw_candidates + hf_candidates
+    # 3. Collect ALL verified game-world mashup programs in out_sand3d_mashup/**/*.py
+    mashup_candidates: list[dict] = []
+    mashup_root = ROOT / "out_sand3d_mashup"
+    if mashup_root.is_dir():
+        for py_p in sorted(mashup_root.rglob("*.py")):
+            vid = py_p.stem
+            if vid in benchmark_ids or vid in seen_ids or vid in VISUAL_DUD_IDS or vid.startswith("_"):
+                continue
+            code = strip_main(py_p.read_text(encoding="utf-8", errors="replace"))
+            if not is_valid_python(code) or "def build(" not in code or len(code) > 16000:
+                continue
+            seen_ids.add(vid)
+            mq = master_q_by_id.get(vid) or {}
+            desc = mq.get("prompt") or m3d.extract_docstring(code) or vid.replace("_", " ")
+            sub_dir = py_p.parent.name
+            mashup_candidates.append(
+                {
+                    "id": vid,
+                    "source": f"mashup_{sub_dir}",
+                    "family": vid.split("_")[0],
+                    "description": sanitize_positive_prose(desc),
+                    "dims_mm": mq.get("dims_mm"),
+                    "joints": mq.get("joints") or [],
+                    "tri_budget": mq.get("tri_budget"),
+                    "code": code,
+                }
+            )
+
+    all_s2 = cw_candidates + hf_candidates + mashup_candidates
     print(
-        f"[v6] Verifying {len(all_s2)} Stage-2 programs ({len(cw_candidates)} AST-inlined CubicWave [skipped_long={skipped_too_long}] + {len(hf_candidates)} verified Metropolis out_sand3d_hf)...",
+        f"[v6] Verifying {len(all_s2)} Stage-2 programs ({len(cw_candidates)} AST-inlined CubicWave [skipped_long={skipped_too_long}] + {len(hf_candidates)} verified Metropolis out_sand3d_hf + {len(mashup_candidates)} out_sand3d_mashup)...",
         flush=True,
     )
     verdicts = parallel_verify(all_s2, mode="stage2", workers=8, chunk_size=40)
@@ -967,12 +995,24 @@ def build_five_audit_samples(s1_recs: list[dict], s2_recs: list[dict]) -> list[d
 
 def main() -> int:
     t0 = time.monotonic()
+    reuse_s1 = "--reuse-stage1" in sys.argv
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     bench_items = json.loads(BENCHMARK_50_PATH.read_text(encoding="utf-8")) if BENCHMARK_50_PATH.exists() else []
     benchmark_ids = {it["id"] for it in bench_items}
     print(f"[v6] Strictly holding out {len(benchmark_ids)} benchmark IDs from Stage 2. Zero synthetic archetypes!", flush=True)
 
-    s1_tr, s1_va, s1_grpo, s1_stats, s1_recs = build_stage1()
+    if reuse_s1 and (OUT_DIR / "stage1_train.jsonl").is_file() and (OUT_DIR / "stage1_valid.jsonl").is_file() and (OUT_DIR / "receipt.json").is_file():
+        print("[v6] Reusing verified Stage-1 files from disk (--reuse-stage1)...", flush=True)
+        s1_tr = [json.loads(ln) for ln in (OUT_DIR / "stage1_train.jsonl").read_text(encoding="utf-8").splitlines() if ln.strip()]
+        s1_va = [json.loads(ln) for ln in (OUT_DIR / "stage1_valid.jsonl").read_text(encoding="utf-8").splitlines() if ln.strip()]
+        prev_rec = json.loads((OUT_DIR / "receipt.json").read_text(encoding="utf-8"))
+        prev_s1_n = int(prev_rec.get("grpo_prompts_stage1", 400))
+        prev_grpo = [json.loads(ln) for ln in (OUT_DIR / "grpo_prompts_v6.jsonl").read_text(encoding="utf-8").splitlines() if ln.strip()]
+        s1_grpo = prev_grpo[-prev_s1_n:] if prev_s1_n > 0 else []
+        s1_stats = {k: v for k, v in prev_rec.items() if k.startswith("stage1_") or k in ("pulled_by_repo", "nature_ground_tagged_candidates")}
+        s1_recs = []
+    else:
+        s1_tr, s1_va, s1_grpo, s1_stats, s1_recs = build_stage1()
     s2_tr, s2_va, s2_te, s2_grpo, s2_stats, s2_recs = build_stage2(benchmark_ids)
 
     for split_name, rlist in (
