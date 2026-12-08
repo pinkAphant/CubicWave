@@ -1,0 +1,25 @@
+{
+  "id": "xmas_santa_mailbox_northpole",
+  "prompt": "Metric 420x420x1180 mm North Pole Express red cast-iron letters-to-Santa mailbox seated at z=0: flared `painted_metal` (#b82525) pedestal post, arched hood mailbox with `brass` (#d4a843) hinged mail flap, and `snow` (#faf7f2) frosted cap. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      420.0,
+      424.0,
+      1180.0
+    ],
+    "world_xyz_mm": [
+      420.0,
+      1180.0,
+      424.0
+    ],
+    "tris": 156,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_santa_mailbox_northpole.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,268 @@
+[
+  {
+    "id": "fire_escape_drop_ladder_3m",
+    "category": "c12_stairs",
+    "placement_class": "metric",
+    "room_roles": [
+      "exterior",
+      "alley",
+      "street"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      850,
+      520,
+      3200
+    ],
+    "joints": [
+      "fire_ladder_drop"
+    ],
+    "tri_budget": 1240,
+    "tier": "hero-gemini",
+    "prompt": "Metric 850x520x3200 mm lower-storey counterweighted sliding dark `steel` (#2b3036) fire-escape drop ladder seated at z=0: fixed wall-mounted twin vertical steel guide channels with cast `steel` (#454c54) counterweight block, and a sliding 520 mm wide 11-rung `steel` escape ladder moving vertically inside the guides via `s3d.joint('fire_ladder_drop', ladder_leaf, kind='prismatic', axis='Z', range=(-1600, 0))`."
+  },
+  {
+    "id": "stair_attic_pulldown_1400",
+    "category": "c12_stairs",
+    "placement_class": "metric",
+    "room_roles": [
+      "hallway",
+      "attic",
+      "garage"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      760,
+      1400,
+      3000
+    ],
+    "joints": [
+      "attic_ladder_hinge"
+    ],
+    "tri_budget": 1620,
+    "tier": "hero-gemini",
+    "prompt": "Metric 760x1400x3000 mm residential pull-down ceiling attic staircase seated in deployed posture (floor base at z=0, ceiling frame at z=2800..3000 mm): framed `birch` (#f3f0e8) ceiling rough-opening box with pull-cord ring, and a pivoted `pine` (#c89c64) ladder assembly (11 individual slotted treads, twin `steel` scissor-arm braces) hinged to the ceiling frame via `s3d.joint('attic_ladder_hinge', ladder_group, kind='revolute', axis='X', range=(0, 72))`."
+  },
+  {
+    "id": "container_20ft_living_shack",
+    "category": "fences_containers_smashables",
+    "placement_class": "c12-hybrid",
+    "room_roles": [
+      "rural",
+      "industrial",
+      "lot",
+      "camp"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6058,
+      2680,
+      3120
+    ],
+    "joints": [
+      "entry_door_hinge",
+      "shutter_hinge"
+    ],
+    "tri_budget": 2650,
+    "tier": "hero-gemini",
+    "prompt": "Survivalist off-grid 20ft shipping-container shack at z=0 (6058x2680x3120mm) in faded olive painted_metal. Hollow walk-in interior lined with pine floor planks and a rear sleeping bunk ledge; cut a real 920x2040 side doorway on +Y with hinged heavy steel door & timber threshold step (joint entry_door_hinge, revolute axis Z, range 0..115 deg), plus a real 1100x820 cut side window opening with glass pane and upward-hinged corrugated steel storm shutter (joint shutter_hinge, revolute axis X, range 0..105 deg). Roof holds a vertical cast-steel stove chimney stack capped at z=3120. Materials: painted_metal, steel, pine, glass."
+  },
+  {
+    "id": "container_20ft_stacked_pair_bridge",
+    "category": "fences_containers_smashables",
+    "placement_class": "c12-hybrid",
+    "room_roles": [
+      "industrial",
+      "harbor",
+      "lot"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      7200,
+      3600,
+      5220
+    ],
+    "joints": [
+      "lower_door_left_hinge",
+      "lower_door_right_hinge"
+    ],
+    "tri_budget": 3850,
+    "tier": "hero-gemini",
+    "prompt": "Industrial stacked-container compound outpost at z=0 (7200x3600x5220mm): a lower rust-orange 20ft container (z=0..2591) with full walk-in hollow bay and real hinged double rear cargo doors (joints lower_door_left_hinge 0..250 deg and lower_door_right_hinge -250..0 deg, revolute axis Z) supporting a second offset blue 20ft container rotated 15 deg across the roof (z=2591..5182) with open-cut side balcony archway, exterior bolted steel safety railings, and a straight steel caged access ladder climbing the side from z=0 to the upper deck. Materials: painted_metal, steel, oak."
+  },
+  {
+    "id": "container_40ft_green",
+    "category": "fences_containers_smashables",
+    "placement_class": "c12-hybrid",
+    "room_roles": [
+      "industrial",
+      "harbor",
+      "lot"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      12192,
+      2438,
+      2896
+    ],
+    "joints": [
+      "door_left_hinge",
+      "door_right_hinge"
+    ],
+    "tri_budget": 2950,
+    "tier": "hero-gemini",
+    "prompt": "Full 40ft high-cube dark-green ISO shipping container at z=0 (12192x2438x2896mm) with walk-in hollow cargo bay and REAL hinged rear doors. Eight ISO corner castings, heavy steel base chassis with gooseneck tunnel recess, continuous oak plank interior deck, deeply ribbed green painted_metal corrugated side/front/roof panels enclosing a 11960x2260x2620 interior cavity, and twin tall hinged rear steel cargo doors with four brushed_steel cam locking rods mounted via joints door_left_hinge (revolute axis Z, range 0..250 deg) and door_right_hinge (revolute axis Z, range -250..0 deg). Materials: painted_metal, steel, brushed_steel, oak, rubber."
+  },
+  {
+    "id": "container_40ft_rusted_tunnel",
+    "category": "fences_containers_smashables",
+    "placement_class": "c12-hybrid",
+    "room_roles": [
+      "industrial",
+      "lot",
+      "harbor",
+      "rural"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      12192,
+      2438,
+      2591
+    ],
+    "joints": [
+      "front_door_left_hinge",
+      "front_door_right_hinge",
+      "rear_door_left_hinge",
+      "rear_door_right_hinge"
+    ],
+    "tri_budget": 3200,
+    "tier": "hero-gemini",
+    "prompt": "Rusted 40ft double-end pass-through tunnel shipping container at z=0 (12192x2438x2591mm) usable as a drive-through or walk-through compound tunnel. Corrugated weathered ochre-rust painted_metal side walls, roof, and oak plank deck floor open at BOTH -X and +X ends; each end has twin real hinged corrugated cargo doors with cam bars: front_door_left_hinge (0..250 deg), front_door_right_hinge (-250..0 deg), rear_door_left_hinge (0..250 deg), and rear_door_right_hinge (-250..0 deg), all revolute axis Z. Materials: painted_metal, steel, brushed_steel, oak."
+  },
+  {
+    "id": "mon_clock_tower_square",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "town_square",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6000,
+      6000,
+      14800
+    ],
+    "joints": [
+      "maintenance_door_hinge",
+      "bell_swing"
+    ],
+    "tri_budget": 5600,
+    "tier": "hero-gemini",
+    "prompt": "Hero town-square civic clock tower on a 6000x6000mm C12 plinth (h=14800mm, z=0). Base storey (z=0..3600): four corner concrete piers (1200x1200) framing vaulted walk-through archways on +X/-X/+Y and a recessed stair-core closet on -Y with a real open doorway (1000x2200) and hinged oak maintenance door (joint maintenance_door_hinge, revolute axis Z, range 0..105 deg). Mid shaft (z=3600..9600): chamfered 4200x4200 concrete masonry shaft with vertical corner pilasters and recessed louver vents. Clock drum (z=9600..12000): four recessed 1600mm glowing light dial faces framed by brass bezels with dark painted_metal hour/minute hands and 12 tick blocks. Open belfry (z=12000..13400): four corner pillars holding a swinging brass bell (joint bell_swing, revolute axis X, range -35..35 deg) under a copper-patina pyramid spire capped at z=14800. Materials: concrete, marble, oak, brass, copper, painted_metal, light."
+  },
+  {
+    "id": "mon_eiffel_spoof_lattice_tower",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6000,
+      6000,
+      18000
+    ],
+    "joints": [],
+    "tri_budget": 5400,
+    "tier": "hero-gemini",
+    "prompt": "Playful faceted Eiffel Tower spoof landmark ('Eyeful Civic Lattice Tower') centered on a 6000x6000mm C12 pad at z=0 (h=18000mm). Four splayed angled steel lattice legs rooted on chamfered concrete plinths at (+-2400, +-2400, z=0..600) rising and converging to the first observation gallery deck at z=4800 (4200x4200 with steel perimeter railings and 4 semicircular faceted steel decorative arches spanning between legs beneath z=4400). Tapered cross-braced X-truss mid-shaft rises z=4800..10200 to a second square gallery deck (2400x2400 with safety rails), then a steep four-chord steel lattice needle narrows z=10200..16400 to an upper lantern cage (1100x1100, glowing amber light core) and chrome antenna mast to z=18000. Honest chunky steel beams >=60mm thick. Materials: concrete, steel, painted_metal, chrome, light."
+  },
+  {
+    "id": "mon_fountain_tiered_plaza",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6000,
+      6000,
+      3400
+    ],
+    "joints": [],
+    "tri_budget": 3800,
+    "tier": "hero-gemini",
+    "prompt": "Grand 3-tier civic plaza fountain centered on a 6000x6000mm C12 footprint at z=0. Build a 12-facet concrete stepped outer curb ring (d=5600, h=480, inner basin recessed with s3d.cut to z=160) filled with a turquoise water disc (z=160..410). Rise a fluted 12-facet marble central pedestal (d=900, z=160..1400) supporting three stacked scalloped marble catch bowls (d=2800 at z=1200, d=1800 at z=2050, d=960 at z=2750) each holding a shallow water disc and linked by tapered translucent water-sheet cones, topped by a brass finial spire reaching z=3400; use facets(12) with all parts solidly seated. Materials: concrete, marble, water, brass."
+  },
+  {
+    "id": "mon_gazebo_bandstand_oct",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "town_square",
+      "park",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6000,
+      6000,
+      4600
+    ],
+    "joints": [],
+    "tri_budget": 3400,
+    "tier": "hero-gemini",
+    "prompt": "Octagonal town-square bandstand gazebo centered on a 6000x6000mm C12 pad at z=0 (h=4600mm). Use facets(8) for a raised concrete foundation skirt (d=5400, z=0..650) capped by a 100mm birch stage deck (z=650..750) with a 1800mm-wide three-step front staircase on +Y leading down to z=0. Place 8 chamfered birch corner posts (140x140, z=750..3150) joined on 7 sides by birch balusters and top/bottom handrails (z=750..1700), leaving the +Y stair side open. Top with an 8-facet ring beam fascia (z=3150..3400), flared 8-facet painted_metal green pagoda roof cone (d=6000, z=3400..4450), and copper cupola finial to z=4600. Materials: concrete, birch, oak, painted_metal, copper."
+  },
+  {
+    "id": "mon_liberty_spoof_coffee_torch",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "park",
+      "street"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6000,
+      6000,
+      11400
+    ],
+    "joints": [
+      "pedestal_door_hinge"
+    ],
+    "tri_budget": 5200,
+    "tier": "hero-gemini",
+    "prompt": "Funny playful folk-icon Statue of Liberty spoof ('Lady Caffeine / Liberty of the Diner') on a 6000x6000mm C12 star-fort plinth at z=0 (total h=11400mm). Base (z=0..4200): stepped 8-facet concrete star-shaped pedestal (d=5600..3200) hollowed with an entry vestibule on +Y and a real hinged bronze-trimmed steel access door (joint pedestal_door_hinge, revolute axis Z, range 0..105 deg). Colossal blunt-faceted oxidized verdigris copper figure (z=4200..9800): pleated angular robe loft, draped sash shoulder wedge, left arm cradling a chunky marble rulebook tablet etched with bold raised block bars, right arm raised high holding an oversized brass diner coffee-mug torch overflowing with a faceted glowing amber light flame/steam cone reaching z=11400; faceted head wearing a 7-spike sunburst copper crown. Materials: concrete, marble, copper, brass, steel, light."
+  },
+  {
+    "id": "mon_liberty_spoof_roadside_mini",
+    "category": "monuments",
+    "placement_class": "metric",
+    "room_roles": [
+      "street",
+      "rural",
+      "yard",
+      "lot"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1600,
+      1600,
+      4200
+    ],
+    "joints": [],
+    "tri_budget": 1950,
+    "tier": "hero-gemini",
+    "prompt": "Cheeky roadside auto-lot miniature Liberty spoof statue at z=0 (1600x1600x4200mm): glossy_plastic verdigris-green faceted robed figure mounted on a painted concrete drum plinth (d=1400, h=1100), wearing a 7-ray crown, cradling an oversized chrome mechanic wrench under the left arm and hoisting a glowing red-and-amber beacon torch cone in the right hand to z=4200. Bold low-facet arcade-sim silhouette. Materials: concrete, glossy_plastic, chrome, brass, light."
+  }
+]

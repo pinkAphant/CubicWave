@@ -1,0 +1,25 @@
+{
+  "id": "xmas_hot_chocolate_bomb_box",
+  "prompt": "Metric 210x140x85 mm windowed gift box of 6 chocolate cocoa bombs seated at z=0: `fabric` (#b82525) box with `glass` (#e6f4f8) display cutout showing 6 `oak` (#4a2c1a) chocolate spheres drizzled with `snow` (#faf7f2) icing. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      85.0,
+      140.0,
+      210.0
+    ],
+    "world_xyz_mm": [
+      210.0,
+      85.0,
+      140.0
+    ],
+    "tris": 420,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_hot_chocolate_bomb_box.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

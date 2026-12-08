@@ -1,0 +1,25 @@
+{
+  "id": "val_neon_heart_wall_sign",
+  "prompt": "Metric 380x35x360 mm glowing hot-pink double-heart LED neon wall sign seated at z=0: clear `glass` (#181a1e) acrylic backing plate mounted with twin nested `light` (#ec4899) and `light` (#ef4444) neon heart tubes. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      35.0,
+      360.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      380.0,
+      360.0,
+      35.0
+    ],
+    "tris": 284,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\val_neon_heart_wall_sign.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

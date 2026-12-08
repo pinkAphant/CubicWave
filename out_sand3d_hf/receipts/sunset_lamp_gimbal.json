@@ -1,0 +1,25 @@
+{
+  "id": "sunset_lamp_gimbal",
+  "prompt": "118x118x265 mm sunset-projection desk lamp (`s3d.facets(20)`) with `painted_metal` (#26282E) weighted disc foot, straight stem, U-gimbal yoke, and `light` (#FF6B24) convex glass lens head. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      118.0,
+      118.0,
+      265.0
+    ],
+    "world_xyz_mm": [
+      118.0,
+      265.0,
+      118.0
+    ],
+    "tris": 300,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sunset_lamp_gimbal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

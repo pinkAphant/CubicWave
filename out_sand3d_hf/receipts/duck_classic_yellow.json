@@ -1,0 +1,25 @@
+{
+  "id": "duck_classic_yellow",
+  "prompt": "92x108x96 mm classic yellow `rubber` (#F5D028) bath ducky (`s3d.facets(18)`) with plump oval body, upturned tail tuft, round head, and flat orange `rubber` (#F07822) bill. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      92.0,
+      96.0,
+      108.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      96.0,
+      108.0
+    ],
+    "tris": 168,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\duck_classic_yellow.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

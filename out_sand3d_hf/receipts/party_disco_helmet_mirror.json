@@ -1,0 +1,25 @@
+{
+  "id": "party_disco_helmet_mirror",
+  "prompt": "Metric 240x260x250 mm mirror-tiled retro disco ball motorcycle helmet seated at z=0: full-face `chrome` (#e2e8f0) faceted mirror-tile helmet shell with retracted `glass` (#181a1e) smoked visor on a `oak` (#5c3a21) display stand. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      241.27,
+      250.0,
+      259.63
+    ],
+    "world_xyz_mm": [
+      241.27,
+      250.0,
+      259.63
+    ],
+    "tris": 204,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_disco_helmet_mirror.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

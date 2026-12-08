@@ -1,0 +1,254 @@
+[
+  {
+    "id": "bodega_produce_wet_rack",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "supermarket",
+      "bodega"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      860,
+      2050
+    ],
+    "joints": [],
+    "tri_budget": 1480,
+    "tier": "7b-auto",
+    "prompt": "Wall-backed refrigerated leafy-greens produce wet rack seated at z=0 (1800x860x2050 mm): explicitly open-front green painted_metal (#2E593F) base carcass with brushed_steel trim rail, 3 angled slatted plastic (#24282C) display decks filled with chunky green leaf (#3D8B40, #68B048) lettuce, broccoli, and herb clusters, topped by an angled overhanging mirror-glass (#C8DCE4) reflection canopy and warm light (#FFF4DC) mist bar."
+  },
+  {
+    "id": "bodega_shopping_cart_corral",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "supermarket",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      660,
+      1780,
+      980
+    ],
+    "joints": [],
+    "tri_budget": 1950,
+    "tier": "7b-auto",
+    "prompt": "Nested row of 4 interlocked supermarket shopping carts parked between tubular steel corral rails at z=0 (660x1780x980 mm): twin bolted yellow painted_metal (#E8B422) bumper rails flanking 4 simplified nested chrome (#CDD4DA) tapered cart baskets staggered by 240 mm along Y, each with red plastic (#D6342C) push handles and dark rubber (#1D1F22) wheel rows."
+  },
+  {
+    "id": "bodega_stock_uboat_cart",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "supermarket",
+      "bodega",
+      "stockroom",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      460,
+      1520,
+      1480
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "7b-auto",
+    "prompt": "Narrow steel supermarket U-boat stockroom flatbed cart seated at z=0 (460x1520x1480 mm): dark brushed_steel (#7A828A) low deck plate (460x1440x40 mm at z=160..200) supported on 6 black rubber (#1D1F22) wheels (2 larger center rigid wheels d=160, 4 corner casters d=110, facets(10)), with tall tubular chrome (#C8D0D8) U-frame push handles rising at both narrow ends to z=1480 and 3 stacked tan pine/box freight cartons."
+  },
+  {
+    "id": "bodega_tobacco_overhead_rack",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1200,
+      320,
+      1100
+    ],
+    "joints": [
+      "tobacco_cover_l",
+      "tobacco_cover_r"
+    ],
+    "tri_budget": 1180,
+    "tier": "7b-auto",
+    "prompt": "Behind-counter wall-mounted bodega tobacco and carton pusher rack (1200x320x1100 mm): matte-black painted_metal (#24262A) wall cabinet with 5 shallow shelves packed with brightly colored rectangular plastic pack-column blocks (#D93829, #2E86AB, #2E7D32, #D4A017, #ECEAE0), closed at the front by twin frosted-glass (#DCE6EC, opacity=0.45) security doors with chrome handles hinged via s3d.joint('tobacco_cover_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('tobacco_cover_r', ..., kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "bodega_wet_floor_cone",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "diner",
+      "laundromat",
+      "lobby",
+      "clinic",
+      "hallway"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      310,
+      340,
+      630
+    ],
+    "joints": [],
+    "tri_budget": 320,
+    "tier": "7b-auto",
+    "prompt": "Folded-open safety-yellow wet-floor caution A-frame sign seated at z=0 (310x340x630 mm, dynamic prop ~1.4 kg): two opposing tilted 14 mm-thick glossy_plastic (#F2C418) trapezoidal sign boards meeting at a top carry-handle cutout ridge with dark painted_metal (#1F2226) triangular caution-icon relief plaques on both faces."
+  },
+  {
+    "id": "c12_cobble_road_intersect_y120_6x6",
+    "category": "c12_cobblestone_roads",
+    "placement_class": "c12",
+    "room_roles": [
+      "street",
+      "town_square",
+      "exterior"
+    ],
+    "mount_surface": "road",
+    "dims_mm": [
+      6000,
+      6000,
+      100
+    ],
+    "joints": [],
+    "tri_budget": 1560,
+    "tier": "hero-gemini",
+    "prompt": "C12 6000x6000x100 mm exact 120-degree Y-fork cobble intersection seated at z=0 (three equal carriageway exits aligned at C12 yaws 0, 4, and 8): `concrete` (#585754) base bed topped by radial cobble arms (`rock` #706d67) meeting around a centered 2000 mm 12-sided `rock` (#8c877f) circular compass inlay."
+  },
+  {
+    "id": "c12_cobble_sidewalk_corner_30_3x3",
+    "category": "c12_cobblestone_roads",
+    "placement_class": "c12",
+    "room_roles": [
+      "street",
+      "exterior"
+    ],
+    "mount_surface": "road",
+    "dims_mm": [
+      3000,
+      3000,
+      150
+    ],
+    "joints": [],
+    "tri_budget": 940,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x150 mm exact 30-degree mitered cobble sidewalk corner seated at z=0: 150 mm tall `rock` (#7b7770) paver deck with a 500 mm chamfered granite `rock` (#928e86) curb turning cleanly 30 degrees to mate with `c12_cobble_road_bend_30_6x6`."
+  },
+  {
+    "id": "c12_breezeway_enclosed_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "porch",
+      "entry",
+      "garage",
+      "hallway"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      3750
+    ],
+    "joints": [
+      "breezeway_door_hinge"
+    ],
+    "tri_budget": 2050,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x3750 mm enclosed glazed mudroom breezeway module seated at z=0: 200 mm `ceramic` (#7d8287) tiled slab, open ±X ends to snap between house and garage, +Y wall featuring a wide 1800x1400 mm fixed `glass` (#9ed0ec) garden picture window over `pine` (#d7d0c1) knee wall, -Y wall featuring a clear 920x2100 mm entry with a real hinged half-lite `birch`/`glass` exterior door (`s3d.joint('breezeway_door_hinge', door_leaf, kind='revolute', axis='Z', range=(0, 100))`), and 6:12 `painted_metal` (#373e45) gabled roof."
+  },
+  {
+    "id": "c12_dormer_shed_double_3000",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "roof",
+      "attic",
+      "exterior",
+      "bedroom"
+    ],
+    "mount_surface": "roof",
+    "dims_mm": [
+      3000,
+      2200,
+      1750
+    ],
+    "joints": [
+      "dormer_win_l_slide",
+      "dormer_win_r_slide"
+    ],
+    "tri_budget": 1920,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x2200x1750 mm full-bay contemporary shed-roof attic dormer seated at z=0: sage `pine` (#95a193) sloped cheek walls, low-slope 2:12 charcoal `painted_metal` (#373e45) roof cap with white `birch` fascia, and front wall framing twin side-by-side 960x1050 mm clear window openings each fitted with a real vertically sliding lower glazed sash (`s3d.joint('dormer_win_l_slide', sash_l, kind='prismatic', axis='Z', range=(0, 440))` and `s3d.joint('dormer_win_r_slide', sash_r, kind='prismatic', axis='Z', range=(0, 440))`)."
+  },
+  {
+    "id": "c12_porch_roof_corner_hip_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "porch",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      3600
+    ],
+    "joints": [],
+    "tri_budget": 1540,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x3600 mm wrap-around porch outside-corner hip roof bay seated at z=0: 750 mm mitered `pine` (#b88c5a) corner deck, one corner Craftsman column (`rock` #7c7972 base + white `birch` #f3f0e8 shaft) at (-1350,-1350), L-shaped header beams, and a 3:12 charcoal `painted_metal` (#373e45) hipped corner roof with diagonal hip cap matching `c12_porch_roof_shed_3x3` eaves."
+  },
+  {
+    "id": "c12_porch_roof_gable_entry_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "porch",
+      "entry",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      4100
+    ],
+    "joints": [],
+    "tri_budget": 1680,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x4100 mm gabled front-entry rambler portico bay seated at z=0: 750 mm `concrete` (#999892) & `pine` entry deck, twin square white `birch` (#f3f0e8) columns with molded capitals, open vaulted `pine` (#c69a64) beadboard underside ceiling with centered brass-and-`light` (#ffefc2) hanging lantern, and a crisp symmetric 6:12 front-facing gable roof in charcoal `painted_metal` (#373e45) with triangular white `birch` pediment."
+  },
+  {
+    "id": "c12_win_bay_box_garden_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "kitchen",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      680,
+      3000
+    ],
+    "joints": [
+      "garden_vent_l_slide",
+      "garden_vent_r_slide"
+    ],
+    "tri_budget": 1980,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x680x3000 mm contemporary kitchen garden-box window wall seated at z=0: sage `pine` (#95a193) wall framing a 1500x1100 mm opening at z=1050..2150 mm projecting 460 mm outward in dark `aluminium` (#343940) greenhouse box framing with sloped `glass` (#a8d8f0) roof pane, fixed front display glass, two interior `birch` (#f2efe8) herb shelves, and twin real vertically sliding glazed side vents (`s3d.joint('garden_vent_l_slide', vent_l, kind='prismatic', axis='Z', range=(0, 420))` and `s3d.joint('garden_vent_r_slide', vent_r, kind='prismatic', axis='Z', range=(0, 420))`)."
+  }
+]

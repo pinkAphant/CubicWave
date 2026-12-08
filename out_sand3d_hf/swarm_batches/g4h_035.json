@@ -1,0 +1,256 @@
+[
+  {
+    "id": "wild_stray_dog_sitting",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "street",
+      "alley",
+      "yard",
+      "rural",
+      "park",
+      "town_square"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      640,
+      660
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "hero-gemini",
+    "prompt": "Loyal blunt-faceted stray dog sitting patiently on haunches at z=0 (340x640x660mm). Folded dark-brown leather hind haunches & rear paws grounded at z=0, straight vertical front legs planted forward, angled barrel chest with white fabric chest patch, sweeping bushy tail resting along ground on the right, tilted curious blocky head with big snout, dark nose wedge, and twin triangular floppy ears. Materials: leather, fabric, rubber, glossy_plastic."
+  },
+  {
+    "id": "wild_stray_dog_standing",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "street",
+      "alley",
+      "yard",
+      "rural",
+      "park",
+      "town_square"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      320,
+      880,
+      620
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "hero-gemini",
+    "prompt": "Scrappy blunt-faceted medium stray mutt dog standing alert at z=0 (320x880x620mm). Four tapered blocky tan-leather legs with paw blocks planted squarely at z=0, deep chest & tucked waist torso built from chamfered prisms/lofts in warm scruffy tan leather & cream fabric belly, slightly ragged curved upright tail, red plastic collar strip around neck, chunky wedge snout with black rubber nose block, glossy dark eyes, one perked triangular ear and one charmingly flopped ear. Materials: leather, fabric, plastic, rubber, glossy_plastic."
+  },
+  {
+    "id": "bathtub_clawfoot_freestanding",
+    "category": "bathroom",
+    "placement_class": "metric",
+    "room_roles": [
+      "bathroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1680,
+      760,
+      680
+    ],
+    "joints": [],
+    "tri_budget": 1850,
+    "tier": "hero-gemini",
+    "prompt": "Freestanding vintage cast-steel clawfoot roll-top bathtub 1680x760x680mm, long front at -Y, floor z=0. Four sculpted curved brass ball-and-claw feet (z=0..150mm, brass #CCA03D) cradling an oval lofted deep soaking tub shell (1680x760x530mm at z=150..680, s3d.facets(16), outer painted_metal #3C525C, real hollowed white glossy ceramic #F6F7F8 interior 440mm deep with sloped backrest end and rolled top rim collar); brass drain + overflow cap and freestanding floor-mounted brass swan-neck tub filler faucet with handheld wand at +X end."
+  },
+  {
+    "id": "bathtub_soaking_oval_modern",
+    "category": "bathroom",
+    "placement_class": "metric",
+    "room_roles": [
+      "bathroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1720,
+      800,
+      600
+    ],
+    "joints": [],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "Freestanding modern oval deep soaking bathtub 1720x800x600mm, floor z=0. Clean double-walled sculpted oval capsule tub (1720x800x600mm, s3d.facets(16), glossy_plastic #F7F8F9) tapering subtly narrower at z=0 base, real hollowed interior cavity (1540x640x480mm deep) with smooth sloped ends, central chrome pop-up drain, linear overflow slot, and a low deck-mounted brushed_steel filler spout with mixer lever on the center rear +Y rim (brushed_steel #AEB5BC)."
+  },
+  {
+    "id": "medicine_cabinet_triview",
+    "category": "bathroom",
+    "placement_class": "metric",
+    "room_roles": [
+      "bathroom"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1080,
+      160,
+      740
+    ],
+    "joints": [
+      "mirror_door_l",
+      "mirror_door_c",
+      "mirror_door_r"
+    ],
+    "tri_budget": 1060,
+    "tier": "hero-gemini",
+    "prompt": "Tri-view three-door mirrored bathroom medicine cabinet 1080x160x740mm, wall back at +Y, front at -Y. Three-bay painted_metal cabinet box (painted_metal #EEF0F1, three interior bays each 336x115x700mm with two interior shelves giving 220mm clear vertical tiers). Three hinged beveled mirror doors (each 356x24x740mm, glass #D6E4EC) so side doors angle inward for side-view grooming: s3d.joint('mirror_door_l', door_l, kind='revolute', axis='Z', range=(0, 100)), s3d.joint('mirror_door_c', door_c, kind='revolute', axis='-Z', range=(0, 100)), s3d.joint('mirror_door_r', door_r, kind='revolute', axis='-Z', range=(0, 100))."
+  },
+  {
+    "id": "vanity_bath_double_1500",
+    "category": "bathroom",
+    "placement_class": "metric",
+    "room_roles": [
+      "bathroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1520,
+      540,
+      940
+    ],
+    "joints": [
+      "door_l1",
+      "door_l2",
+      "door_r1",
+      "door_r2",
+      "drawer_c1",
+      "drawer_c2"
+    ],
+    "tri_budget": 1880,
+    "tier": "hero-gemini",
+    "prompt": "Master bathroom 1500mm double-sink marble-top vanity 1520x540x940mm, front at -Y, floor z=0. Painted crisp white birch cabinet with recessed plinth (birch #EFECE6): left and right under-sink cabinets (each 560x480x690mm clear) each fitted with twin shaker doors via s3d.joint('door_l1'|'door_l2'|'door_r1'|'door_r2', d, kind='revolute', axis='-Z'/'Z', range=(0, 100)); center 320mm stack fitted with two deep sliding drawers via s3d.joint('drawer_c1'|'drawer_c2', dr, kind='prismatic', axis='-Y', range=(0, 360)). Marble counter + 90mm backsplash (marble #EAE7E0, counter top z=850mm) carved with two rectangular undermount ceramic bowls (440x310x130mm) and dual chrome faucets (chrome #D0D7DE)."
+  },
+  {
+    "id": "bed_king_headboard_storage",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      2080,
+      2260,
+      1140
+    ],
+    "joints": [
+      "headboard_door_l",
+      "headboard_door_r"
+    ],
+    "tri_budget": 1450,
+    "tier": "hero-gemini",
+    "prompt": "King oak bookcase-headboard bed with bare mattress 2080x2260x1140mm, headboard at +Y, floor z=0. Solid oak platform frame (2040x2060x300mm at z=0..300, oak #A37648) with bare chamfered king mattress (1930x2030x260mm at z=300..560, fabric #ECE8E0, top z=560mm). Deep 220mm storage headboard at +Y (2080x220x1140mm) with center open book/clock cubby (860x180x240mm clear at z=820..1060) flanked by left and right closed bedside cubbies (each 520x180x240mm clear) with hinged drop-front doors via s3d.joint('headboard_door_l'|'headboard_door_r', d, kind='revolute', axis='-X', range=(0, 90))."
+  },
+  {
+    "id": "dresser_6drawer_double_wide",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1520,
+      500,
+      860
+    ],
+    "joints": [
+      "drawer_l1",
+      "drawer_l2",
+      "drawer_l3",
+      "drawer_r1",
+      "drawer_r2",
+      "drawer_r3"
+    ],
+    "tri_budget": 1680,
+    "tier": "hero-gemini",
+    "prompt": "Six-drawer wide double bedroom dresser 1520x500x860mm, front at -Y, floor z=0, wide top surface z=860mm for mirror/lamp/TV. Four angled mid-century oak legs (50x50x130mm, oak #A37648) supporting a wide oak carcass (1520x500x730mm at z=130..860) divided by a 24mm center stile into left and right 3-drawer columns (six clear bays each 710x460x210mm). Six full box drawers with recessed walnut bevel pulls (walnut #553620) slide via s3d.joint('drawer_l1'..'drawer_r3', d, kind='prismatic', axis='-Y', range=(0, 340))."
+  },
+  {
+    "id": "duvet_draped_full",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      1560,
+      1600,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "hero-gemini",
+    "prompt": "Separate draped puffy comforter/duvet for a full bed 1560x1600x340mm, turned-down head edge at +Y, skirt hangs to z=0. Hollow overhanging saddle shell (45mm puffy baffled top layer at z=255..340mm with subtle 12mm box-stitch grid ribs, gently rippling 35mm side/foot drape skirts hanging along +/-X and -Y, fabric #9E5141) with a soft turned-down cream sheet fold along +Y (fabric #EFE9DF)."
+  },
+  {
+    "id": "duvet_draped_king",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      2140,
+      1740,
+      380
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "hero-gemini",
+    "prompt": "Separate luxury king-size draped duvet comforter 2140x1740x380mm, folded-back cuff at +Y, overhanging side/foot skirts to z=0. Hollow overhanging lofted shell (55mm thick plush top baffle layer at z=280..380mm, gently pleated corner drops along +/-X and -Y, fabric #D4C8B4) with a contrasting sage-green rolled turn-down cuff along +Y (fabric #7D8E7E)."
+  },
+  {
+    "id": "vanity_table_mirror_drawers",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1080,
+      480,
+      1360
+    ],
+    "joints": [
+      "drawer_l",
+      "drawer_c",
+      "drawer_r",
+      "mirror_tilt"
+    ],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "Bedroom dressing vanity table with three drawers and tilting oval mirror 1080x480x1360mm, front at -Y, floor z=0. Four tapered birch legs (44x44x720mm, birch #E3D7C5) framing a tabletop at z=740..770mm with clear under-knee stool space (540x440x580mm) flanked by left/right drawers (each 220x400x120mm) and a slim center cosmetics drawer (500x400x100mm) sliding via s3d.joint('drawer_l'|'drawer_c'|'drawer_r', d, kind='prismatic', axis='-Y', range=(0, 260)). Twin tabletop yoke posts along +Y hold a framed oval mirror (460x36x540mm, s3d.facets(14), glass #D2E0E8) pivoting via s3d.joint('mirror_tilt', mirror, kind='revolute', axis='X', range=(-25, 25))."
+  },
+  {
+    "id": "wardrobe_corner_single",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      900,
+      2000
+    ],
+    "joints": [
+      "door_corner"
+    ],
+    "tri_budget": 1150,
+    "tier": "hero-gemini",
+    "prompt": "Pentagonal corner bedroom wardrobe 900x900x2000mm, perpendicular back walls along +X/+Y, angled 45-deg front opening facing -X/-Y, floor z=0. Oak carcass (oak #A57848) with 70mm toe kick, deep corner hanging interior fitted with angled chrome closet rod at z=1560mm and triangular upper hat shelf at z=1640mm. Single beveled-edge paneled door (580mm wide x 1860mm tall) with brushed_steel handle (brushed_steel #A4ACB2) hinges outward on the 45-deg front frame via s3d.joint('door_corner', door, kind='revolute', axis='-Z', range=(0, 100))."
+  }
+]

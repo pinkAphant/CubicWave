@@ -1,0 +1,27 @@
+{
+  "id": "sd_card_wallet_case",
+  "prompt": "96x68x18 mm hard-shell SD and microSD card organizer case in `plastic` (#2C323B) opening like a clamshell (`s3d.joint('sd_wallet_hinge', ...)`) with `foam` (#3E444E) slotted insert. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      20.0,
+      68.0,
+      96.0
+    ],
+    "world_xyz_mm": [
+      96.0,
+      20.0,
+      68.0
+    ],
+    "tris": 180,
+    "nodes": 3,
+    "joints": [
+      "sd_wallet_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sd_card_wallet_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

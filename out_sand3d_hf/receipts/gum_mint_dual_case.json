@@ -1,0 +1,25 @@
+{
+  "id": "gum_mint_dual_case",
+  "prompt": "78x52x18 mm dual-compartment pocket gum and mint metal case in `brushed_steel` (#9AA4B0) with split twin flip-lids. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      18.0,
+      52.0,
+      78.0
+    ],
+    "world_xyz_mm": [
+      78.0,
+      18.0,
+      52.0
+    ],
+    "tris": 52,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\gum_mint_dual_case.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

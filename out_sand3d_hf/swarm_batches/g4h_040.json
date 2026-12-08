@@ -1,0 +1,259 @@
+[
+  {
+    "id": "tech_boombox_retro",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "studio",
+      "porch"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      520,
+      160,
+      290
+    ],
+    "joints": [
+      "cassette_door_hinge"
+    ],
+    "tri_budget": 740,
+    "tier": "hero-gemini",
+    "prompt": "Chunky 1980s portable stereo ghettoblaster boombox (520 x 160 x 290 mm): brushed_steel (#C4C9CF) and charcoal plastic (#262A30) body with twin large chrome-ringed circular woofer grilles flanking a central illuminated amber light (#F5C35A) radio tuner dial, top chunky carry handle bar, angled telescoping chrome antenna, top transport buttons, and hinged center cassette tape door on revolute joint `cassette_door_hinge` (axis='X', range=(-55, 0))."
+  },
+  {
+    "id": "tech_desk_fan_oscillating",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      280,
+      210,
+      370
+    ],
+    "joints": [
+      "head_oscillate",
+      "blade_spin"
+    ],
+    "tri_budget": 780,
+    "tier": "hero-gemini",
+    "prompt": "Vintage retro tabletop oscillating desk fan (280 x 210 x 370 mm): weighted painted_metal (#5C9C92 seafoam) teardrop base at z=0 with 3 speed pushbuttons and short angled neck supporting the bullet motor housing and chunky 12-gon chrome (#D4D9DF) circular cage ring + radial struts (>=10 mm thick) on revolute joint `head_oscillate` (axis='Z', range=(-45, 45)), enclosing a 4-blade aluminium (#C6CCD2) rotor hub on revolute joint `blade_spin` (axis='Y', range=(0, 360))."
+  },
+  {
+    "id": "tech_rotary_phone",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "hallway",
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      224,
+      210,
+      134
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "hero-gemini",
+    "prompt": "Classic chunky avocado-green glossy_plastic (#6F8F46) desktop rotary telephone (224 x 210 x 134 mm): sloped trapezoidal bell body on rubber feet, angled clear glass (#DCECF0) scalloped finger wheel over a cream dial disc, chrome (#D8DDE3) twin cradle forks, and a thick sculpted double-cupped handset resting securely across the forks."
+  },
+  {
+    "id": "tech_vr_kit_docked",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "office",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      280,
+      260,
+      168
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "hero-gemini",
+    "prompt": "Complete docked VR headset and twin motion controllers kit seated on a unified walnut (#6B4527) and brushed_steel (#C4C9CF) charging cradle slab (280 x 260 x 24 mm at z=0): central angled visor stand holding the glossy_plastic (#EFF1F5) VR headset and black foam cushion, flanked left and right by socket cradles holding both ringed VR motion controllers with tiny glowing cyan light (#38D9F5) charge indicators."
+  },
+  {
+    "id": "garage_car_lift_2post",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3360,
+      1100,
+      3620
+    ],
+    "joints": [
+      "lift_carriage_l",
+      "lift_carriage_r"
+    ],
+    "tri_budget": 3150,
+    "tier": "hero-gemini",
+    "prompt": "Heavy asymmetric 2-post hydraulic automotive car lift seated at z=0 (3360x1100x3620 mm): two massive bolted cobalt painted_metal (#1F5AA6) steel H-columns (280x360x3560 mm) standing on 520x520x30 mm floor anchor plates 2840 mm apart clear-span, bridged at z=3480..3620 by a bolted steel overhead cable crossbar with yellow rubber shutoff bar, side-mounted electric hydraulic pump motor & translucent white fluid reservoir tank on the right column, and TWO real vertical sliding steel lift carriages carrying twin telescoping swing arms with thick black rubber (#1D1F22) lift pads riding up and down via s3d.joint('lift_carriage_l', ..., kind='prismatic', axis='Z', range=(0, 1850)) and s3d.joint('lift_carriage_r', ..., kind='prismatic', axis='Z', range=(0, 1850))."
+  },
+  {
+    "id": "garage_drill_press",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      420,
+      680,
+      1640
+    ],
+    "joints": [
+      "belt_guard_lid"
+    ],
+    "tri_budget": 1920,
+    "tier": "hero-gemini",
+    "prompt": "Floor-standing industrial cast-steel pillar drill press seated at z=0 (420x680x1640 mm): heavy slotted grey painted_metal (#5A626A) cast base plate, tall vertical polished brushed_steel pillar column (d=84, h=1440 mm, facets(12)), height-clamped slotted cast square worktable at z=880 with hand crank, heavy cast motor-and-spindle head at z=1240..1640 with 3-spoke chrome quill feed handles, tapered steel drill chuck + bit, and a top hollowed pulley belt housing closed by a hinged lid via s3d.joint('belt_guard_lid', ..., kind='revolute', axis='X', range=(0, 95))."
+  },
+  {
+    "id": "garage_engine_hoist",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1060,
+      1680,
+      1640
+    ],
+    "joints": [
+      "boom_lift_hinge"
+    ],
+    "tri_budget": 2050,
+    "tier": "hero-gemini",
+    "prompt": "Red 2-ton folding hydraulic shop engine hoist cherry-picker seated at z=0 (1060x1680x1640 mm): splayed heavy square-tube crimson painted_metal (#C92A24) outrigger legs riding on 6 dark steel swivel casters (d=90 mm, facets(10)), angled upright mast post with diagonal gusset braces, long cylindrical hydraulic ram piston with manual pump lever, and an inclined telescoping box-section boom arm with forged dark steel (#34383E) dangling chain links and engine hook hinged on the mast top pivot via s3d.joint('boom_lift_hinge', ..., kind='revolute', axis='X', range=(-15, 45))."
+  },
+  {
+    "id": "garage_engine_stand_v8",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      880,
+      1020,
+      1180
+    ],
+    "joints": [],
+    "tri_budget": 2240,
+    "tier": "hero-gemini",
+    "prompt": "Rolling red H-base engine assembly stand holding a low-poly V8 engine block seated at z=0 (880x1020x1180 mm): crimson painted_metal (#C42824) welded H-frame on 4 steel caster wheels with upright support mast and rotatable 4-arm mounting head holding a chunky cast-iron orange painted_metal (#D85622) V8 engine block with 90-degree twin angled cylinder banks, ribbed chrome valve covers, cast aluminium intake manifold with 4-barrel air cleaner disc, front pulley stack, and twin exhaust headers."
+  },
+  {
+    "id": "garage_welding_cart_tanks",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      960,
+      1460
+    ],
+    "joints": [],
+    "tri_budget": 1980,
+    "tier": "hero-gemini",
+    "prompt": "Wheeled shop welding cart with chained gas cylinders and MIG welder seated at z=0 (760x960x1460 mm): dark steel (#2E3238) angled flatbed cart riding on 2 large rear solid rubber wheels (d=240 mm, facets(12)) and 2 front casters, rear cradle holding a tall forest-green painted_metal (#236A3E) oxygen tank (d=220, h=1320 mm, facets(12)) and shorter maroon painted_metal (#7A2428) acetylene tank with brass pressure regulator gauges, front angled shelf carrying a cobalt painted_metal (#225EA8) MIG welder box with coiled black rubber torch hose and grounding clamp."
+  },
+  {
+    "id": "arcade_claw_crane",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade",
+      "bodega",
+      "diner",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      820,
+      840,
+      1940
+    ],
+    "joints": [
+      "prize_chute_flap",
+      "coin_service_door"
+    ],
+    "tri_budget": 2450,
+    "tier": "hero-gemini",
+    "prompt": "Illuminated arcade plushie claw crane machine seated at z=0 (820x840x1940 mm): vivid magenta-and-cyan painted_metal (#C92A7A, #1EA8D8) lower cabinet base (z=0..840) with projecting red joystick & button control shelf, hollowed lower coin service bay closed by a hinged black steel coin door via s3d.joint('coin_service_door', ..., kind='revolute', axis='-Z', range=(0, 105)), prize pickup well closed by a swinging clear glass drop flap via s3d.joint('prize_chute_flap', ..., kind='revolute', axis='X', range=(-70, 0)); upper 4-sided clear glass (#E4F4F8, opacity=0.25) showcase (z=840..1760) packed with chunky colored velvet plushie mounds, overhead aluminium X/Y gantry rails suspending a 3-prong chrome grabber claw, and glowing neon light (#FFE45E) arcade crown topper at z=1760..1940."
+  },
+  {
+    "id": "arcade_pinball_cabinet",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade",
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      720,
+      1340,
+      1880
+    ],
+    "joints": [
+      "coin_door",
+      "plunger_slide"
+    ],
+    "tri_budget": 2480,
+    "tier": "hero-gemini",
+    "prompt": "Classic wide-body arcade pinball machine seated at z=0 (720x1340x1880 mm): four tall bolted chrome (#C8D0D6) angled steel legs supporting a sloped cobalt-and-gold painted_metal (#22387A, #E8B422) playfield cabinet (z=780..1040) topped by a slanted clear glass (#E2F2F6, opacity=0.25) sheet over visible low-poly bumper cones, ramps, twin flippers, and glowing amber light (#FFAA2B) targets; tall rear backbox (z=1040..1880) with glowing multi-color light (#FF4E8A) backglass marquee and red LED score display bar, side flipper buttons, real spring-loaded chrome plunger on s3d.joint('plunger_slide', ..., kind='prismatic', axis='-Y', range=(0, 80)), and hinged front black steel coin door via s3d.joint('coin_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "arcade_racing_sitdown",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      880,
+      1680,
+      1740
+    ],
+    "joints": [
+      "wheel_steer"
+    ],
+    "tri_budget": 2350,
+    "tier": "hero-gemini",
+    "prompt": "Sit-down deluxe arcade racing driver cabinet seated at z=0 (880x1680x1740 mm): bolted dark steel (#262A30) deck base linking a contoured red glossy_plastic (#D62E28) racing bucket seat pod with side speaker wings to a hooded front arcade CRT monitor tower with glowing cyan-sky light (#48C6FF) curved screen face, backlit marquee header, floor gas/brake pedals, sequential shifter stick, and a rotating 3-spoke black rubber steering wheel mounted on s3d.joint('wheel_steer', ..., kind='revolute', axis='Y', range=(-135, 135))."
+  }
+]

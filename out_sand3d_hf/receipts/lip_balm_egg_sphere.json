@@ -1,0 +1,25 @@
+{
+  "id": "lip_balm_egg_sphere",
+  "prompt": "38x38x44 mm egg-shaped twist-open lip balm sphere (`s3d.facets(20)`) with matte `plastic` (#F2A4B8) shell, equatorial grip groove, and domed beeswax balm core. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      38.0,
+      38.0,
+      44.0
+    ],
+    "world_xyz_mm": [
+      38.0,
+      44.0,
+      38.0
+    ],
+    "tris": 220,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\lip_balm_egg_sphere.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

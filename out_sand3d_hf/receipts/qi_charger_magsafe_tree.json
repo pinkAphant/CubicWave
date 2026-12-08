@@ -1,0 +1,25 @@
+{
+  "id": "qi_charger_magsafe_tree",
+  "prompt": "110x110x152 mm three-in-one MagSafe charging tree with `steel` (#383C44) weighted round base (`s3d.facets(20)`), curved `chrome` (#D6DCE2) stem, tilted magnetic phone puck, side watch-puck arm, and recessed earbuds pad. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      110.0,
+      152.51
+    ],
+    "world_xyz_mm": [
+      110.0,
+      152.51,
+      110.0
+    ],
+    "tris": 264,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\qi_charger_magsafe_tree.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

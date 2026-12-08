@@ -1,0 +1,25 @@
+{
+  "id": "hallow_eyeball_punch_bowl",
+  "prompt": "Metric 310x310x195 mm skeleton-hand glass punch bowl with floating eyeballs seated at z=0: `ceramic` (#e5e0d5) skeletal claw pedestal cradling a `glass` (#dc2626) bowl of crimson punch with 6 floating `ceramic` (#faf7f2) iris eyeballs. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      194.0,
+      310.0,
+      310.0
+    ],
+    "world_xyz_mm": [
+      310.0,
+      194.0,
+      310.0
+    ],
+    "tris": 320,
+    "nodes": 21,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_eyeball_punch_bowl.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

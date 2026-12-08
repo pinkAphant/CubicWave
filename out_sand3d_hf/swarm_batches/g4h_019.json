@@ -1,0 +1,259 @@
+[
+  {
+    "id": "clinic_privacy_screen",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic",
+      "pharmacy"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1860,
+      420,
+      1780
+    ],
+    "joints": [
+      "panel_fold_l",
+      "panel_fold_r"
+    ],
+    "tri_budget": 1160,
+    "tier": "7b-auto",
+    "prompt": "3-panel mobile hospital privacy curtain screen seated at z=0 (1860x420x1780 mm): center chrome (#D0D8DE) tubular steel frame (600x1740 mm) on wheeled horizontal caster T-feet enclosing a pleated pale-blue fabric (#A6CCE0) privacy curtain panel, flanked by left and right matching framed fabric wing panels hinged via s3d.joint('panel_fold_l', ..., kind='revolute', axis='Z', range=(-135, 135)) and s3d.joint('panel_fold_r', ..., kind='revolute', axis='-Z', range=(-135, 135))."
+  },
+  {
+    "id": "laundry_coin_changer",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "laundromat",
+      "arcade",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      460,
+      440,
+      1480
+    ],
+    "joints": [
+      "changer_service_door"
+    ],
+    "tri_budget": 1120,
+    "tier": "7b-auto",
+    "prompt": "Armored steel bill-to-quarter coin changer machine on pedestal seated at z=0 (460x440x1480 mm): dark steel (#343A42) bolted floor pedestal (z=0..720) topped by a thick cobalt painted_metal (#234E8C) safe box (z=720..1480) hollowed inside with recessed stainless coin-dispense cup, illuminated green bill validator bezel, glowing red light (#FF3B30) CHANGE header plaque, and a real heavy T-handle steel front service door hinged via s3d.joint('changer_service_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "laundry_folding_table",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "laundromat"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      820,
+      860
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Heavy laundromat island clothes-folding table seated at z=0 (1800x820x860 mm): welded grey painted_metal (#4B525A) tubular steel H-frame base with lower basket-storage rail bars at z=200, thick chamfered birch (#DCC094) laminate folding top at z=810..860 wrapped by a dark rubber (#22252A) impact bumper rim."
+  },
+  {
+    "id": "laundry_rolling_wire_cart",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "laundromat"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      540,
+      1740
+    ],
+    "joints": [],
+    "tri_budget": 1120,
+    "tier": "7b-auto",
+    "prompt": "Laundromat rolling chrome wire basket cart with overhead garment-hanger rack seated at z=0 (680x540x1740 mm): dark rubber (#1D1F22) 4-caster base frame supporting an open-ribbed chrome (#D2D8DE) wire basket tub (660x500x320 mm at z=460..780) lined with folded blue and coral fabric (#4B7CB0, #D86A5A) laundry bundles, plus twin tubular chrome uprights arching over the top at z=1740 as a hanger bar."
+  },
+  {
+    "id": "laundry_soap_vending_machine",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "laundromat"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      560,
+      260,
+      880
+    ],
+    "joints": [
+      "soap_reload_door"
+    ],
+    "tri_budget": 940,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted 4-column laundromat detergent box vending dispenser (560x260x880 mm): cream painted_metal (#E6E0D0) rectangular steel box hollowed inside with 4 vertical detergent-box columns visible behind a small glass preview strip, 4 chrome pull-knobs and coin slots along the mid fascia, lower box pickup chute pocket, and a hinged front reload service door via s3d.joint('soap_reload_door', ..., kind='revolute', axis='-Z', range=(0, 110))."
+  },
+  {
+    "id": "laundry_waiting_bench",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "laundromat",
+      "clinic",
+      "lobby",
+      "post_office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1680,
+      560,
+      780
+    ],
+    "joints": [],
+    "tri_budget": 880,
+    "tier": "7b-auto",
+    "prompt": "3-seat bolted fiberglass laundromat and clinic waiting bench seated at z=0 (1680x560x780 mm): heavy dark steel (#2C3036) horizontal beam and twin inverted-T floor legs supporting 3 sculpted curved mustard-orange glossy_plastic (#E08E2B) contoured bucket shells separated by 60 mm gaps."
+  },
+  {
+    "id": "office_breakroom_coffee_station",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "breakroom",
+      "office",
+      "lobby",
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      660,
+      1420
+    ],
+    "joints": [
+      "break_door_l",
+      "break_door_r"
+    ],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "Office breakroom coffee and refreshment counter station seated at z=0 (1500x660x1420 mm): light oak (#C49862) base cabinet (z=0..860) with dark rubber kick strip and hollowed interior closed by twin hinged doors via s3d.joint('break_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('break_door_r', ..., kind='revolute', axis='Z', range=(0, 105)); dark marble (#32363C) countertop at z=860..900 supporting a twin-burner commercial brushed_steel coffee brewer with two glass carafes filled with dark coffee, stacked white ceramic mug pyramid, and black plastic cup/stirrer caddy."
+  },
+  {
+    "id": "office_coat_locker_bank",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "breakroom",
+      "clinic",
+      "hallway"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      480,
+      1860
+    ],
+    "joints": [
+      "coat_door_l",
+      "coat_door_r"
+    ],
+    "tri_budget": 1140,
+    "tier": "7b-auto",
+    "prompt": "Twin-column birch and steel office staff coat locker seated at z=0 (900x480x1860 mm): matte slate painted_metal (#464E58) cabinet carcass on 80 mm toe-kick hollowed into two vertical coat compartments with chrome hanger rods and top hat shelves inside, closed by twin flush birch (#D4B484) doors with brushed_steel pull handles hinged via s3d.joint('coat_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('coat_door_r', ..., kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "office_conference_table",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "conference",
+      "office",
+      "bank"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      1200,
+      760
+    ],
+    "joints": [
+      "cable_hatch_hinge"
+    ],
+    "tri_budget": 1060,
+    "tier": "7b-auto",
+    "prompt": "3 m corporate boardroom conference table seated at z=0 (3000x1200x760 mm): twin recessed dark brushed_steel (#4A5058) architectural slab pedestals linked by a concealed under-top modesty beam, thick chamfered walnut (#5A3922) boat-shaped tabletop (3000x1200x48 mm at z=712..760) with a deeply cut central power/data well holding socket blocks and closed by a flush brushed_steel cable hatch hinged via s3d.joint('cable_hatch_hinge', ..., kind='revolute', axis='X', range=(0, 95))."
+  },
+  {
+    "id": "office_cubicle_panel_1500",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      80,
+      1520
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Modular grey office cubicle acoustic partition panel seated at z=0 (1500x80x1520 mm): anodized aluminium (#8A929A) perimeter rail frame and slotted vertical connector posts on twin low steel stabilizer feet, dark painted_metal (#363B42) lower raceway baseboard with power outlet cutouts, and upholstered cool-grey fabric (#8E969E) acoustic tackboard panels on both faces."
+  },
+  {
+    "id": "office_lateral_file_cabinet",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "clinic",
+      "bank",
+      "post_office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      920,
+      480,
+      1040
+    ],
+    "joints": [
+      "lat_drawer_top",
+      "lat_drawer_mid",
+      "lat_drawer_bot"
+    ],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Wide 3-drawer putty-grey steel lateral office file cabinet seated at z=0 (920x480x1040 mm): sturdy painted_metal (#B4B8B0) outer steel carcass hollowed from the front with s3d.cut() for three wide hanging-folder steel drawers with full-width recessed dark plastic pulls and brass label frames riding on s3d.joint('lat_drawer_top', ..., kind='prismatic', axis='-Y', range=(0, 340)), s3d.joint('lat_drawer_mid', ..., kind='prismatic', axis='-Y', range=(0, 340)), and s3d.joint('lat_drawer_bot', ..., kind='prismatic', axis='-Y', range=(0, 340))."
+  },
+  {
+    "id": "office_mail_sorter_table",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "post_office",
+      "bank"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      660,
+      1680
+    ],
+    "joints": [
+      "mail_door_l",
+      "mail_door_r"
+    ],
+    "tri_budget": 1380,
+    "tier": "7b-auto",
+    "prompt": "Corporate mailroom 16-cubby pigeonhole sorting counter seated at z=0 (1500x660x1680 mm): putty-grey painted_metal (#889098) steel lower storage console (z=0..860) hollowed inside with twin hinged doors via s3d.joint('mail_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('mail_door_r', ..., kind='revolute', axis='Z', range=(0, 105)); birch (#D8BE94) worktop ledge supporting a 4x4 open oak (#B6864E) pigeonhole sorter hutch (z=900..1680) stocked with manila envelope and parcel bundles."
+  }
+]

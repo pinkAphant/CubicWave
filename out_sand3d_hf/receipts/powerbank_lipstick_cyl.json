@@ -1,0 +1,25 @@
+{
+  "id": "powerbank_lipstick_cyl",
+  "prompt": "24x24x98 mm compact lipstick-sized cylindrical USB powerbank (`s3d.facets(18)`) in anodized `aluminium` (#3E68A8) with `chrome` (#DCE2E8) end bezel and USB-A port. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      23.64,
+      24.0,
+      98.0
+    ],
+    "world_xyz_mm": [
+      24.0,
+      98.0,
+      23.64
+    ],
+    "tris": 172,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\powerbank_lipstick_cyl.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

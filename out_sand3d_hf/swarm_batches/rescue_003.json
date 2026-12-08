@@ -1,0 +1,168 @@
+[
+  {
+    "id": "clinic_autoclave_sterilizer",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic",
+      "pharmacy"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      460,
+      560,
+      400
+    ],
+    "joints": [
+      "autoclave_door"
+    ],
+    "tri_budget": 960,
+    "tier": "7b-auto",
+    "prompt": "Countertop brushed_steel clinic steam autoclave sterilizer seated at z=0 (460x560x400 mm): white painted_metal (#E8ECE8) outer jacket with top pressure gauge dial and green/amber status switches, deeply hollowed circular brushed_steel (#C4CCD2) sterilization pressure chamber (d=250, depth=420 mm, facets(14)) holding two stainless instrument trays, closed by a heavy machined brushed_steel latch door hinged via s3d.joint('autoclave_door', ..., kind='revolute', axis='-Z', range=(0, 110))."
+  },
+  {
+    "id": "clinic_iv_drip_stand",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      540,
+      540,
+      1980
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Rolling 5-caster chrome hospital IV drip stand seated at z=0 (540x540x1980 mm): weighted 5-star brushed_steel (#BCC4CC) base with 5 black rubber casters, telescoping chrome (#DCE2E8) central vertical mast (d=32..22, h=1860 mm, facets(10)) with black plastic height-lock collar, top twin curved ram-horn hooks, and a translucent glass (#D8F2F6, opacity=0.45) saline IV fluid pillow bag hanging from one hook."
+  },
+  {
+    "id": "bar_back_keg_cooler",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1520,
+      640,
+      920
+    ],
+    "joints": [
+      "keg_door_l",
+      "keg_door_r"
+    ],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "Under-bar black 2-door glass-front beer bottle and keg cooler seated at z=0 (1520x640x920 mm): matte black painted_metal (#22252A) chassis with brushed_steel worktop slab (z=880..920) and side compressor vent grille, hollowed interior lit by cool blue-white light (#D8F0FF) with two chrome shelves stocked with green and brown glass beer bottles, closed by twin framed glass (#DDF0F4, opacity=0.28) doors hinged via s3d.joint('keg_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('keg_door_r', ..., kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "ind_conveyor_incline_3m",
+    "category": "industrial_warehouse",
+    "placement_class": "c12",
+    "room_roles": [
+      "warehouse",
+      "loading_dock"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      820,
+      2100
+    ],
+    "joints": [],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "C12 3 m inclined warehouse mezzanine belt conveyor seated at z=0 (3000x820x2100 mm): sloped steel side bed climbing cleanly from z=820 at the intake end to z=2100 at the discharge end on graduated dark steel (#3A4048) truss legs, fitted with a cleated matte-black rubber (#1E2024) grip belt with 12 raised rubber chevron slats and an underside electric gearbox motor."
+  },
+  {
+    "id": "bodega_convex_security_mirror",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "pharmacy",
+      "garage",
+      "warehouse"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      520,
+      260,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted wide-angle convex bodega security mirror (520x260x520 mm): square painted_metal (#2A2D32) mounting flange with articulated 180 mm steel offset arm supporting a faceted dome chrome (#E0E6EC) reflective mirror dish (d=500, h=110 mm, facets(16)) rimmed by a chunky black rubber (#1B1D20) bumper gasket."
+  },
+  {
+    "id": "c12_skate_wallride_bank_3x3",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "street",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      2500
+    ],
+    "joints": [],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x2500 mm street wallride quarter-bank seated at z=0: 200 mm `concrete` (#d4d0c5) floor slab curving via a tight 900 mm radius `concrete` transition into a steep 78-degree planked `pine` (#b68a57) & `steel` framed wallride panel rising to z=2500 mm with top `steel` pipe lip (`colliderMode: trimesh`)."
+  },
+  {
+    "id": "c12_fire_escape_hinged_stair_3x3",
+    "category": "c12_stairs",
+    "placement_class": "c12-hybrid",
+    "room_roles": [
+      "exterior",
+      "alley",
+      "street"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      950,
+      2600,
+      3000
+    ],
+    "joints": [
+      "fire_stair_swing"
+    ],
+    "tri_budget": 1880,
+    "tier": "hero-gemini",
+    "prompt": "C12-hybrid 950x2600x3000 mm lower-level counterweighted pivoting dark `steel` (#2b3036) fire-escape stair seated at z=0 (wall-bracket C12 root at +Y, pivoted bottom grade touch at -Y): steel wall pivot trunnion with concrete counterweight drum (`concrete` #7c7e7b) and a 12-tread grated `steel` escape stair with handrails swinging via `s3d.joint('fire_stair_swing', stair_flight, kind='revolute', axis='X', range=(-38, 0))`."
+  },
+  {
+    "id": "c12_stair_l_turn_closet_3x3",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "living",
+      "entry"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "under_stair_door_hinge"
+    ],
+    "tri_budget": 2240,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x3000 mm residential L-turn staircase with real enterable under-stair storage closet seated at z=0: 15 separate `oak` (#be8f58) treads wrapping around a 1000x1000 mm corner landing at z=1000 mm, underneath enclosed by matte `ceramic` (#efece4) drywall partition panels containing a clear 750x1750 mm framed closet opening beneath the tall upper flight and a real hinged `birch` (#f3f0e8) panel door (`s3d.joint('under_stair_door_hinge', closet_door, kind='revolute', axis='Z', range=(0, 100))`) with `brass` knob."
+  }
+]

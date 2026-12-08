@@ -1,0 +1,27 @@
+{
+  "id": "pill_case_magnetic_travel",
+  "prompt": "92x68x22 mm sleek magnetic-clasp pocket vitamin case in matte `aluminium` (#4A525E) with 4-quadrant `plastic` (#ECEFF2) removable divider tray (`s3d.joint('pill_case_hinge', ...)`). Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      22.0,
+      68.0,
+      92.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      22.0,
+      68.0
+    ],
+    "tris": 132,
+    "nodes": 7,
+    "joints": [
+      "pill_case_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pill_case_magnetic_travel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

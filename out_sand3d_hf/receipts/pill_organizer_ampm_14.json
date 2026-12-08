@@ -1,0 +1,25 @@
+{
+  "id": "pill_organizer_ampm_14",
+  "prompt": "185x86x30 mm 14-slot AM/PM double-row pill box with `plastic` (#E4E8EE) tray, morning `painted_metal` (#F2C14E) sun lids, and evening `painted_metal` (#38528C) moon lids. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      30.0,
+      86.0,
+      185.0
+    ],
+    "world_xyz_mm": [
+      185.0,
+      30.0,
+      86.0
+    ],
+    "tris": 420,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pill_organizer_ampm_14.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "newtons_cradle_5ball",
+  "prompt": "148x118x146 mm desktop Newton's cradle pendulum with `walnut` (#5C3C24) chamfered base, twin `chrome` (#D4DAE0) tubular U-frames, and five suspended 22 mm `chrome` (#E4E8EC) steel spheres. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      118.0,
+      146.0,
+      148.0
+    ],
+    "world_xyz_mm": [
+      148.0,
+      146.0,
+      118.0
+    ],
+    "tris": 250,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\newtons_cradle_5ball.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

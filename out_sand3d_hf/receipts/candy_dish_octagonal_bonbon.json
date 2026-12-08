@@ -1,0 +1,25 @@
+{
+  "id": "candy_dish_octagonal_bonbon",
+  "prompt": "148x148x142 mm octagonal crystal bonbonniere jar (`s3d.facets(8)`) with chamfered `glass` (#EAF5FA) faceted body, stepped base ring, and pointed pyramid knob lid. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      144.0,
+      148.0,
+      148.0
+    ],
+    "world_xyz_mm": [
+      148.0,
+      144.0,
+      148.0
+    ],
+    "tris": 268,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\candy_dish_octagonal_bonbon.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

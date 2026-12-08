@@ -1,0 +1,254 @@
+[
+  {
+    "id": "diner_buss_cart_rolling",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "restaurant_kitchen",
+      "cafe",
+      "bar"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      880,
+      500,
+      940
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "7b-auto",
+    "prompt": "3-shelf stainless restaurant bussing and dish cart seated at z=0 (880x500x940 mm): tubular brushed_steel (#C4CCD2) end-handle frame on 4 rubber caster wheels with three lipped stainless shelves at z=200, z=520, and z=840 carrying two chunky grey plastic (#646B73) hollowed bus tubs stacked with white ceramic plate blocks."
+  },
+  {
+    "id": "diner_chalkboard_aframe",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "cafe",
+      "diner",
+      "bar",
+      "bodega",
+      "salon"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      620,
+      540,
+      1080
+    ],
+    "joints": [
+      "aframe_hinge"
+    ],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Hinged sidewalk cafe pine-framed A-frame menu chalkboard seated at z=0 (620x540x1080 mm): twin sturdy pine (#B8844A) rectangular frames enclosing matte charcoal painted_metal (#24282C) slate writing panels with chalk ledges, joined at the top ridge by brass hinges via s3d.joint('aframe_hinge', ..., kind='revolute', axis='X', range=(0, 35))."
+  },
+  {
+    "id": "diner_coffee_grinder_hopper",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "cafe",
+      "diner",
+      "bar"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      220,
+      340,
+      580
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Commercial countertop espresso burr grinder seated at z=0 (220x340x580 mm): dark matte painted_metal (#262A30) motor tower (180x240x320 mm) with front brushed_steel doser chamber cylinder (d=110, h=140 mm, facets(12)) and portafilter fork rest, crowned at z=320..560 by a flared smoked glass (#706050, opacity=0.45) conical bean hopper (facets(12)) filled with dark walnut (#3B2416) bean mass and a black plastic top cap."
+  },
+  {
+    "id": "diner_condiment_caddy",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "bar",
+      "cafe"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      240,
+      180,
+      240
+    ],
+    "joints": [],
+    "tri_budget": 740,
+    "tier": "7b-auto",
+    "prompt": "Diner tabletop wire condiment caddy seated at z=0 (240x180x240 mm): chrome (#D2D8DE) tubular loop basket with central carry ring holding a red glossy_plastic (#CF2A27) squeeze ketchup bottle (d=58, h=190 mm, facets(8)), yellow glossy_plastic (#E8B923) mustard squeeze bottle, slim green-cap hot sauce bottle, pair of glass salt and pepper shakers with chrome caps, and a small white ceramic sugar-packet holder box."
+  },
+  {
+    "id": "diner_dry_storage_metro_rack",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "stockroom",
+      "bodega",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1220,
+      480,
+      1840
+    ],
+    "joints": [],
+    "tri_budget": 1160,
+    "tier": "7b-auto",
+    "prompt": "4-tier chrome commercial kitchen metro dry-storage shelf seated at z=0 (1220x480x1840 mm): four cylindrical chrome (#CCD4DC) corner posts (d=28 mm, facets(8)) supporting 4 slatted wire-rib shelves at z=200, z=680, z=1160, and z=1640 stocked with #10 brushed_steel catering cans, white plastic bulk flour tubs, and stacked ceramic plate cylinders."
+  },
+  {
+    "id": "diner_flattop_griddle",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      920,
+      760,
+      1020
+    ],
+    "joints": [],
+    "tri_budget": 1180,
+    "tier": "7b-auto",
+    "prompt": "Commercial 36-inch flat-top diner griddle on an open stainless stand seated at z=0 (920x760x1020 mm): open tubular brushed_steel (#BDC4CC) 4-leg stand with lower sheet-pan shelf at z=220, upper stainless burner housing (z=720..880) with 4 black plastic (#22252A) temperature knobs, heavy 24 mm-thick dark steel (#52575E) cooking griddle plate with recessed front grease trough and 120 mm-tall brushed_steel side and rear splash guards."
+  },
+  {
+    "id": "diner_handwash_wall_sink",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner",
+      "clinic",
+      "deli"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      460,
+      420,
+      560
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Compact wall-mounted commercial brushed_steel kitchen handwash basin (460x420x560 mm): brushed_steel (#C4CCD2) bowl hollowed with s3d.cut() featuring high side splash guards, rear backsplash wall plate, chrome gooseneck faucet with twin wrist-blade handles, underside chrome P-trap pipe, and a white plastic wall soap dispenser box mounted on the splash."
+  },
+  {
+    "id": "diner_hostess_podium",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "bar",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      620,
+      520,
+      1160
+    ],
+    "joints": [
+      "podium_door"
+    ],
+    "tri_budget": 940,
+    "tier": "7b-auto",
+    "prompt": "Restaurant entrance walnut hostess podium seated at z=0 (620x520x1160 mm): walnut (#5B3A24) cabinet pedestal with brass kick strip, hollowed interior with menu shelves closed on the rear by a hinged door via s3d.joint('podium_door', ..., kind='revolute', axis='Z', range=(0, 105)), sloped top reading desk (z=1020..1160) with lip bar, open red leather (#9E2A2B) reservation ledger, and small brass lamp shade."
+  },
+  {
+    "id": "diner_ice_maker_bin",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "bar",
+      "diner",
+      "cafe"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      740,
+      980
+    ],
+    "joints": [
+      "ice_bin_door"
+    ],
+    "tri_budget": 1080,
+    "tier": "7b-auto",
+    "prompt": "Commercial under-counter stainless cube ice maker seated at z=0 (760x740x980 mm): brushed_steel (#C2C8CE) cabinet on 4 black plastic legs (z=0..140) with lower slatted compressor intake grille, hollowed top insulated ice-storage well filled with faceted translucent snow (#EAF6FA) ice mound, and a sloped black plastic (#24282E) lift-up bin door with horizontal handle hinged via s3d.joint('ice_bin_door', ..., kind='revolute', axis='X', range=(0, 85))."
+  },
+  {
+    "id": "diner_menu_board_wall",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "cafe",
+      "deli",
+      "bodega"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1800,
+      120,
+      920
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted 3-panel diner grooved letterboard menu (1800x120x920 mm): brushed aluminium (#C4CCD2) perimeter frame dividing 3 matte-black fabric (#1C1F22) letterboard bays inlaid with stepped white plastic (#F0EFE6) header and price-line strips, topped by a projecting brushed_steel hood canopy with warm glowing light (#FFF2C6) menu illumination bar."
+  },
+  {
+    "id": "diner_milkshake_mixer",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "cafe"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      340,
+      260,
+      500
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "7b-auto",
+    "prompt": "Retro diner triple-spindle countertop milkshake malt mixer seated at z=0 (340x260x500 mm): mint-green painted_metal (#9ED8C2) heavy splayed cast base and streamlined 3-head motor hood with chrome accents, three vertical chrome spindle shafts dipping into three tapered brushed_steel (#D4DCE2) malt mixing cups (d=100, h=170 mm, facets(10))."
+  },
+  {
+    "id": "diner_mop_sink_wringer",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "utility_room",
+      "laundromat",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      980,
+      660,
+      1020
+    ],
+    "joints": [],
+    "tri_budget": 860,
+    "tier": "7b-auto",
+    "prompt": "Commercial janitorial floor mop-basin sink paired with rolling yellow wringer bucket seated at z=0 (980x660x1020 mm): low white ceramic (#E8EAE4) curbed floor mop sink (600x600x260 mm, hollowed basin) with rear wall-mount chrome utility faucet, flanked by a bright yellow glossy_plastic (#F0C418) castered mop bucket with side press-wringer lever and a birch-handled mop leaning inside."
+  }
+]

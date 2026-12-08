@@ -1,0 +1,241 @@
+[
+  {
+    "id": "desk_book_hardcover_single",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      168,
+      240,
+      38
+    ],
+    "joints": [],
+    "tri_budget": 140,
+    "tier": "7b-auto",
+    "prompt": "Chunky single clothbound hardcover book lying flat at z=0 (168 x 240 x 38 mm): deep burgundy fabric (#7A242D) front/back boards and rounded spine with 3 raised brass (#D8AB4E) spine rib bands, enclosing a slightly recessed warm-cream (#F2ECE0) solid page block."
+  },
+  {
+    "id": "desk_book_paperback_single",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      138,
+      208,
+      30
+    ],
+    "joints": [],
+    "tri_budget": 110,
+    "tier": "7b-auto",
+    "prompt": "Chunky trade paperback novel lying flat at z=0 (138 x 208 x 30 mm): matte teal plastic (#2C7B88) wraparound cover with bold mustard (#E5B53E) cover graphic band and recessed warm-cream (#EFE8D8) trimmed page block."
+  },
+  {
+    "id": "desk_book_row_angled_shelf",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      380,
+      180,
+      264
+    ],
+    "joints": [],
+    "tri_budget": 600,
+    "tier": "7b-auto",
+    "prompt": "Lived-in bookcase shelf-filler book row (380 x 180 x 264 mm): 6 varied hardcover books standing vertically on the left flush at z=0, plus 2 chunky hardcover volumes leaning diagonally at 22 deg and 34 deg against the rightmost upright book with bottom corners resting firmly at z=0; rich jewel-tone fabric spines and cream page blocks."
+  },
+  {
+    "id": "desk_book_stack_horiz_4",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      260,
+      210,
+      148
+    ],
+    "joints": [],
+    "tri_budget": 360,
+    "tier": "7b-auto",
+    "prompt": "Horizontal coffee-table stack of 4 graduated hardcover books (bottom 250 x 195 x 42 mm navy fabric #253E66 at z=0, second 230 x 175 x 38 mm ochre #C98F32 rotated +6 deg, third 212 x 162 x 36 mm forest #2B5E44 rotated -5 deg, top 190 x 148 x 32 mm crimson #9C2B2E rotated +4 deg), each with recessed cream page block and full contact."
+  },
+  {
+    "id": "desk_book_stack_vert_6",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      240,
+      176,
+      260
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Shelf-filling vertical standing block of 6 varied-height, varied-thickness hardcover books packed shoulder to shoulder at z=0 (240 x 176 x 260 mm overall) in burgundy, navy, mustard, sage, charcoal, and cream fabric covers with recessed page blocks and brass spine stripes."
+  },
+  {
+    "id": "desk_bookends_pair_loaded",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      320,
+      176,
+      256
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Pair of heavy cream marble (#E8E3D9) stepped geometric L-bookends flanking and clamping 5 upright varied-height hardcover books cleanly in between (320 x 176 x 256 mm overall), all bases seated at z=0 with direct side-to-side contact."
+  },
+  {
+    "id": "desk_calculator_retro",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      136,
+      188,
+      38
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Chunky angled retro beige plastic (#DCD5C4) desktop calculator (136 x 188 x 38 mm): sloped wedge chassis, dark sage glass (#566B58) top display strip with tiny solar-cell bar beside it, and tidy rows of raised charcoal rubber (#34383E) digit keys plus bright orange (#DF642A) clear/equals keys."
+  },
+  {
+    "id": "desk_globe_mini",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      210,
+      210,
+      310
+    ],
+    "joints": [
+      "globe_spin"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Classic desktop terrestrial globe (210 x 210 x 310 mm): turned circular walnut (#633F24) pedestal base at z=0, curved brass (#D6A84C) C-shaped meridian cradle arc tilted 23 deg, and a faceted 16-gon ocean-blue plastic (#3A78A8) globe sphere accented with raised olive leaf (#6F9954) continent patches spinning on revolute joint `globe_spin` (axis='Z', range=(0, 360))."
+  },
+  {
+    "id": "desk_letter_tray_double",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      260,
+      340,
+      168
+    ],
+    "joints": [],
+    "tri_budget": 320,
+    "tier": "7b-auto",
+    "prompt": "Two-tier stacked matte-black painted_metal (#2D3138) desktop inbox/outbox letter tray (260 x 340 x 168 mm) joined by 4 chunky 12 mm corner riser posts: both open-front trays hold tidy 26 mm thick off-white plastic (#F2EFE8) document ream stacks plus a manila folder tab."
+  },
+  {
+    "id": "desk_notebook_open_pen",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      360,
+      240,
+      36
+    ],
+    "joints": [],
+    "tri_budget": 260,
+    "tier": "7b-auto",
+    "prompt": "Open lay-flat hardcover journal (360 x 240 x 36 mm) with burgundy leather (#6E262E) flat cover base at z=0, twin gently arched cream (#F4F0E5) left and right page blocks (>=16 mm thick) meeting at a center gutter crease, and a chunky 14 mm dia black-and-brass (#23262A / #D8AB4E) fountain pen resting diagonally across the right page."
+  },
+  {
+    "id": "desk_notebook_spiral",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      196,
+      252,
+      24
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Chunky closed spiral-bound college notebook lying flat at z=0 (196 x 252 x 24 mm): teal plastic (#2C7A82) cover boards sandwiching a cream page slab (>=16 mm thick) with a row of 9 chunky brushed_steel (#CFD4DA) torus wire binding loops along the -X spine edge."
+  },
+  {
+    "id": "desk_organizer_caddy",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      260,
+      160,
+      144
+    ],
+    "joints": [
+      "drawer_slide"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Tiered birch (#D5B17E) desktop stationery organizer (260 x 160 x 144 mm): open rear tall letter/envelope slot, twin open center pen cubbies, front sticky-note tray with a yellow plastic (#F7DC5B) sticky-note cube inside, and a lower recessed bay holding a real sliding birch mini drawer with brass knob on prismatic joint `drawer_slide` (axis='Y', range=(-110, 0))."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "xmas_panettone_box_ribbon",
+  "prompt": "Metric 210x210x240 mm octagonal Italian panettone gift box with dome cake seated at z=0: tall `fabric` (#b82525) octagonal carton with `brass` (#d4a843) ribbon carry loop beside a domed `oak` (#c88a4b) fruitcake. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      210.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      210.0,
+      240.0,
+      210.0
+    ],
+    "tris": 300,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_panettone_box_ribbon.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

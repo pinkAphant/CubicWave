@@ -1,0 +1,253 @@
+[
+  {
+    "id": "inst_xylophone_concert",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      620,
+      320,
+      120
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Tabletop trapezoidal birch (#D6B27E) concert xylophone (620 x 320 x 120 mm): tapered open resonator box frame seated at z=0 topped with 12 graduated-length chunky dark walnut (#6A3E24) tone bars (each >=14 mm thick) resting on black felt strips, with two birch-handled rubber-ball mallets resting cleanly across the bars."
+  },
+  {
+    "id": "decor_candle_pillar_trio",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "bedroom",
+      "bathroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      200,
+      200,
+      240
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Cozy cluster of 3 staggered-height pillar candles (12-gon cream matte plastic #F4EDE0 wax, heights 200 mm, 155 mm, and 115 mm, diameters 68 mm) seated firmly on a 200 mm dia x 18 mm rimmed circular walnut (#664125) candle tray at z=0, each candle topped with a shallow recessed wax pool and a glowing golden teardrop flame light (#FFCA4B)."
+  },
+  {
+    "id": "decor_figurine_ceramic_frog",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      144,
+      152,
+      140
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Glossy emerald ceramic (#368A57) seated decorative frog figurine (144 x 152 x 140 mm, 12-gon) perched cleanly atop a thick notched leaf-green ceramic (#5C9E54) lily-pad coaster base at z=0, with tucked haunches, upright front legs, cream belly, and twin proud golden-eyed brow bumps."
+  },
+  {
+    "id": "decor_figurine_ceramic_owl",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      124,
+      118,
+      204
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Plump retro 1970s glazed ceramic (#7B9C86 celadon green with #EFE7D4 cream breast) shelf owl figurine (124 x 118 x 204 mm, 12-gon): chunky egg torso on tiny twin ochre feet at z=0, flared side wing relief lobes, twin pointed ear tufts, big concentric yellow-and-black round eyes, and a triangular amber beak."
+  },
+  {
+    "id": "decor_figurine_matryoshka_set",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      270,
+      84,
+      176
+    ],
+    "joints": [],
+    "tri_budget": 560,
+    "tier": "7b-auto",
+    "prompt": "Graduated shelf lineup of 4 painted glossy_plastic-varnished birch nesting dolls standing side by side at z=0 (heights 176 mm, 138 mm, 106 mm, 78 mm; 12-gon peanut-shaped turned figures) painted in bold crimson (#C9342C), cobalt (#2A5DA6), mustard (#E5B23E), and emerald (#2E7A50) folk headscarves with cream faces and apron ovals."
+  },
+  {
+    "id": "decor_frame_art_landscape",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "dining",
+      "office",
+      "hallway"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      720,
+      36,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Chunky gallery-framed horizontal landscape art piece (720 x 36 x 520 mm): mitered walnut (#664125) perimeter frame (38 mm face width x 36 mm deep), cream matte plastic (#F2EDE2) backing mat (>=12 mm thick), and bold stepped low-poly modernist horizon relief blocks in cobalt sky (#3C74A8), warm terracotta hills (#D16C4B), and a glowing amber sun disc (#F2B642)."
+  },
+  {
+    "id": "decor_frame_art_portrait",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "hallway",
+      "office"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      460,
+      36,
+      640
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Vertical stepped brass (#CE9E44) gallery art frame (460 x 36 x 640 mm) enclosing a recessed cream plastic (#F4F0E5) mat board (>=14 mm thick) with a chunky abstract geometric botanical composition in deep emerald (#2E694D), mustard (#E4B140), and charcoal (#272B32) relief slabs."
+  },
+  {
+    "id": "decor_frame_poster_retro",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "studio",
+      "living",
+      "office"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      620,
+      28,
+      920
+    ],
+    "joints": [],
+    "tri_budget": 220,
+    "tier": "7b-auto",
+    "prompt": "Large framed retro music/racing concert wall poster (620 x 28 x 920 mm): matte-black painted_metal (#23262B) slender box frame (22 mm face x 28 mm deep) housing a thick 16 mm dark navy (#1F3354) poster panel accented with bold diagonal crimson (#D83E35), cyan (#3BB5D8), and cream (#F2ECE0) Bauhaus graphic bars."
+  },
+  {
+    "id": "decor_frame_shadowbox_grid",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "hallway",
+      "office",
+      "dining"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      900,
+      48,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Unified 3-pane gallery triptych wall shadowbox frame (900 x 48 x 340 mm): continuous birch (#D5B17E) outer frame with two internal vertical mullion dividers creating three 260 x 260 mm recessed art bays, each holding a distinct chunky geometric sculpture block (teal sphere, ochre arch, coral prism) fused to the cream backing."
+  },
+  {
+    "id": "decor_incense_burner_boat",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "studio",
+      "bathroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      250,
+      48,
+      86
+    ],
+    "joints": [],
+    "tri_budget": 220,
+    "tier": "7b-auto",
+    "prompt": "Curved canoe-shaped walnut (#643F24) incense ash-catcher boat (250 x 48 x 24 mm at z=0) with carved center ash trough and small brass (#D8AB4E) inlay dots, holding a chunky 10 mm dia angled pine-tan incense stick rising at 25 deg with a glowing ember red-orange light (#FF5C28) burning tip."
+  },
+  {
+    "id": "decor_incense_censer_ceramic",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      134,
+      134,
+      154
+    ],
+    "joints": [
+      "lid_lift"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Chunky tripod glazed teal ceramic (#347B7E) incense burner censer bowl (134 mm dia x 154 mm, 12-gon): three stubby ceramic tripod feet seated at z=0 supporting a hollowed bulbous incense cauldron with twin side ear handles, crowned by a pierced domed brass (#D8AB4E) smoke lid with finial knob on prismatic joint `lid_lift` (axis='Z', range=(0, 80))."
+  },
+  {
+    "id": "decor_music_box_hinged",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      164,
+      122,
+      98
+    ],
+    "joints": [
+      "lid_hinge"
+    ],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Heirloom walnut (#633E22) tabletop wind-up music box (164 x 122 x 98 mm): chamfered hollowed box base lined with crimson velvet (#8E232B), internal brass (#D8AB4E) pinned drum cylinder + steel comb block, protruding brass T-wing winding key on the right side, and beveled hinged walnut lid on revolute joint `lid_hinge` (axis='X', range=(0, 95))."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "duck_scuba_snorkel",
+  "prompt": "94x112x104 mm scuba-diver rubber ducky (`rubber` #F5D028) with `glass` (#9AE6FF) diving goggles, side `plastic` (#E05A24) snorkel tube, and twin mini air-tanks on back. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      92.0,
+      104.0,
+      112.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      104.0,
+      112.0
+    ],
+    "tris": 344,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\duck_scuba_snorkel.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

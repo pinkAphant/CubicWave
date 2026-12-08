@@ -1,0 +1,25 @@
+{
+  "id": "usb_drive_rugged_rubber",
+  "prompt": "64x22x14 mm ruggedized waterproof thumb drive in ribbed `rubber` (#262930) casing with `painted_metal` (#E05A24) accent band and tethered end cap. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      14.0,
+      22.0,
+      64.0
+    ],
+    "world_xyz_mm": [
+      64.0,
+      14.0,
+      22.0
+    ],
+    "tris": 72,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\usb_drive_rugged_rubber.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "party_champagne_sabre_stand",
+  "prompt": "Metric 480x120x160 mm brass-hilted champagne sabre on oak cradle seated at z=0: `oak` (#5c3a21) two-post display cradle holding a curved `brushed_steel` (#dce2e8) sabre blade with `brass` (#d4a843) guard and pommel. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      160.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      160.0,
+      120.0
+    ],
+    "tris": 128,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_champagne_sabre_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "xmas_tomte_gnome_plush_tall",
+  "prompt": "Metric 210x210x540 mm tall Nordic Tomte gnome with knitted pointed hat seated at z=0: weighted `velvet` (#6b7280) conical body, long `snow` (#faf7f2) faux-fur beard, round `ceramic` (#f2c6a0) nose, and drooping `velvet` (#c92a2a) knit cap. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      210.0,
+      210.0,
+      540.0
+    ],
+    "world_xyz_mm": [
+      210.0,
+      540.0,
+      210.0
+    ],
+    "tris": 260,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_tomte_gnome_plush_tall.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

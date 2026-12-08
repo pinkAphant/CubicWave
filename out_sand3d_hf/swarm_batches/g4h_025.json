@@ -1,0 +1,247 @@
+[
+  {
+    "id": "ind_highbay_pendant_lamp",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "garage",
+      "workshop",
+      "loading_dock",
+      "supermarket"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      520,
+      520,
+      580
+    ],
+    "joints": [],
+    "tri_budget": 580,
+    "tier": "7b-auto",
+    "prompt": "Ceiling-suspended industrial warehouse high-bay bell pendant lamp (520x520x580 mm): top steel hanging hook and dark painted_metal (#2A2E34) ribbed ballast cylinder (d=200, h=180 mm, facets(12)), flared brushed aluminium (#C2C8CE) octagonal reflector shade cone (d=200..520, h=280 mm, facets(14)), and an underside glowing cool-white light (#F0F8FF) diffuser lens disc."
+  },
+  {
+    "id": "ind_ibc_tote_1000l",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "utility_room"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      1000,
+      1160
+    ],
+    "joints": [],
+    "tri_budget": 1220,
+    "tier": "7b-auto",
+    "prompt": "Industrial 1000L caged IBC bulk liquid tote seated at z=0 (1200x1000x1160 mm): stamped galvanized steel (#9AA2AA) forklift pallet base supporting a translucent milky-white plastic (#E6ECEE, opacity=0.80) chamfered liquid tank with large red top screw fill cap and recessed bottom butterfly drain valve, enclosed tightly by a welded grid of 16 mm galvanized steel tubular cage bars and front stencil nameplate."
+  },
+  {
+    "id": "ind_loading_dock_bumper",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "loading_dock",
+      "warehouse"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1200,
+      140,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Matched pair of heavy laminated rubber warehouse loading-dock impact bumpers (1200x140x520 mm): two thick ribbed matte-black rubber (#1C1E22) compression bumper blocks (280x120x500 mm each, spaced 640 mm apart) sandwiched between bolted galvanized steel (#8C949C) angle-iron backing plates with hexagonal anchor bolt heads."
+  },
+  {
+    "id": "ind_packing_workbench",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "stockroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1820,
+      840,
+      1860
+    ],
+    "joints": [],
+    "tri_budget": 1340,
+    "tier": "7b-auto",
+    "prompt": "Warehouse shipping and packing workbench station seated at z=0 (1820x840x1860 mm): industrial blue painted_metal (#28527A) steel leg frame with lower vertical flat-carton divider slots holding flat tan shipping boxes, thick butcher-block birch (#D4B282) packing tabletop at z=840..880 with heavy tape gun and label printer, plus tall rear steel uprights supporting an overhead cardboard-box shelf and a cylindrical kraft-paper & translucent foam bubble-wrap dispenser bar."
+  },
+  {
+    "id": "ind_pallet_jack_manual",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "stockroom",
+      "supermarket"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      560,
+      1520,
+      1220
+    ],
+    "joints": [
+      "tiller_steer"
+    ],
+    "tri_budget": 1060,
+    "tier": "7b-auto",
+    "prompt": "Manual hydraulic warehouse pallet jack seated at z=0 (560x1520x1220 mm): safety-orange painted_metal (#E65A1C) twin tapered steel fork tines (1150 mm long, 85 mm tall) with small nylon entry rollers, hydraulic pump cylinder housing over twin rear steer wheels, and an angled black-and-orange tubular tiller pump handle with triangular loop grip pivoting via s3d.joint('tiller_steer', ..., kind='revolute', axis='Z', range=(-80, 80))."
+  },
+  {
+    "id": "ind_pallet_loaded_boxes",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "stockroom",
+      "garage"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      1000,
+      1240
+    ],
+    "joints": [],
+    "tri_budget": 980,
+    "tier": "7b-auto",
+    "prompt": "Loaded warehouse shipping pallet stacked with freight cartons seated at z=0 (1200x1000x1240 mm): slatted pine (#C2965E) 4-way forklift stringer pallet (1200x1000x150 mm) loaded with 8 staggered tan kraft-colored plastic/pine (#B88E5A, #A67E4C) shipping boxes bound by dark plastic strapping bands and angled white corner protector strips."
+  },
+  {
+    "id": "ind_pallet_loaded_drums",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "garage",
+      "utility_room"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      1200,
+      1040
+    ],
+    "joints": [],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Heavy pine warehouse pallet carrying four strapped 55-gallon industrial steel drums seated at z=0 (1200x1200x1040 mm): reinforced slatted pine (#BD925B) pallet base (z=0..150) supporting 4 ribbed painted_metal drums (2 cobalt #22559C, 1 crimson #B82C26, 1 olive #4A5E36, d=560, h=880 mm, facets(12)) with top bung plugs lashed together by black steel tension bands."
+  },
+  {
+    "id": "ind_pallet_loaded_pipes",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      1000,
+      740
+    ],
+    "joints": [],
+    "tri_budget": 1020,
+    "tier": "7b-auto",
+    "prompt": "Heavy pine warehouse skid loaded with bundled steel conduit pipes seated at z=0 (1800x1000x740 mm): long slatted pine (#BD925B) timber skid base with 4 upright corner chock stakes cradling a hexagonal bundle of 9 hollow galvanized brushed_steel (#B4BCC4) industrial pipes (d=110, l=1760 mm, facets(10)) cinched by twin dark-steel strapping bands."
+  },
+  {
+    "id": "ind_pallet_loaded_sacks",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "garage"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      1000,
+      960
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "7b-auto",
+    "prompt": "Warehouse pallet stacked with bagged cement and dry-mix sacks seated at z=0 (1200x1000x960 mm): slatted pine (#C2965E) pallet base (z=0..150) holding 5 cross-stacked courses of plump chamfered concrete-grey and tan fabric (#ABA89E, #C4B496) bulk material sacks."
+  },
+  {
+    "id": "ind_pallet_rack_bay_3m",
+    "category": "industrial_warehouse",
+    "placement_class": "c12",
+    "room_roles": [
+      "warehouse",
+      "stockroom",
+      "loading_dock"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      1100,
+      3600
+    ],
+    "joints": [],
+    "tri_budget": 1680,
+    "tier": "7b-auto",
+    "prompt": "C12 3 m heavy selective warehouse pallet racking bay seated at z=0 (3000x1100x3600 mm): left and right bolted industrial teal-blue painted_metal (#1F5E78) upright steel truss frames (120x1100x3600 mm) with diagonal tubular web braces and anchor footplates, linked by 3 pairs of safety-orange painted_metal (#E65A1C) stepped steel load beams at z=1100, z=2250, and z=3400 fitted with galvanized steel wire-mesh decking grids ready to receive standard 1200x1000 pallets."
+  },
+  {
+    "id": "ind_pipe_manifold_valves",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "utility_room",
+      "warehouse",
+      "garage"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1440,
+      380,
+      1680
+    ],
+    "joints": [],
+    "tri_budget": 1280,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted industrial 3-pipe steel steam and process header manifold (1440x380x1680 mm): dark steel strut channel wall brackets clamping a horizontal brushed_steel (#9AA2AA) main header pipe (d=140, l=1440 mm, facets(12)) feeding 3 vertical riser pipes with bolted flange collars, 3 brass pressure dial gauges, and 3 chunky crimson painted_metal (#CC2824) spoked gate-valve handwheels."
+  },
+  {
+    "id": "ind_rolling_warehouse_ladder",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "stockroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      1680,
+      2320
+    ],
+    "joints": [],
+    "tri_budget": 1420,
+    "tier": "7b-auto",
+    "prompt": "Tall rolling steel warehouse stock-picking safety stair ladder seated at z=0 (760x1680x2320 mm): dark grey painted_metal (#4A525A) welded inclined steel stair stringers on 4 spring casters with front floor-lock step pedal, 6 grooved brushed_steel treads leading to an elevated 660x620 mm top standing deck at z=1440, enclosed by continuous safety-yellow painted_metal (#E8B820) tubular handrails and 3-sided platform guardrails."
+  }
+]

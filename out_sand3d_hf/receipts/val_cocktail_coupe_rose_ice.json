@@ -1,0 +1,25 @@
+{
+  "id": "val_cocktail_coupe_rose_ice",
+  "prompt": "Metric 110x110x175 mm pink coupe cocktail with rose-shaped ice cube seated at z=0: delicate `glass` (#e6f4f8) coupe filled with `glass` (#f472b6) blush cocktail, floating sculpted rose ice cube, and dried rose petal. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      110.0,
+      175.0
+    ],
+    "world_xyz_mm": [
+      110.0,
+      175.0,
+      110.0
+    ],
+    "tris": 332,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\val_cocktail_coupe_rose_ice.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

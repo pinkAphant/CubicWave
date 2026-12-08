@@ -1,0 +1,25 @@
+{
+  "id": "party_sparkler_bottle_tray",
+  "prompt": "Metric 320x240x380 mm VIP bottle-service tray with sparkler-lit magnum seated at z=0: `light` (#38bdf8) glowing acrylic tray holding a `glass` (#15803d) magnum champagne bottle clipped with two `light` (#ffe45e) fizzing sparkler wands. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      320.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      380.0,
+      240.0
+    ],
+    "tris": 416,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_sparkler_bottle_tray.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

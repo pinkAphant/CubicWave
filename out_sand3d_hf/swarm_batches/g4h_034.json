@@ -1,0 +1,262 @@
+[
+  {
+    "id": "statue_marble_salamander",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "park",
+      "town_square",
+      "plaza",
+      "yard"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1040,
+      1780,
+      960
+    ],
+    "joints": [],
+    "tri_budget": 1520,
+    "tier": "hero-gemini",
+    "prompt": "Stylized S-curved marble salamander park statue at z=0 (1040x1780x960mm). Elongated stepped concrete-and-rock plinth (1040x1780x440) topped by an honest blunt-faceted white marble salamander built from a sweeping 9-section S-curve loft tapering into a curling whip tail, blunt rounded snout with raised ridge brows, dorsal spine crest ridge, and four splayed angled stubby legs planted solidly onto the plinth top. Materials: concrete, rock, marble."
+  },
+  {
+    "id": "statue_marble_serpent_column",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "town_square",
+      "park",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      920,
+      920,
+      2650
+    ],
+    "joints": [],
+    "tri_budget": 1780,
+    "tier": "hero-gemini",
+    "prompt": "Coiled faceted marble serpent wrapping a fluted plaza column at z=0 (920x920x2650mm). Octagonal marble plinth (d=920, z=0..460), fluted 12-facet marble Doric shaft (d=440, z=460..2260) wrapped tightly by a thick green-patina copper/marble segmented helical serpent coil ascending 2.5 turns to a hooded diamond-faceted serpent head poised atop the column capital at z=2650. Materials: marble, copper, concrete."
+  },
+  {
+    "id": "statue_marble_tortoise_obelisk",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "town_square",
+      "park",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1260,
+      1620,
+      2680
+    ],
+    "joints": [],
+    "tri_budget": 1780,
+    "tier": "hero-gemini",
+    "prompt": "Monumental marble tortoise carrying a tapered miniature obelisk on its domed shell at z=0 (1260x1620x2680mm). Low rectangular concrete base (1260x1620x260), broad blunt-faceted marble tortoise (z=260..1120) with 4 sturdy pillar legs, extended faceted head, octagonal faceted carapace dome, and a brass-capped tapered marble stele rising squarely out of a saddle collar atop the shell from z=1040 to z=2680. Materials: concrete, marble, brass."
+  },
+  {
+    "id": "wild_alley_cat_walking",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "alley",
+      "street",
+      "yard",
+      "town_square",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      180,
+      620,
+      380
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "hero-gemini",
+    "prompt": "Lithe blunt-faceted tuxedo alley cat mid-stride at z=0 (180x620x380mm). Four slender tapered black velvet legs with white paw socks stepped into a natural walk touching z=0, sleek arched black velvet torso with white fabric bib, long curved question-mark tail loft rising cleanly to z=380, small angular wedge head with bright green glossy_plastic eyes, pink nose dot, and sharp upright triangular ears. Materials: velvet, fabric, glossy_plastic, plastic."
+  },
+  {
+    "id": "wild_canada_goose_hissing",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "park",
+      "pond",
+      "plaza",
+      "town_square",
+      "rural"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      280,
+      760,
+      620
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "hero-gemini",
+    "prompt": "Territorial urban park Canada goose lunging forward with lowered hissing neck at z=0 (280x760x620mm). Dark rubber webbed feet planted wide at z=0, bulky grey-brown leather/fabric torso with white rump patch and slightly raised warning wing blades, long glossy-black velvet S-curved neck thrust aggressively forward, unmistakable white fabric chinstrap band under the cheek, and open flat black bill. Materials: rubber, leather, fabric, velvet."
+  },
+  {
+    "id": "wild_crow_flying",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "street",
+      "alley",
+      "park",
+      "rural",
+      "town_square",
+      "rooftop"
+    ],
+    "mount_surface": "air",
+    "dims_mm": [
+      880,
+      440,
+      180
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "hero-gemini",
+    "prompt": "Blunt-faceted flying black crow soaring with wide spread wings (880x440x180mm, mounted in air, centered cleanly). Sleek 8-facet jet-black velvet/leather spindle body along Y, tucked rear claws under belly, fanned trapezoidal 5-feather-notch tail plank along -Y, bold swept-forward faceted plank wings (880mm span, 22mm thick with stepped primary-tip notches and slight upward dihedral), blocky head with glossy_plastic black eyes, and stout wedge charcoal beak. Materials: velvet, leather, glossy_plastic, rubber."
+  },
+  {
+    "id": "wild_fox_sitting",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "forest",
+      "rural",
+      "park",
+      "camp",
+      "yard"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      320,
+      560,
+      560
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "hero-gemini",
+    "prompt": "Alert seated red fox with bushy tail curled neatly across its paws at z=0 (320x560x560mm). Tucked rust-orange haunches and straight black-socked front paws resting on z=0, proud white-chested upright torso, sharp tilted wedge snout with dark bead eyes and huge pointed black-tipped ears reaching z=560, and a thick faceted orange-and-white tail swooping around the right side onto the ground. Materials: leather, fabric, velvet, glossy_plastic."
+  },
+  {
+    "id": "wild_fox_trotting",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "forest",
+      "rural",
+      "park",
+      "camp",
+      "alley"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      260,
+      1020,
+      480
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "hero-gemini",
+    "prompt": "Sleek blunt-faceted red fox trotting stealthily at z=0 (260x1020x480mm). Four slim black-velvet-socked tapered legs stepped cleanly at z=0, lean burnt-orange leather/fabric body with crisp white bib chest, sharp triangular diamond head with long narrow wedge muzzle, dark nose tip, tall black-backed triangular ears, and an oversized straight-streaming bushy faceted orange tail ending in a bright white tip cone along -Y. Materials: leather, fabric, velvet, glossy_plastic."
+  },
+  {
+    "id": "wild_owl_swooping",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "forest",
+      "rural",
+      "park",
+      "camp",
+      "street"
+    ],
+    "mount_surface": "air",
+    "dims_mm": [
+      1160,
+      520,
+      240
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "hero-gemini",
+    "prompt": "Silent night-glide faceted barn/horned owl swooping with wide rounded plank wings (1160x520x240mm, mount_surface air). Stout cream-and-walnut mottled 8-facet body pitched gently downward, trailing fanned tail wedge, twin extended clawed talons reaching slightly forward, broad blunt-tipped faceted wings spanning 1160mm, flat heart-shaped cream facial disc with large staring dark glossy eyes, and hooked beak. Materials: fabric, leather, birch, walnut, glossy_plastic."
+  },
+  {
+    "id": "wild_raccoon_foraging",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "alley",
+      "camp",
+      "park",
+      "rural",
+      "yard"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      260,
+      740,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 580,
+    "tier": "hero-gemini",
+    "prompt": "Hunched bandit-masked raccoon prowling near trash cans at z=0 (260x740x340mm). Stout arched pear-shaped grey-brown fabric/velvet torso on four dark rubber/leather clawed paws at z=0, lowered pointed wedge snout with white muzzle trim, iconic black velvet bandit mask band across glossy dark eyes, small rounded ears, and a chunky thick horizontal tail built from 7 alternating charcoal velvet and pale-grey fabric faceted rings. Materials: fabric, velvet, leather, rubber, glossy_plastic."
+  },
+  {
+    "id": "wild_raccoon_standing",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "alley",
+      "camp",
+      "park",
+      "rural",
+      "yard"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      260,
+      480,
+      560
+    ],
+    "joints": [],
+    "tri_budget": 560,
+    "tier": "hero-gemini",
+    "prompt": "Curious upright raccoon standing on its hind legs sniffing upward at z=0 (260x480x560mm). Broad grey-brown faceted rump and thick 7-ring striped tail braced on z=0 as a solid tripod with two flat hind feet, plump upright belly torso, twin small dark forepaws held tucked against chest, pointed upturned snout, crisp black bandit eye mask, and rounded ears reaching z=560. Materials: fabric, velvet, leather, glossy_plastic."
+  },
+  {
+    "id": "wild_seagull_gliding",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "harbor",
+      "plaza",
+      "park",
+      "street",
+      "rooftop"
+    ],
+    "mount_surface": "air",
+    "dims_mm": [
+      1120,
+      460,
+      210
+    ],
+    "joints": [],
+    "tri_budget": 400,
+    "tier": "hero-gemini",
+    "prompt": "Wide-winged soaring harbor seagull in a clean low-poly coastal glide (1120x460x210mm, mount_surface air). White streamlined 8-facet torpedo torso, tucked orange feet, square fanned white tail blade, long narrow M-bent gull wings (1120mm span, grey top mantles transitioning to sharp black velvet outer primary tips), outstretched white neck, and bright yellow hooked beak. Materials: fabric, ceramic, velvet, plastic, glossy_plastic."
+  }
+]

@@ -1,0 +1,243 @@
+[
+  {
+    "id": "garage_battery_charger_cart",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      420,
+      440,
+      920
+    ],
+    "joints": [],
+    "tri_budget": 880,
+    "tier": "7b-auto",
+    "prompt": "Wheeled heavy-duty 12V/24V shop battery starter and charger cart seated at z=0 (420x440x920 mm): bright yellow painted_metal (#E4B422) vertical steel rectifier housing on 2 rear rubber wheels and tubular chrome push handle, slanted top control faceplate with analog ammeter gauge, rotary timer dials, toggle switches, and twin front clamp holsters holding chunky red and black rubber jumper clamps."
+  },
+  {
+    "id": "garage_bench_grinder_stand",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      440,
+      1140
+    ],
+    "joints": [],
+    "tri_budget": 1040,
+    "tier": "7b-auto",
+    "prompt": "Floor-pedestal cast-steel twin-wheel shop bench grinder seated at z=0 (480x440x1140 mm): heavy circular dark grey painted_metal (#4A5058) cast floor flange, sturdy column with side quench water cup tray, topped at z=940..1140 by a cylindrical dark-blue motor body flanked by twin hooded abrasive concrete (#9A9E9C) grinding wheels (d=200, w=32 mm, facets(14)), adjustable steel tool rests, and clear glass spark eye-shields."
+  },
+  {
+    "id": "garage_bench_vise",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      200,
+      420,
+      220
+    ],
+    "joints": [
+      "vise_jaw_slide"
+    ],
+    "tri_budget": 940,
+    "tier": "7b-auto",
+    "prompt": "Heavy cast mechanic swivel bench vise seated at z=0 (200x420x220 mm): bolted circular swivel base flange and chunky rear fixed jaw body in hammered blue painted_metal (#2A5684) with flat brushed_steel rear anvil horn and serrated steel jaw plate, plus a mating sliding front jaw with chrome T-bar leadscrew handle translating smoothly via s3d.joint('vise_jaw_slide', ..., kind='prismatic', axis='-Y', range=(0, 140))."
+  },
+  {
+    "id": "garage_car_battery",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      280,
+      180,
+      220
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Lootable 12V automotive lead-acid car battery seated at z=0 (280x180x220 mm, dynamic loot prop ~16 kg): ribbed matte-black plastic (#1E2024) battery case with overhanging molded top cover, 6 top cell vent cap plugs in red glossy_plastic (#C82E28), chunky lead brushed_steel (#AEB6BE) positive and negative terminal posts flanked by red and blue plastic collar rings, and a raised side carry strap arch."
+  },
+  {
+    "id": "garage_coolant_jug",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "bodega"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      190,
+      120,
+      300
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Lootable 1-gallon antifreeze engine coolant jug seated at z=0 (190x120x300 mm, dynamic loot prop ~4 kg): bright lime-green glossy_plastic (#58C438) chamfered jug with integrated side finger-loop cutout handle, angled shoulder neck, white plastic cap, and crisp yellow-and-black front warning plaque."
+  },
+  {
+    "id": "garage_floor_jack",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      380,
+      740,
+      1180
+    ],
+    "joints": [
+      "jack_arm_hinge"
+    ],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Low-profile rolling 3-ton hydraulic garage floor jack seated at z=0 (380x740x1180 mm): twin thick crimson painted_metal (#C82A24) side chassis plates on 2 broad front steel rollers and 2 rear swivel casters, long angled brushed_steel pump handle rising to z=1180 with black rubber grip sleeve, and a real pivoting steel hydraulic lifting arm topped by a circular rubber-padded saddle dish hinged via s3d.joint('jack_arm_hinge', ..., kind='revolute', axis='X', range=(0, 48))."
+  },
+  {
+    "id": "garage_hose_reel_ceiling",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      460,
+      260,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Ceiling-mounted retractable yellow industrial air-hose reel (460x260x520 mm): bolted safety-yellow painted_metal (#E8B822) steel U-bracket and twin circular drum flanges (d=420 mm, facets(14)) wound with thick black rubber (#1D1F22) pneumatic hose coils exiting through a 4-roller guide mouth with a rubber ball-stop and brass quick-coupler nozzle."
+  },
+  {
+    "id": "garage_hydraulic_shop_press",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      820,
+      620,
+      1860
+    ],
+    "joints": [
+      "press_ram_slide"
+    ],
+    "tri_budget": 1340,
+    "tier": "7b-auto",
+    "prompt": "20-ton red steel H-frame floor hydraulic shop press seated at z=0 (820x620x1860 mm): bolted twin-channel crimson painted_metal (#C42A24) vertical frame columns on wide flanged floor feet with pin-height holes, adjustable horizontal twin-beam bolster press bed at z=860 holding two steel arbor plates, top crosshead supporting a red hydraulic bottle jack + pressure gauge and a real vertically sliding press ram plate via s3d.joint('press_ram_slide', ..., kind='prismatic', axis='-Z', range=(0, 180))."
+  },
+  {
+    "id": "garage_jack_stand_pair",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      240,
+      380
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Matched pair of heavy 3-ton automotive ratcheting jack stands seated at z=0 (480x240x380 mm, dynamic loot prop ~7 kg): two truncated 4-leg pyramidal safety-orange painted_metal (#E2641E) welded steel bases with foot pads, each supporting a notched dark-steel (#363B42) ratcheting center post with curved U-saddle head and side locking pawl lever."
+  },
+  {
+    "id": "garage_jerrycan_diesel",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      350,
+      200,
+      440
+    ],
+    "joints": [],
+    "tri_budget": 560,
+    "tier": "7b-auto",
+    "prompt": "20L heavy-duty yellow plastic diesel fuel jug seated at z=0 (350x200x440 mm, dynamic loot prop ~17 kg): chamfered safety-yellow glossy_plastic (#E6B81E) blow-molded tank body with cut-through rear/top carry handle slot, side gallon-level sight rib, black plastic screw collar, and angled tapered pour spout nozzle."
+  },
+  {
+    "id": "garage_jerrycan_red",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      170,
+      470
+    ],
+    "joints": [
+      "spout_cap_hinge"
+    ],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Iconic 20L stamped-steel red gasoline jerrycan seated at z=0 (340x170x470 mm, dynamic loot prop ~18 kg): chamfered crimson painted_metal (#C42822) fuel can body with recessed X-cross stiffening indents cut into both broad faces, triple-bar top tubular carry handle bridge, angled filler neck collar, and a real stamped-steel cam-lock spout cap hinged via s3d.joint('spout_cap_hinge', ..., kind='revolute', axis='Y', range=(0, 110))."
+  },
+  {
+    "id": "garage_mechanic_creeper",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      440,
+      1020,
+      110
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "7b-auto",
+    "prompt": "Low rolling under-car mechanic creeper board seated at z=0 (440x1020x110 mm, dynamic prop ~6 kg): dark steel (#282C32) perimeter tube frame riding on 6 small black rubber casters, red padded leather (#C42C28) contoured torso deck cushion with raised thick padded headrest pillow at one end and twin side bolt trays."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "fidget_cube_6sided",
+  "prompt": "36x36x36 mm 6-sided tactile fidget cube in `plastic` (#32363E) with chamfered corners, five `painted_metal` (#42A8E0) click buttons on top, joystick nub, and toggle switch. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      36.0,
+      36.0,
+      36.0
+    ],
+    "world_xyz_mm": [
+      36.0,
+      36.0,
+      36.0
+    ],
+    "tris": 176,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fidget_cube_6sided.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

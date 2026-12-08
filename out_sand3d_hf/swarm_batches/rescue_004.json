@@ -1,0 +1,176 @@
+[
+  {
+    "id": "c12_stair_open_riser_mono_3x6",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "living",
+      "entry",
+      "hallway"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      6000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2150,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x6000x3000 mm contemporary open-riser mono-stringer architectural staircase seated at z=0: central matte-black `steel` (#2c3137) box spine rising 3000 mm over 4200 mm run with welded steel saddle plates supporting 15 individual cantilevered 65 mm thick `oak` (#c4945a) floating treads (open air between treads), slim `steel` stanchions, and four horizontal `brushed_steel` (#bcc3ca) rail cables/bars topped with a `walnut` grip rail."
+  },
+  {
+    "id": "c12_stair_u_switchback_3x3",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "entry",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2180,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x3000 mm compact U-switchback residential/apartment staircase seated at z=0: lower flight (1050 mm wide, 7 separate `oak` #bc8d56 treads, 200 mm rise x 240 mm going) climbs +Y on -X side to a 2300x960 mm mid-landing at z=1400 mm, reverses 180 degrees via 8 separate `oak` treads climbing -Y on +X side to z=3000 mm, divided by a 200 mm center well with matte-black `steel` (#32373d) switchback handrails."
+  },
+  {
+    "id": "c12_stair_u_switchback_3x6",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "entry",
+      "utility"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      6000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2480,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x6000x3000 mm generous commercial/civic concrete U-switchback stairwell seated at z=0: two parallel 1250 mm wide `concrete` (#90918d) flights (8 treads up +Y to a 2650x1400 mm mid-landing at z=1500 mm, 8 treads back -Y to z=3000 mm, 187/188 mm rises) with high-vis yellow `painted_metal` (#e5ba24) nosing bars on every tread and continuous galvanized `steel` (#8c939b) tubular handrails."
+  },
+  {
+    "id": "container_20ft_stacked_pair_bridge",
+    "category": "fences_containers_smashables",
+    "placement_class": "c12-hybrid",
+    "room_roles": [
+      "industrial",
+      "harbor",
+      "lot"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      7200,
+      3600,
+      5220
+    ],
+    "joints": [
+      "lower_door_left_hinge",
+      "lower_door_right_hinge"
+    ],
+    "tri_budget": 3850,
+    "tier": "hero-gemini",
+    "prompt": "Industrial stacked-container compound outpost at z=0 (7200x3600x5220mm): a lower rust-orange 20ft container (z=0..2591) with full walk-in hollow bay and real hinged double rear cargo doors (joints lower_door_left_hinge 0..250 deg and lower_door_right_hinge -250..0 deg, revolute axis Z) supporting a second offset blue 20ft container rotated 15 deg across the roof (z=2591..5182) with open-cut side balcony archway, exterior bolted steel safety railings, and a straight steel caged access ladder climbing the side from z=0 to the upper deck. Materials: painted_metal, steel, oak."
+  },
+  {
+    "id": "mon_clock_tower_square",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "town_square",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6000,
+      6000,
+      14800
+    ],
+    "joints": [
+      "maintenance_door_hinge",
+      "bell_swing"
+    ],
+    "tri_budget": 5600,
+    "tier": "hero-gemini",
+    "prompt": "Hero town-square civic clock tower on a 6000x6000mm C12 plinth (h=14800mm, z=0). Base storey (z=0..3600): four corner concrete piers (1200x1200) framing vaulted walk-through archways on +X/-X/+Y and a recessed stair-core closet on -Y with a real open doorway (1000x2200) and hinged oak maintenance door (joint maintenance_door_hinge, revolute axis Z, range 0..105 deg). Mid shaft (z=3600..9600): chamfered 4200x4200 concrete masonry shaft with vertical corner pilasters and recessed louver vents. Clock drum (z=9600..12000): four recessed 1600mm glowing light dial faces framed by brass bezels with dark painted_metal hour/minute hands and 12 tick blocks. Open belfry (z=12000..13400): four corner pillars holding a swinging brass bell (joint bell_swing, revolute axis X, range -35..35 deg) under a copper-patina pyramid spire capped at z=14800. Materials: concrete, marble, oak, brass, copper, painted_metal, light."
+  },
+  {
+    "id": "wild_stray_dog_sitting",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "street",
+      "alley",
+      "yard",
+      "rural",
+      "park",
+      "town_square"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      640,
+      660
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "hero-gemini",
+    "prompt": "Loyal blunt-faceted stray dog sitting patiently on haunches at z=0 (340x640x660mm). Folded dark-brown leather hind haunches & rear paws grounded at z=0, straight vertical front legs planted forward, angled barrel chest with white fabric chest patch, sweeping bushy tail resting along ground on the right, tilted curious blocky head with big snout, dark nose wedge, and twin triangular floppy ears. Materials: leather, fabric, rubber, glossy_plastic."
+  },
+  {
+    "id": "wild_stray_dog_standing",
+    "category": "wildlife",
+    "placement_class": "metric",
+    "room_roles": [
+      "street",
+      "alley",
+      "yard",
+      "rural",
+      "park",
+      "town_square"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      320,
+      880,
+      620
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "hero-gemini",
+    "prompt": "Scrappy blunt-faceted medium stray mutt dog standing alert at z=0 (320x880x620mm). Four tapered blocky tan-leather legs with paw blocks planted squarely at z=0, deep chest & tucked waist torso built from chamfered prisms/lofts in warm scruffy tan leather & cream fabric belly, slightly ragged curved upright tail, red plastic collar strip around neck, chunky wedge snout with black rubber nose block, glossy dark eyes, one perked triangular ear and one charmingly flopped ear. Materials: leather, fabric, plastic, rubber, glossy_plastic."
+  },
+  {
+    "id": "vanity_table_mirror_drawers",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1080,
+      480,
+      1360
+    ],
+    "joints": [
+      "drawer_l",
+      "drawer_c",
+      "drawer_r",
+      "mirror_tilt"
+    ],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "Bedroom dressing vanity table with three drawers and tilting oval mirror 1080x480x1360mm, front at -Y, floor z=0. Four tapered birch legs (44x44x720mm, birch #E3D7C5) framing a tabletop at z=740..770mm with clear under-knee stool space (540x440x580mm) flanked by left/right drawers (each 220x400x120mm) and a slim center cosmetics drawer (500x400x100mm) sliding via s3d.joint('drawer_l'|'drawer_c'|'drawer_r', d, kind='prismatic', axis='-Y', range=(0, 260)). Twin tabletop yoke posts along +Y hold a framed oval mirror (460x36x540mm, s3d.facets(14), glass #D2E0E8) pivoting via s3d.joint('mirror_tilt', mirror, kind='revolute', axis='X', range=(-25, 25))."
+  }
+]

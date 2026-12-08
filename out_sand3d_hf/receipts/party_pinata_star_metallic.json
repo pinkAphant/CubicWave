@@ -1,0 +1,27 @@
+{
+  "id": "party_pinata_star_metallic",
+  "prompt": "Metric 540x220x580 mm 7-cone metallic gold & cyan star pi\u00f1ata seated at z=0: central faceted `fabric` (#38bdf8) polyhedron sprouting 7 `fabric` (#d4a843) foil cones with dangling crepe-paper streamer tails. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0. Declare exact `s3d.joint` mechanism(s): `rope_swing`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      539.74,
+      580.0
+    ],
+    "world_xyz_mm": [
+      539.74,
+      580.0,
+      220.0
+    ],
+    "tris": 448,
+    "nodes": 3,
+    "joints": [
+      "rope_swing"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_pinata_star_metallic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

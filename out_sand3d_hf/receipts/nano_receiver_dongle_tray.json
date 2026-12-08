@@ -1,0 +1,25 @@
+{
+  "id": "nano_receiver_dongle_tray",
+  "prompt": "42x42x16 mm tiny wireless mouse nano-USB receiver (`plastic` #282B30 and `chrome` #D4DAE0) resting inside a tiny `oak` (#9A7044) magnetic catch dish. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      14.0,
+      42.0,
+      42.0
+    ],
+    "world_xyz_mm": [
+      42.0,
+      14.0,
+      42.0
+    ],
+    "tris": 140,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\nano_receiver_dongle_tray.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

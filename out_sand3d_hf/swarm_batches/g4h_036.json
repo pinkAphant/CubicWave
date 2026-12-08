@@ -1,0 +1,270 @@
+[
+  {
+    "id": "plant_bonsai_pine_tray",
+    "category": "blinds_and_plants",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "study",
+      "bedroom",
+      "dining"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      360,
+      260,
+      380
+    ],
+    "joints": [],
+    "tri_budget": 1180,
+    "tier": "hero-gemini",
+    "prompt": "Sculpted miniature Japanese-style pine Bonsai tree in shallow oval glazed tray 360x260x380mm, base z=0 for shelf, console, or coffee table. Low rectangular-oval footed ceramic bonsai tray (280x200x68mm, ceramic #2F4F66) filled with mossy soil mound (moss #4F7842) and two small decorative rocks (rock #7A7D80); S-curved leaning gnarled bark trunk (d=42..22mm, bark #5C3F2B) splitting into three swept branches each capped with crisp flattened faceted pine-needle cloud pads (leaf #2D6136)."
+  },
+  {
+    "id": "plant_palm_parlor_basket",
+    "category": "blinds_and_plants",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "hallway",
+      "porch"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      760,
+      1380
+    ],
+    "joints": [],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "Multi-frond indoor Parlor Palm in textured woven belly basket 760x760x1380mm, floor z=0. Bulging 12-facet woven-ribbed birch/pine belly basket (d_max=360mm h=330mm, s3d.facets(12), pine #C09760) with dark soil; cluster of 7 slender reed-like green stalks rising from soil and unfurling into arching feathered chevron palm fronds (leaf #367A3D and #458D49, 12mm thick solid blades)."
+  },
+  {
+    "id": "plant_pothos_hanging_ceiling",
+    "category": "blinds_and_plants",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "kitchen",
+      "bedroom",
+      "porch",
+      "bathroom"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      380,
+      380,
+      1080
+    ],
+    "joints": [],
+    "tri_budget": 1360,
+    "tier": "hero-gemini",
+    "prompt": "Hanging trailing Pothos vine in suspended ceramic bowl with macrame-style cords 380x380x1080mm, ceiling hook at top z=1080mm, vine tips hang down to z=0. Brass ceiling hook ring (brass #CCA03D) with four thick taut braided-look fabric suspension cords (d=12mm, fabric #DFD5C3) descending to cradle a rounded cream ceramic pot (d=220mm h=180mm at z=460..640, ceramic #EFEAE0, soil #3E2B1E); dense leafy crown at pot rim sending 7 stepped trailing vine stems cascading 280..460mm below the pot with 10mm-thick heart-shaped leaves (leaf #478C3E and #73AB4B) physically bridged along each vine."
+  },
+  {
+    "id": "fridge_french_door_steel",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      780,
+      1820
+    ],
+    "joints": [
+      "door_l",
+      "door_r",
+      "freezer_drawer"
+    ],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "Modern 900mm brushed_steel French-door refrigerator with pull-out bottom freezer drawer 900x780x1820mm, front at -Y, floor z=0. Brushed_steel cabinet (brushed_steel #B8C0C6): upper wide fridge cavity (820x620x1120mm at z=640..1760, 3 glass shelves + LED strip light #E6F4FF) closed by twin French doors (left door includes carved ice/water dispenser alcove at z=1120..1360) hinging via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 110)); lower freezer bin cavity (z=80..620mm) fitted with full-width sliding freezer basket drawer via s3d.joint('freezer_drawer', fz, kind='prismatic', axis='-Y', range=(0, 480))."
+  },
+  {
+    "id": "fridge_retro_mint_rounded",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      720,
+      720,
+      1740
+    ],
+    "joints": [
+      "fridge_door"
+    ],
+    "tri_budget": 1160,
+    "tier": "hero-gemini",
+    "prompt": "1950s retro rounded-corner pastel-mint refrigerator 720x720x1740mm, front at -Y, floor z=0. Heavily chamfered/filleted glossy mint casing (glossy_plastic #A8D2C4) on short chrome feet; hollowed interior cavity (620x560x1540mm, 3 chrome wire shelves + upper freezer shelf box). Thick pillow-domed single full-height door with iconic curved horizontal chrome latch handle (chrome #D5DCE2) hinges via s3d.joint('fridge_door', door, kind='revolute', axis='-Z', range=(0, 110))."
+  },
+  {
+    "id": "hutch_cabinet_china_farmhouse",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "dining",
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1320,
+      480,
+      2040
+    ],
+    "joints": [
+      "upper_door_l",
+      "upper_door_r",
+      "drawer_l",
+      "drawer_r",
+      "lower_door_l",
+      "lower_door_r"
+    ],
+    "tri_budget": 1980,
+    "tier": "hero-gemini",
+    "prompt": "Tall farmhouse dining china hutch cabinet with glass display doors, drawers, and sideboard base 1320x480x2040mm, front at -Y, floor z=0. Lower buffet base (1320x480x860mm, painted cream birch #EBE5D9 + chamfered oak serving counter at z=820..860mm oak #A57848): two upper cutlery drawers (s3d.joint('drawer_l'|'drawer_r', kind='prismatic', axis='-Y', range=(0, 320))) above twin hinged cupboard doors (s3d.joint('lower_door_l'|'lower_door_r', kind='revolute', axis='-Z'/'Z', range=(0, 105)), clear dish shelf 1240x410x250mm x2). Recessed upper china hutch (1260x340x1180mm at z=860..2040, open serving niche at z=860..1100mm + 3 clear glass-display dish shelves 1210x295x275mm at z=1120, 1415, 1710mm) closed by twin mullioned clear glass doors (glass #D8EAF0, opacity 0.32) via s3d.joint('upper_door_l'|'upper_door_r', kind='revolute', axis='-Z'/'Z', range=(0, 105))."
+  },
+  {
+    "id": "hutch_corner_display_oak",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "dining",
+      "kitchen",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      840,
+      840,
+      1960
+    ],
+    "joints": [
+      "upper_door",
+      "lower_door"
+    ],
+    "tri_budget": 1340,
+    "tier": "hero-gemini",
+    "prompt": "Corner oak china display hutch cabinet 840x840x1960mm, perpendicular wall backs at +X/+Y, beveled front facing -X/-Y, floor z=0. Warm oak pentagonal carcass (oak #A47647) with stepped crown molding: lower cabinet (z=60..820mm, 2 interior shelves) closed by a solid paneled oak door via s3d.joint('lower_door', dl, kind='revolute', axis='-Z', range=(0, 100)); upper display cabinet (z=840..1880mm, 3 triangular display shelves with 320mm clear heights) closed by a mullioned glass door (glass #D8EAF0, opacity 0.32) via s3d.joint('upper_door', du, kind='revolute', axis='-Z', range=(0, 100))."
+  },
+  {
+    "id": "kcab_base_900_sink_tilt",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      600,
+      900
+    ],
+    "joints": [
+      "sponge_tray_tilt",
+      "door_l",
+      "door_r"
+    ],
+    "tri_budget": 1240,
+    "tier": "hero-gemini",
+    "prompt": "Modular 900mm kitchen sink-base cabinet with real tilt-out sponge tray and countertop cutout 900x600x900mm, front at -Y, floor z=0, counter top z=900mm. Painted cream birch carcass (birch #EAE4D8) with 100mm toe kick and marble countertop (900x600x40mm, marble #E8E5DF) precut with a 760x450mm drop-in sink aperture; open under-sink plumbing cavity (860x540x560mm clear). Upper front panel is a real hinged tip-out sponge tray (840x70x140mm) via s3d.joint('sponge_tray_tilt', tray, kind='revolute', axis='-X', range=(0, 45)); twin shaker lower doors swing via s3d.joint('door_l'|'door_r', d, kind='revolute', axis='-Z'/'Z', range=(0, 105))."
+  },
+  {
+    "id": "kcab_base_corner_900_l",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      900,
+      900
+    ],
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "tri_budget": 1260,
+    "tier": "hero-gemini",
+    "prompt": "Modular 900x900mm L-corner kitchen base cabinet with lazy-susan carousel shelf and hinged doors 900x900x900mm, perpendicular wall backs at +X/+Y, recessed inner corner at -X/-Y, floor z=0, counter top z=900mm. L-shaped cream birch cabinet box (600mm deep legs, birch #EAE4D8) with 100mm toe kick and L-shaped oak countertop (z=860..900, oak #A67948); real hollow corner interior fitted with two 12-facet circular lazy-susan trays (d=700mm at z=160mm and z=490mm, clear height 300mm each). Two 280mm inner corner doors hinge open via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 110))."
+  },
+  {
+    "id": "kcab_upper_corner_600",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      600,
+      600,
+      760
+    ],
+    "joints": [
+      "door_corner"
+    ],
+    "tri_budget": 820,
+    "tier": "hero-gemini",
+    "prompt": "Diagonal corner 600x600mm upper wall kitchen cabinet 600x600x760mm, wall backs along +X/+Y, 45-deg front facing -X/-Y. Pentagonal painted birch cabinet (birch #EAE4D8) with two pentagonal interior shelves forming three clear 230mm-tall corner dish tiers (local z=20, 265, 510mm). Single beveled shaker door (360x730mm) with brass knob hinges via s3d.joint('door_corner', door, kind='revolute', axis='-Z', range=(0, 100))."
+  },
+  {
+    "id": "kitchen_island_butcher_1500",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      860,
+      900
+    ],
+    "joints": [
+      "drawer_l",
+      "drawer_r",
+      "door_l",
+      "door_r"
+    ],
+    "tri_budget": 1460,
+    "tier": "hero-gemini",
+    "prompt": "1500mm butcher-block kitchen island with doors, drawers, towel bar, and bar-stool overhang 1500x860x900mm, cabinet front at -Y, 260mm knee-overhang dining side at +Y, floor z=0, counter top z=900mm. Thick chamfered oak butcher-block slab (1500x860x50mm at z=850..900, oak #AF814E) over a 600mm-deep navy-painted birch base cabinet (birch #364B5E, 100mm toe kick) with chrome side towel rail on -X end (chrome #CFD6DD). Two upper sliding drawers via s3d.joint('drawer_l'|'drawer_r', d, kind='prismatic', axis='-Y', range=(0, 380)) and wide lower cabinet (1340x540x550mm clear, mid-shelf z=390mm) with twin hinged doors via s3d.joint('door_l'|'door_r', dr, kind='revolute', axis='-Z'/'Z', range=(0, 105))."
+  },
+  {
+    "id": "kitchen_island_marble_2100",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "dining"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      2100,
+      960,
+      900
+    ],
+    "joints": [
+      "drawer_1",
+      "drawer_2",
+      "drawer_3",
+      "door_1",
+      "door_2",
+      "door_3"
+    ],
+    "tri_budget": 1920,
+    "tier": "hero-gemini",
+    "prompt": "Large 2100mm marble-top breakfast-bar kitchen island 2100x960x900mm, cabinet doors at -Y, 320mm overhang for 3 bar stools along +Y, floor z=0, counter top z=900mm. White veined marble slab countertop (2100x960x45mm at z=855..900, marble #ECE9E2) supported on a 640mm-deep cream birch island base (birch #E8E2D6) with paneled end pilasters and 100mm toe kick. Three 640mm bays each containing an upper sliding utensil drawer (s3d.joint('drawer_1'..'drawer_3', kind='prismatic', axis='-Y', range=(0, 380))) above a hinged lower cupboard door (s3d.joint('door_1'..'door_3', kind='revolute', axis='-Z', range=(0, 105)), clear interior shelf height 260mm x2 per bay)."
+  }
+]

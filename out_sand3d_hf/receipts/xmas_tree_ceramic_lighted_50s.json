@@ -1,0 +1,25 @@
+{
+  "id": "xmas_tree_ceramic_lighted_50s",
+  "prompt": "Metric 190x190x340 mm retro 1950s glazed ceramic tabletop Christmas tree seated at z=0: flared `ceramic` (#faf7f2) pedestal base, scalloped glossy `ceramic` (#15803d) tiered bough cone studded with 18 multicolored `light` (#ff3b30) peg bulbs and a glowing `light` (#ffe45e) star topper. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      190.0,
+      190.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      190.0,
+      340.0,
+      190.0
+    ],
+    "tris": 408,
+    "nodes": 24,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_tree_ceramic_lighted_50s.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

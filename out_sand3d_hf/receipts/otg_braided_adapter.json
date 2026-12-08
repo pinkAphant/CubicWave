@@ -1,0 +1,25 @@
+{
+  "id": "otg_braided_adapter",
+  "prompt": "124x20x14 mm short braided `fabric` (#424852) USB-C-to-USB-A OTG dongle adapter with machined `aluminium` (#9AA2AC) connector barrels. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      14.0,
+      20.0,
+      124.0
+    ],
+    "world_xyz_mm": [
+      124.0,
+      14.0,
+      20.0
+    ],
+    "tris": 140,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\otg_braided_adapter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

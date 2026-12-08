@@ -1,0 +1,240 @@
+[
+  {
+    "id": "garage_spare_muffler",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      860,
+      240,
+      180
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Lootable aluminized steel car exhaust muffler assembly seated at z=0 (860x240x180 mm, dynamic loot prop ~8 kg): flattened oval brushed_steel (#A8B0B8) muffler chamber (420x240x160 mm, facets(12)) with welded end seam ribs, bent steel inlet pipe stub extending from one end, twin angled steel hanger rods, and a dual-tip polished chrome (#DCE2E8) exhaust outlet tailpipe."
+  },
+  {
+    "id": "garage_spare_radiator",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      720,
+      110,
+      460
+    ],
+    "joints": [],
+    "tri_budget": 740,
+    "tier": "7b-auto",
+    "prompt": "Lootable automotive engine coolant radiator seated at z=0 (720x110x460 mm, dynamic loot prop ~7 kg): central finned aluminium (#B6BEC6) core slab lined with horizontal cooling rib bars, capped on left and right (or top and bottom) by thick matte-black plastic (#22252A) end header tanks with mounting flanges, twin protruding rubber-hose inlet/outlet neck tubes (d=42 mm, facets(10)), and a winged brass (#D4A446) pressure filler cap on the top tank."
+  },
+  {
+    "id": "garage_spare_tire_offroad",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      740,
+      280,
+      740
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "7b-auto",
+    "prompt": "Lootable mounted knobby off-road car wheel and tire seated upright at z=0 (740x280x740 mm, dynamic loot prop ~24 kg): thick matte-black rubber (#1D1F22) off-road tire (outer d=740, bead d=420, width=280 mm, facets(16)) ringed by 16 chunky alternating outer tread lug blocks (24 mm thick), mounted over a recessed gunmetal painted_metal (#565E66) steel off-road rim with central hub boss and 5 chrome lug nuts."
+  },
+  {
+    "id": "garage_spare_tire_street",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      640,
+      220,
+      640
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Lootable bare rubber passenger-car street tire carcass seated upright at z=0 (640x220x640 mm, dynamic loot prop ~10 kg): hollow matte-black rubber (#1F2124) tire ring (outer d=640, inner bead d=400, width=220 mm, facets(16)) with chamfered sidewalls and 3 recessed circumferential tread grooves cut cleanly around the crown."
+  },
+  {
+    "id": "garage_spark_plug_box",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "bodega"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      180,
+      120,
+      100
+    ],
+    "joints": [],
+    "tri_budget": 540,
+    "tier": "7b-auto",
+    "prompt": "Lootable 4-pack ignition spark plug retail box with two loose plugs seated at z=0 (180x120x100 mm, dynamic loot prop ~0.4 kg): crisp red-and-white plastic (#D6342C, #F2F2EC) rectangular 4-pack retail carton (120x70x90 mm) paired alongside two chunky low-poly spark plugs built from hexagonal brushed_steel nuts (facets(6)), ribbed white ceramic (#F4F4EE) insulator barrels, and brass terminal tips (all >=10 mm)."
+  },
+  {
+    "id": "garage_spray_cans_tray",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      360,
+      180,
+      230
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "7b-auto",
+    "prompt": "Mechanic aerosol spray-can and shop-rag organizer tray seated at z=0 (360x180x230 mm, dynamic prop ~3.2 kg): red painted_metal (#C62E28) lipped steel tray holding 5 chunky aerosol spray-can cylinders (d=66, h=200 mm, facets(10)) in penetrating-oil blue/yellow, brake-cleaner red, primer grey, and carb-cleaner green with dome caps plus a folded red fabric shop rag."
+  },
+  {
+    "id": "garage_steering_wheel_sport",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      360,
+      120,
+      360
+    ],
+    "joints": [],
+    "tri_budget": 720,
+    "tier": "7b-auto",
+    "prompt": "Lootable 3-spoke deep-dish aftermarket sport steering wheel seated at z=0 (360x120x360 mm, dynamic loot prop ~2.2 kg): matte-black rubber (#1E2024) grip torus (d=360, d_wire=34 mm, facets(16)) with a crisp red leather top-center stripe band, 3 angled slotted brushed aluminium (#C8D0D8) dish spokes converging on a central dark steel boss hub with a round yellow horn button."
+  },
+  {
+    "id": "garage_steering_wheel_truck",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      440,
+      130,
+      440
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Lootable chunky 4-spoke heavy utility truck steering wheel seated at z=0 (440x130x440 mm, dynamic loot prop ~3.4 kg): wide matte-black rubber (#22252A) wheel rim torus (d=440, d_wire=38 mm, facets(16)) joined by 4 stout dark plastic spokes to a padded rectangular central horn pad."
+  },
+  {
+    "id": "garage_tire_rack_floor",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      580,
+      1720
+    ],
+    "joints": [],
+    "tri_budget": 1720,
+    "tier": "7b-auto",
+    "prompt": "Heavy 2-tier tubular steel garage tire rack loaded with 8 tires seated at z=0 (1800x580x1720 mm): bolted yellow-and-grey painted_metal (#E2AE22, #3A4048) angled A-end upright frames linked by twin horizontal cradle bars at z=320 and z=1040, holding 8 thick faceted matte-black rubber (#1E2024) automotive tires (torus/tube d=660, width=210 mm, facets(12)) standing upright side-by-side."
+  },
+  {
+    "id": "garage_tire_rack_wall",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1320,
+      560,
+      620
+    ],
+    "joints": [],
+    "tri_budget": 1180,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted triangular-brace steel garage tire rack holding 4 mounted wheels (1320x560x620 mm): dark steel (#32363C) wall brackets with diagonal gusset struts and dual horizontal support tubes holding 4 upright black rubber (#1E2024) tires mounted on silver aluminium (#C2C8CE) 5-spoke rims (facets(12))."
+  },
+  {
+    "id": "garage_tool_cart_2drawer",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      780,
+      460,
+      960
+    ],
+    "joints": [
+      "cart_top_lid",
+      "cart_drawer_1",
+      "cart_drawer_2"
+    ],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "Compact matte-black mechanic rolling service tool cart seated at z=0 (780x460x960 mm): charcoal painted_metal (#262A30) 4-post angle frame on 4 casters with lower deep open parts shelf (z=140..220), side chrome push bar and spray-can caddy, upper hollowed drawer chest with 2 real sliding drawers via s3d.joint('cart_drawer_1', ..., kind='prismatic', axis='-Y', range=(0, 320)) and s3d.joint('cart_drawer_2', ..., kind='prismatic', axis='-Y', range=(0, 320)), plus a top tool tray covered by a flip-up lid hinged via s3d.joint('cart_top_lid', ..., kind='revolute', axis='X', range=(0, 95))."
+  },
+  {
+    "id": "garage_wheel_rim_alloy",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      460,
+      210,
+      460
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "7b-auto",
+    "prompt": "Lootable 5-spoke aftermarket alloy sport wheel rim seated at z=0 (460x210x460 mm, dynamic loot prop ~8.5 kg): hollow brushed aluminium (#CFD6DC) barrel tube (d=460, inner d=410, depth=210 mm, facets(16)) with stepped outer chrome lip, central hub bore cylinder with 5 recessed lug pockets, and 5 bold tapered spoke struts radiating from hub to outer barrel."
+  }
+]

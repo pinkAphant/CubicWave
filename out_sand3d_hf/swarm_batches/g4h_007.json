@@ -1,0 +1,245 @@
+[
+  {
+    "id": "decor_photo_frame_tabletop",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      164,
+      110,
+      214
+    ],
+    "joints": [
+      "easel_hinge"
+    ],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Standing tabletop 5x7 oak (#AD7F4C) desk photo frame tilted back 12 deg (164 x 110 x 214 mm): chamfered oak frame border, recessed pastel photo panel behind clear glass (#DCF0F4), and a hinged dark plastic (#2C3036) rear easel kick-leg propped behind at z=0 on revolute joint `easel_hinge` (axis='X', range=(0, 35))."
+  },
+  {
+    "id": "decor_rubber_duck_classic",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bathroom",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      110,
+      134,
+      122
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Iconic bright canary-yellow glossy_plastic (#F7CF2E) classic bath rubber duck (110 x 134 x 122 mm, 12-gon): plump flat-bottomed oval body seated at z=0 with upturned wedge tail and raised sculpted wing bosses, round head sphere fused onto the chest, protruding flat orange glossy_plastic (#F07824) duck bill, and twin black bead eyes."
+  },
+  {
+    "id": "decor_rubber_duck_giant",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "studio",
+      "bathroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      200,
+      240,
+      224
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Oversized shelf-statement bright-yellow glossy_plastic (#F7CF2E) rubber duck (200 x 240 x 224 mm, 12-gon) wearing chunky black glossy_plastic (#1D2025) wayfarer sunglasses resting snugly across its orange bill bridge, with sculpted side wings and upturned tail."
+  },
+  {
+    "id": "decor_toy_locomotive",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      98,
+      240,
+      134
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Nostalgic chunky toy steam locomotive engine (98 x 240 x 134 mm): bright birch (#D9B582) chassis block rolling on 4 thick crimson glossy_plastic (#C9342C) cylindrical wheels seated at z=0, royal-blue (#2A5DA8) horizontal boiler cylinder, yellow flared smokestack (#F0BE32), wedge cowcatcher nose, and open-windowed emerald (#2E7C4E) cab."
+  },
+  {
+    "id": "decor_toy_stacking_rings",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      138,
+      138,
+      224
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Classic nursery rainbow ring-stacker toy (138 mm dia x 224 mm, 12-gon): rounded cream birch (#DFBE8E) rocking base disc with central tapered spindle pole loaded cleanly with 5 graduated glossy_plastic torus rings (purple, cobalt, emerald, yellow, orange, each >=22 mm thick) crowned with a red ball finial."
+  },
+  {
+    "id": "decor_trophy_cup_gold",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      190,
+      130,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Championship gold loving-cup trophy (190 x 130 x 340 mm, 12-gon): stepped dark walnut (#59361C) square base plinth at z=0 with front brass (#DFB24C) engraving plate, turned brass stem neck, flared hollow gold brass goblet cup, and twin sweeping C-scroll brass ear handles spanning 190 mm wide."
+  },
+  {
+    "id": "decor_trophy_star_award",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "studio",
+      "living"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      120,
+      120,
+      260
+    ],
+    "joints": [],
+    "tri_budget": 320,
+    "tier": "7b-auto",
+    "prompt": "Modern faceted gold star award trophy (120 x 120 x 260 mm): heavy jet-black marble (#25282D) cube plinth (120 x 120 x 90 mm at z=0) with brass (#DFB24C) front plaque and tapered chrome collar supporting a bold chunky 28 mm thick extruded 5-pointed brass star rising upright to z=260 mm."
+  },
+  {
+    "id": "decor_vase_bud_flower",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "dining",
+      "kitchen",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      126,
+      126,
+      274
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Small cream ceramic (#F4EFE5) fluted bud vase (96 mm dia x 154 mm, hollowed) holding 3 chunky low-poly tulip stems (>=10 mm dia green leaf #3D8049 stalks resting cleanly on the vase interior floor) topped with faceted cupped coral (#E85E54), yellow (#F2C944), and lavender (#A87CD9) tulip blossom buds."
+  },
+  {
+    "id": "decor_vase_ceramic_tall",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "hallway"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      196,
+      196,
+      360
+    ],
+    "joints": [],
+    "tri_budget": 340,
+    "tier": "7b-auto",
+    "prompt": "Sculptural cobalt-blue glazed ceramic (#26548C) amphora table vase (196 mm dia x 360 mm, 16-gon): solid base foot at z=0, bulbous midsection tapering smoothly into a narrow neck and flared lip (hollowed >=12 mm thick), flanked by twin curved stub ceramic loop handles."
+  },
+  {
+    "id": "decor_wall_clock_schoolhouse",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "office",
+      "living",
+      "hallway"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      340,
+      56,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 340,
+    "tier": "7b-auto",
+    "prompt": "Classic round retro schoolhouse wall clock (340 mm dia x 56 mm deep, 16-gon): matte painted_metal (#2A343D slate-black) thick cylindrical bezel ring, recessed off-white ceramic (#F4F1E8) clock face with 12 raised charcoal hour pips, bold black plastic hour and minute hands plus a crimson red second hand, and center brass boss."
+  },
+  {
+    "id": "decor_wall_clock_sunburst",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "hallway"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      520,
+      52,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Mid-century modern starburst wall clock (520 x 52 x 520 mm): central circular walnut (#6A4326) dial hub (200 mm dia x 36 mm) with white raised hands and brass center cap, surrounded by 12 alternating long tapered brass (#D8AB4E) sun rays and shorter walnut-ball tipped spokes (>=10 mm thick)."
+  },
+  {
+    "id": "hol_gift_box_cluster_3",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      560,
+      440,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Ready-to-drop under-tree cluster of 3 wrapped holiday gift boxes all seated at z=0 (560 x 440 x 340 mm overall): large navy plastic (#264B82) and gold velvet (#E3B543) rectangular box, medium crimson plastic (#C9322C) and cream fabric (#F4EFE4) square box rotated 15 deg, and small peppermint-striped plastic box tucked in front, each with proud crisscross ribbon bands and chunky top bows."
+  }
+]

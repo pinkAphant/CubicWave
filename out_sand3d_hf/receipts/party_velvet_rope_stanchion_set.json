@@ -1,0 +1,25 @@
+{
+  "id": "party_velvet_rope_stanchion_set",
+  "prompt": "Metric 1600x320x960 mm pair of brass VIP stanchion posts & velvet rope seated at z=0: two domed `brass` (#d4a843) floor posts with ball finials linked by a sagging `velvet` (#b82525) plush barrier rope with snap hooks. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      320.0,
+      960.0,
+      1600.0
+    ],
+    "world_xyz_mm": [
+      1600.0,
+      960.0,
+      320.0
+    ],
+    "tris": 396,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_velvet_rope_stanchion_set.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

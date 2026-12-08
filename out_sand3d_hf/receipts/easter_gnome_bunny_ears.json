@@ -1,0 +1,25 @@
+{
+  "id": "easter_gnome_bunny_ears",
+  "prompt": "Metric 130x130x290 mm spring gnome plush with tall pastel bunny-ear hat seated at z=0: weighted `velvet` (#a7f3d0) body, fluffy `snow` (#faf7f2) beard, and tall `velvet` (#f472b6) hat sprouting two floppy bunny ears. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      130.0,
+      130.0,
+      290.0
+    ],
+    "world_xyz_mm": [
+      130.0,
+      290.0,
+      130.0
+    ],
+    "tris": 352,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_gnome_bunny_ears.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

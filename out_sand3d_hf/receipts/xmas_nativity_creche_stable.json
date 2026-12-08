@@ -1,0 +1,25 @@
+{
+  "id": "xmas_nativity_creche_stable",
+  "prompt": "Metric 440x240x310 mm carved wooden Nativity creche stable diorama seated at z=0: `oak` (#7a4e2d) timber-frame shed with pitched `oak` (#b5895a) thatch roof, `light` (#ffe45e) Bethlehem star on gable, central manger crib, and 5 faceted `ceramic` (#e5e0d5) figurines. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      310.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      310.0,
+      240.0
+    ],
+    "tris": 604,
+    "nodes": 25,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_nativity_creche_stable.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

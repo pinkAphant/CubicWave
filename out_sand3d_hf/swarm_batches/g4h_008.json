@@ -1,0 +1,242 @@
+[
+  {
+    "id": "hol_gift_box_large",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      340,
+      320
+    ],
+    "joints": [],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Large festive holiday wrapped gift box seated at z=0 (340 x 340 x 320 mm): crisp crimson matte plastic (#C9322C) cube body with slightly overhanging box-top rim, proud 28 mm wide x 10 mm thick crisscross gold velvet (#E3B543) satin ribbon bands wrapping all four sides and top, crowned with a chunky 4-loop faceted gold bow."
+  },
+  {
+    "id": "hol_gift_box_tall",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      240,
+      240,
+      390
+    ],
+    "joints": [],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Tall wrapped holiday present box seated at z=0 (240 x 240 x 390 mm): deep emerald plastic (#276E48) tall box with stepped top-cap overhang, crisp white fabric (#F4F2EC) crisscross wrap bands, and a chunky multi-loop top bow plus tiny tilted white gift tag."
+  },
+  {
+    "id": "hol_menorah_brass",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      310,
+      96,
+      280
+    ],
+    "joints": [],
+    "tri_budget": 580,
+    "tier": "7b-auto",
+    "prompt": "Classic nine-branched brass (#DBAE4E) candelabra menorah (310 x 96 x 280 mm): stepped oval brass pedestal foot at z=0, central stem rising to the elevated shamash cup, four symmetrical U-arched brass branch arms left and right (>=10 mm thick), holding 9 chunky cobalt-blue and white plastic wax candles topped with tiny glowing amber light (#FFD25A) flame cones."
+  },
+  {
+    "id": "hol_nutcracker_soldier",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "hallway"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      120,
+      114,
+      380
+    ],
+    "joints": [
+      "jaw_hinge"
+    ],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Classic painted birch (#D6B07E) toy nutcracker soldier figurine (120 x 114 x 380 mm): octagonal green painted_metal base at z=0, black boots, white trousers, crimson jacket with brass (#DFB24C) epaulettes and belt buckle, tall black cylindrical shako hat, sculpted mustache and white beard attached to an articulated lower jaw and rear lever on revolute joint `jaw_hinge` (axis='X', range=(-22, 0))."
+  },
+  {
+    "id": "hol_pumpkin_trio_cluster",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "porch",
+      "living",
+      "dining"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      360,
+      260
+    ],
+    "joints": [],
+    "tri_budget": 860,
+    "tier": "7b-auto",
+    "prompt": "Autumn porch and hearth trio of 3 nestled ribbed pumpkins all resting at z=0 (480 x 360 x 260 mm overall): large bright orange gourd (260 mm), medium ghostly cream heirloom gourd (#EBE3D2, 200 mm), and squat sage-green gourd (#6F8A5B, 170 mm), each built from chunky faceted lobes with twisted bark stems."
+  },
+  {
+    "id": "hol_pumpkin_whole",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "porch",
+      "living",
+      "dining",
+      "kitchen"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      280,
+      280,
+      250
+    ],
+    "joints": [],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Chunky harvest autumn pumpkin seated flat at z=0 (280 x 280 x 250 mm): 8 overlapping radially arrayed vertical ribbed oval lobes in rich pumpkin-orange plastic (#E47124, 10-gon facets each) forming classic deep gourd ridges, topped by a twisted curved brown bark (#5E4328) stem stalk."
+  },
+  {
+    "id": "hol_skull_decor",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office",
+      "studio"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      160,
+      210,
+      190
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted Kolmo decorative ivory ceramic (#EAE3D2) shelf skull (160 x 210 x 190 mm, 12-gon): bulbous cranium dome over blocky cheekbones, deeply cut dark charcoal (#1E2025) recessed eye orbits and inverted triangular nasal cavity, and a sculpted notched upper-and-lower teeth jaw block seated flat at z=0."
+  },
+  {
+    "id": "hol_snowman_tabletop",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "office"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      180,
+      180,
+      320
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Charming tabletop winter snowman figurine (180 x 180 x 320 mm, 12-gon facets): 3 stacked snow (#F4F7FA) spheres with flat seated bottom at z=0, charcoal coal plastic (#22252A) belly buttons and eyes, bright orange cone carrot nose (#EE7424), chunky crimson fabric (#C9322C) wrap scarf with hanging tail, stubby bark stick arms, and a tilted black velvet (#23252A) top hat with red band."
+  },
+  {
+    "id": "hol_stocking_mantel",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      220,
+      74,
+      440
+    ],
+    "joints": [],
+    "tri_budget": 320,
+    "tier": "7b-auto",
+    "prompt": "Plush knit fireplace holiday stocking (220 x 74 x 440 mm): chunky L-shaped crimson velvet (#C42B2D) boot sock with contrasting cream velvet (#F4F0E6) heel and toe caps, plump white fold-over top cuff, and a sturdy hanging fabric loop at the top rear corner."
+  },
+  {
+    "id": "hol_wreath_holiday",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "hallway",
+      "porch"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      480,
+      110,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 560,
+    "tier": "7b-auto",
+    "prompt": "Thick evergreen holiday entry/wall wreath (480 x 110 x 520 mm): lush 16-gon torus ring in forest-green leaf (#285E3B, 380 mm ring dia, 96 mm tube dia) overlaid with staggered chunky darker pine-needle leaf wedges, clusters of crimson glossy_plastic (#D9322C) holly berries, and a big red velvet (#C4292B) bow with twin trailing ribbon tails at the bottom."
+  },
+  {
+    "id": "hol_xmas_tree_bare",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "porch"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1040,
+      1040,
+      1850
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "7b-auto",
+    "prompt": "Unadorned 1.85 m indoor holiday pine tree ready for decorating (1040 x 1040 x 1850 mm): dark steel (#2A2E34) cross-foot stand at z=0, exposed lower bark (#5E3F27) trunk cylinder, and 5 stacked overlapping faceted 10-gon evergreen leaf (#2A633E) needle-tier cones tapering neatly to a natural pointed crown."
+  },
+  {
+    "id": "hol_xmas_tree_tabletop",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "office",
+      "bedroom",
+      "dining"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      280,
+      280,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "7b-auto",
+    "prompt": "Charming 520 mm tabletop mini Christmas tree (280 x 280 x 520 mm): tapered burlap-tan fabric (#B5976E) wrapped ceramic pot base with red ribbon collar at z=0, short bark trunk, 3 stacked 10-gon deep-green leaf (#2A663F) pine cones studded with 12 bright red and gold glossy_plastic mini ornaments, topped by a chunky brass (#DFB24C) star."
+  }
+]

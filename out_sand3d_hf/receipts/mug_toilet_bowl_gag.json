@@ -1,0 +1,25 @@
+{
+  "id": "mug_toilet_bowl_gag",
+  "prompt": "134x108x124 mm white `ceramic` (#F2F4F6) miniature toilet-bowl gag coffee mug with raised rear tank, open bowl rim, and curved side handle. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      104.99,
+      124.0,
+      132.68
+    ],
+    "world_xyz_mm": [
+      132.68,
+      124.0,
+      104.99
+    ],
+    "tris": 312,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mug_toilet_bowl_gag.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

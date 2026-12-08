@@ -1,0 +1,270 @@
+[
+  {
+    "id": "kitchen_sink_farmhouse_cabinet",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      600,
+      1140
+    ],
+    "joints": [
+      "door_l",
+      "door_r"
+    ],
+    "tri_budget": 1280,
+    "tier": "hero-gemini",
+    "prompt": "900mm farmhouse apron-front ceramic kitchen sink cabinet complete with gooseneck faucet 900x600x1140mm, front at -Y, floor z=0, counter height z=900mm. Painted cream birch base cabinet (birch #EAE4D8, 100mm toe kick) cradling a bold exposed white ceramic farmhouse apron basin (820x540x240mm at z=660..900, real hollowed deep bowl 740x440x210mm, ceramic #F5F6F7), rear marble faucet deck with tall brass bridge-style faucet and twin cross handles (brass #CCA03D to z=1140). Hollow lower under-sink storage cavity (860x540x540mm) closed by twin shaker doors via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "oven_wall_double_600",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      600,
+      600,
+      2100
+    ],
+    "joints": [
+      "oven_door_upper",
+      "oven_door_lower",
+      "drawer_bottom",
+      "door_top"
+    ],
+    "tri_budget": 1620,
+    "tier": "hero-gemini",
+    "prompt": "600mm tall built-in double wall-oven kitchen tower cabinet 600x600x2100mm, front at -Y, floor z=0. Cream birch tower cabinet (birch #EAE4D8) housing a brushed_steel double wall oven at z=560..1620mm (two hollowed 480x480x380mm baking cavities with racks + upper digital panel), upper baking-sheet cupboard (z=1640..2080) with hinged door via s3d.joint('door_top', dt, kind='revolute', axis='-Z', range=(0, 105)), and lower warming/pan drawer (z=100..540) via s3d.joint('drawer_bottom', db, kind='prismatic', axis='-Y', range=(0, 380)). Both glass-windowed oven doors drop open via s3d.joint('oven_door_upper'|'oven_door_lower', d, kind='revolute', axis='-X', range=(0, 90))."
+  },
+  {
+    "id": "sideboard_buffet_walnut",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "dining",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1620,
+      460,
+      820
+    ],
+    "joints": [
+      "door_slide_l",
+      "door_slide_r",
+      "drawer_1",
+      "drawer_2",
+      "drawer_3"
+    ],
+    "tri_budget": 1580,
+    "tier": "hero-gemini",
+    "prompt": "Mid-century walnut dining sideboard buffet with sliding doors and three center drawers 1620x460x820mm, front at -Y, floor z=0, serving top z=820mm. Four splayed walnut legs (z=0..180mm, walnut #5B3B22); wide carcass (1620x460x640mm at z=180..820): center 480mm column with 3 sliding linen/flatware drawers via s3d.joint('drawer_1'..'drawer_3', kind='prismatic', axis='-Y', range=(0, 320)); flanking left and right 520mm dish cabinets (2 clear 285mm shelves each) closed by grooved sliding walnut doors via s3d.joint('door_slide_l', dl, kind='prismatic', axis='X', range=(0, 480)) and s3d.joint('door_slide_r', dr, kind='prismatic', axis='-X', range=(0, 480))."
+  },
+  {
+    "id": "stove_gas_4burner_home",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      660,
+      1160
+    ],
+    "joints": [
+      "oven_door",
+      "broiler_drawer"
+    ],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "760mm residential 4-burner gas range stove with hinged oven door and bottom broiler drawer 760x660x1160mm, front at -Y, floor z=0, cooktop surface z=900mm. Brushed_steel and white enamel body (painted_metal #ECEEEB, brushed_steel #AEB5BC): cooktop deck at z=900mm with four black cast-steel spider grates over burner rings (steel #24272B), rear control backsplash rising to z=1160mm with digital clock display (light #6BE5A0) and 5 chunky rotary burner knobs. Hollowed oven chamber (620x500x460mm at z=320..780, 2 wire racks) closed by a windowed oven door (glass #23282E, opacity 0.45 + chrome towel-bar handle) swinging down via s3d.joint('oven_door', door, kind='revolute', axis='-X', range=(0, 90)); lower storage/broiler drawer (z=80..290) slides via s3d.joint('broiler_drawer', dr, kind='prismatic', axis='-Y', range=(0, 380))."
+  },
+  {
+    "id": "stove_pro_6burner_900",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      680,
+      960
+    ],
+    "joints": [
+      "oven_door"
+    ],
+    "tri_budget": 1520,
+    "tier": "hero-gemini",
+    "prompt": "900mm heavy-duty residential 6-burner brushed_steel gas range 900x680x960mm, front at -Y, floor z=0, cooktop z=900mm. Industrial-grade brushed_steel body (brushed_steel #B2BAC0) on four chunky adjustable steel legs (z=0..100mm); six heavy cast-steel burner grates on top (steel #23262A), front-bevel control apron with 7 oversized crimson-accented knobs (glossy_plastic #B8352D); wide hollowed baking chamber (760x540x520mm, 2 racks) closed by a heavy tubular-handled windowed door hinging downward via s3d.joint('oven_door', door, kind='revolute', axis='-X', range=(0, 90))."
+  },
+  {
+    "id": "bookshelf_glass_barrister_walnut",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "study"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      960,
+      380,
+      1920
+    ],
+    "joints": [
+      "glass_door_l",
+      "glass_door_r"
+    ],
+    "tri_budget": 1280,
+    "tier": "hero-gemini",
+    "prompt": "Tall walnut bookcase with twin mullioned glass doors 960x380x1920mm, front at -Y, floor z=0. Molded cornice crown and plinth base in walnut (walnut #54351F); four interior clear shelf cavities (880x310x390mm each, shelf tops at z=110, 525, 940, 1355mm). Two full-height walnut-framed clear glass doors (glass #DCE8EE, opacity 0.35) with horizontal walnut muntin bars and brass knobs (brass #CAA03D) hinging outward via s3d.joint('glass_door_l', dl, kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('glass_door_r', dr, kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "coffee_table_lift_top",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1140,
+      600,
+      460
+    ],
+    "joints": [
+      "lift_top_hinge",
+      "drawer_side"
+    ],
+    "tri_budget": 1150,
+    "tier": "hero-gemini",
+    "prompt": "Lift-top storage coffee table 1140x600x460mm, front at -Y, floor z=0. Sturdy walnut carcass box on four 110mm legs (walnut #5B3B24, box z=110..420) split internally into a large hidden blanket/laptop compartment (700x520x250mm clear cavity) and a right-side (+X) sliding drawer cavity (340x540x250mm). Right-side drawer (bin + chamfered front + brass pull, brass #C89B3C) slides out via s3d.joint('drawer_side', drawer, kind='prismatic', axis='-Y', range=(0, 320)). Left-and-center lift-top walnut slab (740x600x40mm at z=420..460) hinges up along +Y via s3d.joint('lift_top_hinge', lift_top, kind='revolute', axis='X', range=(0, 55)); fixed right top slab (400x600x40mm at z=420..460)."
+  },
+  {
+    "id": "fireplace_mantel_classic_hearth",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "study"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1640,
+      560,
+      1340
+    ],
+    "joints": [],
+    "tri_budget": 1350,
+    "tier": "hero-gemini",
+    "prompt": "Classic architectural living-room fireplace mantel surround 1640x560x1340mm, front at -Y, wall back at +Y, floor z=0. Raised chamfered marble hearth slab (1640x560x90mm at z=0..90, marble #D9D5CC); fluted oak pilaster surround legs (240x320x1110mm at z=90..1200, oak #A67B4B) and stepped dentil crown mantel shelf (1640x380x140mm at z=1200..1340, flat mantel display surface z=1340mm for clocks/frames/candles). Real recessed dark concrete firebox cavity (860x360x760mm clear at z=90..850, concrete #2F3135) fitted with a black steel log grate (steel #222528), three stacked bark logs (bark #5A3E2B), and glowing ember coals (light #FF5E1F)."
+  },
+  {
+    "id": "fireplace_stove_cast_steel",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "basement",
+      "porch"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      580,
+      1480
+    ],
+    "joints": [
+      "firebox_door"
+    ],
+    "tri_budget": 1250,
+    "tier": "hero-gemini",
+    "prompt": "Freestanding cast-steel parlor stove with hinged glass firebox door and vertical flue pipe 680x580x1480mm, front at -Y, floor z=0. Square concrete hearth pad (680x580x40mm at z=0..40, concrete #686B70); four splayed steel stub legs (z=40..180mm, steel #26292D); beveled firebox body (560x480x620mm at z=180..800, steel #2B2F34) hollowed with real fire chamber containing two split bark logs (bark #5D402C) and ember bed (light #FF581A); vertical 12-facet stovepipe flue collar + stack (d=150mm, z=800..1480mm, s3d.facets(12)). Front cast-steel door frame with inset heat-glass pane (glass #D8C7A8, opacity 0.4) and brass turn latch (brass #CFA13E) hinges via s3d.joint('firebox_door', door, kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "hall_tree_mudroom_cabinet",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "hallway",
+      "mudroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1160,
+      440,
+      1980
+    ],
+    "joints": [
+      "bench_drawer_l",
+      "bench_drawer_r",
+      "upper_door_l",
+      "upper_door_r"
+    ],
+    "tri_budget": 1650,
+    "tier": "hero-gemini",
+    "prompt": "Full-height entryway hall tree with coat hooks, bench drawers, and upper cabinets 1160x440x1980mm, front at -Y, floor z=0. Lower bench box (1160x440x480mm, oak #A67A4B seat deck at z=450..480 over painted birch #E4DDD0 base) cut with two real drawer cavities fitted with sliding shoe drawers via s3d.joint('bench_drawer_l'|'bench_drawer_r', d, kind='prismatic', axis='-Y', range=(0, 300)); beadboard-grooved vertical backboard (z=480..1580) with five double steel coat hooks at z=1420mm (steel #2E3237); upper overhead cabinet box (1160x320x400mm at z=1580..1980, clear interior 1100x280x340mm) closed by twin hinged doors via s3d.joint('upper_door_l'|'upper_door_r', door, kind='revolute', axis='-Z'/'Z', range=(0, 100))."
+  },
+  {
+    "id": "media_console_credenza_wide",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1860,
+      480,
+      580
+    ],
+    "joints": [
+      "door_l",
+      "door_r",
+      "drawer_top",
+      "drawer_bottom"
+    ],
+    "tri_budget": 1450,
+    "tier": "hero-gemini",
+    "prompt": "Wide mid-century walnut media credenza 1860x480x580mm, front at -Y, floor z=0, top surface z=580mm. Steel hairpin sled base (z=0..140mm, steel #2D3136); walnut carcass (1860x480x440mm at z=140..580, walnut #5B3B22) with left and right cabinet bays (each 560x440x390mm clear, 1 interior shelf at z=340mm) and a center twin-drawer stack (640x440mm). Left/right doors hinge via s3d.joint('door_l', dl, kind='revolute', axis='-Z', range=(0, 100)) and s3d.joint('door_r', dr, kind='revolute', axis='Z', range=(0, 100)); two center drawers with brushed_steel pulls (brushed_steel #A4ACB2) slide via s3d.joint('drawer_top'|'drawer_bottom', d, kind='prismatic', axis='-Y', range=(0, 310))."
+  },
+  {
+    "id": "recliner_fabric_rocker",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "nursery",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      880,
+      920,
+      1000
+    ],
+    "joints": [
+      "recline_back",
+      "footrest_hinge"
+    ],
+    "tri_budget": 1500,
+    "tier": "hero-gemini",
+    "prompt": "Cozy heather-grey fabric rocker recliner 880x920x1000mm, front at -Y, z=0. Twin curved birch rocker skids on steel crossbars (z=0..100mm, birch #C8A97E, steel #464B52); upholstered seat base & sloped rounded arms (880x840x560mm at z=100, fabric #8A8E91, seat top z=450mm). Separate winged lumbar backrest (640x200x580mm at z=420..1000, fabric #969A9D) hinged via s3d.joint('recline_back', backrest, kind='revolute', axis='X', range=(0, 35)). Separate front folding footrest board (580x70x300mm at y=0..70, z=100..400) hinged via s3d.joint('footrest_hinge', footrest, kind='revolute', axis='-X', range=(0, 80))."
+  }
+]

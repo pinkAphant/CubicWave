@@ -1,0 +1,25 @@
+{
+  "id": "toothpick_mint_combo",
+  "prompt": "64x34x20 mm pocket dispenser case in `walnut` (#6B482C) with dual sliding windows for wooden toothpicks and peppermint lozenges. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      20.0,
+      34.0,
+      64.0
+    ],
+    "world_xyz_mm": [
+      64.0,
+      20.0,
+      34.0
+    ],
+    "tris": 52,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\toothpick_mint_combo.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

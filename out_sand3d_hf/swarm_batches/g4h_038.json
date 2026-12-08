@@ -1,0 +1,240 @@
+[
+  {
+    "id": "recliner_leather_plush",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      940,
+      960,
+      1020
+    ],
+    "joints": [
+      "recline_back",
+      "footrest_hinge"
+    ],
+    "tri_budget": 1650,
+    "tier": "hero-gemini",
+    "prompt": "Plush dark-brown leather living-room recliner 940x960x1020mm, front at -Y, z=0. Low steel rocker-recliner base frame (640x720x90mm at z=0, steel #2C3034); thick padded leather seat box & pillow-top arms (940x860x580mm at z=90, leather #533120, seat top z=460mm) with right-side painted_metal release lever (painted_metal #3A3D42). Separate plush split-pillow backrest (680x220x600mm, z=420..1020, leather #5F3926) hinged at seat rear via s3d.joint('recline_back', backrest, kind='revolute', axis='X', range=(0, 38)). Separate front padded footrest panel (620x80x310mm at y=0..80, z=90..400, leather #533120) hinged at front seat edge via s3d.joint('footrest_hinge', footrest, kind='revolute', axis='-X', range=(0, 82))."
+  },
+  {
+    "id": "sectional_l_corner_5seat",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      2500,
+      2500,
+      850
+    ],
+    "joints": [],
+    "tri_budget": 2100,
+    "tier": "hero-gemini",
+    "prompt": "Symmetric 5-seat corner L-sectional sofa 2500x2500x850mm occupying +X/+Y corner (open seating facing -X/-Y), floor z=0. Dark steel stub legs (50x50x80mm, steel #353A40); L-shaped upholstered base chassis (880mm deep along both +Y and +X legs, z=80..270, fabric #3D5266) with outer end arms (160x880x550mm at z=80) and continuous L-backrest (180mm thick, z=270..850); five distinct chamfered seat cushions including one 740x740mm square corner cushion (seat top z=430mm, fabric #486077) and five matching angled back cushions."
+  },
+  {
+    "id": "sofa_3seat_leather_chesterfield",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "study"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      2240,
+      920,
+      780
+    ],
+    "joints": [],
+    "tri_budget": 1950,
+    "tier": "hero-gemini",
+    "prompt": "Classic rolled-arm 3-seat Chesterfield sofa 2240x920x780mm, front at -Y, z=0. Four turned dark walnut bun feet (d=80mm h=90mm, s3d.facets(10), walnut #3D2516); deep box apron (2160x880x210mm at z=90, leather #5E301F); rolled cylindrical scroll arms (d=240mm along Y, z=540..780, s3d.facets(12)) matching the equal-height rolled backrest (1760x220x480mm at z=300) with diamond-grid carved tuft pockets (12mm deep); three thick chamfered leather seat cushions (580x640x150mm at z=300, seat top z=450mm, leather #6B3824) and brass nailhead trim strip along arm fronts (brass #C99B3B)."
+  },
+  {
+    "id": "sofa_sleeper_pullout",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      2020,
+      920,
+      860
+    ],
+    "joints": [
+      "sleeper_drawer"
+    ],
+    "tri_budget": 1450,
+    "tier": "hero-gemini",
+    "prompt": "Pull-out sleeper sofa 2020x920x860mm, front at -Y, z=0. Boxy fabric carcass (fabric #6E6A63) on short walnut block feet (70x70x50mm, walnut #4E3422) with twin wide arms (170x900x560mm at z=50), back frame (1680x180x810mm at z=50), two seat cushions (830x660x150mm at z=290, seat top z=440mm) and two back cushions (830x160x420mm at z=440). Cut lower front cavity (1640x780x210mm at z=60..270) housing a real sliding trundle sleeper deck (steel #555A60 frame + foam #DCD8CE 1600x740x140mm mattress slab + fabric front apron panel w/ dual pull handles) joined via s3d.joint('sleeper_drawer', trundle, kind='prismatic', axis='-Y', range=(0, 680))."
+  },
+  {
+    "id": "kit_dish_drying_rack",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      440,
+      320,
+      195
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "hero-gemini",
+    "prompt": "Countertop sink-side dish drying rack (440 x 320 x 195 mm): sloped matte plastic (#D8DDE2) drainboard tray (>=12 mm thick) with side pour spout lip, chunky >=10 mm brushed_steel (#C5CBD1) perimeter basket rails, 4 ceramic (#F4F0E7) vertical plates leaning in slots, 2 inverted ceramic mugs on pegs, and a side utensil cup holding chunky cutlery; every rail and dish meets the tray cleanly."
+  },
+  {
+    "id": "kit_dish_insert_plates_bowls_mugs",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "dining"
+    ],
+    "mount_surface": "cabinet_interior",
+    "dims_mm": [
+      500,
+      280,
+      165
+    ],
+    "joints": [],
+    "tri_budget": 950,
+    "tier": "hero-gemini",
+    "prompt": "Open-air pre-arranged interior shelf dish-set insert cluster (500 x 280 x 165 mm, no enclosure) sized to drop cleanly onto a standard 540 x 300 mm upper kitchen shelf: left side stack of 4 cream ceramic (#F4F0E7) 250 mm dinner plates, center-right stack of 3 sage ceramic (#8AA686) 150 mm cereal bowls, and 2 cobalt ceramic (#2F5F90) mugs seated upright in front; every bottom piece rests at z=0 and all rims stay >=10 mm thick."
+  },
+  {
+    "id": "kit_fruit_bowl_full",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "dining"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      280,
+      280,
+      175
+    ],
+    "joints": [],
+    "tri_budget": 740,
+    "tier": "hero-gemini",
+    "prompt": "Wide flared walnut (#734B2B) or glazed ceramic (#E7DFD2) fruit bowl (280 mm dia x 96 mm, 16-gon hollowed >=12 mm) heaped with chunky faceted low-poly fruit resting cleanly in mutual contact inside: 3 glossy_plastic crimson apples (#C9342C) with tiny bark stems, 2 textured orange spheres (#E67E22), 1 green pear (#7EA844), and a 3-banana curved yellow (#F2C938) bunch draped over one rim."
+  },
+  {
+    "id": "kit_stand_mixer",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      230,
+      350,
+      360
+    ],
+    "joints": [
+      "head_tilt_hinge"
+    ],
+    "tri_budget": 780,
+    "tier": "hero-gemini",
+    "prompt": "Iconic heavy painted_metal (#E86A58 coral red) countertop stand mixer (230 x 350 x 360 mm): contoured oblong base pedestal with locking turntable ring, seated brushed_steel (#CDD2D8) mixing bowl with side loop handle, curved rear neck column, and bullet-shaped motor head with chrome (#DDE2E8) trim band, side speed lever, and descending beater shaft grouped on revolute joint `head_tilt_hinge` (axis='X', range=(0, 45))."
+  },
+  {
+    "id": "inst_accordion_piano",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      440,
+      220,
+      420
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "hero-gemini",
+    "prompt": "Classic vintage red pearl-glossy_plastic (#C82E2C) piano accordion seated upright on 4 rubber feet at z=0 (440 x 220 x 420 mm): stepped chrome-grilled treble casing with mini white/black piano keybed on right, deeply zigzag-pleated matte-black fabric (#25282E) bellows block in center with silver corner strips, and left-hand bass casing dotted with rows of white button studs plus black leather hand strap."
+  },
+  {
+    "id": "inst_cello_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      420,
+      1280
+    ],
+    "joints": [],
+    "tri_budget": 980,
+    "tier": "hero-gemini",
+    "prompt": "Full-size acoustic walnut (#944D1E) orchestral cello standing upright in a black steel (#24272B) floor cradle stand at z=0 (480 x 420 x 1280 mm): hourglass figure-8 lofted body with recessed f-holes, maple-colored birch bridge, dark ebony-walnut (#231C18) tailpiece and fingerboard, extended brushed_steel endpin touching the base, carved scroll pegbox, and companion bow hooked cleanly to the side stand clip."
+  },
+  {
+    "id": "inst_dj_rig_dual_console",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1360,
+      520,
+      940
+    ],
+    "joints": [
+      "crossfader_slide"
+    ],
+    "tri_budget": 1650,
+    "tier": "hero-gemini",
+    "prompt": "Complete twin-turntable DJ battle console mounted inside an aluminium-trimmed black plastic (#22252A) flight coffin resting atop a heavy folding black steel (#2B2F36) Z-frame performance table at z=0 (1360 x 520 x 940 mm): two flanking direct-drive turntables loaded with glossy_plastic vinyl discs and tonearms, central 2-channel mixer with lit EQ meters and sliding horizontal crossfader on prismatic joint `crossfader_slide` (axis='X', range=(-38, 38)), plus a raised side laptop tray."
+  },
+  {
+    "id": "inst_drum_kit_5pc",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1850,
+      1550,
+      1320
+    ],
+    "joints": [],
+    "tri_budget": 2450,
+    "tier": "hero-gemini",
+    "prompt": "Complete stage-ready 5-piece acoustic drum kit seated squarely on a 12 mm thick dark charcoal fabric (#2D3138) drum rug at z=0 so every piece connects cleanly (1850 x 1550 x 1320 mm): ruby glossy_plastic (#B8292F) 22-inch kick drum with cream plastic (#F0EBDC) front head + chrome hoops + kick pedal, twin kick-mounted rack toms, 16-inch floor tom on 3 chrome legs, chrome snare on tripod stand, hi-hat stand with paired 10 mm thick brass (#DDB44E) cymbals, tilted crash and ride cymbals on chrome stands, and a padded black leather (#222428) round drum throne seated behind; 12-gon facets throughout."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "hallow_devil_pitchfork_prop",
+  "prompt": "Metric 190x45x1350 mm 3-prong crimson devil trident pitchfork seated at z=0: tapered `plastic` (#1e2226) pole topped with a sculpted `painted_metal` (#dc2626) barbed 3-tine fork head. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      44.0,
+      190.0,
+      1350.0
+    ],
+    "world_xyz_mm": [
+      190.0,
+      1350.0,
+      44.0
+    ],
+    "tris": 296,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_devil_pitchfork_prop.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

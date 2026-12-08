@@ -1,0 +1,245 @@
+[
+  {
+    "id": "mon_roadside_giant_boot",
+    "category": "monuments",
+    "placement_class": "metric",
+    "room_roles": [
+      "street",
+      "rural",
+      "lot",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1600,
+      2900,
+      4400
+    ],
+    "joints": [],
+    "tri_budget": 1850,
+    "tier": "hero-gemini",
+    "prompt": "Playful roadside Americana giant fiberglass-style cowboy boot landmark at z=0 (1600x2900x4400mm) — iconic highway oddness. Heavy rectangular concrete pad (1600x2900x240), chunky faceted leather-brown glossy_plastic cowboy boot rising from thick dark rubber sole & stacked angled heel (z=240..720), rounded toe vamp extending forward along +Y, tall scalloped calf shaft (z=720..4400) with twin side pull-straps, geometric stitched-chevron relief panels in cream ceramic/plastic, and a chrome decorative spur rowel projecting from the heel. Materials: concrete, rubber, glossy_plastic, ceramic, chrome."
+  },
+  {
+    "id": "mon_triumphal_arch_civic",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "street"
+    ],
+    "mount_surface": "road",
+    "dims_mm": [
+      9000,
+      3000,
+      8400
+    ],
+    "joints": [],
+    "tri_budget": 3900,
+    "tier": "hero-gemini",
+    "prompt": "Grand civic triumphal arch spanning a 6000mm roadway on a 9000x3000mm C12 footprint at z=0 (h=8400mm). Two massive marble-clad concrete flank piers (2200x2800x5400 at x=+-3400) with stepped base plinths, twin engaged fluted columns per pier face, and recessed relief niche pockets; leave a generous 4600mm-wide x 5400mm-tall central vaulted arch opening cleanly cut with a faceted 12-gon semicircular arch soffit and keystone wedge. Crown with protruding cornice ledge (z=5800..6300), inscribed concrete/marble attic parapet block (z=6300..7800), and brass civic wreath crest to z=8400. Materials: concrete, marble, brass."
+  },
+  {
+    "id": "mon_welcome_arch_neon_town",
+    "category": "monuments",
+    "placement_class": "c12",
+    "room_roles": [
+      "street",
+      "town_square",
+      "plaza"
+    ],
+    "mount_surface": "road",
+    "dims_mm": [
+      9000,
+      1200,
+      6200
+    ],
+    "joints": [],
+    "tri_budget": 2350,
+    "tier": "hero-gemini",
+    "prompt": "Retro mid-century open-world steel truss town welcome arch spanning a 6000mm street on a 9000x1200mm C12 footprint at z=0 (h=6200mm). Twin tapered triangular steel lattice pylons at x=+-3900 seated on concrete crash-curb pedestals (z=0..800), bridged by an arched steel lattice truss spanning z=4500..5900 with full 4500mm vehicle clearance. Mount bold curved painted_metal marquee backing panels ringed with faceted glowing cyan & warm-pink light tubing bars and a starburst chrome finial crest at z=6200. Materials: concrete, steel, painted_metal, chrome, light."
+  },
+  {
+    "id": "statue_bronze_atlas_armillary",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "town_square",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      1500,
+      3420
+    ],
+    "joints": [],
+    "tri_budget": 2480,
+    "tier": "hero-gemini",
+    "prompt": "Civic plaza bronze Atlas figure hoisting a giant brass armillary sphere at z=0 (1500x1500x3420mm). Stepped octagonal dark rock & marble pedestal (d=1500, z=0..980), kneeling blunt-faceted dark copper heroic figure (z=980..2260) with raised forearms supporting four interlocking tilted 16-facet brass celestial torus rings (d=1220, z=2180..3420) pierced by a diagonal polar arrow rod. Materials: rock, marble, copper, brass."
+  },
+  {
+    "id": "statue_bronze_founder_bust",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      880,
+      880,
+      2140
+    ],
+    "joints": [],
+    "tri_budget": 1520,
+    "tier": "hero-gemini",
+    "prompt": "Civic bronze founder portrait bust on a tall marble pedestal at z=0 (880x880x2140mm). Stepped square marble pedestal (880x880 base tapering to 560x560 fluted shaft, z=0..1360) with an inset front brass name plaque. Seated atop a flared dark bronze/copper socle collar (z=1360..1500): heroic blunt-faceted chest & coat-lapel shoulders, stern faceted head with heavy brow ridge, aquiline wedge nose, prominent handlebar mustache & mutton-chop sideburns reaching z=2140. Materials: marble, copper, brass."
+  },
+  {
+    "id": "statue_bronze_mayor_pointing",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1320,
+      1320,
+      3250
+    ],
+    "joints": [],
+    "tri_budget": 2350,
+    "tier": "hero-gemini",
+    "prompt": "Full-length standing bronze civic founder / mayor statue pointing dramatically skyward at z=0 (1320x1320x3250mm). Two-step octagonal concrete & marble monument plinth (d=1320, z=0..1180) with brass inscription tablet. Standing dark oxidized copper/brass faceted figure (z=1180..3250) in a long boxy overcoat, boots planted astride, left hand holding a rolled scroll tube, right arm extended forward-and-upward pointing across the plaza, topped with a jaunty faceted top hat. Materials: concrete, marble, copper, brass."
+  },
+  {
+    "id": "statue_bronze_stag_park",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "park",
+      "town_square",
+      "rural",
+      "yard"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1120,
+      1980,
+      2680
+    ],
+    "joints": [],
+    "tri_budget": 2250,
+    "tier": "hero-gemini",
+    "prompt": "Noble bronze park stag sculpture standing alert atop a low rock outcrop at z=0 (1120x1980x2680mm). Faceted rock-and-concrete mound plinth (1120x1980x580), angular oxidized copper/brass deer body with four tapered legs grounded on the rock, proud upright neck, wedge muzzle, and wide symmetric multi-tine branching brass antler rack reaching z=2680. Materials: rock, concrete, copper, brass."
+  },
+  {
+    "id": "statue_fae_mushroom_monument",
+    "category": "statues",
+    "placement_class": "c12",
+    "room_roles": [
+      "park",
+      "town_square",
+      "rural",
+      "plaza"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      3600
+    ],
+    "joints": [],
+    "tri_budget": 2450,
+    "tier": "hero-gemini",
+    "prompt": "Whimsical stylized mushroom & fae folklore plaza monument on a 3000x3000mm C12 pad at z=0 (h=3600mm). Tiered moss-rimmed faceted rock mound (d=2850, z=0..560) spiraling with 5 stepped concrete fairy-ring stepping slabs. Three clustered curved lofted birch/marble toadstool stalks (main central stalk rising to z=2600, two leaning side stalks at z=1550 and z=1180) crowned by wide 10-facet crimson ceramic mushroom caps studded with raised cream marble spots and warm glowing amber light under-gill rings. Materials: rock, moss, concrete, marble, ceramic, light."
+  },
+  {
+    "id": "statue_fae_snail_rider_bronze",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "park",
+      "town_square",
+      "yard"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      960,
+      1420,
+      1540
+    ],
+    "joints": [],
+    "tri_budget": 1750,
+    "tier": "hero-gemini",
+    "prompt": "Playful folklore bronze snail-and-sprite garden monument at z=0 (960x1420x1540mm). Hexagonal moss-trimmed concrete plinth (960x1420x420) bearing an oversized chunky faceted copper/brass snail with an 8-facet conical spiral shell and eye stalks, carrying a tiny hooded brass sprite holding an acorn-shaped warm light lantern aloft to z=1540. Materials: concrete, moss, copper, brass, light."
+  },
+  {
+    "id": "statue_marble_angel",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1480,
+      1120,
+      2860
+    ],
+    "joints": [],
+    "tri_budget": 2450,
+    "tier": "hero-gemini",
+    "prompt": "Standing marble civic angel statue on a fluted plinth at z=0 (1480x1120x2860mm). Square stepped marble pedestal (980x980, z=0..980) carrying a solemn blunt-faceted robed marble angel figure (z=980..2720): pleated flared column skirt loft, torso and folded praying forearms, faceted head tilted slightly down, thin gilded brass halo torus tilted behind the crown (z=2680..2860), and two sweeping layered triangular feather-slab wings arching out to x=+-740 and z=2780. Materials: marble, concrete, brass."
+  },
+  {
+    "id": "statue_marble_angel_kneeling",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "park",
+      "plaza",
+      "town_square"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1260,
+      1180,
+      1980
+    ],
+    "joints": [],
+    "tri_budget": 2100,
+    "tier": "hero-gemini",
+    "prompt": "Kneeling memorial marble angel statue at z=0 (1260x1180x1980mm). Low stepped marble and concrete memorial base (1260x1180x460), kneeling draped marble torso bowing slightly forward over clasped hands resting on a small raised marble urn, with folded faceted geometric wings sweeping steeply upward behind the shoulders to z=1980. Materials: marble, concrete."
+  },
+  {
+    "id": "statue_marble_dolphin_pair",
+    "category": "statues",
+    "placement_class": "metric",
+    "room_roles": [
+      "town_square",
+      "plaza",
+      "harbor",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1380,
+      1380,
+      2180
+    ],
+    "joints": [],
+    "tri_budget": 1950,
+    "tier": "hero-gemini",
+    "prompt": "Coastal plaza sculpture of twin arching marble dolphins leaping around a wave pillar at z=0 (1380x1380x2180mm). Octagonal stepped concrete & marble fountain plinth (d=1380, z=0..560), twin symmetric curved lofted marble dolphins rising tail-first from sculpted water-foam swirls at z=560 and meeting beak-to-beak beneath a brass maritime compass sphere at z=2180. Materials: concrete, marble, water, brass."
+  }
+]

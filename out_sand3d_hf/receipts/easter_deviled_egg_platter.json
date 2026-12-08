@@ -1,0 +1,25 @@
+{
+  "id": "easter_deviled_egg_platter",
+  "prompt": "Metric 280x280x48 mm ceramic 12-well deviled egg serving platter seated at z=0: scalloped `ceramic` (#faf7f2) circular dish with 12 recessed oval wells holding piped `plastic` (#fde047) paprika-dusted deviled egg halves. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      48.0,
+      280.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      48.0,
+      280.0
+    ],
+    "tris": 468,
+    "nodes": 31,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_deviled_egg_platter.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

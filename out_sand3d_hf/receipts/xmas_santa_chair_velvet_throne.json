@@ -1,0 +1,25 @@
+{
+  "id": "xmas_santa_chair_velvet_throne",
+  "prompt": "Metric 920x860x1480 mm gilded red velvet Santa Claus mall throne armchair seated at z=0: carved `brass` (#d4a843) cabriole legs and scrolled high-back frame upholstered in tufted `velvet` (#b82525) with `snow` (#faf7f2) plush trim. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      860.0,
+      920.0,
+      1480.0
+    ],
+    "world_xyz_mm": [
+      920.0,
+      1480.0,
+      860.0
+    ],
+    "tris": 796,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_santa_chair_velvet_throne.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

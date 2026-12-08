@@ -1,0 +1,25 @@
+{
+  "id": "val_cupid_bow_arrow_plaque",
+  "prompt": "Metric 480x55x280 mm gilded Cupid's recurve bow & heart-tipped arrow seated at z=0: carved `brass` (#d4a843) winged recurve bow crossed by a fletched `brass` (#e5c158) arrow with a `velvet` (#dc2626) heart arrowhead. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      53.0,
+      280.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      280.0,
+      53.0
+    ],
+    "tris": 332,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\val_cupid_bow_arrow_plaque.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

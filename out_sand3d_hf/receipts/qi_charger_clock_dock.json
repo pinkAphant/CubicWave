@@ -1,0 +1,25 @@
+{
+  "id": "qi_charger_clock_dock",
+  "prompt": "165x105x88 mm bedside Qi charger and digital alarm dock featuring sloped `walnut` (#6B482C) wood cabinet, front `light` (#FF7A33) LED time bar, top `fabric` (#3E424A) wireless pad, and tactile snooze button. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      88.09,
+      104.5,
+      165.0
+    ],
+    "world_xyz_mm": [
+      165.0,
+      88.09,
+      104.5
+    ],
+    "tris": 56,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\qi_charger_clock_dock.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

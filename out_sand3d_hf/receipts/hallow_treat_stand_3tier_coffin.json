@@ -1,0 +1,25 @@
+{
+  "id": "hallow_treat_stand_3tier_coffin",
+  "prompt": "Metric 280x220x380 mm 3-tier coffin-shaped Halloween cupcake stand seated at z=0: black `painted_metal` (#1e2226) gothic spine supporting 3 hexagonal coffin trays loaded with `oak` (#4a2c1a) and `plastic` (#f97316) frosted cupcakes. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      280.0,
+      380.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      380.0,
+      220.0
+    ],
+    "tris": 384,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_treat_stand_3tier_coffin.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

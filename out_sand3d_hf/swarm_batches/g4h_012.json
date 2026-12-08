@@ -1,0 +1,249 @@
+[
+  {
+    "id": "game_console_handheld_brick",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      92,
+      36,
+      150
+    ],
+    "joints": [],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Chunky retro upright pocket handheld game console standing on its flat bottom edge (92 x 36 x 150 mm) in warm beige-grey plastic (#CFCBC0): recessed sage-green glass (#7E9864) dot-matrix screen bezel, glowing red light (#E53935) battery pip, black rubber (#23262A) cross D-pad, twin angled magenta glossy_plastic (#B8326A) A/B buttons, and bottom-right rounded corner chamfer."
+  },
+  {
+    "id": "game_console_handheld_clamshell",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      148,
+      86,
+      44
+    ],
+    "joints": [
+      "screen_hinge"
+    ],
+    "tri_budget": 360,
+    "tier": "7b-auto",
+    "prompt": "Foldable dual-screen clamshell portable game console (148 x 86 x 44 mm closed) in metallic cobalt glossy_plastic (#2A5EB8): lower control base (>=20 mm thick) with inset lower glass (#1B232E) touchscreen, chunky D-pad and 4 face buttons, and hinged upper display clamshell lid with inset top screen on revolute joint `screen_hinge` (axis='X', range=(0, 155))."
+  },
+  {
+    "id": "game_console_monolith_disc",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      300,
+      184,
+      78
+    ],
+    "joints": [
+      "disc_tray_slide"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Iconic 2000s Kolmo-era matte-black plastic (#1D2025) stepped horizontal slab disc game console (300 x 184 x 78 mm): recessed lower half overhang, crisp ribbed top ventilation grooves (>=10 mm solid ribs), two recessed front controller port wells, glowing azure light (#2F8BFF) and green light (#2CE06E) power/eject LED pips, and a front sliding optical disc tray on prismatic joint `disc_tray_slide` (axis='Y', range=(-115, 0))."
+  },
+  {
+    "id": "game_console_monolith_vertical",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      110,
+      196,
+      316
+    ],
+    "joints": [
+      "disc_tray_slide"
+    ],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Vertical standing edition of the ribbed matte-black plastic (#1D2025) 2000s monolith disc game console (110 x 196 x 316 mm) cradled squarely in a beveled translucent-blue glossy_plastic (#2663B8) vertical base stand at z=0, with ribbed front air slats, twin controller/memory slots, glowing blue LED badge, and prismatic optical tray on joint `disc_tray_slide` (axis='Y', range=(-115, 0))."
+  },
+  {
+    "id": "game_console_topload_disc",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      270,
+      196,
+      68
+    ],
+    "joints": [
+      "disc_lid_hinge"
+    ],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Chunky mid-90s warm-grey plastic (#C8C9C3) top-loading disc game console (270 x 196 x 68 mm): stepped square chassis with side grill slots, twin protruding front controller/memory port blocks, circular power/reset/open buttons, internal disc spindle bay, and a circular hinged top disc cover on revolute joint `disc_lid_hinge` (axis='X', range=(0, 82))."
+  },
+  {
+    "id": "game_controller_arcade_stick",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      340,
+      220,
+      126
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Heavy tabletop fighting-game arcade joystick controller box (340 x 220 x 126 mm): sloped dark painted_metal (#262A30) steel chassis flanked by chunky walnut (#6C4628) side cheeks, chrome (#DCE1E6) joystick shaft topped with a bright red glossy_plastic (#DC352E) 38 mm ball top on left, and 6 convex arcade buttons in two curved rows on right."
+  },
+  {
+    "id": "game_controller_dual_analog",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      158,
+      102,
+      56
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Classic Kolmo horned dual-analog gamepad controller (158 x 102 x 56 mm) in charcoal plastic (#262A30): twin angled cylindrical grip horns, center bridge housing, dual domed black rubber (#1A1D21) analog thumbsticks, cross D-pad on left, 4 colored glossy_plastic action buttons on right, and chunky twin shoulder bumper bars."
+  },
+  {
+    "id": "game_controller_retro_pad",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      146,
+      64,
+      28
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Chunky retro dogbone 6-button game controller (146 x 64 x 28 mm) in light grey plastic (#C6C9C4) with rounded circular end lobes, black rubber (#23262A) cross D-pad, slanted start/select pills, and 4 jewel-colored glossy_plastic (#D93B34, #E8B838, #386FC9, #3AA65C) face buttons."
+  },
+  {
+    "id": "tech_alarm_clock_digital",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      168,
+      104,
+      76
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Retro 1980s bedside LED digital clock radio (168 x 104 x 76 mm): walnut (#6D4729) veneer outer sleeve wrapping a matte-black plastic (#23262A) angled front face with dark glass (#1A1D22) display window, chunky glowing red light (#FF3329) 7-segment digit bars inside, wide silver top snooze bar, and side speaker louver slots."
+  },
+  {
+    "id": "tech_alarm_clock_twinbell",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      124,
+      68,
+      168
+    ],
+    "joints": [
+      "hammer_pivot"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Classic twin-bell analog bedside alarm clock (124 x 68 x 168 mm): cylindrical painted_metal (#C9382E retro red) drum housing standing on two brass (#D8AB4E) ball feet at z=0, recessed cream ceramic (#F4F0E5) face with 12 hour pips and black hands behind a recessed glass (#D8EDF0) face ring, twin brass dome bells atop angled posts, and a central brass striker hammer on revolute joint `hammer_pivot` (axis='Y', range=(-22, 22))."
+  },
+  {
+    "id": "tech_camera_slr_vintage",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio",
+      "living"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      146,
+      112,
+      96
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Vintage 35mm SLR film camera resting upright at z=0 (146 x 112 x 96 mm): rectangular brushed_steel (#CFD4DA) top/bottom plates sandwiching a textured black leather (#24262A) body grip, angular center pentaprism hump with hot-shoe rail, top shutter/rewind chrome dials, and a stepped cylindrical black rubber + glass (#1B2634) lens barrel."
+  },
+  {
+    "id": "tech_desk_lamp_architect",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      200,
+      360,
+      480
+    ],
+    "joints": [
+      "arm_hinge",
+      "shade_hinge"
+    ],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Classic counterbalanced painted_metal (#2E5A4C dark emerald) architect desk lamp (200 x 360 x 480 mm): weighted stepped circular base (190 mm dia x 32 mm at z=0) with push switch, angled lower parallel bar arm connected via revolute joint `arm_hinge` (axis='X', range=(-35, 35)) to the upper arm, and a 12-gon conical lamp shade enclosing a glowing warm bulb light (#FFE09E) on revolute joint `shade_hinge` (axis='X', range=(-45, 45))."
+  }
+]

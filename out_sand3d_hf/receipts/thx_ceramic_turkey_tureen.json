@@ -1,0 +1,27 @@
+{
+  "id": "thx_ceramic_turkey_tureen",
+  "prompt": "Metric 280x240x260 mm sculpted heirloom ceramic turkey soup tureen seated at z=0: plump feathered `ceramic` (#a66838) turkey body with fanned tail-feather crest, lift-off upper back lid, and notched `ceramic` (#faf7f2) ladle. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0. Declare exact `s3d.joint` mechanism(s): `lid_lift`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      243.0,
+      256.24,
+      276.99
+    ],
+    "world_xyz_mm": [
+      276.99,
+      243.0,
+      256.24
+    ],
+    "tris": 360,
+    "nodes": 9,
+    "joints": [
+      "lid_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\thx_ceramic_turkey_tureen.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "thx_candle_hurricane_corn_kernels",
+  "prompt": "Metric 140x140x230 mm glass hurricane filled with dried corn & candle seated at z=0: wide `glass` (#e6f4f8) cylinder packed at bottom with `plastic` (#eab308) golden corn kernels anchoring a `ceramic` (#faf7f2) pillar candle with `light` (#ffb84d) flame. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      140.0,
+      230.0
+    ],
+    "world_xyz_mm": [
+      140.0,
+      230.0,
+      140.0
+    ],
+    "tris": 204,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\thx_candle_hurricane_corn_kernels.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

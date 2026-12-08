@@ -1,0 +1,25 @@
+{
+  "id": "hallow_bat_garland_felt",
+  "prompt": "Metric 1400x35x180 mm hanging felt bat & orange pom-pom mantel garland seated at z=0: black `oak` (#1e2226) twine cord stringing 7 die-cut `velvet` (#181a1e) winged bats alternating with `velvet` (#f97316) yarn pom-poms. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      34.0,
+      180.0,
+      1400.42
+    ],
+    "world_xyz_mm": [
+      1400.42,
+      180.0,
+      34.0
+    ],
+    "tris": 352,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_bat_garland_felt.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

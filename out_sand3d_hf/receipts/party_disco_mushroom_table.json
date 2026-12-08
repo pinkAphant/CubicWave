@@ -1,0 +1,25 @@
+{
+  "id": "party_disco_mushroom_table",
+  "prompt": "Metric 180x180x220 mm mirror-tiled mushroom disco ball tabletop sculpture seated at z=0: faceted `chrome` (#e2e8f0) mirror-tile mushroom stem and wide domed cap catching ambient highlights. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      180.0,
+      180.0,
+      220.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      220.0,
+      180.0
+    ],
+    "tris": 344,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_disco_mushroom_table.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

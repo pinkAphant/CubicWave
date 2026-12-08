@@ -1,0 +1,25 @@
+{
+  "id": "surge_strip_6outlet",
+  "prompt": "285x58x32 mm six-outlet surge protector power strip in `plastic` (#E4E6EA) with six recessed 3-prong socket faces, `light` (#FF4824) rocker switch, and coiled `rubber` (#2C3036) cord stub. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      32.0,
+      58.0,
+      285.0
+    ],
+    "world_xyz_mm": [
+      285.0,
+      32.0,
+      58.0
+    ],
+    "tris": 186,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\surge_strip_6outlet.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

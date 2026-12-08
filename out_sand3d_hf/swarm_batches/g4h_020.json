@@ -1,0 +1,260 @@
+[
+  {
+    "id": "office_paper_shredder",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bank",
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      420,
+      320,
+      680
+    ],
+    "joints": [
+      "shred_bin_slide"
+    ],
+    "tri_budget": 740,
+    "tier": "7b-auto",
+    "prompt": "Heavy-duty office cross-cut floor paper shredder seated at z=0 (420x320x680 mm): dark charcoal plastic (#2A2E34) castered cabinet with beveled top paper-feed throat slit, green glowing light (#36E870) ready indicator, and a real pull-out front waste-shred bin with clear level-view slot riding on s3d.joint('shred_bin_slide', ..., kind='prismatic', axis='-Y', range=(0, 260))."
+  },
+  {
+    "id": "office_reception_desk",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "lobby",
+      "office",
+      "clinic",
+      "salon"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      2200,
+      900,
+      1140
+    ],
+    "joints": [
+      "recep_drawer_slide"
+    ],
+    "tri_budget": 1360,
+    "tier": "7b-auto",
+    "prompt": "Stepped corporate lobby walnut and marble reception desk seated at z=0 (2200x900x1140 mm): faceted walnut (#5A3A24) apron facade inlaid with horizontal brushed_steel (#C4CCD2) reveal strips, raised white marble (#EEEAE0) visitor sign-in gallery ledge at z=1080..1140, lower open-knee clerk workdesk at z=740, and a right-hand steel pedestal housing a real sliding clerk supply drawer via s3d.joint('recep_drawer_slide', ..., kind='prismatic', axis='Y', range=(0, 340))."
+  },
+  {
+    "id": "office_water_cooler",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "breakroom",
+      "clinic",
+      "bank",
+      "lobby",
+      "garage"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      360,
+      1360
+    ],
+    "joints": [
+      "cooler_base_door"
+    ],
+    "tri_budget": 1020,
+    "tier": "7b-auto",
+    "prompt": "Office bottled water cooler dispenser seated at z=0 (340x360x1360 mm): crisp white painted_metal (#EFF2EE) upright dispenser tower (z=0..920) with recessed dark-grey cup fill bay, red hot and blue cold push-lever spigots, slotted drip grate, lower cup-storage compartment closed by a hinged door via s3d.joint('cooler_base_door', ..., kind='revolute', axis='-Z', range=(0, 105)), side cylindrical paper-cup dispenser tube, and an inverted translucent cyan glass (#7AD4EE, opacity=0.45) 5-gallon water jug (d=270, h=440 mm, facets(12)) filled halfway with clear water (#52BCE0)."
+  },
+  {
+    "id": "office_whiteboard_rolling",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "conference",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1340,
+      560,
+      1840
+    ],
+    "joints": [
+      "board_flip_hinge"
+    ],
+    "tri_budget": 920,
+    "tier": "7b-auto",
+    "prompt": "Mobile reversible double-sided office whiteboard on castered frame seated at z=0 (1340x560x1840 mm): powder-coated dark grey painted_metal (#3C424A) tubular H-stand on 4 locking rubber casters with lower crossbar marker tray, holding an aluminium-framed glossy ceramic (#F6F8F8) double-sided dry-erase board (1200x44x900 mm) centered at z=1320 that pivots 180 degrees via s3d.joint('board_flip_hinge', ..., kind='revolute', axis='X', range=(-180, 180))."
+  },
+  {
+    "id": "office_whiteboard_wall",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "conference",
+      "clinic",
+      "warehouse"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1800,
+      90,
+      1200
+    ],
+    "joints": [],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Large wall-mounted dry-erase office whiteboard (1800x90x1200 mm): brushed aluminium (#C4CCD2) mitered outer perimeter frame enclosing a crisp glossy ceramic (#F6F8F8) dry-erase writing board, full-width projecting aluminium bottom marker tray holding 4 chunky colored plastic marker cylinders (#1E2024, #D63228, #2468B8, #288A4C) and a black foam felt eraser block."
+  },
+  {
+    "id": "pharma_narcotics_safe_cabinet",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "pharmacy",
+      "clinic"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      720,
+      340,
+      920
+    ],
+    "joints": [
+      "safe_door_l",
+      "safe_door_r"
+    ],
+    "tri_budget": 1060,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted heavy locked steel pharmacy controlled-substance safe cabinet (720x340x920 mm): thick off-white painted_metal (#E2E6E2) armored wall box hollowed inside with 3 adjustable brushed_steel shelves holding sealed medicine cartons, closed by twin heavy steel doors with electronic keypad bezel and chrome turn handles hinged via s3d.joint('safe_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('safe_door_r', ..., kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "pharma_pill_dispensary_rack",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "pharmacy",
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      440,
+      2100
+    ],
+    "joints": [],
+    "tri_budget": 1480,
+    "tier": "7b-auto",
+    "prompt": "High-density pharmacy prescription pill dispensary shelving bay seated at z=0 (1200x440x2100 mm): clean white painted_metal (#EEF0EE) upright shelving frame with 6 slanted gravity-feed shelves packed with clustered translucent amber plastic (#D87B1E) medicine vial cylinders (d=48, h=95 mm, facets(8)) with white safety caps and tidy white prescription box stacks."
+  },
+  {
+    "id": "post_parcel_drop_cabinet",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "post_office",
+      "lobby",
+      "office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      640,
+      1340
+    ],
+    "joints": [
+      "parcel_hopper_flap",
+      "clerk_access_door"
+    ],
+    "tri_budget": 1160,
+    "tier": "7b-auto",
+    "prompt": "Indoor postal parcel and stamped-letter drop chute cabinet seated at z=0 (680x640x1340 mm): postal-blue painted_metal (#224B8E) heavy steel body with red-and-white stripe band, hollowed interior parcel vault, top-front angled pull-down brushed_steel mail hopper chute hinged via s3d.joint('parcel_hopper_flap', ..., kind='revolute', axis='X', range=(0, 65)), and a rear/lower hinged clerk retrieval door via s3d.joint('clerk_access_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "salon_hooded_dryer_chair",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "salon"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      660,
+      940,
+      1480
+    ],
+    "joints": [
+      "dryer_hood_tilt"
+    ],
+    "tri_budget": 1180,
+    "tier": "7b-auto",
+    "prompt": "Vintage salon hooded hair-dryer chair seated at z=0 (660x940x1480 mm): pastel-pink leather (#E09AA8) padded salon armchair on chrome tubular frame with rear cream painted_metal (#ECE6DA) dryer stanchion column rising behind the backrest, supporting a tilted dome glossy_plastic (#F2EAE0) hair-dryer hood (d=360, h=320 mm, facets(14)) with smoked glass visor hinged via s3d.joint('dryer_hood_tilt', ..., kind='revolute', axis='X', range=(-30, 45))."
+  },
+  {
+    "id": "salon_mirror_station",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "barbershop",
+      "salon"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      920,
+      440,
+      1880
+    ],
+    "joints": [
+      "tool_drawer_slide"
+    ],
+    "tri_budget": 1160,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted barbershop and salon styling mirror station (920x440x1880 mm): tall dark walnut (#54341E) framed glass (#CCE0E8) mirror panel (z=780..1880) with twin warm frosted light (#FFF2D0) side sconce cylinders, projecting walnut styling counter box at z=660..800 with chrome hairdryer holster rings, blue barbicide comb jar, and a real front sliding clipper/scissor drawer via s3d.joint('tool_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 260))."
+  },
+  {
+    "id": "salon_towel_warmer_cabinet",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "barbershop",
+      "salon",
+      "clinic"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      450,
+      340,
+      360
+    ],
+    "joints": [
+      "warmer_door"
+    ],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Countertop barbershop hot-towel warmer steamer cabinet seated at z=0 (450x340x360 mm): white painted_metal (#F0F2EC) box hollowed inside with two chrome wire shelves stacked with rolled white fabric (#F6F6F2) hot towel cylinders (facets(8)), power indicator LED, and a framed front door with tinted glass window hinged at the bottom/side via s3d.joint('warmer_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "video_new_release_wall",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "video_rental"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      340,
+      2050
+    ],
+    "joints": [],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "Wall-backed 5-tier video rental new-release face-out shelf bay seated at z=0 (1800x340x2050 mm): navy painted_metal (#1B2D52) stepped wall rack with 5 shallow display ledges showing forward-facing rectangular glossy_plastic cassette cover boxes in contrasting bold colors stacked 3 deep per title, beneath an illuminated yellow light (#FFE047) NEW RELEASES valance header."
+  }
+]

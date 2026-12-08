@@ -1,0 +1,250 @@
+[
+  {
+    "id": "inst_guitar_electric_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      420,
+      360,
+      1040
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Classic double-cutaway electric guitar resting upright in a black steel (#24272B) A-frame floor stand at z=0 (420 x 360 x 1040 mm): contoured cherry-red glossy_plastic (#C82E29) solid body (>=42 mm thick) with cream pickguard, 3 brushed_steel pickup bars, volume knobs, birch (#DEC08E) neck with dark walnut fretboard and 6 chrome tuning pegs, plus a chunky dark leather (#342720) guitar strap looped cleanly across the horns."
+  },
+  {
+    "id": "inst_guitar_electric_v",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      380,
+      1100
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "7b-auto",
+    "prompt": "Angular rock flying-V solid-body electric guitar resting upright on a black steel (#25282D) tripod floor cradle at z=0 (480 x 380 x 1100 mm): bold chevron-V white glossy_plastic (#F2F1EC) body (>=40 mm thick) with brass (#DFB24C) pickguard, twin humbucker blocks, chrome bridge, walnut neck, and arrowhead headstock with 6 tuners."
+  },
+  {
+    "id": "inst_guitar_electric_wall",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      340,
+      130,
+      1040
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted surf-turquoise glossy_plastic (#3EA8A6) offset solid-body electric guitar suspended cleanly from a walnut (#664125) wall plaque and black rubber (#23262A) U-yoke neck hanger (340 x 130 x 1040 mm), featuring cream pickguard, chrome vibrato plate, birch neck, and 6 inline chrome headstock tuners."
+  },
+  {
+    "id": "inst_guitar_hard_case",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "closet",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1080,
+      420,
+      144
+    ],
+    "joints": [
+      "case_lid_hinge"
+    ],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Contoured hard-shell guitar flight case lying flat at z=0 (1080 x 420 x 144 mm): rugged black leather (#24262A) shaped lower shell hollowed and lined in lush crimson velvet (#8E232B) with internal neck support cradle, side carry handle, 3 brass (#D8AB4E) front draw latches, and matching contoured upper lid pivoting open on rear revolute joint `case_lid_hinge` (axis='X', range=(0, 95))."
+  },
+  {
+    "id": "inst_guitar_rack_3slot",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      620,
+      420,
+      740
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Open 3-slot multi-guitar studio floor rack seated at z=0 (620 x 420 x 740 mm): welded tubular matte-black steel (#24272C) end frames linked by twin lower padded dark foam (#3A3E45) body-rest rails and an upper backrest bar fitted with 4 foam-sleeved neck dividers forming 3 wide open guitar bays."
+  },
+  {
+    "id": "inst_guitar_ukulele",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      210,
+      160,
+      560
+    ],
+    "joints": [],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Charming soprano ukulele seated upright on a tiny oak (#A97C4A) tabletop cradle stand at z=0 (210 x 160 x 560 mm): warm honey birch (#D8AE72) figure-8 body (64 mm deep) with recessed round sound hole, walnut bridge and fretboard, and 4 white plastic side tuning pegs."
+  },
+  {
+    "id": "inst_keytar_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      940,
+      320,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 560,
+    "tier": "7b-auto",
+    "prompt": "Bold 1980s electric-red glossy_plastic (#D93232) shoulder-strap keytar synthesizer resting upright on a compact black steel (#24272B) tabletop/floor cradle stand at z=0 (940 x 320 x 520 mm): angled 37-key white/black keybed body, long left-hand grip neck with white pitch-bend ribbon bar and mod triggers, and silver stripe accents."
+  },
+  {
+    "id": "inst_maracas_pair",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      220,
+      170,
+      92
+    ],
+    "joints": [],
+    "tri_budget": 340,
+    "tier": "7b-auto",
+    "prompt": "Festive pair of painted acoustic maracas resting side by side at z=0 (220 x 170 x 92 mm combined, 12-gon): ovoid striped glossy_plastic gourds (one crimson #D6392E and yellow #F0C438, one teal #2E8F8E and orange #EB7A28) fused seamlessly onto turned natural birch (#D8B584) grip handles."
+  },
+  {
+    "id": "inst_metronome_pyramid",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      116,
+      116,
+      224
+    ],
+    "joints": [
+      "pendulum_pivot"
+    ],
+    "tri_budget": 340,
+    "tier": "7b-auto",
+    "prompt": "Classic pyramidal walnut (#633D22) mechanical clockwork metronome seated at z=0 (116 x 116 x 224 mm): truncated square pyramid walnut shell with recessed front tempo face plate in brushed brass (#DBAE4E), side chrome winding key, and a vertical steel pendulum rod + sliding brass trapezoid weight oscillating on revolute joint `pendulum_pivot` (axis='Y', range=(-28, 28))."
+  },
+  {
+    "id": "inst_mic_boom_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      640,
+      640,
+      1560
+    ],
+    "joints": [
+      "boom_tilt_hinge"
+    ],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Stage vocal microphone on a tripod boom stand (640 x 640 x 1560 mm, 12-gon): wide 3-legged black painted_metal (#24272C) folding tripod base at z=0, vertical center shaft with height clutch, angled telescopic boom arm pivoting on revolute joint `boom_tilt_hinge` (axis='X', range=(-45, 45)) carrying a rubber clip and chunky dynamic stage microphone with charcoal grip and brushed_steel (#CFD4DA) spherical grille head."
+  },
+  {
+    "id": "inst_mic_condenser_desk",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      180,
+      260,
+      420
+    ],
+    "joints": [
+      "arm_hinge"
+    ],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Desktop podcast and vocal broadcast condenser microphone (180 x 260 x 420 mm, 12-gon): heavy circular black painted_metal (#23262A) weighted desk base at z=0, articulated twin-bar scissor arm on revolute joint `arm_hinge` (axis='X', range=(-35, 35)) supporting a shock-mount ring cradling a brushed_steel (#C4C9CF) large-diaphragm condenser mic body and a circular black foam (#2C3036) pop filter disc."
+  },
+  {
+    "id": "inst_mic_vintage_broadcast",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      300,
+      300,
+      1480
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Iconic 1950s vintage ribbed chrome (#D8DDE3) bullet vocal microphone on a straight floor stand (300 x 300 x 1480 mm, 16-gon): heavy domed black painted_metal (#24272B) circular cast base at z=0, tall straight chrome pole, swivel yoke, and classic slotted egg-shaped chrome bullet mic head with dark fabric acoustic liner visible inside."
+  }
+]

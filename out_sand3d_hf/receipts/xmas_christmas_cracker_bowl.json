@@ -1,0 +1,25 @@
+{
+  "id": "xmas_christmas_cracker_bowl",
+  "prompt": "Metric 280x220x120 mm bowl of 6 gold-foil holiday party crackers seated at z=0: shallow `oak` (#7a4e2d) wooden serving bowl piled with 6 crimped-waist `fabric` (#d4a843) and `fabric` (#b82525) party crackers. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      220.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      120.0,
+      220.0
+    ],
+    "tris": 412,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_christmas_cracker_bowl.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

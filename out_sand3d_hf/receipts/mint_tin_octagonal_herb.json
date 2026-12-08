@@ -1,0 +1,25 @@
+{
+  "id": "mint_tin_octagonal_herb",
+  "prompt": "66x66x24 mm octagonal herbal lozenge tin (`s3d.facets(8)`) in `painted_metal` (#3F6E48) with stepped slip-on lid and gold `brass` (#D6B04A) crest ring. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      24.0,
+      66.0,
+      66.0
+    ],
+    "world_xyz_mm": [
+      66.0,
+      24.0,
+      66.0
+    ],
+    "tris": 84,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mint_tin_octagonal_herb.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

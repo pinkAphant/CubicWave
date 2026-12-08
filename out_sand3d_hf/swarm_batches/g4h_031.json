@@ -1,0 +1,248 @@
+[
+  {
+    "id": "c12_skate_miniramp_6x3",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "backyard",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      6000,
+      3000,
+      1200
+    ],
+    "joints": [],
+    "tri_budget": 2150,
+    "tier": "hero-gemini",
+    "prompt": "C12 6000x3000x1200 mm backyard timber mini half-pipe bay seated at z=0 (spans 6000 mm along X): `birch` (#d8bd94) skatelite riding surface with 1800 mm flat bottom (z=140 mm), twin opposing 14-segment 1060 mm radius transitions rising to 1200 mm high decks (600 mm deep platforms on each end), exposed `pine` (#b88b58) framing ribs on open sides, and twin 60 mm `steel` (#9ea6ae) pipe copings (`colliderMode: trimesh`)."
+  },
+  {
+    "id": "c12_skate_rail_rainbow_3x3",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "park",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      1080
+    ],
+    "joints": [],
+    "tri_budget": 1320,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x1080 mm arched rainbow grind rail over low concrete speed-bump seated at z=0: 200 mm `concrete` (#d6d2c6) slab with a low 240 mm tall center concrete spine bump, spanned lengthwise by a 9-segment faceted arched bright orange `painted_metal` (#e86e24) 60 mm diameter steel rainbow rail (`s3d.facets(10)`) cresting at z=1080 mm on four welded vertical legs."
+  },
+  {
+    "id": "c12_skate_rollin_mega_3x6",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "park",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      6000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 1640,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x6000x3000 mm long smooth vert roll-in ramp seated at z=0 (descends from 3000 mm tall vert deck down to 200 mm flat slab over 6000 mm): 16-segment S-curve `concrete` (#d6d2c6) launch chute (2200 mm clear channel width) framed by 400 mm wide stepped concrete side cheek walls capped with yellow `painted_metal` (#e5ba24) safety trim (`colliderMode: trimesh`)."
+  },
+  {
+    "id": "c12_skate_wallride_bank_3x3",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "street",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      2500
+    ],
+    "joints": [],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x2500 mm street wallride quarter-bank seated at z=0: 200 mm `concrete` (#d4d0c5) floor slab curving via a tight 900 mm radius `concrete` transition into a steep 78-degree planked `pine` (#b68a57) & `steel` framed wallride panel rising to z=2500 mm with top `steel` pipe lip (`colliderMode: trimesh`)."
+  },
+  {
+    "id": "c12_fire_escape_hinged_stair_3x3",
+    "category": "c12_stairs",
+    "placement_class": "c12-hybrid",
+    "room_roles": [
+      "exterior",
+      "alley",
+      "street"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      950,
+      2600,
+      3000
+    ],
+    "joints": [
+      "fire_stair_swing"
+    ],
+    "tri_budget": 1880,
+    "tier": "hero-gemini",
+    "prompt": "C12-hybrid 950x2600x3000 mm lower-level counterweighted pivoting dark `steel` (#2b3036) fire-escape stair seated at z=0 (wall-bracket C12 root at +Y, pivoted bottom grade touch at -Y): steel wall pivot trunnion with concrete counterweight drum (`concrete` #7c7e7b) and a 12-tread grated `steel` escape stair with handrails swinging via `s3d.joint('fire_stair_swing', stair_flight, kind='revolute', axis='X', range=(-38, 0))`."
+  },
+  {
+    "id": "c12_stair_l_turn_closet_3x3",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "living",
+      "entry"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [
+      "under_stair_door_hinge"
+    ],
+    "tri_budget": 2240,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x3000 mm residential L-turn staircase with real enterable under-stair storage closet seated at z=0: 15 separate `oak` (#be8f58) treads wrapping around a 1000x1000 mm corner landing at z=1000 mm, underneath enclosed by matte `ceramic` (#efece4) drywall partition panels containing a clear 750x1750 mm framed closet opening beneath the tall upper flight and a real hinged `birch` (#f3f0e8) panel door (`s3d.joint('under_stair_door_hinge', closet_door, kind='revolute', axis='Z', range=(0, 100))`) with `brass` knob."
+  },
+  {
+    "id": "c12_stair_open_riser_mono_3x6",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "living",
+      "entry",
+      "hallway"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      6000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2150,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x6000x3000 mm contemporary open-riser mono-stringer architectural staircase seated at z=0: central matte-black `steel` (#2c3137) box spine rising 3000 mm over 4200 mm run with welded steel saddle plates supporting 15 individual cantilevered 65 mm thick `oak` (#c4945a) floating treads (open air between treads), slim `steel` stanchions, and four horizontal `brushed_steel` (#bcc3ca) rail cables/bars topped with a `walnut` grip rail."
+  },
+  {
+    "id": "c12_stair_spiral_tri_ccw_3m",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "living",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      2598,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2400,
+    "tier": "hero-gemini",
+    "prompt": "C12 exact 3000 mm equilateral-triangle counter-clockwise mirror spiral timber staircase seated at z=0 (exact height 1500*sqrt(3)=2598.076 mm): central 220 mm octagonal `walnut` (#5e3c24) newel column at triangle centroid, 15 individual pie-wedge `oak` (#be8f58) treads climbing 240 degrees counter-clockwise (200 mm rise each to z=3000 mm) with outer `birch` (#efeae0) balusters and `walnut` rail segments so twin triangle towers mirror symmetrically."
+  },
+  {
+    "id": "c12_stair_spiral_tri_steel_3m",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "utility",
+      "basement",
+      "exterior",
+      "garage"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      2598,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2600,
+    "tier": "hero-gemini",
+    "prompt": "C12 exact 3000 mm equilateral-triangle industrial spiral steel staircase seated at z=0 (exact height 1500*sqrt(3)=2598.076 mm): central 160 mm diameter galvanized `steel` (#777e86) pipe column (`s3d.facets(12)`) on bolted triangular baseplate, 15 individual wedge-shaped folded `steel` (#5c636b) grated treads (200 mm rise each, 240-degree clockwise sweep) with bright yellow `painted_metal` (#dfb428) front safety nosing strips, and outer tubular `steel` balusters supporting a faceted continuous handrail."
+  },
+  {
+    "id": "c12_stair_spiral_tri_timber_3m",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "living",
+      "basement",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      2598,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2400,
+    "tier": "hero-gemini",
+    "prompt": "C12 exact 3000 mm equilateral-triangle Rust-style spiral timber staircase seated at z=0 (exact plan footprint 3000 x 1500*sqrt(3)=2598.076 mm, base edge at y=-1299.038, apex at y=+1299.038): central 220 mm octagonal `walnut` (#5e3c24) newel column at triangle centroid (0, -433.013) rising z=0..3000 mm, 15 individual pie-wedge `pine` (#c4955e) treads (200 mm rise each, 16-degree angular step, spanning 240 degrees clockwise from entry edge to upper triangle landing wedge at z=3000 mm) each as its own solid box/extrude for step colliders, with outer `walnut` stair posts and sloped handrail segments following the triangle perimeter."
+  },
+  {
+    "id": "c12_stair_u_switchback_3x3",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "entry",
+      "basement"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2180,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x3000 mm compact U-switchback residential/apartment staircase seated at z=0: lower flight (1050 mm wide, 7 separate `oak` #bc8d56 treads, 200 mm rise x 240 mm going) climbs +Y on -X side to a 2300x960 mm mid-landing at z=1400 mm, reverses 180 degrees via 8 separate `oak` treads climbing -Y on +X side to z=3000 mm, divided by a 200 mm center well with matte-black `steel` (#32373d) switchback handrails."
+  },
+  {
+    "id": "c12_stair_u_switchback_3x6",
+    "category": "c12_stairs",
+    "placement_class": "c12",
+    "room_roles": [
+      "hallway",
+      "entry",
+      "utility"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      6000,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 2480,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x6000x3000 mm generous commercial/civic concrete U-switchback stairwell seated at z=0: two parallel 1250 mm wide `concrete` (#90918d) flights (8 treads up +Y to a 2650x1400 mm mid-landing at z=1500 mm, 8 treads back -Y to z=3000 mm, 187/188 mm rises) with high-vis yellow `painted_metal` (#e5ba24) nosing bars on every tread and continuous galvanized `steel` (#8c939b) tubular handrails."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "xmas_train_station_platform",
+  "prompt": "Metric 360x220x240 mm lighted ceramic North Pole train station diorama seated at z=0: `snow` (#faf7f2) cobblestone base, `painted_metal` (#b82525) and `oak` (#7a4e2d) depot building with `light` (#ffe45e) clock face, canopy platform, and miniature lamppost. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      220.0,
+      240.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      360.0,
+      240.0,
+      220.0
+    ],
+    "tris": 232,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_train_station_platform.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

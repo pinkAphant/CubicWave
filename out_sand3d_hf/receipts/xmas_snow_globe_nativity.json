@@ -1,0 +1,25 @@
+{
+  "id": "xmas_snow_globe_nativity",
+  "prompt": "Metric 135x135x175 mm musical snow globe with golden Nativity scene seated at z=0: carved `oak` (#5c3a21) wind-up base, `glass` (#e6f4f8) dome enclosing miniature `brass` (#d4a843) stable arch, manger, and star. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      135.0,
+      135.0,
+      175.0
+    ],
+    "world_xyz_mm": [
+      135.0,
+      175.0,
+      135.0
+    ],
+    "tris": 200,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_snow_globe_nativity.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,241 @@
+[
+  {
+    "id": "tech_power_strip_6outlet",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "living",
+      "studio",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      310,
+      68,
+      36
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Heavy-duty 6-outlet surge-protector power strip lying flat at z=0 (310 x 68 x 36 mm): chamfered warm-beige plastic (#DCD6C6) rectangular housing with glowing red light (#FF3B30) rocker power switch at one end, 6 distinct recessed socket blocks along the top face, and a stubby black rubber (#23262A) strain-relief cord collar."
+  },
+  {
+    "id": "tech_tv_remote",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      54,
+      210,
+      24
+    ],
+    "joints": [],
+    "tri_budget": 220,
+    "tier": "7b-auto",
+    "prompt": "Chunky low-poly black plastic (#23262A) TV remote control lying flat at z=0 (54 x 210 x 24 mm): chamfered rectangular body (>=16 mm thick), red rubber (#D63A32) power button, raised circular rubber (#3E424A) D-pad ring, grouped channel/volume rocker bars, number-pad button rows, and dark glass (#1A1E24) front IR emitter nose."
+  },
+  {
+    "id": "tech_tv_remote_universal",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      60,
+      224,
+      28
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Retro brushed_steel-silver (#C4C9CF) curved universal media remote (60 x 224 x 28 mm) with tapered rubber (#2B2E33) battery belly, recessed tiny LCD readout strip, and color-coded plastic (#3B82C4 blue, #E5A93B gold, #3DA35D green) media transport button bars."
+  },
+  {
+    "id": "tech_vhs_row_shelf",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "closet"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      240,
+      120,
+      196
+    ],
+    "joints": [],
+    "tri_budget": 300,
+    "tier": "7b-auto",
+    "prompt": "Upright media-shelf row of 8 chunky retro VHS video cassette boxes standing flush at z=0 (240 x 120 x 196 mm combined) in matte plastic sleeves across eight distinct bold 90s colors (red, teal, yellow, purple, white, navy, orange, charcoal) with recessed charcoal plastic cassette spine detail."
+  },
+  {
+    "id": "tech_vhs_tape_stack_5",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      200,
+      120,
+      145
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Flat living-room stack of 5 retro VHS video cassettes in slipcases (each 192 x 108 x 28 mm, total 145 mm high) seated at z=0 with slight +/-5 deg yaw variation: bold retro plastic sleeves in cobalt, crimson, mustard, teal, and black with exposed black cassette spine edges and white handwritten spine label bars."
+  },
+  {
+    "id": "tech_vinyl_crate_filled",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      360,
+      360,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 560,
+    "tier": "7b-auto",
+    "prompt": "Slatted pine (#CE9F66) record milk crate (360 x 360 x 310 mm with side cutout grip rails and corner posts) packed tightly with 12 chunky upright colorful 12-inch vinyl LP sleeves (each 316 x 18 x 316 mm in varied jewel and pastel colors, slightly staggered in depth) resting cleanly on the crate floor."
+  },
+  {
+    "id": "tech_vinyl_record_sleeve",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      356,
+      20,
+      316
+    ],
+    "joints": [],
+    "tri_budget": 160,
+    "tier": "7b-auto",
+    "prompt": "Chunky upright 12-inch vinyl LP record in sleeve (356 x 20 x 316 mm): 18 mm thick square graphic album jacket (316 x 18 x 316 mm) in retro cream-and-coral plastic (#F0E8D8 / #DE5842) with geometric diagonal cover stripe, and a chunky 10 mm thick black glossy_plastic (#1C1E22) 16-gon vinyl disc with bright yellow center label peeking 40 mm out the +X open edge."
+  },
+  {
+    "id": "tech_vr_controllers_pair",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      220,
+      126,
+      136
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Matched left and right VR motion controllers both seated upright on their flat grip bases at z=0 (220 x 126 x 136 mm combined): contoured matte-black plastic (#25282E) ergonomic handles, tilted white glossy_plastic (#E8EAEE) 12-gon tracking halo torus rings (14 mm tube dia), thumbsticks, trigger paddles, and subtle blue light (#3BA4FF) ring pips."
+  },
+  {
+    "id": "tech_vr_headset",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      210,
+      240,
+      114
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Chunky standalone VR headset resting at z=0 (210 x 240 x 114 mm): rounded off-white glossy_plastic (#ECEEF2) front visor block with dark glass (#1A2029) tracking camera bezel, thick black foam (#24262A) facial interface cushion, and rigid white halo headstrap ring + top fabric (#383C42) band arching behind so the strap rear touches z=0."
+  },
+  {
+    "id": "tech_webcam_clip",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "studio",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      96,
+      68,
+      76
+    ],
+    "joints": [],
+    "tri_budget": 200,
+    "tier": "7b-auto",
+    "prompt": "Chunky pill-shaped desktop streaming webcam seated on its folded weighted rubber (#26292E) clip foot at z=0 (96 x 68 x 76 mm): dark plastic (#2E323A) capsule head with recessed brushed_steel (#C4C9CF) lens ring, convex dark glass (#1A2430) eye, and tiny glowing green light (#32E06B) active LED."
+  },
+  {
+    "id": "tech_wifi_router",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "living",
+      "hallway"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      240,
+      160,
+      170
+    ],
+    "joints": [],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Chunky dual-band Wi-Fi router (240 x 160 x 170 mm): chamfered matte-black plastic (#25282E) horizontal box (240 x 150 x 44 mm at z=0) with cobalt-blue accent bevel, front strip of 4 glowing cyan light (#38D9F5) status LEDs, and 4 thick 12 mm articulated paddle antennas rising neatly along the rear edge."
+  },
+  {
+    "id": "garage_air_compressor_pancake",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      420,
+      580
+    ],
+    "joints": [],
+    "tri_budget": 1060,
+    "tier": "7b-auto",
+    "prompt": "Portable wheeled twin-tank hot-dog shop air compressor seated at z=0 (680x420x580 mm): dual parallel horizontal red painted_metal (#C93228) air cylinders (d=170, l=520 mm, facets(12)) on twin rubber wheels and front rubber bumper foot, tubular black handle bar, top black motor shroud with twin brass pressure dials, and a coiled bright-orange rubber (#E86A22) air hose looped over the handle."
+  }
+]

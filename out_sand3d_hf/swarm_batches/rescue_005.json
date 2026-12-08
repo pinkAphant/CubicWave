@@ -1,0 +1,162 @@
+[
+  {
+    "id": "inst_french_horn_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      360,
+      280,
+      580
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "hero-gemini",
+    "prompt": "Coiled orchestral brass (#DFB246) double French horn resting in a walnut (#664125) felt-lined tabletop cradle at z=0 (360 x 280 x 580 mm, 12-gon): twin concentric 16-gon circular brass torus coils (24 mm tube dia), sweeping wide flared bell throat, central cluster of 3 rotary valve drums + chrome finger spatulas, and leadpipe."
+  },
+  {
+    "id": "inst_saxophone_alto",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      320,
+      740
+    ],
+    "joints": [],
+    "tri_budget": 980,
+    "tier": "hero-gemini",
+    "prompt": "Iconic gleaming brass (#E3B748) alto saxophone cradled upright in a folding black steel (#24272B) sax floor stand at z=0 (340 x 320 x 740 mm, 12-gon): signature J-curved conical brass body curving into an upturned flared bell, rows of proud brass key cups and pearl-white plastic finger buttons along the spine, arched neck crook, and matte-black plastic (#22252A) mouthpiece."
+  },
+  {
+    "id": "inst_tuba_upright",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      520,
+      460,
+      1020
+    ],
+    "joints": [],
+    "tri_budget": 1150,
+    "tier": "hero-gemini",
+    "prompt": "Chunky concert brass (#DFB246) upright tuba standing boldly bell-up on its broad flat-trimmed bottom bow ring at z=0 (520 x 460 x 1020 mm, 12-gon): massive coiled tapered brass horn loop expanding smoothly into a 440 mm wide flared bell overhead, nested inner tuning branches, and a front 3-piston chrome-capped valve cluster."
+  },
+  {
+    "id": "plush_dino_chonky",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      220,
+      310,
+      280
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "hero-gemini",
+    "prompt": "Adorable chonky standing plush dinosaur (220 x 310 x 280 mm, 12-gon facets): sage-green velvet (#6C9E72) egg-shaped body balanced on two wide flat feet and a stubby rear tail at z=0, cream fabric (#EFE8D6) belly patch, big rounded snout head with bead eyes, tiny stubby front arms, and a row of 5 chunky mustard velvet (#E3B23C) triangular dorsal back plates."
+  },
+  {
+    "id": "plush_squish_axolotl",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      290,
+      230,
+      250
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "hero-gemini",
+    "prompt": "Chunky faceted marshmallow oval bubblegum-pink axolotl squishy plushie (290 x 230 x 250 mm, 12-gon): soft pastel-pink velvet (#F2A8C2) plump oval body with paler cream-pink belly patch, 6 thick coral-magenta velvet (#E65A8A) feathery gill plumes radiating 3 per cheek, stubby rounded side flippers, glossy black bead eyes, and a flat finned tail nub behind."
+  },
+  {
+    "id": "arcade_skeeball_lane",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      820,
+      2900,
+      2060
+    ],
+    "joints": [],
+    "tri_budget": 2050,
+    "tier": "hero-gemini",
+    "prompt": "Classic arcade skee-ball alley rolling lane seated at z=0 (820x2900x2060 mm): long oak (#B8844A) and crimson painted_metal (#B82828) inclined bowling lane with low side bumper rails, curved jump-ramp lip at the far end, tall netted target headbox housing 5 concentric circular scoring rings (facets(12)) with recessed ball holes, right-side ball return gutter with 5 oak balls, and an illuminated yellow-and-red light (#FFD43B) score marquee hood rising to z=2060."
+  },
+  {
+    "id": "clinic_exam_table",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      740,
+      1520,
+      880
+    ],
+    "joints": [
+      "step_slide",
+      "exam_drawer_1",
+      "exam_drawer_2",
+      "exam_drawer_3"
+    ],
+    "tri_budget": 2120,
+    "tier": "hero-gemini",
+    "prompt": "Medical clinic examination table seated at z=0 (740x1520x880 mm): putty-white painted_metal (#E8EAE4) heavy pedestal base hollowed for a sliding front patient footstep with dark rubber tread on s3d.joint('step_slide', ..., kind='prismatic', axis='-Y', range=(0, 280)) plus 3 side-mounted supply drawers with chrome pulls via s3d.joint('exam_drawer_1', ..., kind='prismatic', axis='X', range=(0, 340)), s3d.joint('exam_drawer_2', ..., kind='prismatic', axis='X', range=(0, 340)), and s3d.joint('exam_drawer_3', ..., kind='prismatic', axis='X', range=(0, 340)); topped by a thick teal leather (#2F8A8C) upholstered exam bed with an elevated inclined backrest and crisp white paper-roll holder."
+  },
+  {
+    "id": "post_po_box_bank",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "post_office",
+      "lobby",
+      "office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      420,
+      1620
+    ],
+    "joints": [
+      "po_door_a",
+      "po_door_b"
+    ],
+    "tri_budget": 1760,
+    "tier": "hero-gemini",
+    "prompt": "Post office brass-and-aluminium P.O. Box wall bank seated at z=0 (1200x420x1620 mm): dark oak (#5C3C24) moulded surround frame (z=0..1620) with recessed lower kick panel, housing a 4x5 grid of brushed brass (#D4A446) postal lockbox faces featuring tiny glass peek windows and circular combination dial knobs, with TWO full-depth hollowed hero P.O. boxes holding envelope stacks closed by real hinged brass doors via s3d.joint('po_door_a', ..., kind='revolute', axis='-Z', range=(0, 115)) and s3d.joint('po_door_b', ..., kind='revolute', axis='-Z', range=(0, 115))."
+  }
+]

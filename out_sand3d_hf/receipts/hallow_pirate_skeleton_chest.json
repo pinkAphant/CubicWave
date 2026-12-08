@@ -1,0 +1,27 @@
+{
+  "id": "hallow_pirate_skeleton_chest",
+  "prompt": "Metric 480x340x420 mm open haunted treasure chest with skull & coins seated at z=0: iron-banded `oak` (#4a2c1a) chest propped open revealing `brass` (#d4a843) coin mound, `ceramic` (#e5e0d5) skull, and `glass` (#10b981) emerald gems. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0. Declare exact `s3d.joint` mechanism(s): `lid_hinge`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      340.0,
+      420.0,
+      480.0
+    ],
+    "world_xyz_mm": [
+      480.0,
+      420.0,
+      340.0
+    ],
+    "tris": 336,
+    "nodes": 14,
+    "joints": [
+      "lid_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_pirate_skeleton_chest.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pill_blister_pack_card",
+  "prompt": "96x62x14 mm foil-backed medicine blister card with `brushed_steel` (#CFD5DC) base sheet and eight domed translucent `plastic` (#E8F4FA) tablet bubbles. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      14.0,
+      62.0,
+      96.0
+    ],
+    "world_xyz_mm": [
+      96.0,
+      14.0,
+      62.0
+    ],
+    "tris": 204,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pill_blister_pack_card.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

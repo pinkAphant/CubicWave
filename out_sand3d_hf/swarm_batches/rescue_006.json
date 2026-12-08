@@ -1,0 +1,46 @@
+[
+  {
+    "id": "garage_engine_hoist",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1060,
+      1680,
+      1640
+    ],
+    "joints": [
+      "boom_lift_hinge"
+    ],
+    "tri_budget": 2050,
+    "tier": "hero-gemini",
+    "prompt": "Red 2-ton folding hydraulic shop engine hoist cherry-picker seated at z=0 (1060x1680x1640 mm): splayed heavy square-tube crimson painted_metal (#C92A24) outrigger legs riding on 6 dark steel swivel casters (d=90 mm, facets(10)), angled upright mast post with diagonal gusset braces, long cylindrical hydraulic ram piston with manual pump lever, and an inclined telescoping box-section boom arm with forged dark steel (#34383E) dangling chain links and engine hook hinged on the mast top pivot via s3d.joint('boom_lift_hinge', ..., kind='revolute', axis='X', range=(-15, 45))."
+  },
+  {
+    "id": "arcade_pinball_cabinet",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade",
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      720,
+      1340,
+      1880
+    ],
+    "joints": [
+      "coin_door",
+      "plunger_slide"
+    ],
+    "tri_budget": 2480,
+    "tier": "hero-gemini",
+    "prompt": "Classic wide-body arcade pinball machine seated at z=0 (720x1340x1880 mm): four tall bolted chrome (#C8D0D6) angled steel legs supporting a sloped cobalt-and-gold painted_metal (#22387A, #E8B422) playfield cabinet (z=780..1040) topped by a slanted clear glass (#E2F2F6, opacity=0.25) sheet over visible low-poly bumper cones, ramps, twin flippers, and glowing amber light (#FFAA2B) targets; tall rear backbox (z=1040..1880) with glowing multi-color light (#FF4E8A) backglass marquee and red LED score display bar, side flipper buttons, real spring-loaded chrome plunger on s3d.joint('plunger_slide', ..., kind='prismatic', axis='-Y', range=(0, 80)), and hinged front black steel coin door via s3d.joint('coin_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  }
+]

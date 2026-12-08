@@ -1,0 +1,25 @@
+{
+  "id": "sd_reader_cassette_retro",
+  "prompt": "84x54x14 mm retro mini-cassette SD card reader in `plastic` (#E8DFCE) with twin `steel` (#4A4E56) reel rings and side microSD slot. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      14.0,
+      54.0,
+      84.0
+    ],
+    "world_xyz_mm": [
+      84.0,
+      14.0,
+      54.0
+    ],
+    "tris": 184,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\sd_reader_cassette_retro.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

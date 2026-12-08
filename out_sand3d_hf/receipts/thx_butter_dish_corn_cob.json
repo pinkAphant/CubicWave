@@ -1,0 +1,27 @@
+{
+  "id": "thx_butter_dish_corn_cob",
+  "prompt": "Metric 195x115x95 mm ceramic harvest corn-cob covered butter dish seated at z=0: elongated `ceramic` (#faf7f2) tray holding a stick of `plastic` (#facc15) butter under a sculpted `ceramic` (#eab308) husked corn-cob lid. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0. Declare exact `s3d.joint` mechanism(s): `lid_lift`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      91.0,
+      115.0,
+      195.0
+    ],
+    "world_xyz_mm": [
+      195.0,
+      91.0,
+      115.0
+    ],
+    "tris": 244,
+    "nodes": 3,
+    "joints": [
+      "lid_lift"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\thx_butter_dish_corn_cob.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

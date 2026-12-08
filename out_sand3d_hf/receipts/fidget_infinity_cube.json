@@ -1,0 +1,25 @@
+{
+  "id": "fidget_infinity_cube",
+  "prompt": "44x44x44 mm 2x2x2 eight-subcube folding infinity fidget block in anodized `aluminium` (#3A404A) and (#C9424B) alternating chamfered cubes linked by pin hinges. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      44.0,
+      44.0,
+      44.0
+    ],
+    "world_xyz_mm": [
+      44.0,
+      44.0,
+      44.0
+    ],
+    "tris": 248,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\fidget_infinity_cube.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

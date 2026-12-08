@@ -1,0 +1,25 @@
+{
+  "id": "val_perfume_atomizer_vintage",
+  "prompt": "Metric 110x95x165 mm faceted pink glass perfume bottle with squeeze bulb seated at z=0: diamond-cut `glass` (#f472b6) flacon topped with a `brass` (#d4a843) sprayer neck and braided `velvet` (#b82525) tassel squeeze bulb. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      95.0,
+      107.5,
+      165.0
+    ],
+    "world_xyz_mm": [
+      107.5,
+      165.0,
+      95.0
+    ],
+    "tris": 210,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\val_perfume_atomizer_vintage.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

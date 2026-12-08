@@ -1,0 +1,248 @@
+[
+  {
+    "id": "diner_napkin_dispenser",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "cafe",
+      "bar"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      110,
+      140,
+      190
+    ],
+    "joints": [],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Classic chrome tabletop diner napkin dispenser seated at z=0 (110x140x190 mm): chamfered brushed_steel (#CFD6DC) rectangular shell on 4 tiny rubber pads with front and rear recessed rectangular cutouts revealing crisp white fabric (#F6F4EC) folded paper napkin faces inside."
+  },
+  {
+    "id": "diner_pass_through_heatlamp",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      1800,
+      420,
+      740
+    ],
+    "joints": [],
+    "tri_budget": 840,
+    "tier": "7b-auto",
+    "prompt": "Kitchen-to-server pass-through stainless double overshelf with heat lamps seated at z=0 (1800x420x740 mm): four chrome tubular posts supporting two brushed_steel (#C6CCD2) plate-warming shelves at z=360 and z=680, an aluminium ticket-grab rail across the front edge with white paper order-ticket tabs, and two underside copper (#C47442) heat-lamp shades emitting warm red-orange light (#FF6B35)."
+  },
+  {
+    "id": "diner_prep_table_drawer",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner",
+      "deli"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      740,
+      920
+    ],
+    "joints": [
+      "prep_drawer_slide"
+    ],
+    "tri_budget": 820,
+    "tier": "7b-auto",
+    "prompt": "Commercial 1.2 m brushed_steel prep workbench with sliding utensil drawer seated at z=0 (1200x740x920 mm): four cylindrical steel legs (facets(10)) supporting a lower pot-storage shelf at z=220, rolled-edge brushed_steel (#CCD2DA) worktop at z=840..880 with 40 mm rear upstand, and an under-mounted steel drawer housing enclosing a sliding brushed_steel utensil pan with recessed pull via s3d.joint('prep_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 380))."
+  },
+  {
+    "id": "diner_range_hood_1800",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner",
+      "cafe"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      1800,
+      1050,
+      620
+    ],
+    "joints": [],
+    "tri_budget": 860,
+    "tier": "7b-auto",
+    "prompt": "Compact 1.8 m line-cook commercial brushed_steel exhaust hood (1800x1050x620 mm): chamfered brushed_steel (#C0C8D0) open-bottom canopy with 3 sloped grooved aluminium (#AEB6BE) baffle filters, central warm light (#FFF4D4) work strip, and top square flue riser collar."
+  },
+  {
+    "id": "diner_range_hood_3m",
+    "category": "food_diner_bar",
+    "placement_class": "c12",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      3000,
+      1200,
+      680
+    ],
+    "joints": [],
+    "tri_budget": 1120,
+    "tier": "7b-auto",
+    "prompt": "C12 3 m ceiling-mounted commercial brushed_steel kitchen exhaust range hood (3000x1200x680 mm): tapered trapezoidal brushed_steel (#C0C8D0) capture canopy with underside recessed plenum cavity, 5 angled ribbed aluminium (#AEB6BE) grease-baffle filter panels along the rear incline, two recessed glowing warm-white light (#FFF4D4) vapor-proof globes, and a top rectangular exhaust duct collar."
+  },
+  {
+    "id": "diner_salamander_broiler",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      900,
+      480,
+      460
+    ],
+    "joints": [
+      "broiler_rack_slide"
+    ],
+    "tri_budget": 860,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted commercial stainless infrared salamander broiler (900x480x460 mm): explicitly open-front brushed_steel (#C2C8CE) cooking hood with top glowing orange light (#FF6B2B) ceramic broiler emitter bar, side heat-control knobs, drip tray floor, and a pull-out chrome wire broiling grate riding on s3d.joint('broiler_rack_slide', ..., kind='prismatic', axis='-Y', range=(0, 260))."
+  },
+  {
+    "id": "diner_sheet_pan_speed_rack",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner",
+      "cafe"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      540,
+      680,
+      1780
+    ],
+    "joints": [],
+    "tri_budget": 1060,
+    "tier": "7b-auto",
+    "prompt": "Rolling commercial aluminium 10-tier bakery sheet-pan speed rack seated at z=0 (540x680x1780 mm): open welded aluminium (#C4CCD4) 4-post rectangular frame on 4 black rubber caster wheels with side pan-slide runners carrying 7 staggered rimmed brushed_steel baking sheet pans (460x660x24 mm)."
+  },
+  {
+    "id": "diner_stainless_prep_table",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "diner",
+      "deli",
+      "cafe"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      760,
+      960
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Commercial 1.8 m stainless kitchen prep table seated at z=0 (1800x760x960 mm): four tubular aluminium (#BAC2CA) cylindrical legs (d=44 mm, facets(10)) with adjustable bullet feet, galvanized steel (#9DA5AD) open undershelf at z=240..280, thick rolled-edge brushed_steel (#CDD4DC) worktop at z=840..880, and an 80 mm-tall rear backsplash lip rising to z=960."
+  },
+  {
+    "id": "diner_stand_mixer_20qt",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "restaurant_kitchen",
+      "cafe",
+      "diner"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      480,
+      560,
+      840
+    ],
+    "joints": [
+      "bowl_guard_hinge"
+    ],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Commercial 20-quart planetary bakery dough mixer seated at z=0 (480x560x840 mm): heavy industrial grey painted_metal (#7A828A) pedestal base, column, and rounded gearbox head with side gear-shift lever and handwheel, brushed_steel (#D0D6DC) deep mixing bowl (d=340, h=290 mm, facets(14)) seated in twin cradle arms, and a front curved chrome safety-wire bowl guard hinged via s3d.joint('bowl_guard_hinge', ..., kind='revolute', axis='Z', range=(0, 110))."
+  },
+  {
+    "id": "diner_steam_table_4well",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "restaurant_kitchen",
+      "deli"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1520,
+      820,
+      1280
+    ],
+    "joints": [],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Commercial 4-well stainless hot-food bain-marie steam table seated at z=0 (1520x820x1280 mm): open-leg brushed_steel (#C0C8CE) frame with lower tray shelf (z=220), insulated steam tank body (z=680..880) holding 4 recessed brushed_steel hotel pans filled with warm food slabs, front removable oak (#B8864E) serving board ledge, and an angled clear glass (#E0F2F6, opacity=0.30) sneeze guard canopy on chrome posts."
+  },
+  {
+    "id": "diner_swivel_stool_chrome",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "cafe",
+      "bar"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      420,
+      420,
+      760
+    ],
+    "joints": [
+      "stool_swivel"
+    ],
+    "tri_budget": 840,
+    "tier": "7b-auto",
+    "prompt": "Classic chrome diner counter swivel stool seated at z=0 (420x420x760 mm): four splayed chrome (#DCE2E8) tubular legs braced by a torus chrome foot ring (d=360, d_wire=18 mm, facets(14)) at z=260, topped by a plump circular crimson leather (#C8282B) ribbed vinyl cushion (d=380, h=110 mm, facets(14)) with a crisp white leather piping band rotating freely via s3d.joint('stool_swivel', ..., kind='revolute', axis='Z', range=(-180, 180))."
+  },
+  {
+    "id": "diner_tabletop_jukebox",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "bar",
+      "cafe"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      320,
+      180,
+      380
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Retro chrome booth tabletop wallbox jukebox selector seated at z=0 (320x180x380 mm): chunky ribbed chrome (#D8E0E6) housing with chamfered arch crown, angled twin page-frame windows displaying bright white-and-red glossy_plastic (#F4EFE4, #D4342C) song-card strips behind clear glass, twin vertical columns of red and yellow selector pushbuttons, top chrome coin slot, and glowing cyan light (#3CE4FF) side accent ribs."
+  }
+]

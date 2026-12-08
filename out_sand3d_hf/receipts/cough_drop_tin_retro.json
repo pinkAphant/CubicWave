@@ -1,0 +1,25 @@
+{
+  "id": "cough_drop_tin_retro",
+  "prompt": "92x72x28 mm tall vintage apothecary cough-drop tin in `painted_metal` (#4A3A32) with rounded corners and `brass` (#C99A3E) snap lid. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      28.0,
+      72.0,
+      92.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      28.0,
+      72.0
+    ],
+    "tris": 56,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\cough_drop_tin_retro.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

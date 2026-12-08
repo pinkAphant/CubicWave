@@ -1,0 +1,263 @@
+[
+  {
+    "id": "diner_tray_return_cabinet",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "diner",
+      "cafe",
+      "bodega",
+      "breakroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      580,
+      560,
+      1140
+    ],
+    "joints": [
+      "trash_flap",
+      "bin_door"
+    ],
+    "tri_budget": 1060,
+    "tier": "7b-auto",
+    "prompt": "Fast-casual diner waste and tray-return cabinet seated at z=0 (580x560x1140 mm): oak (#B6864E) laminate enclosure with raised 3-sided tray-stacking top rim (z=1020..1140) holding 4 stacked brown plastic (#6B442A) cafeteria trays, hollowed trash bin interior accessed via a top-hinged brushed_steel push flap on s3d.joint('trash_flap', ..., kind='revolute', axis='X', range=(-75, 0)) and a front hinged liner-bag emptying door on s3d.joint('bin_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "ind_control_console_desk",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "utility_room",
+      "loading_dock",
+      "server_room"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1240,
+      780,
+      1160
+    ],
+    "joints": [
+      "console_service_door"
+    ],
+    "tri_budget": 1420,
+    "tier": "7b-auto",
+    "prompt": "Industrial factory-floor sloped PLC operator control console desk seated at z=0 (1240x780x1160 mm): putty-grey painted_metal (#889098) angled steel cabinet with hollowed front wiring bay closed by a hinged service access door via s3d.joint('console_service_door', ..., kind='revolute', axis='-Z', range=(0, 105)); sloped upper control faceplate fitted with a glowing amber-and-green light (#38E874) telemetry screen, twin chunky joystick levers, illuminated start/stop pushbuttons, and an oversized red mushroom emergency stop switch on a yellow collar."
+  },
+  {
+    "id": "ind_conveyor_incline_3m",
+    "category": "industrial_warehouse",
+    "placement_class": "c12",
+    "room_roles": [
+      "warehouse",
+      "loading_dock"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      820,
+      2100
+    ],
+    "joints": [],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "C12 3 m inclined warehouse mezzanine belt conveyor seated at z=0 (3000x820x2100 mm): sloped steel side bed climbing cleanly from z=820 at the intake end to z=2100 at the discharge end on graduated dark steel (#3A4048) truss legs, fitted with a cleated matte-black rubber (#1E2024) grip belt with 12 raised rubber chevron slats and an underside electric gearbox motor."
+  },
+  {
+    "id": "ind_conveyor_roller_3m",
+    "category": "industrial_warehouse",
+    "placement_class": "c12",
+    "room_roles": [
+      "warehouse",
+      "loading_dock"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      780,
+      820
+    ],
+    "joints": [],
+    "tri_budget": 1540,
+    "tier": "7b-auto",
+    "prompt": "C12 3 m heavy gravity steel-roller warehouse conveyor bay seated at z=0 (3000x780x820 mm): three bolted dark steel (#383E46) adjustable H-leg stands supporting twin industrial green painted_metal (#34644E) side rail channels bridged by 18 evenly spaced brushed_steel (#C4CCD2) cylindrical rollers (d=60, l=680 mm, facets(8))."
+  },
+  {
+    "id": "ind_conveyor_straight_3m",
+    "category": "industrial_warehouse",
+    "placement_class": "c12",
+    "room_roles": [
+      "warehouse",
+      "loading_dock"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      820,
+      840
+    ],
+    "joints": [],
+    "tri_budget": 1120,
+    "tier": "7b-auto",
+    "prompt": "C12 3 m straight powered warehouse belt conveyor segment seated at z=0 (3000x820x840 mm): industrial grey painted_metal (#5C646C) steel H-leg support stands with cross-bracing, yellow painted_metal (#E8B422) C-channel side guide rails with safety guard lips, continuous matte-black rubber (#1E2024) conveyor belt loop wrapping chrome end drive drums (d=110 mm, facets(12)), and an under-slung electric drive gearbox."
+  },
+  {
+    "id": "ind_employee_locker_bank",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "garage",
+      "utility_room",
+      "breakroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      960,
+      480,
+      1860
+    ],
+    "joints": [
+      "locker_door_1",
+      "locker_door_2",
+      "locker_door_3"
+    ],
+    "tri_budget": 1580,
+    "tier": "7b-auto",
+    "prompt": "3-column industrial steel factory employee locker bank seated at z=0 (960x480x1860 mm): battleship-grey painted_metal (#6E767E) 3-bay steel carcass on 100 mm legs hollowed into 3 full-height compartments each with a top hat shelf and coat hook inside, closed by THREE real hinged louvered steel locker doors with chrome recessed latch handles and padlock loops via s3d.joint('locker_door_1', ..., kind='revolute', axis='-Z', range=(0, 110)), s3d.joint('locker_door_2', ..., kind='revolute', axis='-Z', range=(0, 110)), and s3d.joint('locker_door_3', ..., kind='revolute', axis='-Z', range=(0, 110))."
+  },
+  {
+    "id": "ind_exhaust_louver_fan",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "garage",
+      "workshop",
+      "utility_room"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1200,
+      340,
+      1200
+    ],
+    "joints": [
+      "fan_blade_spin"
+    ],
+    "tri_budget": 1160,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted 1.2 m heavy industrial warehouse exhaust fan housing (1200x340x1200 mm): square galvanized brushed_steel (#A4ACB4) flanged shroud box hollowed through the center with rear angled horizontal rain louver slats, central dark-steel motor hub on 4 cross-struts, and a 4-blade angled aluminium (#C6CED4) propeller impeller rotating via s3d.joint('fan_blade_spin', ..., kind='revolute', axis='Y', range=(-360, 360))."
+  },
+  {
+    "id": "ind_eyewash_safety_shower",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "workshop",
+      "utility_room",
+      "garage"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      680,
+      2320
+    ],
+    "joints": [],
+    "tri_budget": 940,
+    "tier": "7b-auto",
+    "prompt": "Industrial emergency safety drench shower and eyewash stanchion seated at z=0 (680x680x2320 mm): bolted safety-green painted_metal (#248844) steel floor flange and vertical supply pipe rising to z=2320, mid-height circular safety-yellow glossy_plastic (#F0C418) eyewash catch bowl (d=310 mm, facets(12)) with twin chrome spray heads and hand push-paddle plus foot treadle, overhead gooseneck drench showerhead cone, and a hanging yellow triangular pull-rod handle."
+  },
+  {
+    "id": "ind_floor_platform_scale",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "stockroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1560,
+      1240,
+      1280
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "7b-auto",
+    "prompt": "Heavy-duty warehouse floor pallet platform weigh scale seated at z=0 (1560x1240x1280 mm): low-profile dark steel (#383E46) 1200x1200x110 mm treadplate weigh platform with yellow perimeter curb strips and low access ramp lip, wired to a freestanding brushed_steel readout column topped by an angled digital weight head with glowing red light (#FF3B30) numeric display."
+  },
+  {
+    "id": "ind_forklift_charging_dock",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1480,
+      760,
+      1340
+    ],
+    "joints": [
+      "charger_service_door"
+    ],
+    "tri_budget": 1440,
+    "tier": "7b-auto",
+    "prompt": "Warehouse electric-forklift battery charging dock station seated at z=0 (1480x760x1340 mm): heavy industrial dark-steel (#363C44) stand-mounted battery rectifier charger cabinet flanked by two bolted safety-yellow painted_metal (#E8B820) protective floor bollards (d=140, h=1020 mm, facets(12)), front analog ammeter & glowing amber charging light (#FFAA2B), side coiled heavy black rubber charging cable with chunky grey Anderson plug on a hook, and a hinged lower transformer access door via s3d.joint('charger_service_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "ind_gas_cylinder_cage",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1160,
+      880,
+      1840
+    ],
+    "joints": [
+      "cylinder_cage_door"
+    ],
+    "tri_budget": 1760,
+    "tier": "7b-auto",
+    "prompt": "Heavy steel-bar industrial compressed-gas cylinder storage cage seated at z=0 (1160x880x1840 mm): safety-yellow painted_metal (#E4B01E) heavy angle-steel base, sloped sheet roof, and spaced 14 mm cage bars on three sides containing 4 chained tall gas cylinders (2 green oxygen, 1 maroon acetylene, 1 blue argon, d=230, h=1380 mm, facets(12)), closed in front by a hinged steel bar security door with padlock hasp via s3d.joint('cylinder_cage_door', ..., kind='revolute', axis='-Z', range=(0, 115))."
+  },
+  {
+    "id": "ind_hazmat_chemical_cabinet",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "garage",
+      "workshop",
+      "utility_room"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1100,
+      480,
+      1660
+    ],
+    "joints": [
+      "hazmat_door_l",
+      "hazmat_door_r"
+    ],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "OSHA safety-yellow flammable and hazardous chemical storage steel cabinet seated at z=0 (1100x480x1660 mm): double-walled safety-yellow painted_metal (#E8BA1E) cabinet body with dual side circular flame-arrester vent bungs, deeply hollowed interior fitted with 3 galvanized spill-lip steel shelves stocked with solvent tins and red safety cans, closed by twin real hinged self-latching steel doors featuring a bold crimson painted_metal (#C42824) FLAMMABLE warning band and recessed paddle latch via s3d.joint('hazmat_door_l', ..., kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('hazmat_door_r', ..., kind='revolute', axis='Z', range=(0, 110))."
+  }
+]

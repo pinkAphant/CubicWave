@@ -1,0 +1,25 @@
+{
+  "id": "cable_drop_magnetic_puck",
+  "prompt": "92x44x16 mm magnetic desktop cable-drop bar in `walnut` (#6B482C) holding three snapped-on `aluminium` (#B6BEC6) magnetic cord collars. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      20.0,
+      44.0,
+      92.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      20.0,
+      44.0
+    ],
+    "tris": 236,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\cable_drop_magnetic_puck.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

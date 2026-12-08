@@ -1,0 +1,25 @@
+{
+  "id": "easter_floral_wreath_tulip",
+  "prompt": "Metric 440x100x440 mm grapevine wreath bursting with pastel spring tulips seated at z=0: `oak` (#7a4e2d) twig ring wrapped in `plastic` (#4ade80) leaves, `plastic` (#f472b6, #fde047) tulip heads, and a `velvet` (#bae6fd) gingham bow. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      100.0,
+      440.0,
+      440.0
+    ],
+    "world_xyz_mm": [
+      440.0,
+      440.0,
+      100.0
+    ],
+    "tris": 516,
+    "nodes": 20,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_floral_wreath_tulip.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

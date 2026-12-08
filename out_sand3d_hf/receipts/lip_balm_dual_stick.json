@@ -1,0 +1,25 @@
+{
+  "id": "lip_balm_dual_stick",
+  "prompt": "22x22x92 mm double-ended tinted lip balm wand with `brass` (#D6B04E) center collar and twin `glossy_plastic` (#8C2B42) and (#E88496) opposing caps. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      22.0,
+      22.0,
+      92.0
+    ],
+    "world_xyz_mm": [
+      22.0,
+      92.0,
+      22.0
+    ],
+    "tris": 180,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\lip_balm_dual_stick.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

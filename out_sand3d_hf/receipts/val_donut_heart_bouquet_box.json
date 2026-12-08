@@ -1,0 +1,25 @@
+{
+  "id": "val_donut_heart_bouquet_box",
+  "prompt": "Metric 240x210x85 mm pink window box of 4 heart-shaped iced donuts seated at z=0: `fabric` (#faf7f2) bakery box showing 4 heart-contoured `oak` (#d9a05b) donuts glazed in `ceramic` (#ec4899) and `oak` (#4a2c1a) chocolate. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      85.0,
+      210.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      85.0,
+      210.0
+    ],
+    "tris": 360,
+    "nodes": 14,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\val_donut_heart_bouquet_box.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "tech_desktop_speakers_pair",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      280,
+      124,
+      194
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Pair of retro late-90s beige plastic (#DCD5C4) 2.0 computer speakers seated side by side at z=0 (each 100 x 124 x 194 mm, spaced cleanly at 280 mm overall width): slightly backward-tilted speaker enclosures with charcoal fabric (#3A3E45) front grille panels, lower power/volume chrome dial knob, and tiny green light (#35DF6A) power LED."
+  },
+  {
+    "id": "tech_headphones_stand",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "studio",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      190,
+      150,
+      280
+    ],
+    "joints": [],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Over-ear studio headphones resting cleanly on a walnut (#6A4426) T-bar desk stand (190 x 150 x 280 mm): weighted circular walnut base and vertical pillar with curved saddle cradle at top supporting a thick padded black leather (#24262A) headband arch, brushed_steel (#C6CBCF) yokes, and twin thick oval earcups with foam (#383B42) ear cushions."
+  },
+  {
+    "id": "tech_keyboard_fullsize",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      456,
+      168,
+      42
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Vintage heavy beige plastic (#DDD6C3) full-size 104-key mechanical keyboard (456 x 168 x 42 mm): tall wedge deck with stepped alpha block, function row, arrow cluster, and right-hand numpad keycap blocks in light cream (#ECE6D8) and taupe (#B5AEA0) plus 3 tiny green light (#39DC6A) lock indicator pips."
+  },
+  {
+    "id": "tech_keyboard_mechanical",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      330,
+      126,
+      38
+    ],
+    "joints": [],
+    "tri_budget": 360,
+    "tier": "7b-auto",
+    "prompt": "Chunky Kolmo 65% mechanical desktop keyboard (330 x 126 x 38 mm): wedged charcoal aluminium (#30343B) case sloping from 20 mm front to 32 mm rear, populated with 5 stepped rows of chunky off-white (#ECE7DC) and slate (#6B727D) plastic keycap bars plus a bright safety-orange (#E6642E) Esc key and Enter keycap."
+  },
+  {
+    "id": "tech_laptop_clamshell",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      356,
+      244,
+      32
+    ],
+    "joints": [
+      "lid_hinge"
+    ],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Modern 15-inch brushed aluminium (#CDD2D8) clamshell laptop (356 x 244 x 32 mm closed): 16 mm thick lower base with recessed black plastic (#24272C) keyboard well, raised keycap rows, and recessed trackpad, plus a 14 mm thick upper lid housing an inset glossy dark glass (#1A222D) display attached via rear revolute joint `lid_hinge` (axis='X', range=(0, 130))."
+  },
+  {
+    "id": "tech_laptop_retro_thick",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      340,
+      270,
+      48
+    ],
+    "joints": [
+      "lid_hinge"
+    ],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Chunky early-2000s matte-black rubberized plastic (#22252A) workstation laptop (340 x 270 x 48 mm closed): thick 28 mm base with protruding rear battery bulge, classic stepped black keyboard with bright crimson rubber (#DC342D) center trackpoint nub and mouse buttons, plus thick 20 mm bezel display lid on revolute joint `lid_hinge` (axis='X', range=(0, 170))."
+  },
+  {
+    "id": "tech_monitor_crt_17",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      420,
+      430,
+      420
+    ],
+    "joints": [
+      "swivel_base"
+    ],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Chunky late-90s beige plastic (#DBD4C2) 17-inch CRT computer monitor (420 x 430 x 420 mm): square beveled desk foot base at z=0 supporting the upper CRT body on revolute joint `swivel_base` (axis='Z', range=(-35, 35)), featuring a deeply framed slightly convex dark glass (#2A333A) screen, lower power button + green light (#35E068) LED, and stepped trapezoidal rear cathode-tube housing with top cooling louver grooves."
+  },
+  {
+    "id": "tech_monitor_flat_24",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      560,
+      190,
+      410
+    ],
+    "joints": [
+      "tilt_hinge"
+    ],
+    "tri_budget": 320,
+    "tier": "7b-auto",
+    "prompt": "Clean 24-inch flat LCD desktop monitor (560 x 190 x 410 mm): weighted brushed_steel (#B8BEC4) rectangular desk foot and angled upright neck column supporting a matte-black plastic (#23262B) 28 mm thick display panel with recessed glossy glass (#1C242E) screen face and status LED on revolute joint `tilt_hinge` (axis='X', range=(-10, 22))."
+  },
+  {
+    "id": "tech_monitor_ultrawide",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      810,
+      220,
+      450
+    ],
+    "joints": [
+      "tilt_hinge"
+    ],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "34-inch faceted curved ultrawide studio monitor (810 x 220 x 450 mm): aluminium (#C8CDD3) V-shaped desk feet and sturdy center spine column carrying a 3-segment gently angled matte-black plastic (#212429) ultrawide panel with recessed dark glass (#1A222C) screen on revolute joint `tilt_hinge` (axis='X', range=(-8, 18))."
+  },
+  {
+    "id": "tech_mouse_and_pad",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      260,
+      220,
+      52
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Desktop mouse and mousepad pair (260 x 220 x 52 mm): 10 mm thick rounded-corner charcoal fabric (#2D323A) desk mousepad seated at z=0 with a sculpted ergonomic white glossy_plastic (#EAECEF) computer mouse (66 x 118 x 42 mm) resting squarely on top with left/right button seam groove and black rubber (#222428) scroll wheel."
+  },
+  {
+    "id": "tech_pc_tower_beige",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      210,
+      460,
+      440
+    ],
+    "joints": [
+      "optical_tray_slide"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Classic late-90s beige painted_metal (#DDD7C5) ATX mid-tower desktop PC case on 4 rubber feet (210 x 460 x 440 mm): sculpted plastic (#D3CCB8) front bezel with recessed lower intake slots, 3.5-inch floppy bay slot, chunky power and turbo buttons with glowing green light (#3BE06A) and amber light (#F5A623) LEDs, and sliding 5.25-inch optical CD drive tray on prismatic joint `optical_tray_slide` (axis='Y', range=(-120, 0))."
+  },
+  {
+    "id": "tech_pc_tower_glass",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      220,
+      450,
+      460
+    ],
+    "joints": [
+      "side_panel_hinge"
+    ],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Modern matte-black steel (#23262B) gaming PC tower (220 x 450 x 460 mm) with hollowed main chamber housing chunky motherboard plate, horizontal GPU shroud block with cyan light (#38BDF8) edge strip, PSU shroud, and 3 glowing front intake fan rings, closed on the left side by a steel-framed tinted glass (#8FB8C8) door on revolute joint `side_panel_hinge` (axis='Z', range=(0, 110))."
+  }
+]

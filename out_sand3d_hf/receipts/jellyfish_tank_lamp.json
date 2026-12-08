@@ -1,0 +1,25 @@
+{
+  "id": "jellyfish_tank_lamp",
+  "prompt": "110x110x295 mm LED jellyfish mood tank cylinder (`s3d.facets(22)`) with `plastic` (#282B32) base and lid, `water` (#2268A8) column, and three suspended `light` (#5CE6FF) domed jellyfish. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      108.88,
+      110.0,
+      295.0
+    ],
+    "world_xyz_mm": [
+      110.0,
+      295.0,
+      108.88
+    ],
+    "tris": 400,
+    "nodes": 12,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\jellyfish_tank_lamp.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

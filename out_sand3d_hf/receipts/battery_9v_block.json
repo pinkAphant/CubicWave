@@ -1,0 +1,25 @@
+{
+  "id": "battery_9v_block",
+  "prompt": "26x17x48 mm rectangular 9V battery standing upright with `painted_metal` (#26282E) jacket, `copper` (#C97836) top shoulder, and twin `chrome` (#D6DCE2) snap terminals. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      17.0,
+      26.0,
+      48.0
+    ],
+    "world_xyz_mm": [
+      26.0,
+      48.0,
+      17.0
+    ],
+    "tris": 80,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\battery_9v_block.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

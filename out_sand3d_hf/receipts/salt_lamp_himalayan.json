@@ -1,0 +1,25 @@
+{
+  "id": "salt_lamp_himalayan",
+  "prompt": "148x148x224 mm rough-hewn Himalayan pink salt rock lamp (`s3d.facets(8)`) in glowing `light` (#FF8C5A) crystal facets seated on a turned `walnut` (#5C3C24) wooden ring base. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      148.0,
+      148.0,
+      224.0
+    ],
+    "world_xyz_mm": [
+      148.0,
+      224.0,
+      148.0
+    ],
+    "tris": 140,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\salt_lamp_himalayan.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

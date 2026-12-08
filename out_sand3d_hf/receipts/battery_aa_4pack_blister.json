@@ -1,0 +1,25 @@
+{
+  "id": "battery_aa_4pack_blister",
+  "prompt": "92x18x114 mm four AA alkaline batteries (`copper` #C87432 top cap and `steel` #2B2E34 body, `s3d.facets(14)`) sealed on a printed `plastic` (#E8C438) backing card. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      15.82,
+      92.0,
+      114.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      114.0,
+      15.82
+    ],
+    "tris": 268,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\battery_aa_4pack_blister.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

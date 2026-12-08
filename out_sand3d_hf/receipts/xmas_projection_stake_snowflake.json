@@ -1,0 +1,25 @@
+{
+  "id": "xmas_projection_stake_snowflake",
+  "prompt": "Metric 140x140x360 mm outdoor LED snowflake landscape projector stake seated at z=0: pointed `plastic` (#1e2226) ground spike, pivoted cylindrical projector housing with `glass` (#bae6fd) lens and `light` (#38bdf8) snowflake emitter. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      140.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      140.0,
+      360.0,
+      140.0
+    ],
+    "tris": 160,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_projection_stake_snowflake.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

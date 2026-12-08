@@ -1,0 +1,25 @@
+{
+  "id": "thx_apple_pie_lattice_dish",
+  "prompt": "Metric 255x255x62 mm deep-dish lattice-crust apple pie with ice cream seated at z=0: fluted `ceramic` (#2563eb) pie plate with woven `oak` (#d9a05b) pastry lattice strips bubbling `oak` (#b45309) cinnamon apples. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      66.0,
+      255.0,
+      255.0
+    ],
+    "world_xyz_mm": [
+      255.0,
+      66.0,
+      255.0
+    ],
+    "tris": 348,
+    "nodes": 15,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\thx_apple_pie_lattice_dish.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

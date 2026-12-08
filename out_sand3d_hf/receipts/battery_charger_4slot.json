@@ -1,0 +1,25 @@
+{
+  "id": "battery_charger_4slot",
+  "prompt": "72x118x34 mm four-slot smart AA/AAA battery charger cradle in `plastic` (#2C3038) with four spring-slider `steel` (#9AA2AC) bays, two loaded AA cells, and `light` (#48E078) status bars. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      34.0,
+      72.0,
+      118.0
+    ],
+    "world_xyz_mm": [
+      72.0,
+      34.0,
+      118.0
+    ],
+    "tris": 280,
+    "nodes": 18,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\battery_charger_4slot.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

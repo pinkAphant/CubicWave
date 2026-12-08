@@ -1,0 +1,25 @@
+{
+  "id": "usb_c_hub_7in1_bar",
+  "prompt": "118x34x14 mm 7-in-1 aluminum USB-C multiport hub bar (`brushed_steel` #8C949E) with chamfered ends, HDMI/USB-A/SD slots along the edge, and short braided `fabric` (#383C44) pigtail. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      14.0,
+      34.0,
+      118.29
+    ],
+    "world_xyz_mm": [
+      118.29,
+      14.0,
+      34.0
+    ],
+    "tris": 244,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\usb_c_hub_7in1_bar.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "id": "desk_pen_cup_filled",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      104,
+      104,
+      196
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Hexagonal glazed ceramic (#3B6B8C slate blue) desk pen cup (92 mm dia x 114 mm, hollowed >=10 mm wall) stuffed with chunky >=10 mm dia stationery resting on the cup floor and leaning against the rim: 2 yellow plastic (#F0C234) pencils with pink rubber erasers, 2 bold red and black markers, and a flat 180 mm brushed_steel (#C8CDD3) desk ruler."
+  },
+  {
+    "id": "desk_scissors_office",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "kitchen",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      84,
+      214,
+      18
+    ],
+    "joints": [
+      "blade_pivot"
+    ],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Chunky Kolmo office scissors lying flat at z=0 (84 x 214 x 18 mm): lower brushed_steel (#CFD4DA) tapered blade (>=10 mm thick, named 'blade_lower') fused into an oval teal plastic (#2C8F92) thumb loop handle, paired with an upper matching blade and wider finger-loop handle on revolute joint `blade_pivot` (axis='Z', range=(0, 38))."
+  },
+  {
+    "id": "desk_stapler_hinged",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      44,
+      168,
+      64
+    ],
+    "joints": [
+      "arm_hinge"
+    ],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Iconic crimson painted_metal (#C92D26) heavy desktop stapler (44 x 168 x 64 mm): black rubber (#232629) foot base pad with brushed_steel (#CFD4DA) front anvil plate and rear hinge yoke supporting the sculpted red upper staple magazine arm on revolute joint `arm_hinge` (axis='X', range=(0, 75))."
+  },
+  {
+    "id": "desk_tape_dispenser",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      68,
+      164,
+      84
+    ],
+    "joints": [],
+    "tri_budget": 260,
+    "tier": "7b-auto",
+    "prompt": "Weighted desktop scotch-tape dispenser (68 x 164 x 84 mm): sloped black glossy_plastic (#22252A) curved saddle body with side cutout bay holding a removable-look plastic hub wheel and translucent amber glass/plastic (#E6C87A) cylindrical tape roll, ending at a brushed_steel (#CFD4DA) serrated tear bridge at the front nose."
+  },
+  {
+    "id": "desk_tape_roll_duct",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "studio",
+      "closet"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      124,
+      124,
+      52
+    ],
+    "joints": [],
+    "tri_budget": 160,
+    "tier": "7b-auto",
+    "prompt": "Heavy loose roll of silver duct tape lying flat at z=0 (124 mm outer dia x 52 mm tall, 16-gon): metallic silver glossy_plastic (#B5BCC4) thick tube (124 mm OD, 76 mm ID) wrapped around a warm tan birch (#A88156) inner core ring with a tiny 10 mm thick peeled start tab tucked flush on the side."
+  },
+  {
+    "id": "desk_tape_roll_masking",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "studio",
+      "closet"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      108,
+      108,
+      48
+    ],
+    "joints": [],
+    "tri_budget": 160,
+    "tier": "7b-auto",
+    "prompt": "Loose chunky roll of painter/masking tape lying flat at z=0 (108 mm outer dia x 48 mm tall, 16-gon): thick cream matte plastic (#EAE0C4) hollow tube (108 mm OD, 76 mm ID) lined inside with a kraft-brown birch-toned (#A67D52) core tube (76 mm OD, 64 mm ID)."
+  },
+  {
+    "id": "game_board_boxes_stack_3",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "closet",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      410,
+      280,
+      186
+    ],
+    "joints": [],
+    "tri_budget": 240,
+    "tier": "7b-auto",
+    "prompt": "Closet or game-shelf stack of 3 chunky rectangular family board game boxes seated flat at z=0..186 mm: bottom wide box in crimson plastic (#C6362E, 410 x 270 x 64 mm), middle box in royal navy (#284E8A, 380 x 260 x 62 mm, yaw +3 deg), top box in mustard gold (#DFA934, 340 x 250 x 60 mm, yaw -4 deg), each with stepped overhanging box-top lip."
+  },
+  {
+    "id": "game_board_checkers_open",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      380,
+      380,
+      48
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Open retro red-and-black checkers game board (380 x 380 x 48 mm): 18 mm thick birch (#D6B484) bordered board with crimson (#C4322A) and charcoal (#23262A) alternating square tiles, populated with 12 chunky 34 mm dia x 12 mm thick red and black glossy_plastic checker discs including one stacked double-high king."
+  },
+  {
+    "id": "game_cartridge_stack",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      134,
+      118,
+      84
+    ],
+    "joints": [],
+    "tri_budget": 200,
+    "tier": "7b-auto",
+    "prompt": "Stack of 4 chunky retro game cartridges (each 132 x 114 x 20 mm with stepped lower edge connector notch and top grip ridges) stacked neatly at z=0..84 mm: three matte grey plastic (#B9BCB7) shells and one prized metallic brass (#D8AC42) gold-edition cartridge on top."
+  },
+  {
+    "id": "game_cases_stack_horizontal",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      196,
+      152,
+      86
+    ],
+    "joints": [],
+    "tri_budget": 180,
+    "tier": "7b-auto",
+    "prompt": "Casual tabletop flat stack of 5 chunky disc game cases (each 190 x 136 x 16 mm) stacked from z=0 to z=86 mm with playful +/-6 deg Z yaw offsets per case in bold cobalt (#2A5FB5), crimson (#C93832), charcoal (#2B2E34), teal (#32868A), and amber (#DF9A2B) glossy_plastic."
+  },
+  {
+    "id": "game_cases_stack_vertical",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      108,
+      140,
+      192
+    ],
+    "joints": [],
+    "tri_budget": 200,
+    "tier": "7b-auto",
+    "prompt": "Tidy upright shelf row of 6 chunky keep-case disc game boxes (each 16 x 140 x 192 mm, total 108 mm wide) seated tightly side by side at z=0 in cobalt, charcoal, crimson, emerald, mustard, and white glossy_plastic spines with recessed spine label strips."
+  },
+  {
+    "id": "game_console_cartridge_retro",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      244,
+      204,
+      112
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Classic 16-bit boxy grey plastic (#CFD1CC) retro cartridge console (244 x 204 x 112 mm) with royal-purple glossy_plastic (#6F4AA8) power/reset slider switches, purple front eject bar, recessed front twin controller ports, and a chunky grey game cartridge seated vertically in the top slot with colorful label panel."
+  }
+]

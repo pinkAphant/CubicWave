@@ -1,0 +1,25 @@
+{
+  "id": "mushroom_lamp_touch",
+  "prompt": "164x164x235 mm mid-century mushroom bedside touch lamp (`s3d.facets(24)`) with `chrome` (#D6DCE2) trumpet stem and broad domed `light` (#FFF0D4) opal-glass cap. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      164.0,
+      164.0,
+      235.0
+    ],
+    "world_xyz_mm": [
+      164.0,
+      235.0,
+      164.0
+    ],
+    "tris": 308,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mushroom_lamp_touch.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

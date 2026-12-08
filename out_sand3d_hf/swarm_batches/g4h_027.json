@@ -1,0 +1,250 @@
+[
+  {
+    "id": "bodega_deli_meat_slicer",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "deli",
+      "restaurant_kitchen",
+      "bodega"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      520,
+      440,
+      400
+    ],
+    "joints": [
+      "carriage_slide"
+    ],
+    "tri_budget": 1050,
+    "tier": "7b-auto",
+    "prompt": "Commercial countertop tilted deli meat slicer seated at z=0 (520x440x400 mm): cast aluminium (#C6CCD2) contoured motor base on 4 rubber (#1E2022) feet, angled circular brushed_steel (#DCE2E8) rotary blade disc (d=280, h=14 mm, facets(16)) inside a thicker guard rim, thickness-adjust dial knob, and an inclined brushed_steel food carriage chute with black plastic handle riding on s3d.joint('carriage_slide', ..., kind='prismatic', axis='X', range=(-120, 120))."
+  },
+  {
+    "id": "bodega_eas_security_gate",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "supermarket",
+      "bodega",
+      "pharmacy",
+      "video_rental"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      140,
+      1540
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Matched pair of retail storefront EAS anti-theft security pedestal gates seated at z=0 (1500x140x1540 mm, spaced 1120 mm clear walkway between towers): two rounded-arch aluminium (#C4CCD2) antenna frames bolted onto chamfered dark painted_metal (#2A2D32) base shoes with clear glass (#DDEEF2, opacity=0.35) central infill panels and tiny glowing red light (#FF2A2A) top alarm lenses."
+  },
+  {
+    "id": "bodega_fountain_soda_machine",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "diner",
+      "arcade"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      680,
+      620,
+      860
+    ],
+    "joints": [],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Countertop 6-head fountain soda and ice dispenser seated at z=0 (680x620x860 mm): black plastic (#22252A) and brushed_steel (#C2C8CE) insulated ice-bin turret (680x560x660 mm) overhanging a recessed cup-fill bay with stainless slotted drain grate, 6 stepped black plastic valve nozzles with bright flavored push-lever paddles (#E63946, #F4A261, #2A9D8F, #457B9D, #9B5DE5, #E9C46A) plus central brushed_steel ice chute, topped by an illuminated red-and-white light (#FF5C5C) brand header panel."
+  },
+  {
+    "id": "bodega_frozen_coffin_case",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "supermarket",
+      "bodega"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      2200,
+      1020,
+      920
+    ],
+    "joints": [],
+    "tri_budget": 1220,
+    "tier": "7b-auto",
+    "prompt": "Open-top island supermarket frozen-food coffin freezer seated at z=0 (2200x1020x920 mm): explicitly open-top refrigerated well (no lid) with crisp white painted_metal (#EDF0EB) outer cabinet, dark rubber (#22252A) shopping-cart bumper rail wrapping all four sides, clear glass (#DCF0F4, opacity=0.30) low perimeter sneeze-guard collars around the rim, and a recessed brushed_steel cold well packed with bright frozen dinner cartons and ice-cream tubs."
+  },
+  {
+    "id": "bodega_gondola_aisle_1500",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "pharmacy"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      1000,
+      1750
+    ],
+    "joints": [],
+    "tri_budget": 1450,
+    "tier": "7b-auto",
+    "prompt": "Half-bay 1.5 m double-sided bodega grocery aisle gondola seated at z=0 (1500x1000x1750 mm): off-white painted_metal (#E8E2D4) base deck (z=0..160) and center pegboard spine (z=160..1750), 3 shelf tiers per side with red plastic (#C9382E) edge price rails, stocked with grouped faceted cereal cartons, tin can cylinders (facets(8)), and snack box blocks."
+  },
+  {
+    "id": "bodega_gondola_drinks_bay",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      620,
+      1850
+    ],
+    "joints": [],
+    "tri_budget": 1350,
+    "tier": "7b-auto",
+    "prompt": "Single-sided wall-back beverage aisle shelf bay seated at z=0 (1500x620x1850 mm): heavy grey painted_metal (#4B525A) steel uprights and reinforced base deck supporting stacked 12-pack soda carton boxes at z=160..660 plus 3 upper shelves stocked with chunky 2-liter glossy_plastic bottle cylinders (facets(8), #C62828, #1565C0, #2E7D32, #EF6C00) and red plastic price strips."
+  },
+  {
+    "id": "bodega_gondola_endcap_chips",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1100,
+      520,
+      1780
+    ],
+    "joints": [],
+    "tri_budget": 1250,
+    "tier": "7b-auto",
+    "prompt": "Supermarket aisle end-cap snack display unit seated at z=0 (1100x520x1780 mm): dark-red painted_metal (#9E2A2B) base plinth and back panel, 4 tilted wire-lip brushed_steel shelves loaded with puffy beveled glossy_plastic chip-bag pillows (#F4B942, #D93829, #2E86C1, #27AE60), topped by a bold yellow plastic (#F2C94C) promotional sale header board."
+  },
+  {
+    "id": "bodega_gumball_triple_stand",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "diner",
+      "laundromat",
+      "arcade",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      540,
+      340,
+      1260
+    ],
+    "joints": [],
+    "tri_budget": 1080,
+    "tier": "7b-auto",
+    "prompt": "Classic triple-head coin gumball and capsule candy vending stand seated at z=0 (540x340x1260 mm): heavy black painted_metal (#22252A) circular base plate (d=340, h=30 mm, facets(12)), chrome (#D4DCE0) center column (d=56, h=720 mm) and horizontal crossbar supporting 3 side-by-side red painted_metal (#D42F28) coin-mechanism housings with chrome turn knobs and clear glass (#E4F2F6, opacity=0.35) faceted candy globes packed with multi-colored glossy_plastic gumball clusters."
+  },
+  {
+    "id": "bodega_hand_basket_single",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "pharmacy"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      440,
+      310,
+      230
+    ],
+    "joints": [
+      "handle_l",
+      "handle_r"
+    ],
+    "tri_budget": 640,
+    "tier": "7b-auto",
+    "prompt": "Single grabbable retail shopping hand basket seated at z=0 (440x310x230 mm, dynamic prop ~1.2 kg): tapered red plastic (#D43830) flared tub hollowed inside with s3d.cut() (12 mm wall thickness) and thick reinforced top rim, fitted with twin pivoting black plastic (#23262A) U-handles hinged on top rim lugs via s3d.joint('handle_l', ..., kind='revolute', axis='Y', range=(-85, 85)) and s3d.joint('handle_r', ..., kind='revolute', axis='Y', range=(-85, 85))."
+  },
+  {
+    "id": "bodega_hand_basket_stack",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "pharmacy",
+      "video_rental"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      360,
+      820
+    ],
+    "joints": [],
+    "tri_budget": 980,
+    "tier": "7b-auto",
+    "prompt": "Rolling wire caddy stacked with 8 nested plastic bodega hand baskets seated at z=0 (480x360x820 mm): tubular chrome (#CDD4DA) rectangular base frame on 4 small black rubber casters with twin side guide rods rising to z=780, holding 8 nested flared red plastic (#D43830) basket rims staggered every 65 mm vertically with folded dark plastic handle loops."
+  },
+  {
+    "id": "bodega_hotdog_roller_grill",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "diner",
+      "arcade"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      580,
+      480,
+      420
+    ],
+    "joints": [],
+    "tri_budget": 1100,
+    "tier": "7b-auto",
+    "prompt": "Countertop convenience-store hotdog roller grill seated at z=0 (580x480x420 mm): sloped brushed_steel (#C4CACF) control housing (580x440x160 mm) with dual red temperature dial knobs and amber power light (#FF9F1C), 7 horizontal chrome (#D8DFE4) roller cylinders (d=28, l=460 mm, facets(8)) spanning the sloped deck with 5 chunky warm-brown leather (#A8482B) hotdog cylinders seated between rollers, enclosed on the customer front and top by an angled open-back clear glass (#E4F2F6, opacity=0.30) sneeze guard shield."
+  },
+  {
+    "id": "bodega_ice_chest_merchandiser",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1450,
+      780,
+      1060
+    ],
+    "joints": [
+      "ice_chest_lid"
+    ],
+    "tri_budget": 1180,
+    "tier": "7b-auto",
+    "prompt": "Bagged-ice insulated storefront chest merchandiser seated at z=0 (1450x780x1060 mm): white painted_metal (#EFF2EC) insulated body with blue painted_metal (#2368B8) ICE side stripe and lower compressor vent recess, hollowed interior ice bin (1310x640x680 mm) stocked with chunky frosted white snow (#E8F4F8) ice-bag pillows, closed by a sloped insulated top lid with chrome latch handle hinged along the back edge via s3d.joint('ice_chest_lid', ..., kind='revolute', axis='X', range=(0, 85))."
+  }
+]

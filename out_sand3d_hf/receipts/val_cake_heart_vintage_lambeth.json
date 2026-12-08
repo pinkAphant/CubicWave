@@ -1,0 +1,25 @@
+{
+  "id": "val_cake_heart_vintage_lambeth",
+  "prompt": "Metric 240x230x165 mm vintage Lambeth-piped heart cake on pedestal seated at z=0: `ceramic` (#faf7f2) cake stand holding a `snow` (#fbcfe8) heart-shaped cake piped with `snow` (#faf7f2) swag frills and `plastic` (#dc2626) maraschino cherries. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      165.0,
+      230.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      165.0,
+      230.0
+    ],
+    "tris": 304,
+    "nodes": 13,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\val_cake_heart_vintage_lambeth.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

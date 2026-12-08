@@ -1,0 +1,25 @@
+{
+  "id": "duck_punk_mohawk",
+  "prompt": "92x108x112 mm punk-rock rubber ducky (`rubber` #F5D028) with bright `plastic` (#E0347A) spiked mohawk crest, black `glossy_plastic` (#222428) sunglasses, and studded collar. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      92.0,
+      108.0,
+      112.0
+    ],
+    "world_xyz_mm": [
+      92.0,
+      112.0,
+      108.0
+    ],
+    "tris": 312,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\duck_punk_mohawk.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "inst_saxophone_alto",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      320,
+      740
+    ],
+    "joints": [],
+    "tri_budget": 980,
+    "tier": "hero-gemini",
+    "prompt": "Iconic gleaming brass (#E3B748) alto saxophone cradled upright in a folding black steel (#24272B) sax floor stand at z=0 (340 x 320 x 740 mm, 12-gon): signature J-curved conical brass body curving into an upturned flared bell, rows of proud brass key cups and pearl-white plastic finger buttons along the spine, arched neck crook, and matte-black plastic (#22252A) mouthpiece."
+  },
+  {
+    "id": "plush_dino_chonky",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      220,
+      310,
+      280
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "hero-gemini",
+    "prompt": "Adorable chonky standing plush dinosaur (220 x 310 x 280 mm, 12-gon facets): sage-green velvet (#6C9E72) egg-shaped body balanced on two wide flat feet and a stubby rear tail at z=0, cream fabric (#EFE8D6) belly patch, big rounded snout head with bead eyes, tiny stubby front arms, and a row of 5 chunky mustard velvet (#E3B23C) triangular dorsal back plates."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "hallow_raven_perch_lantern",
+  "prompt": "Metric 180x210x360 mm gothic raven perched on glowing brass street lantern seated at z=0: `steel` (#1e2226) skull-embossed base, `brass` (#8c6d32) 4-pane lantern with `light` (#f59e0b) flame, and sculpted `plastic` (#141619) raven on roof. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      184.0,
+      210.0,
+      360.0
+    ],
+    "world_xyz_mm": [
+      184.0,
+      360.0,
+      210.0
+    ],
+    "tris": 452,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_raven_perch_lantern.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

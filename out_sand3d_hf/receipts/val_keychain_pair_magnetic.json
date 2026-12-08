@@ -1,0 +1,25 @@
+{
+  "id": "val_keychain_pair_magnetic",
+  "prompt": "Metric 120x85x24 mm pair of interlocking brass half-heart keychains seated at z=0: two split `brass` (#d4a843) keyrings holding matching jagged half-heart charms resting on a `velvet` (#1e2226) gift pad. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      24.0,
+      85.0,
+      120.0
+    ],
+    "world_xyz_mm": [
+      120.0,
+      24.0,
+      85.0
+    ],
+    "tris": 204,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\val_keychain_pair_magnetic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

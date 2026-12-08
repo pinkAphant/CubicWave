@@ -1,0 +1,25 @@
+{
+  "id": "candy_dish_starburst_open",
+  "prompt": "180x180x72 mm low wide starburst cut-glass candy bowl (`s3d.facets(16)`) with radial fluted ribs and thick prismatic `glass` (#E8F2F6) base. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      72.0,
+      180.0,
+      180.0
+    ],
+    "world_xyz_mm": [
+      180.0,
+      72.0,
+      180.0
+    ],
+    "tris": 256,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\candy_dish_starburst_open.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

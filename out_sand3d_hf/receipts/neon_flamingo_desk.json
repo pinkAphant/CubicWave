@@ -1,0 +1,25 @@
+{
+  "id": "neon_flamingo_desk",
+  "prompt": "124x124x285 mm tabletop neon flamingo silhouette lamp with `plastic` (#F0F2F5) round battery base and bent `light` (#FF4CA8) glowing neon-tube bird profile. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      124.0,
+      124.0,
+      285.0
+    ],
+    "world_xyz_mm": [
+      124.0,
+      285.0,
+      124.0
+    ],
+    "tris": 268,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\neon_flamingo_desk.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

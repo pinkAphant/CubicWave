@@ -1,0 +1,25 @@
+{
+  "id": "party_chocolate_fondue_fountain",
+  "prompt": "Metric 240x240x420 mm 4-tier stainless steel chocolate fondue fountain seated at z=0: `brushed_steel` (#c2c8ce) heated basin with dial, central auger tower, and 4 cascading `oak` (#3f2718) melted dark-chocolate curtains. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      240.0,
+      240.0,
+      420.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      420.0,
+      240.0
+    ],
+    "tris": 456,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_chocolate_fondue_fountain.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

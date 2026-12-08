@@ -1,0 +1,243 @@
+[
+  {
+    "id": "kit_tea_kettle_whistle",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      220,
+      200,
+      230
+    ],
+    "joints": [
+      "whistle_cap_hinge"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Retro domed stovetop whistling tea kettle (200 mm base dia x 230 mm high): painted_metal (#D84339 glossy red) bell dome body on chrome (#DDE1E6) base ring, top chrome knob lid, arched black rubber (#222427) carry handle spanning the dome, angled tapered spout tube on +X, and small hinged chrome whistle flap on revolute joint `whistle_cap_hinge` (axis='Y', range=(0, 65))."
+  },
+  {
+    "id": "kit_trash_bin_rect_step",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      420,
+      320,
+      660
+    ],
+    "joints": [
+      "step_pedal_hinge",
+      "lid_hinge"
+    ],
+    "tri_budget": 500,
+    "tier": "7b-auto",
+    "prompt": "Modern rectangular matte painted_metal (#343A40 charcoal) kitchen step trash & recycling bin (420 x 320 x 660 mm) with chamfered vertical corners, hollow interior bin lip, wide brushed_steel (#CDD2D8) front foot pedal on revolute joint `step_pedal_hinge` (axis='X', range=(-15, 0)), and flat chamfered hinged top lid on revolute joint `lid_hinge` (axis='X', range=(0, 88))."
+  },
+  {
+    "id": "kit_utensil_crock",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      150,
+      150,
+      320
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Chunky countertop ceramic (#E2DDD2 with #3A6B6C teal base band) cylindrical utensil crock (140 mm dia x 170 mm, hollowed with >=12 mm wall) holding 4 angled utensils resting on the crock floor and leaning against the rim: birch (#D5B17E) mixing spoon, oak (#9A6A3A) slotted spatula, brushed_steel (#CBD0D6) ladle, and red plastic (#C93B32) whisk handle."
+  },
+  {
+    "id": "kit_waffle_iron",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      250,
+      280,
+      120
+    ],
+    "joints": [
+      "top_lid_hinge"
+    ],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Clamshell chrome (#D6DBE1) round countertop waffle maker (250 x 280 x 120 mm): lower circular housing on rubber (#23262A) feet with grooved dark steel (#34373D) lower waffle grid and glowing amber ready light (#FFB840), and matching domed upper chrome lid with chunky cool-touch black plastic front handle on revolute joint `top_lid_hinge` (axis='X', range=(0, 95))."
+  },
+  {
+    "id": "inst_banjo_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "porch"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      360,
+      340,
+      980
+    ],
+    "joints": [],
+    "tri_budget": 580,
+    "tier": "7b-auto",
+    "prompt": "5-string bluegrass resonator banjo resting upright in a black steel (#25282D) A-frame floor stand at z=0 (360 x 340 x 980 mm): circular 330 mm dia chrome (#D6DBE1) flanged rim enclosing a taut cream plastic (#F3EFE4) drumhead, walnut (#684226) back resonator, small birch bridge, slender walnut neck with fifth-string side peg, and ornate fiddle-cut headstock."
+  },
+  {
+    "id": "inst_cajon_acoustic",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      310,
+      310,
+      490
+    ],
+    "joints": [],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Seated acoustic percussion box cajon standing on 4 rubber (#23262A) feet at z=0 (310 x 310 x 490 mm): chamfered birch (#D8B480) box enclosure hollowed inside with a contrasting dark walnut (#664024) front tapa slap faceplate screwed along the edges, a 120 mm circular sound-port hole cut cleanly through the back panel, and a subtle non-slip charcoal foam (#32363D) seat pad on top."
+  },
+  {
+    "id": "inst_cymbal_crash_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      520,
+      520,
+      1260
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "16-inch acoustic crash cymbal on a straight chrome (#D4D9DF) tripod stand (520 x 520 x 1260 mm, 16-gon): wide braced chrome tripod legs with black rubber feet at z=0, tiered telescoping post, black felt tilter, and a gently domed 410 mm dia chunky brass (#DFB44D, >=10 mm thick) crash cymbal with raised center bell tilted 14 deg."
+  },
+  {
+    "id": "inst_cymbal_hihat_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      460,
+      460,
+      1020
+    ],
+    "joints": [
+      "pedal_hinge"
+    ],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Acoustic hi-hat cymbal stand (460 x 460 x 1020 mm, 16-gon): tripod chrome (#D4D9DF) rubber-footed base at z=0 with hinged cast-aluminium (#B8BEC4) foot footboard on revolute joint `pedal_hinge` (axis='X', range=(-20, 0)), tall central tube topped by two stacked 360 mm dia x 10 mm thick chunky brass (#DFB44D) hi-hat cymbals and clutch."
+  },
+  {
+    "id": "inst_cymbal_ride_boom",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      540,
+      1340
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "20-inch heavy acoustic ride cymbal mounted on an angled chrome (#D4D9DF) counterweight boom stand (680 x 540 x 1340 mm, 16-gon): double-braced tripod stand at z=0, angled boom rod with rear rubber balance knob, and a broad 510 mm dia chunky brass (#D4A642, >=10 mm thick) ride cymbal with pronounced bell dome."
+  },
+  {
+    "id": "inst_dj_mixer_2ch",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      260,
+      356,
+      112
+    ],
+    "joints": [
+      "crossfader_slide"
+    ],
+    "tri_budget": 560,
+    "tier": "7b-auto",
+    "prompt": "Pro 2-channel club DJ battle mixer (260 x 356 x 112 mm): sloped dark painted_metal (#262A30) wedge console with twin 3-band EQ rubber knob columns, dual vertical channel faders, central glowing green/amber/red light (#3BE06A) LED level meter bars, and a crisp horizontal sliding crossfader knob on prismatic joint `crossfader_slide` (axis='X', range=(-38, 38))."
+  },
+  {
+    "id": "inst_dj_turntable_deck",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      450,
+      356,
+      146
+    ],
+    "joints": [
+      "pitch_fader_slide"
+    ],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Club-standard heavy direct-drive DJ turntable deck (450 x 356 x 146 mm): matte brushed_steel (#A9B0B8) die-cast top deck over a thick black rubber (#22252A) isolation plinth at z=0, strobed aluminium platter holding a black glossy_plastic 12-inch vinyl record with orange center label, glowing red light (#FF3B30) strobe tower, large rectangular start/stop pad, chrome S-tonearm, and sliding right-edge tempo pitch fader on prismatic joint `pitch_fader_slide` (axis='Y', range=(-50, 50))."
+  },
+  {
+    "id": "inst_drum_bongo_pair",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      420,
+      210,
+      190
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Joined pair of acoustic hand bongo drums seated at z=0 (420 x 210 x 190 mm, 12-gon): macho 170 mm and hembra 210 mm tapered oak (#B57E46) barrel shells linked by a solid walnut center bridge block, topped with taut cream leather (#ECE2CC) drumheads and chrome (#D4D9DF) tension rims + vertical lug rods."
+  }
+]

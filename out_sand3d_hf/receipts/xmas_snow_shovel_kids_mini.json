@@ -1,0 +1,25 @@
+{
+  "id": "xmas_snow_shovel_kids_mini",
+  "prompt": "Metric 280x90x740 mm child-sized red plastic snow shovel seated at z=0: ribbed `plastic` (#dc2626) mini scoop blade, `oak` (#c8a97e) short dowel shaft, and D-ring `plastic` (#dc2626) handle. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      89.0,
+      280.0,
+      740.0
+    ],
+    "world_xyz_mm": [
+      280.0,
+      740.0,
+      89.0
+    ],
+    "tris": 196,
+    "nodes": 9,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_snow_shovel_kids_mini.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

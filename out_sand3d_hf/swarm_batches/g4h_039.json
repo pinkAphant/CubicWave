@@ -1,0 +1,240 @@
+[
+  {
+    "id": "inst_french_horn_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      360,
+      280,
+      580
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "hero-gemini",
+    "prompt": "Coiled orchestral brass (#DFB246) double French horn resting in a walnut (#664125) felt-lined tabletop cradle at z=0 (360 x 280 x 580 mm, 12-gon): twin concentric 16-gon circular brass torus coils (24 mm tube dia), sweeping wide flared bell throat, central cluster of 3 rotary valve drums + chrome finger spatulas, and leadpipe."
+  },
+  {
+    "id": "inst_piano_baby_grand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1520,
+      1680,
+      1020
+    ],
+    "joints": [
+      "lid_hinge",
+      "fallboard_hinge"
+    ],
+    "tri_budget": 2150,
+    "tier": "hero-gemini",
+    "prompt": "Concert-ready ebony glossy_plastic (#191B1F) baby grand piano (1520 x 1680 x 1020 mm closed): signature extruded S-curved grand body shell hollowed inside to reveal a gilded brass (#D8AE48) harp soundboard frame and diagonal string ribs, three sturdy tapered legs on brass caster wheels at z=0, central 3-pedal brass lyre column, stepped white/black keyboard + music rack, hinged key cover on revolute joint `fallboard_hinge` (axis='X', range=(0, 95)), and full contoured top lid with brass prop stick on revolute joint `lid_hinge` (axis='Y', range=(0, 38))."
+  },
+  {
+    "id": "inst_piano_upright",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "studio",
+      "dining"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1480,
+      620,
+      1240
+    ],
+    "joints": [
+      "fallboard_hinge"
+    ],
+    "tri_budget": 1350,
+    "tier": "hero-gemini",
+    "prompt": "Classic acoustic walnut (#5C391E) upright piano standing at z=0 (1480 x 620 x 1240 mm): tall paneled body with lower toe kick, 3 angled brass (#DFB24C) foot pedals recessed in the bottom rail, carved front console legs supporting the protruding keybed, stepped white glossy_plastic (#F4F3EE) and black plastic (#1E2025) 88-key grouped key blocks, upper fold-out music ledge, and a hinged walnut key-cover fallboard on revolute joint `fallboard_hinge` (axis='X', range=(0, 95))."
+  },
+  {
+    "id": "inst_saxophone_alto",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      320,
+      740
+    ],
+    "joints": [],
+    "tri_budget": 980,
+    "tier": "hero-gemini",
+    "prompt": "Iconic gleaming brass (#E3B748) alto saxophone cradled upright in a folding black steel (#24272B) sax floor stand at z=0 (340 x 320 x 740 mm, 12-gon): signature J-curved conical brass body curving into an upturned flared bell, rows of proud brass key cups and pearl-white plastic finger buttons along the spine, arched neck crook, and matte-black plastic (#22252A) mouthpiece."
+  },
+  {
+    "id": "inst_tuba_upright",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      520,
+      460,
+      1020
+    ],
+    "joints": [],
+    "tri_budget": 1150,
+    "tier": "hero-gemini",
+    "prompt": "Chunky concert brass (#DFB246) upright tuba standing boldly bell-up on its broad flat-trimmed bottom bow ring at z=0 (520 x 460 x 1020 mm, 12-gon): massive coiled tapered brass horn loop expanding smoothly into a 440 mm wide flared bell overhead, nested inner tuning branches, and a front 3-piston chrome-capped valve cluster."
+  },
+  {
+    "id": "inst_upright_double_bass",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      540,
+      1880
+    ],
+    "joints": [],
+    "tri_budget": 1250,
+    "tier": "hero-gemini",
+    "prompt": "Towering jazz acoustic upright double bass seated in a heavy rubber-padded steel (#24272B) floor stand at z=0 (680 x 540 x 1880 mm): broad sloped-shoulder amber-walnut (#8C4B20) figure-8 resonant body (210 mm deep) with carved waist bouts, recessed f-holes, tall birch bridge, long ebony-toned walnut fingerboard, brushed_steel endpin grounded on the stand foot, and bold scroll headstock with 4 brass geared machine tuners."
+  },
+  {
+    "id": "inst_violin_with_bow",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      260,
+      620,
+      114
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "hero-gemini",
+    "prompt": "Sculpted amber-walnut (#9C5422) violin and companion bow resting on a low walnut-and-burgundy velvet (#7A222A) display cradle at z=0 (260 x 620 x 114 mm): contoured hourglass violin body with C-bouts, recessed f-hole grooves, black walnut fingerboard, bridge, chinrest, tailpiece, scrolled pegbox with 4 pegs, and a parallel chunky 10 mm birch bow resting securely in the cradle's side notch."
+  },
+  {
+    "id": "plush_dino_chonky",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      220,
+      310,
+      280
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "hero-gemini",
+    "prompt": "Adorable chonky standing plush dinosaur (220 x 310 x 280 mm, 12-gon facets): sage-green velvet (#6C9E72) egg-shaped body balanced on two wide flat feet and a stubby rear tail at z=0, cream fabric (#EFE8D6) belly patch, big rounded snout head with bead eyes, tiny stubby front arms, and a row of 5 chunky mustard velvet (#E3B23C) triangular dorsal back plates."
+  },
+  {
+    "id": "plush_squish_axolotl",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      290,
+      230,
+      250
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "hero-gemini",
+    "prompt": "Chunky faceted marshmallow oval bubblegum-pink axolotl squishy plushie (290 x 230 x 250 mm, 12-gon): soft pastel-pink velvet (#F2A8C2) plump oval body with paler cream-pink belly patch, 6 thick coral-magenta velvet (#E65A8A) feathery gill plumes radiating 3 per cheek, stubby rounded side flippers, glossy black bead eyes, and a flat finned tail nub behind."
+  },
+  {
+    "id": "plush_squish_capybara",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      240,
+      240,
+      290
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "hero-gemini",
+    "prompt": "Chunky faceted marshmallow oval chill capybara squishy plushie (240 x 240 x 290 mm, 12-gon): warm cocoa-tan velvet (#A67A52) plump egg body with darker espresso (#5E422C) boxy blunt snout block and tiny folded side ears, calm half-closed sleepy black plastic eyes, and a bright tangerine orange velvet (#F08329) miniature citrus fruit with a tiny green leaf (#4F8A46) balanced snugly on top of its head."
+  },
+  {
+    "id": "game_board_chess_open",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      420,
+      420,
+      92
+    ],
+    "joints": [],
+    "tri_budget": 1150,
+    "tier": "hero-gemini",
+    "prompt": "Open mid-game chunky chess board (420 x 420 x 92 mm): 22 mm thick walnut (#5C3B20) framed board with recessed alternating birch (#E2C99E) and walnut checkered tile grid, populated with 16 faceted 8-gon low-poly chess pieces (kings with cross caps, crowned queens, castellated rooks, faceted pawns in ivory ceramic #F3EEE2 and ebony walnut #2B211B) seated cleanly on board squares."
+  },
+  {
+    "id": "game_board_mogul_open",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      480,
+      480,
+      56
+    ],
+    "joints": [],
+    "tri_budget": 880,
+    "tier": "hero-gemini",
+    "prompt": "Open parody property-trading board game 'Rent Baron' (480 x 480 x 56 mm): 18 mm thick sage-green plastic (#C8DFC8) folding board slab bordered by colorful perimeter property-block strips (purple, sky, magenta, orange, red, yellow, emerald, navy), two angled card decks (orange & blue) in the center, 6 chunky miniature green plastic houses + 2 red hotels along one side, 4 brass player tokens, and twin white plastic 18 mm cube dice."
+  }
+]

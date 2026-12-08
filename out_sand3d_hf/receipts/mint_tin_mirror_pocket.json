@@ -1,0 +1,27 @@
+{
+  "id": "mint_tin_mirror_pocket",
+  "prompt": "64x48x16 mm slim pocket mint tin in `painted_metal` (#2E323A) with hinged lid (`s3d.joint('mint_mirror_hinge', ...)`) revealing an inner `chrome` (#E4E8EC) vanity mirror. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      16.0,
+      48.0,
+      64.0
+    ],
+    "world_xyz_mm": [
+      64.0,
+      16.0,
+      48.0
+    ],
+    "tris": 72,
+    "nodes": 2,
+    "joints": [
+      "mint_mirror_hinge"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\mint_tin_mirror_pocket.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

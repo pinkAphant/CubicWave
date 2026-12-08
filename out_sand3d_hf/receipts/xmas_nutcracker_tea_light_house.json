@@ -1,0 +1,25 @@
+{
+  "id": "xmas_nutcracker_tea_light_house",
+  "prompt": "Metric 160x160x260 mm ceramic fairy-tale Christmas tea-light lantern seated at z=0: porcelain `ceramic` (#faf7f2) crooked cottage with cutout star windows, `light` (#ffb84d) flickering core, and `painted_metal` (#b82525) shingle roof. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      160.0,
+      160.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      160.0,
+      260.0,
+      160.0
+    ],
+    "tris": 192,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_nutcracker_tea_light_house.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

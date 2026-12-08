@@ -1,0 +1,25 @@
+{
+  "id": "nail_clipper_heavy_nipper",
+  "prompt": "52x128x20 mm heavy-duty plier-style toenail nipper lying flat in `brushed_steel` (#B6BEC6) with curved spring-leaf handles and angled cutting jaws. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      20.0,
+      50.0,
+      128.0
+    ],
+    "world_xyz_mm": [
+      50.0,
+      20.0,
+      128.0
+    ],
+    "tris": 172,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\nail_clipper_heavy_nipper.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

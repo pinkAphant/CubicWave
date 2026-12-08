@@ -1,0 +1,249 @@
+[
+  {
+    "id": "bodega_impulse_candy_rack",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "video_rental"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      420,
+      320,
+      380
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "7b-auto",
+    "prompt": "Countertop 3-tier checkout impulse candy and gum rack seated at z=0 (420x320x380 mm): dark-steel (#2A2D32) stepped wire-lip frame with 3 inclined display trays stocked with bright glossy_plastic candy bar and gum pack blocks (#E63946, #457B9D, #2A9D8F, #F4A261, #8E44AD) plus top red header lip."
+  },
+  {
+    "id": "bodega_lottery_play_slip_stand",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      650,
+      500,
+      1120
+    ],
+    "joints": [
+      "supply_door"
+    ],
+    "tri_budget": 820,
+    "tier": "7b-auto",
+    "prompt": "Freestanding corner-store lottery play-slip writing kiosk seated at z=0 (650x500x1120 mm): cobalt painted_metal (#22559C) pedestal cabinet (580x440x860 mm) with hollowed interior and hinged rear supply door on s3d.joint('supply_door', ..., kind='revolute', axis='Z', range=(0, 100)), sloped birch (#D8BE92) writing deck at z=860..940 with 4 slotted plastic (#F4F4EE) slip holders, twin red pencil cups, and yellow painted_metal (#E8B923) header backboard rising to z=1120."
+  },
+  {
+    "id": "bodega_lottery_ticket_rack",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      620,
+      340,
+      460
+    ],
+    "joints": [],
+    "tri_budget": 920,
+    "tier": "7b-auto",
+    "prompt": "Countertop scratch-off lottery ticket dispenser rack seated at z=0 (620x340x460 mm): open-front stepped clear glass (#DDEEF2, opacity=0.45) 3-row x 4-column dispenser cubby grid built from 10 mm thick dividers mounted on a black plastic (#24262A) stepped plinth, holding bright colored glossy_plastic ticket stacks (#F2C94C, #EB5757, #27AE60, #2D9CDB) visible inside each slot, crowned by a glowing yellow light (#FFD84D) header marquee box at z=380..460."
+  },
+  {
+    "id": "bodega_magazine_tier_rack",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      460,
+      1550
+    ],
+    "joints": [],
+    "tri_budget": 1080,
+    "tier": "7b-auto",
+    "prompt": "Slanted 4-tier supermarket magazine and comic wall rack seated at z=0 (1200x460x1550 mm): charcoal painted_metal (#2F343A) stepped cascade chassis with 4 chrome retainer rails holding upright 14 mm-thick glossy_plastic magazine cover slabs in vivid editorial hues (#E74C3C, #3498DB, #F1C40F, #2ECC71, #9B59B6, #F5F3EE) beneath a slanted white header bar."
+  },
+  {
+    "id": "bodega_milk_crate_stack",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "stockroom",
+      "restaurant_kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      340,
+      340,
+      1120
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "7b-auto",
+    "prompt": "Stacked column of 4 plastic dairy milk crates seated at z=0 (340x340x1120 mm, dynamic prop ~14 kg): four interlocking 280 mm-tall ribbed plastic crates alternating blue (#1F66A8), red (#C8322C), yellow (#E6B422), and green (#2E7D46) with corner pillars and recessed side grip slots, the top crate holding four chunky white glossy_plastic (#F2F4F0) 1-gallon milk jugs with red caps."
+  },
+  {
+    "id": "bodega_neon_open_sign",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "diner",
+      "bar",
+      "laundromat",
+      "salon",
+      "arcade",
+      "video_rental"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      680,
+      90,
+      360
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Window-or-wall-mounted glowing neon OPEN sign (680x90x360 mm): matte-black painted_metal (#1B1D20) backing transformer frame box (620x40x300 mm) with twin top chrome hanging chains, framed by a chunky 16 mm square cyan light (#22E5FF) perimeter neon border tube standing off on dark rubber standoffs, spelling bold geometric O-P-E-N block letters built from 16 mm glowing red-orange light (#FF4B2B) bars."
+  },
+  {
+    "id": "bodega_open_chiller_case",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "deli",
+      "cafe"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      820,
+      1980
+    ],
+    "joints": [],
+    "tri_budget": 1450,
+    "tier": "7b-auto",
+    "prompt": "Open-front refrigerated grab-and-go dairy and sandwich multideck chiller seated at z=0 (1800x820x1980 mm): explicitly open-aperture cabinet (no front doors) with dark-grey painted_metal (#32373E) outer shell and protective side glass (#DDF0F4, opacity=0.35) cheek wings, lower compressor base at z=0..380 with stainless bumper rail, overhanging canopy header with warm-white light (#FFF8E8) downstrip, and 4 tiered brushed_steel shelves stocked with chunky plastic milk cartons and triangle sandwich wedge packs."
+  },
+  {
+    "id": "bodega_pizza_warmer_case",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "diner",
+      "arcade"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      480,
+      480,
+      680
+    ],
+    "joints": [
+      "warmer_door"
+    ],
+    "tri_budget": 1150,
+    "tier": "7b-auto",
+    "prompt": "Countertop heated 4-sided glass pizza and empanada warmer seated at z=0 (480x480x680 mm): red painted_metal (#B82E28) heated base box (z=0..120) and matching top header cap (z=600..680) with warm glowing light (#FFCC66) interior ceiling bulb, 4 chrome corner posts, 3 clear glass (#E4F2F6, opacity=0.30) fixed walls, 3 circular chrome carousel pizza racks (d=360 mm, facets(12)) holding cheesy ochre foam (#E6B03C) slice wedges, and a real front framed glass access door hinged via s3d.joint('warmer_door', ..., kind='revolute', axis='-Z', range=(0, 110))."
+  },
+  {
+    "id": "bodega_price_check_kiosk",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "supermarket",
+      "bodega",
+      "pharmacy"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      240,
+      160,
+      320
+    ],
+    "joints": [],
+    "tri_budget": 360,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted supermarket aisle barcode price-checker terminal (240x160x320 mm): beveled red glossy_plastic (#C9322B) enclosure with recessed glowing cyan light (#4CC9F0) LCD readout screen on the upper half and an angled lower dark-glass (#202428) barcode scan window with a glowing red light (#FF2828) laser line."
+  },
+  {
+    "id": "bodega_produce_bin_tiered",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "deli"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      950,
+      1080
+    ],
+    "joints": [],
+    "tri_budget": 1350,
+    "tier": "7b-auto",
+    "prompt": "Slanted 2-tier supermarket produce display table seated at z=0 (1800x950x1080 mm): dark-steel (#2D3136) skirted base with pine (#C89D66) side trim planks, two opposing tilted display decks divided into 6 open crate bins packed with low-poly faceted fruit mounds (red apples #C9302C, oranges #E87A24, green limes #5CA832, yellow lemons #F0CE36 using facets(8)), crowned by a central black painted_metal price-board rail."
+  },
+  {
+    "id": "bodega_produce_dump_bin",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      900,
+      900,
+      860
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Rustic slatted pine produce orchard dump bin seated at z=0 (900x900x860 mm): square slatted pine (#C99B63) box on 4 recessed corner posts with dark steel (#2F3338) corner brackets, raised interior floor at z=560 heaped with chunky faceted orange/red fruit spheres (facets(8), #E06824 and #C43228), plus a vertical chrome sign stem holding a black chalkboard price card."
+  },
+  {
+    "id": "bodega_produce_hanging_scale",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "deli"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      340,
+      340,
+      680
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Ceiling-suspended supermarket produce dial scale (340x340x680 mm): top steel suspension ring and rod connecting to a double-sided circular chrome (#D4DCE0) dial drum (d=240, thickness=70 mm, facets(16)) with white ceramic (#F4F4EE) dial faces and red pointer bar, suspending three 10 mm steel rods down to a shallow dish brushed_steel (#C2C8CE) fruit pan (d=340, h=50 mm, facets(12))."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "easter_macaron_pastel_stand",
+  "prompt": "Metric 230x230x280 mm 3-tier ceramic pastel spring cake & macaron stand seated at z=0: scalloped `ceramic` (#a7f3d0) 3-tier tower topped with `ceramic` (#f472b6) macarons and mini speckled robin eggs. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      230.0,
+      230.0,
+      280.0
+    ],
+    "world_xyz_mm": [
+      230.0,
+      280.0,
+      230.0
+    ],
+    "tris": 320,
+    "nodes": 10,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_macaron_pastel_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

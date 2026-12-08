@@ -1,0 +1,267 @@
+[
+  {
+    "id": "ind_security_tool_cage_3m",
+    "category": "industrial_warehouse",
+    "placement_class": "c12",
+    "room_roles": [
+      "warehouse",
+      "workshop",
+      "stockroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      160,
+      2600
+    ],
+    "joints": [
+      "cage_gate_hinge"
+    ],
+    "tri_budget": 1680,
+    "tier": "7b-auto",
+    "prompt": "C12 3 m industrial warehouse woven-bar tool-crib security partition wall with gate seated at z=0 (3000x160x2600 mm): heavy charcoal painted_metal (#32363C) angle-iron frame bays spanning 3000 mm with spaced 14 mm vertical and horizontal security mesh bars on the left and right wings, framing a clean 1000x2150 mm walk-through doorway closed by a matching barred steel personnel door with padlock hasp hinged via s3d.joint('cage_gate_hinge', ..., kind='revolute', axis='-Z', range=(0, 115))."
+  },
+  {
+    "id": "ind_spill_bund_pallet",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "garage",
+      "utility_room"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1320,
+      1320,
+      320
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Bright yellow 4-drum hazardous spill-containment bund pallet seated at z=0 (1320x1320x320 mm): thick chamfered safety-yellow plastic (#E8BC1E) containment sump tub with side forklift-pocket channels, topped flush with two ribbed matte-black plastic (#24282C) slatted floor deck grating panels."
+  },
+  {
+    "id": "ind_wall_breaker_panel",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "utility_room",
+      "warehouse",
+      "garage",
+      "stockroom",
+      "hallway"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      520,
+      180,
+      880
+    ],
+    "joints": [
+      "panel_door_hinge"
+    ],
+    "tri_budget": 940,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted industrial steel electrical circuit-breaker subpanel (520x180x880 mm): grey painted_metal (#767E86) NEMA box with twin top steel conduit pipes, hollowed front cavity showing a dual-column bank of 16 dark plastic toggle breaker switches and white circuit directory card, closed by a hinged flush steel cover door with chrome turn-latch and yellow lightning hazard plaque via s3d.joint('panel_door_hinge', ..., kind='revolute', axis='-Z', range=(0, 120))."
+  },
+  {
+    "id": "ind_wire_mesh_container",
+    "category": "industrial_warehouse",
+    "placement_class": "metric",
+    "room_roles": [
+      "warehouse",
+      "loading_dock",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      1000,
+      960
+    ],
+    "joints": [
+      "drop_gate_hinge"
+    ],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Industrial galvanized wire-mesh bulk parts stillage cage seated at z=0 (1200x1000x960 mm): heavy channel brushed_steel (#A4ACB4) 4-foot stackable fork-entry base supporting 14 mm spaced steel grid walls on three sides filled partway with grey industrial cast parts, and a real front half-height drop-down mesh access gate hinged at mid-height via s3d.joint('drop_gate_hinge', ..., kind='revolute', axis='X', range=(0, 165))."
+  },
+  {
+    "id": "bodega_barcode_scanner_flatbed",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      360,
+      320,
+      110
+    ],
+    "joints": [],
+    "tri_budget": 340,
+    "tier": "7b-auto",
+    "prompt": "Countertop bi-optic flatbed barcode scanner and produce weigh platen seated at z=0 (360x320x110 mm): dark grey painted_metal (#3A3E44) beveled plinth (360x320x50 mm), brushed_steel (#BCC4CC) top weigh plate at z=50..66 with recessed dark glass (#26343C) laser scan window, and a vertical rear hooded tower (260x80x110 mm) with glowing red light (#FF3030) scan emitter slit."
+  },
+  {
+    "id": "bodega_barcode_scanner_handheld",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "pharmacy",
+      "video_rental"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      120,
+      180,
+      210
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Handheld retail laser barcode scanner seated in its weighted cradle at z=0 (120x180x210 mm): dark rubber (#1E2024) circular weighted base pad (d=110, h=24 mm, facets(12)), angled plastic (#343840) cradle neck rising to z=140, and angled pistol-grip matte-black plastic (#26292E) scanner body with a red glossy_plastic (#D9362C) trigger bar, flared head hood, and glowing red light (#FF2828) laser window."
+  },
+  {
+    "id": "bodega_bottle_return_kiosk",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "supermarket",
+      "bodega",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      860,
+      920,
+      1820
+    ],
+    "joints": [
+      "bin_service_door"
+    ],
+    "tri_budget": 1220,
+    "tier": "7b-auto",
+    "prompt": "Supermarket reverse-vending bottle and can return machine seated at z=0 (860x920x1820 mm): forest-green painted_metal (#266A46) cabinet with white plastic (#EFF2EC) upper front bezel containing a recessed circular rubber-rimmed bottle intake chute (d=170 mm, facets(12)), backlit green light (#3BE876) receipt status display, receipt ticket slot, and a large hollowed lower bin bay closed by a hinged steel service door via s3d.joint('bin_service_door', ..., kind='revolute', axis='Z', range=(0, 100))."
+  },
+  {
+    "id": "bodega_cash_register",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "diner",
+      "pharmacy",
+      "deli"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      420,
+      440,
+      290
+    ],
+    "joints": [
+      "cash_drawer_slide"
+    ],
+    "tri_budget": 850,
+    "tier": "7b-auto",
+    "prompt": "Countertop electronic cash register seated at z=0 (420x440x290 mm): charcoal painted_metal (#2B2F34) lower cash-box shell (420x420x110 mm) hollowed at the front with s3d.cut() for a real sliding plastic (#22252A) 5-compartment bill-and-coin drawer mounted on s3d.joint('cash_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 260)) with a chrome (#D4DBE0) key-lock boss; upper angled beige plastic (#D5CEBE) terminal housing at z=110..220 with chunky 4x4 grid keycaps (16x16x12 mm), receipt paper roll slot, and elevated swivel-pillar customer display box with glowing green light (#48F07C) readout."
+  },
+  {
+    "id": "bodega_checkout_express_lane",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "deli"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1400,
+      750,
+      920
+    ],
+    "joints": [
+      "under_door_l",
+      "under_door_r"
+    ],
+    "tri_budget": 1150,
+    "tier": "7b-auto",
+    "prompt": "Compact corner-store express checkout counter seated at z=0 (1400x750x920 mm): warm cream painted_metal (#E6DFCF) base carcass with dark rubber (#1D1F22) 80 mm kick strip, chamfered birch (#D8B888) countertop at z=860..920, raised plastic (#D94E3B) front bumper trim rail, open customer-side impulse shelf niche, and a clerk-side storage cavity cut with s3d.cut() closed by twin hinged painted_metal cabinet doors using s3d.joint('under_door_l', ..., kind='revolute', axis='Z', range=(0, 100)) and s3d.joint('under_door_r', ..., kind='revolute', axis='-Z', range=(0, 100))."
+  },
+  {
+    "id": "bodega_coffee_carafe_station",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "diner",
+      "breakroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      640,
+      1320
+    ],
+    "joints": [
+      "cabinet_door_l",
+      "cabinet_door_r"
+    ],
+    "tri_budget": 1320,
+    "tier": "7b-auto",
+    "prompt": "Self-serve bodega hot-coffee counter station seated at z=0 (1200x640x1320 mm): walnut (#5C3D26) base cabinet (1200x620x860 mm) hollowed inside with twin hinged doors on s3d.joint('cabinet_door_l', ..., kind='revolute', axis='Z', range=(0, 100)) and s3d.joint('cabinet_door_r', ..., kind='revolute', axis='-Z', range=(0, 100)); black marble (#2A2D30) top at z=860..900 supporting 3 tall brushed_steel thermal pump airpots (d=170, h=380 mm, facets(12)) with colored decaf/dark-roast levers plus a stepped plastic (#24262A) paper-cup, lid, and sugar-packet organizer caddy."
+  },
+  {
+    "id": "bodega_convex_security_mirror",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "supermarket",
+      "pharmacy",
+      "garage",
+      "warehouse"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      520,
+      260,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted wide-angle convex bodega security mirror (520x260x520 mm): square painted_metal (#2A2D32) mounting flange with articulated 180 mm steel offset arm supporting a faceted dome chrome (#E0E6EC) reflective mirror dish (d=500, h=110 mm, facets(16)) rimmed by a chunky black rubber (#1B1D20) bumper gasket."
+  },
+  {
+    "id": "bodega_counter_drink_cooler",
+    "category": "retail_bodega",
+    "placement_class": "metric",
+    "room_roles": [
+      "bodega",
+      "diner",
+      "cafe",
+      "bar"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      480,
+      500,
+      760
+    ],
+    "joints": [
+      "mini_cooler_door"
+    ],
+    "tri_budget": 1150,
+    "tier": "7b-auto",
+    "prompt": "Countertop energy-drink single-door glass chiller seated at z=0 (480x500x760 mm): dark painted_metal (#1F242B) shell hollowed at front with s3d.cut() (cavity 400x400x560 mm), glowing light (#E6F6FF) inner strip, 3 chrome (#CCD2D8) wire shelves carrying slim neon-green and cyan glossy_plastic can cylinders (facets(8)), backlit top fascia header, and a framed glass (#DDF0F4, opacity=0.28) front door hinged on the front-left jamb via s3d.joint('mini_cooler_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  }
+]

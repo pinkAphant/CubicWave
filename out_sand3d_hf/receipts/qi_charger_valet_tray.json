@@ -1,0 +1,25 @@
+{
+  "id": "qi_charger_valet_tray",
+  "prompt": "240x160x28 mm valet catchall tray with integrated left-side `leather` (#5C3B26) Qi charging zone, right-side recessed `walnut` (#6E472B) coin and key well, and `brass` (#C8A042) corner trim. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      28.0,
+      160.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      28.0,
+      160.0
+    ],
+    "tris": 132,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\qi_charger_valet_tray.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

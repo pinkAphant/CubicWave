@@ -1,0 +1,263 @@
+[
+  {
+    "id": "c12_win_bay_canted_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "living",
+      "dining",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      860,
+      3000
+    ],
+    "joints": [
+      "bay_casement_l_hinge",
+      "bay_casement_r_hinge"
+    ],
+    "tri_budget": 2450,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x860x3000 mm classic American rambler 3-facet canted bay window wall seated at z=0: 220 mm sage `pine` (#95a193) host wall projecting 640 mm outward (-Y) with exact 30-degree C12 canted side cheeks, lower insulated skirt with corbel brackets, sloped `copper` (#9f6340) standing-seam mini hip roof cap above z=2350 mm, deep interior `oak` (#be8f58) window seat bench at z=480 mm, fixed center `glass` (#9ed0ec) picture pane (1200x1450 mm), and twin real outward-swinging hinged flanking casement sashes (`s3d.joint('bay_casement_l_hinge', sash_l, kind='revolute', axis='Z', range=(-90, 0))` and `s3d.joint('bay_casement_r_hinge', sash_r, kind='revolute', axis='Z', range=(0, 90))`)."
+  },
+  {
+    "id": "c12_win_bow_five_lite_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "living",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      740,
+      3000
+    ],
+    "joints": [
+      "bow_casement_l_hinge",
+      "bow_casement_r_hinge"
+    ],
+    "tri_budget": 2650,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x740x3000 mm 5-facet residential bow window wall seated at z=0: sage `pine` (#95a193) wall housing a 2400 mm wide gently curved 5-panel projecting bay (five equal 15-degree faceted `birch` #f3f0e8 frames resting on a curved knee skirt and topped by a faceted `painted_metal` #373e45 awning cap), three center fixed `glass` (#9ed0ec) lites, and outer left/right real outward-swinging casement sashes (`s3d.joint('bow_casement_l_hinge', bow_l, kind='revolute', axis='Z', range=(-85, 0))` and `s3d.joint('bow_casement_r_hinge', bow_r, kind='revolute', axis='Z', range=(0, 85))`)."
+  },
+  {
+    "id": "c12_win_wall_double_hung_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "sash_lower_slide",
+      "sash_upper_slide"
+    ],
+    "tri_budget": 1560,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x240x3000 mm classic American rambler double-hung front-way window wall seated at z=0: sage `pine` (#95a193) lap siding on separate piers/sill/lintel framing a clear 1100x1500 mm opening at z=850..2350 mm, white `birch` (#f4f2ec) projecting sill/casing, and TWO independent real vertically sliding glazed sashes (`birch` stiles + muntin bars + `glass` #9ed0ec) on offset tracks via `s3d.joint('sash_lower_slide', lower_sash, kind='prismatic', axis='Z', range=(0, 640))` and `s3d.joint('sash_upper_slide', upper_sash, kind='prismatic', axis='Z', range=(-640, 0))`."
+  },
+  {
+    "id": "c12_win_wall_double_hung_twin_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "twin_sash_l_slide",
+      "twin_sash_r_slide"
+    ],
+    "tri_budget": 1820,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x240x3000 mm mulled twin double-hung front window wall seated at z=0: sage `pine` (#95a193) siding piers and lintel framing a wide 2040x1500 mm twin aperture split by a 100 mm central white `birch` (#f4f2ec) mullion post, fixed upper glazed sashes, and twin real vertically sliding lower glazed sashes (`s3d.joint('twin_sash_l_slide', sash_l, kind='prismatic', axis='Z', range=(0, 640))` and `s3d.joint('twin_sash_r_slide', sash_r, kind='prismatic', axis='Z', range=(0, 640))`)."
+  },
+  {
+    "id": "c12_win_wall_picture_flank_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "living",
+      "dining",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      240,
+      3000
+    ],
+    "joints": [
+      "flank_casement_l_hinge",
+      "flank_casement_r_hinge"
+    ],
+    "tri_budget": 1940,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x240x3000 mm signature American rambler front living-room picture window wall seated at z=0: sage `pine` (#95a193) wall framing a generous 2280x1500 mm aperture at z=850..2350 mm with white `birch` (#f4f2ec) casing and projecting sill, large 1240x1420 mm fixed center `glass` (#9ed0ec) picture pane, flanked by two 460x1420 mm real outward-swinging hinged casement vent sashes (`s3d.joint('flank_casement_l_hinge', vent_l, kind='revolute', axis='Z', range=(-90, 0))` and `s3d.joint('flank_casement_r_hinge', vent_r, kind='revolute', axis='Z', range=(0, 90))`)."
+  },
+  {
+    "id": "c12_win_wall_storm_entry_3x3",
+    "category": "c12_porches_windows",
+    "placement_class": "c12",
+    "room_roles": [
+      "entry",
+      "exterior",
+      "porch"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      280,
+      3000
+    ],
+    "joints": [
+      "main_entry_door_hinge",
+      "storm_door_hinge"
+    ],
+    "tri_budget": 1960,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x280x3000 mm dual-door American suburban front entry wall seated at z=0: sage `pine` (#95a193) wall framing a clear 1000x2150 mm entrance doorway with `birch` casing and `aluminium` threshold, fitted with BOTH an inward-swinging solid `oak` (#8a5d38) 6-panel main entry door (`s3d.joint('main_entry_door_hinge', main_door, kind='revolute', axis='Z', range=(0, 100))`) AND a matching outward-swinging full-view `aluminium` (#e8eaec) & `glass` (#a6d5ee) exterior storm door (`s3d.joint('storm_door_hinge', storm_door, kind='revolute', axis='Z', range=(-105, 0))`) on opposite faces of the jamb."
+  },
+  {
+    "id": "dormer_eyebrow_1800",
+    "category": "c12_porches_windows",
+    "placement_class": "metric",
+    "room_roles": [
+      "roof",
+      "attic",
+      "exterior"
+    ],
+    "mount_surface": "roof",
+    "dims_mm": [
+      1800,
+      1800,
+      1150
+    ],
+    "joints": [
+      "eyebrow_hopper_hinge"
+    ],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "Metric 1800x1800x1150 mm faceted curved eyebrow attic dormer seated at z=0: 8-segment arched charcoal `painted_metal` (#373e45) barrel roof shell flowing smoothly into roof plane, recessed white `birch` (#f3f0e8) arched lunette casing framing a clear 1050x560 mm vent aperture, and a real inward-tilting glazed hopper sash (`s3d.joint('eyebrow_hopper_hinge', hopper_sash, kind='revolute', axis='X', range=(0, 40))`)."
+  },
+  {
+    "id": "dormer_gable_single_1800",
+    "category": "c12_porches_windows",
+    "placement_class": "metric",
+    "room_roles": [
+      "roof",
+      "attic",
+      "exterior"
+    ],
+    "mount_surface": "roof",
+    "dims_mm": [
+      1800,
+      2100,
+      1850
+    ],
+    "joints": [
+      "dormer_sash_slide"
+    ],
+    "tri_budget": 1640,
+    "tier": "hero-gemini",
+    "prompt": "Metric 1800x2100x1850 mm pitched-roof single gable dormer seated at z=0: angled-bottom sage `pine` (#95a193) cheek walls tailored to nest on a 6:12 roof slope, front wall framing a clear 840x1050 mm window opening with white `birch` (#f3f0e8) casing, fixed upper glazed sash + real vertically sliding lower `birch`/`glass` (#a4d5f0) sash (`s3d.joint('dormer_sash_slide', lower_sash, kind='prismatic', axis='Z', range=(0, 460))`), and a crisp 6:12 charcoal `painted_metal` (#373e45) mini-gable roof."
+  },
+  {
+    "id": "c12_skate_eurogap_rail_3x6",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "park",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      6000,
+      1950
+    ],
+    "joints": [],
+    "tri_budget": 1480,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x6000x1950 mm competition Euro-gap flanked by rail and hubba ledge seated at z=0: central `concrete` (#d6d2c6) bank-to-step-up Euro-gap (200 -> 900 mm bank jumping to 1500 mm deck), flanked on -X by a 450 mm wide sloped concrete hubba ledge capped in `brushed_steel` and on +X by a matching sloped 60 mm square `painted_metal` (#d93829) steel grind rail rising 450 mm above the deck."
+  },
+  {
+    "id": "c12_skate_halfpipe_vert_9x3",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "park",
+      "exterior"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      9000,
+      3000,
+      4650
+    ],
+    "joints": [],
+    "tri_budget": 3400,
+    "tier": "hero-gemini",
+    "prompt": "C12 9000x3000x4650 mm full competition vert half-pipe bay seated at z=0 (deck at z=3600 mm + 1050 mm rear safety rail): heavy `pine` (#b08450) truss framing clad in smooth `birch` (#d4ba91) & grey `plastic` (#8e9296) skatelite, 2600 mm flat bottom at z=200 mm, opposing 16-segment 2800 mm radius transitions + 600 mm true vertical wall to z=3600 mm top decks, 65 mm `chrome` (#ccd4dc) pipe coping, and rear tubular `painted_metal` (#323840) guardrails (`colliderMode: trimesh`)."
+  },
+  {
+    "id": "c12_skate_hubba_double_set_3x6",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "park",
+      "street"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      6000,
+      1920
+    ],
+    "joints": [],
+    "tri_budget": 1960,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x6000x1920 mm iconic 10-step skatepark double-set with twin concrete hubbas seated at z=0: 200 mm slab rising to 1500 mm deck via two 5-step `concrete` (#d4d0c5) stair runs separated by a 1400 mm mid-landing (each tread an individual solid), flanked on both ±X edges by 500 mm wide flat-down-flat sloped `concrete` (#c4c0b5) hubba ledges rising 420 mm above the steps with waxed `brushed_steel` (#b5bcc4) angle-iron grind edges."
+  },
+  {
+    "id": "c12_skate_ledge_curved_3x3",
+    "category": "c12_skatepark",
+    "placement_class": "c12",
+    "room_roles": [
+      "skatepark",
+      "plaza",
+      "park"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      3000,
+      680
+    ],
+    "joints": [],
+    "tri_budget": 1260,
+    "tier": "hero-gemini",
+    "prompt": "C12 3000x3000x680 mm curved 90-degree C-ledge street obstacle seated at z=0: 200 mm `concrete` (#d6d2c6) base slab carrying an 8-segment quarter-circle sweeping `concrete` (#c5c1b6) grind bench (600 mm wide, top z=680 mm) trimmed along both curved edges with segmented `chrome` (#c8d0d8) angle coping."
+  }
+]

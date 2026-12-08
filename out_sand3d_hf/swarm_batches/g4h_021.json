@@ -1,0 +1,240 @@
+[
+  {
+    "id": "video_tape_return_drop",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "video_rental",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      580,
+      560,
+      1180
+    ],
+    "joints": [
+      "drop_flap",
+      "retrieval_door"
+    ],
+    "tri_budget": 1020,
+    "tier": "7b-auto",
+    "prompt": "Heavy indoor video-rental VHS and DVD return drop-box bin seated at z=0 (580x560x1180 mm): royal-blue painted_metal (#224A8C) armored bin with sloped rain/hood top, hollowed interior cushioned with grey foam at the bottom, an angled brushed_steel tape-deposit flap hinged via s3d.joint('drop_flap', ..., kind='revolute', axis='X', range=(-75, 0)), and a rear/lower hinged clerk retrieval door with padlock hasp via s3d.joint('retrieval_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "video_vhs_aisle_rack",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "video_rental",
+      "bodega"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1500,
+      660,
+      1640
+    ],
+    "joints": [],
+    "tri_budget": 1580,
+    "tier": "7b-auto",
+    "prompt": "Double-sided 1990s video-rental VHS and DVD aisle display rack seated at z=0 (1500x660x1640 mm): dark navy painted_metal (#1C2E54) A-base and center spine with 4 angled lipped shelf rows per side densely stocked with upright chunky clamshell VHS tape boxes (30x115x195 mm) in punchy retro colors (#E63946, #F2C94C, #2ECC71, #3498DB, #F4F4EE, #22252A), crowned by a bold yellow-on-blue plastic (#F4C824) genre aisle topper plaque."
+  },
+  {
+    "id": "bar_back_keg_cooler",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1520,
+      640,
+      920
+    ],
+    "joints": [
+      "keg_door_l",
+      "keg_door_r"
+    ],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "Under-bar black 2-door glass-front beer bottle and keg cooler seated at z=0 (1520x640x920 mm): matte black painted_metal (#22252A) chassis with brushed_steel worktop slab (z=880..920) and side compressor vent grille, hollowed interior lit by cool blue-white light (#D8F0FF) with two chrome shelves stocked with green and brown glass beer bottles, closed by twin framed glass (#DDF0F4, opacity=0.28) doors hinged via s3d.joint('keg_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('keg_door_r', ..., kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "bar_beer_tap_cobra_2",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "cafe"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      240,
+      260,
+      420
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Sculpted brass twin-faucet cobra draft beer tower seated at z=0 (240x260x420 mm): beveled dark marble (#2E3236) plinth with recessed stainless drip grate, faceted flared brass (#D6A84A) cobra-head pedestal neck rising to z=340, and twin curved brass faucets with turned walnut (#5A3922) tap levers."
+  },
+  {
+    "id": "bar_beer_tap_tower_4",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      460,
+      260,
+      440
+    ],
+    "joints": [],
+    "tri_budget": 980,
+    "tier": "7b-auto",
+    "prompt": "Countertop 4-faucet chrome T-bar draft beer tap tower seated at z=0 (460x260x440 mm): recessed brushed_steel (#C4CCD2) rectangular drip-tray base with slotted grate (460x180x26 mm), vertical chrome (#DCE2E8) riser column (d=88, h=300 mm, facets(12)), horizontal chrome T-header cylinder (d=84, l=420 mm), and 4 chrome pouring spouts topped by chunky colored glossy_plastic tap handles (#D93829, #E6B422, #2A7B4F, #1E4B8A)."
+  },
+  {
+    "id": "bar_counter_corner_l",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      1200,
+      1100
+    ],
+    "joints": [],
+    "tri_budget": 1150,
+    "tier": "7b-auto",
+    "prompt": "Mitered 90-degree L-corner tavern bar counter module seated at z=0 (1200x1200x1100 mm): open-back corner work deck (no doors) matching bar_counter_straight_3m with recessed walnut (#5B3822) exterior panels, mitered dark-red leather (#6E2226) padded armrest rim at z=1040..1100, walnut bar top, and 90-degree mitered brass (#D4A446) tubular footrail at z=190."
+  },
+  {
+    "id": "bar_dartboard_cabinet",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "arcade"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      600,
+      140,
+      640
+    ],
+    "joints": [
+      "dart_door_l",
+      "dart_door_r"
+    ],
+    "tri_budget": 1140,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted pub walnut dartboard cabinet (600x140x640 mm): walnut (#593722) shallow box housing a circular faceted bristle dartboard (d=450, h=42 mm, facets(20)) with alternating cream/black foam rings and red/green bullseye bull, closed by twin panelled walnut cabinet doors with matte-black chalkboard score panels on their inner faces hinged via s3d.joint('dart_door_l', ..., kind='revolute', axis='-Z', range=(0, 165)) and s3d.joint('dart_door_r', ..., kind='revolute', axis='Z', range=(0, 165))."
+  },
+  {
+    "id": "bar_hightop_bistro_table",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "cafe",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      760,
+      1060
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Round pub high-top drinking table seated at z=0 (760x760x1060 mm): heavy 4-foot dark steel (#26292E) cast base and central column (d=90, h=1000 mm, facets(10)) ringed by a brass (#D4A446) footrest torus at z=280, supporting a thick beveled round walnut (#5C3A22) tabletop (d=760, h=46 mm, facets(16)) with a brass edge trim band."
+  },
+  {
+    "id": "bar_liquor_shelf_rack",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      1500,
+      420,
+      440
+    ],
+    "joints": [],
+    "tri_budget": 1420,
+    "tier": "7b-auto",
+    "prompt": "Back-bar 3-tier illuminated stepped liquor bottle display riser seated at z=0 (1500x420x440 mm): dark walnut (#4A2E1B) 3-step staircase box with glowing warm amber light (#FFBE5C) diffuser strip tops on each tier, stocked with 18 varied low-poly faceted glass (#58A85C, #C87B28, #D9E8EE, #9A2828, #3864B0, opacity=0.65, facets(8)) liquor bottles with distinct neck heights and foil caps."
+  },
+  {
+    "id": "bar_overhead_glass_rack",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "cafe"
+    ],
+    "mount_surface": "ceiling",
+    "dims_mm": [
+      1200,
+      440,
+      560
+    ],
+    "joints": [],
+    "tri_budget": 1020,
+    "tier": "7b-auto",
+    "prompt": "Ceiling-suspended brass pub stemware hanging rack (1200x440x560 mm): four vertical brass (#D4A446) downrods holding a rectangular walnut-and-brass framed overhead shelf grid with 5 slotted brass wine-glass channels suspending 10 inverted clear glass (#E6F4F8, opacity=0.35, facets(8)) wine-glass silhouettes."
+  },
+  {
+    "id": "bar_pool_cue_wall_rack",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "arcade"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      720,
+      110,
+      1480
+    ],
+    "joints": [],
+    "tri_budget": 720,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted 6-cue tavern walnut billiard rack (720x110x1480 mm): dark walnut (#563520) top clip rail, bottom butt-cup base ledge, and backboard holding 6 tapered birch-and-walnut (#DEC08C, #4A2B18) pool cue cones (d=32..14, h=1420 mm, facets(8)) plus two blue foam (#2D7CC8) chalk cubes."
+  },
+  {
+    "id": "bar_pub_stool_backrest",
+    "category": "food_diner_bar",
+    "placement_class": "metric",
+    "room_roles": [
+      "bar",
+      "diner"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      460,
+      480,
+      1040
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "High tavern walnut and leather bar stool with backrest seated at z=0 (460x480x1040 mm): four tapered walnut (#5B3822) legs linked by square stretchers with a brass (#D4A446) front kick-plate strip, padded cognac leather (#8C4A28) seat cushion at z=740, and angled walnut backrest uprights with curved leather lumbar pad rising to z=1040."
+  }
+]

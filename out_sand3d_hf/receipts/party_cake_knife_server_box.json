@@ -1,0 +1,25 @@
+{
+  "id": "party_cake_knife_server_box",
+  "prompt": "Metric 320x110x42 mm satin-lined box with engraved cake knife & server seated at z=0: open `velvet` (#faf7f2) presentation box cradling a serrated `chrome` (#dce2e8) cake knife and triangular pie server with crystal handles. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      42.0,
+      114.0,
+      320.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      42.0,
+      114.0
+    ],
+    "tris": 180,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_cake_knife_server_box.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

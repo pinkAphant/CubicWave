@@ -1,0 +1,25 @@
+{
+  "id": "party_polaroid_guest_album",
+  "prompt": "Metric 340x260x145 mm instant camera party station with album & markers seated at z=0: `oak` (#a47647) tray holding a `plastic` (#faf7f2) instant camera, open photo album, and a cup of `plastic` (#ec4899) metallic markers. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      145.0,
+      260.0,
+      340.0
+    ],
+    "world_xyz_mm": [
+      340.0,
+      145.0,
+      260.0
+    ],
+    "tris": 284,
+    "nodes": 17,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_polaroid_guest_album.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

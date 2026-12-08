@@ -1,0 +1,246 @@
+[
+  {
+    "id": "inst_music_stand_folding",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      440,
+      380,
+      1120
+    ],
+    "joints": [
+      "desk_tilt_hinge"
+    ],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Lightweight chrome (#D4D9DF) folding practice music stand (440 x 380 x 1120 mm): tripod chrome legs at z=0, slender vertical tube, and chunky >=10 mm framed open-back folding desk cradle supporting a bright white open songbook booklet on revolute joint `desk_tilt_hinge` (axis='X', range=(-30, 30))."
+  },
+  {
+    "id": "inst_music_stand_orchestra",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      490,
+      420,
+      1180
+    ],
+    "joints": [
+      "desk_tilt_hinge"
+    ],
+    "tri_budget": 400,
+    "tier": "7b-auto",
+    "prompt": "Classic black painted_metal (#24272B) orchestra conductor sheet-music stand (490 x 420 x 1180 mm): weighted 3-foot cast base at z=0, vertical telescoping pole, and an angled 490 x 340 x 12 mm metal sheet-music ledge with a 48 mm bottom lip holding a chunky open cream sheet-music folio on revolute joint `desk_tilt_hinge` (axis='X', range=(-35, 35))."
+  },
+  {
+    "id": "inst_pa_speaker_tripod",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      720,
+      720,
+      1720
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Rugged live-sound trapezoidal PA loudspeaker mounted high on a heavy steel (#24272B) tripod floor stand at z=0 (720 x 720 x 1720 mm): splayed tubular legs with center collar, vertical mast, and chunky molded black plastic (#2A2D33) speaker enclosure featuring dark painted_metal perforated-look front grille, recessed horn tweeter silhouette, and molded side carry handles."
+  },
+  {
+    "id": "inst_piano_bench_storage",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "studio",
+      "dining"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      360,
+      490
+    ],
+    "joints": [
+      "bench_lid_hinge"
+    ],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Matching duet piano bench with hinged sheet-music storage bay (760 x 360 x 490 mm): four tapered walnut (#5C391E) legs seated at z=0 supporting a hollowed 96 mm deep walnut apron music box, topped by a tufted black leather (#24262A) cushioned seat lid pivoting open on rear revolute joint `bench_lid_hinge` (axis='X', range=(0, 82))."
+  },
+  {
+    "id": "inst_reel_to_reel_recorder",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      440,
+      240,
+      480
+    ],
+    "joints": [],
+    "tri_budget": 720,
+    "tier": "7b-auto",
+    "prompt": "Vintage upright studio reel-to-reel analog tape deck standing on rubber feet at z=0 (440 x 240 x 480 mm): walnut (#684226) wraparound chassis framing a brushed_steel (#C8CDD3) faceplate, twin large 210 mm dia 3-spoke aluminium (#D8DDE3) open tape reels wound with dark brown tape hubs, central brushed head block cover, twin warm-lit amber light (#FFCC66) VU meters, and chunky mechanical transport lever buttons."
+  },
+  {
+    "id": "inst_studio_monitor_pair_stands",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      960,
+      340,
+      1180
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Matched stereo pair of studio reference monitors mounted atop tall black steel (#26292E) triangular-base floor isolation stands both seated at z=0 (960 x 340 x 1180 mm combined): each stand holds a matte-black studio monitor enclosure slightly toed inward with recessed white ceramic-toned (#ECEAE3) woofer cone and black dome tweeter."
+  },
+  {
+    "id": "inst_studio_monitor_speaker",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      230,
+      280,
+      350
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Single nearfield studio reference monitor speaker seated on a 16 mm dark foam (#2B2E34) isolation pad at z=0 (230 x 280 x 350 mm): chamfered matte-black painted_metal (#22252A) rectangular acoustic enclosure with a recessed iconic golden-yellow plastic (#F0BE32) 150 mm woofer cone + dust cap, upper black tweeter waveguide recess, lower bass-reflex port slot, and tiny glowing white power LED."
+  },
+  {
+    "id": "inst_synth_61key_xstand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1020,
+      460,
+      880
+    ],
+    "joints": [],
+    "tri_budget": 820,
+    "tier": "7b-auto",
+    "prompt": "Classic 61-key analog synthesizer seated solidly atop a tubular black steel (#24272B) X-frame keyboard floor stand at z=0 (1020 x 460 x 880 mm): dark charcoal painted_metal (#2C3038) synth body flanked by chunky walnut (#6B4426) end cheeks, stepped rows of white glossy_plastic (#F3F2EC) and raised black plastic (#1D2024) key blocks, left-side pitch and mod wheels, glowing green light (#35E06B) patch display, and angled top knob/slider bank."
+  },
+  {
+    "id": "inst_synth_modular_desktop",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      560,
+      300,
+      114
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Angled tabletop analog polysynth groovebox seated at z=0 (560 x 300 x 114 mm): sloped brushed_steel (#363B42) wedge deck with walnut (#6A4326) side cheek panels, 32-key mini keyboard row along the front, 3 rows of chunky knurled black rubber (#23262A) synth knobs with colored caps, and glowing amber light (#FFB238) step-sequencer buttons."
+  },
+  {
+    "id": "inst_tambourine",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      260,
+      260,
+      56
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Chunky birch (#D9B582) frame acoustic tambourine lying flat at z=0 (260 mm dia x 56 mm, 16-gon): thick cylindrical birch shell hoop (20 mm wall) topped with a taut cream leather (#EFE6D2) drumhead and ringed with 8 evenly spaced notched rim slots housing paired chunky brass (#E0B44A) jingle cymbal discs."
+  },
+  {
+    "id": "inst_trombone_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      360,
+      360,
+      1180
+    ],
+    "joints": [
+      "slide_prismatic"
+    ],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Polished brass (#E2B84A) tenor slide trombone supported upright on a tripod black steel (#24272B) bell peg stand at z=0 (360 x 360 x 1180 mm, 12-gon): flared brass bell and upper tuning bow locked onto the stand, paired with the long parallel U-shaped brass hand-slide tubing (>=14 mm dia tubes) telescoping along prismatic joint `slide_prismatic` (axis='Z', range=(0, 320))."
+  },
+  {
+    "id": "inst_trumpet_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      180,
+      180,
+      520
+    ],
+    "joints": [],
+    "tri_budget": 560,
+    "tier": "7b-auto",
+    "prompt": "Gleaming brass (#E2B84A) Bb trumpet mounted vertically bell-down on a compact black painted_metal (#24272B) tripod peg stand at z=0 (180 x 180 x 520 mm, 12-gon): flared conical brass bell resting over the felt peg, chunky 16 mm dia looped main tubing and tuning slide, three upright cylindrical piston valve casings with white pearl-like glossy_plastic (#F3F2EE) valve buttons, and flared mouthpiece cup at top."
+  }
+]

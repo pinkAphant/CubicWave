@@ -1,0 +1,25 @@
+{
+  "id": "party_confetti_table_popper_set",
+  "prompt": "Metric 240x180x110 mm box of 6 champagne-bottle party poppers seated at z=0: open `fabric` (#faf7f2) display tray holding 6 miniature `plastic` (#15803d) and `brass` (#d4a843) foil-necked pull-string poppers. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      110.0,
+      180.0,
+      240.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      110.0,
+      180.0
+    ],
+    "tris": 360,
+    "nodes": 22,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_confetti_table_popper_set.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

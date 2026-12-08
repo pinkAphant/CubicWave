@@ -1,0 +1,25 @@
+{
+  "id": "nail_file_glass_sleeve",
+  "prompt": "22x148x14 mm etched crystal glass nail file (`glass` #DCEEF5) resting halfway out of a stitched `leather` (#6B3D2E) pocket sleeve. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      18.0,
+      22.0,
+      148.0
+    ],
+    "world_xyz_mm": [
+      22.0,
+      18.0,
+      148.0
+    ],
+    "tris": 48,
+    "nodes": 2,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\nail_file_glass_sleeve.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

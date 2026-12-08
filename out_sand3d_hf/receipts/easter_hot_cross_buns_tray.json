@@ -1,0 +1,25 @@
+{
+  "id": "easter_hot_cross_buns_tray",
+  "prompt": "Metric 290x220x65 mm baking sheet of 6 glazed hot cross buns seated at z=0: `brushed_steel` (#c2c8ce) rimmed sheet pan holding 6 golden `oak` (#c88a4b) buns piped with `snow` (#faf7f2) icing crosses. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      65.0,
+      220.0,
+      290.0
+    ],
+    "world_xyz_mm": [
+      290.0,
+      65.0,
+      220.0
+    ],
+    "tris": 396,
+    "nodes": 23,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_hot_cross_buns_tray.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

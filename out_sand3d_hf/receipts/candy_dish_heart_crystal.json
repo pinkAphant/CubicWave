@@ -1,0 +1,25 @@
+{
+  "id": "candy_dish_heart_crystal",
+  "prompt": "146x138x64 mm heart-shaped cut-crystal trinket and candy dish with beveled `glass` (#F2E6EE) scalloped walls and flat polished base. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      64.0,
+      138.0,
+      146.0
+    ],
+    "world_xyz_mm": [
+      146.0,
+      64.0,
+      138.0
+    ],
+    "tris": 192,
+    "nodes": 1,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\candy_dish_heart_crystal.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

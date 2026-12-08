@@ -1,0 +1,25 @@
+{
+  "id": "lip_balm_roller_vial",
+  "prompt": "20x20x86 mm amber `glass` (#A65E24) roll-on lip oil bottle (`s3d.facets(16)`) with `chrome` (#D6DCE2) roller ball neck and `oak` (#8A6238) cylindrical cap. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      20.0,
+      20.0,
+      86.0
+    ],
+    "world_xyz_mm": [
+      20.0,
+      86.0,
+      20.0
+    ],
+    "tris": 176,
+    "nodes": 4,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\lip_balm_roller_vial.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

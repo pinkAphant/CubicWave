@@ -1,0 +1,161 @@
+[
+  {
+    "id": "stove_electric_smooth_home",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      650,
+      1140
+    ],
+    "joints": [
+      "oven_door",
+      "storage_drawer"
+    ],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "760mm residential glass-top electric range stove with hinged oven door and storage drawer 760x650x1140mm, front at -Y, floor z=0, cooktop z=900mm. Brushed_steel housing (brushed_steel #B4BCC2) with smooth black ceramic-glass cooktop (glass #181B1F) marked by four subtle red-tinted burner rings (ceramic #5A2828), sloped rear control panel (z=900..1140) with 5 dial knobs; hollowed oven cavity (620x500x460mm, 2 racks) behind a windowed drop-down oven door via s3d.joint('oven_door', door, kind='revolute', axis='-X', range=(0, 90)) and lower pan storage drawer via s3d.joint('storage_drawer', dr, kind='prismatic', axis='-Y', range=(0, 380))."
+  },
+  {
+    "id": "kit_utensil_crock",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      150,
+      150,
+      320
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Chunky countertop ceramic (#E2DDD2 with #3A6B6C teal base band) cylindrical utensil crock (140 mm dia x 170 mm, hollowed with >=12 mm wall) holding 4 angled utensils resting on the crock floor and leaning against the rim: birch (#D5B17E) mixing spoon, oak (#9A6A3A) slotted spatula, brushed_steel (#CBD0D6) ladle, and red plastic (#C93B32) whisk handle."
+  },
+  {
+    "id": "inst_banjo_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "porch"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      360,
+      340,
+      980
+    ],
+    "joints": [],
+    "tri_budget": 580,
+    "tier": "7b-auto",
+    "prompt": "5-string bluegrass resonator banjo resting upright in a black steel (#25282D) A-frame floor stand at z=0 (360 x 340 x 980 mm): circular 330 mm dia chrome (#D6DBE1) flanged rim enclosing a taut cream plastic (#F3EFE4) drumhead, walnut (#684226) back resonator, small birch bridge, slender walnut neck with fifth-string side peg, and ornate fiddle-cut headstock."
+  },
+  {
+    "id": "inst_cymbal_crash_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      520,
+      520,
+      1260
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "16-inch acoustic crash cymbal on a straight chrome (#D4D9DF) tripod stand (520 x 520 x 1260 mm, 16-gon): wide braced chrome tripod legs with black rubber feet at z=0, tiered telescoping post, black felt tilter, and a gently domed 410 mm dia chunky brass (#DFB44D, >=10 mm thick) crash cymbal with raised center bell tilted 14 deg."
+  },
+  {
+    "id": "inst_cymbal_hihat_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      460,
+      460,
+      1020
+    ],
+    "joints": [
+      "pedal_hinge"
+    ],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Acoustic hi-hat cymbal stand (460 x 460 x 1020 mm, 16-gon): tripod chrome (#D4D9DF) rubber-footed base at z=0 with hinged cast-aluminium (#B8BEC4) foot footboard on revolute joint `pedal_hinge` (axis='X', range=(-20, 0)), tall central tube topped by two stacked 360 mm dia x 10 mm thick chunky brass (#DFB44D) hi-hat cymbals and clutch."
+  },
+  {
+    "id": "inst_cymbal_ride_boom",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      680,
+      540,
+      1340
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "20-inch heavy acoustic ride cymbal mounted on an angled chrome (#D4D9DF) counterweight boom stand (680 x 540 x 1340 mm, 16-gon): double-braced tripod stand at z=0, angled boom rod with rear rubber balance knob, and a broad 510 mm dia chunky brass (#D4A642, >=10 mm thick) ride cymbal with pronounced bell dome."
+  },
+  {
+    "id": "decor_candle_pillar_trio",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "dining",
+      "bedroom",
+      "bathroom"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      200,
+      200,
+      240
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Cozy cluster of 3 staggered-height pillar candles (12-gon cream matte plastic #F4EDE0 wax, heights 200 mm, 155 mm, and 115 mm, diameters 68 mm) seated firmly on a 200 mm dia x 18 mm rimmed circular walnut (#664125) candle tray at z=0, each candle topped with a shallow recessed wax pool and a glowing golden teardrop flame light (#FFCA4B)."
+  },
+  {
+    "id": "decor_figurine_ceramic_frog",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      144,
+      152,
+      140
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Glossy emerald ceramic (#368A57) seated decorative frog figurine (144 x 152 x 140 mm, 12-gon) perched cleanly atop a thick notched leaf-green ceramic (#5C9E54) lily-pad coaster base at z=0, with tucked haunches, upright front legs, cream belly, and twin proud golden-eyed brow bumps."
+  }
+]

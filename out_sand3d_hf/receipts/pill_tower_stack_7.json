@@ -1,0 +1,25 @@
+{
+  "id": "pill_tower_stack_7",
+  "prompt": "54x54x148 mm vertical 7-tier stackable screw-pod pill cylinder (`s3d.facets(20)`) with alternating `plastic` (#42A5F5) and (#E8ECEF) threaded pucks. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      51.36,
+      54.0,
+      148.0
+    ],
+    "world_xyz_mm": [
+      54.0,
+      148.0,
+      51.36
+    ],
+    "tris": 252,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pill_tower_stack_7.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

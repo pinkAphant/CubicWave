@@ -1,0 +1,25 @@
+{
+  "id": "charger_gan_100w_brick",
+  "prompt": "68x68x32 mm 100W GaN multi-port USB-C wall brick lying flat in `plastic` (#32363E) with folding `chrome` (#D4DAE0) prongs and three front USB-C/USB-A ports. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      32.0,
+      68.0,
+      68.0
+    ],
+    "world_xyz_mm": [
+      68.0,
+      32.0,
+      68.0
+    ],
+    "tris": 226,
+    "nodes": 3,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\charger_gan_100w_brick.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

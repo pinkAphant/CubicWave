@@ -1,0 +1,25 @@
+{
+  "id": "hallow_trick_treat_welcome_mat",
+  "prompt": "Metric 760x460x20 mm coir doormat with bat & pumpkin border seated at z=0: beveled `oak` (#b5895a) coir slab inlaid with `painted_metal` (#181a1e) bat silhouettes and `painted_metal` (#ea580c) corner pumpkins. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      20.0,
+      460.0,
+      760.0
+    ],
+    "world_xyz_mm": [
+      760.0,
+      20.0,
+      460.0
+    ],
+    "tris": 204,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_trick_treat_welcome_mat.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

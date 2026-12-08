@@ -1,0 +1,234 @@
+[
+  {
+    "id": "plush_bear_polar_sleepy",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      210,
+      360,
+      160
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Sprawled belly-down sleepy polar bear plushie resting flat at z=0 (210 x 360 x 160 mm, 12-gon facets): elongated snow-white velvet (#F3F5F7) loaf torso, four stubby paws splayed flat forward and back, resting chin-down oval head with tiny round top ears, dark charcoal plastic (#22252A) snout button nose, and pale-ice fabric (#9BC4E2) knit neck scarf."
+  },
+  {
+    "id": "plush_bunny_floppy",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      210,
+      190,
+      320
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Seated blush-pink velvet (#E8B4BC) floppy-eared bunny plushie (210 x 190 x 320 mm, 12-gon facets): plump oval seated body, forward-splayed bunny feet with cream pads, round head with tiny pink plastic nose and black bead eyes, two chunky curved droopy velvet ears draping down past the cheeks, and a fluffy cream pom-pom tail at rear."
+  },
+  {
+    "id": "plush_squish_bear",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      240,
+      220,
+      260
+    ],
+    "joints": [],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow oval honey-brown bear squishy plushie (240 x 220 x 260 mm, 12-gon): warm honey-brown velvet (#B57C47) plump egg body seated flat at z=0, twin semicircular ears atop the head, cream velvet (#F2E6D0) belly and snout muzzle oval, espresso nose button, and tiny stubby side paw bumps."
+  },
+  {
+    "id": "plush_squish_bee",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      250,
+      220,
+      240
+    ],
+    "joints": [],
+    "tri_budget": 500,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow oval bumblebee squishy plushie (250 x 220 x 240 mm, 12-gon): plump egg body striped horizontally in golden-yellow velvet (#F2C94C) and charcoal velvet (#2E3036), tiny white velvet (#F4F6FA) side wing ovals, twin stubby black antennae bulbs on top, and cheerful bead eyes."
+  },
+  {
+    "id": "plush_squish_boba_cup",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      210,
+      210,
+      310
+    ],
+    "joints": [],
+    "tri_budget": 540,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow milk-tea boba cup squishy plushie (210 x 210 x 310 mm, 12-gon): tapered caramel-tan velvet (#D9B382) plump cup body ringed near the base with 8 proud dark espresso (#33241D) tapioca pearl bumps, cute bead eyes + rosy cheeks, fluffy white velvet (#F5F4F0) domed whipped cap rim, and a fat 30 mm dia turquoise velvet (#4AC0C0) boba straw sticking out the crown."
+  },
+  {
+    "id": "plush_squish_cat",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      240,
+      220,
+      260
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow-egg oval calico cat squishy plushie (240 x 220 x 260 mm, 12-gon dome/sphere loft with flat seated bottom at z=0): soft cream velvet (#F4EFE6) plump oval body with bold peach (#E89A64) and espresso (#4F3A2C) side cheek/ear patches, twin triangular top cat ears, tiny pink triangle nose, glossy black plastic bead eyes, and a curled stubby rear tail."
+  },
+  {
+    "id": "plush_squish_frog",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      240,
+      220,
+      250
+    ],
+    "joints": [],
+    "tri_budget": 480,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow oval mint-green frog squishy plushie (240 x 220 x 250 mm, 12-gon): plump flat-bottomed mint velvet (#7EC489) egg body with cream velvet (#F1EFE3) rounded front belly patch, twin large bulging eye domes perched atop the crown with glossy black plastic pupils, rosy pink cheek discs, and a wide smiling ridge."
+  },
+  {
+    "id": "plush_squish_ghost",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      230,
+      230,
+      270
+    ],
+    "joints": [],
+    "tri_budget": 500,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow spooky-cute ghost squishy plushie (230 x 230 x 270 mm, 12-gon): soft snow-white velvet (#F6F7FA) teardrop blob standing on 6 rounded scalloped skirt lobes seated at z=0, twin tiny raised side arm nubs, big oval matte-black plastic (#1E2025) eyes, and pastel lavender blush cheek discs."
+  },
+  {
+    "id": "plush_squish_mushroom",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      240,
+      240,
+      270
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow oval toadstool mushroom squishy plushie (240 x 240 x 270 mm, 12-gon): plump cream velvet (#F3EDE0) lower stalk belly seated flat at z=0 with black bead eyes and rosy cheeks, seamlessly capped by an overhanging crimson velvet (#D23E38) mushroom dome studded with 7 proud chunky white velvet (#F8F8F8) dots."
+  },
+  {
+    "id": "plush_squish_shark",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      260,
+      230,
+      260
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Chunky faceted marshmallow oval friendly shark squishy plushie (260 x 230 x 260 mm, 12-gon): slate-blue velvet (#6B8FA8) plump egg body with white velvet (#F4F6F8) belly patch, curved wedge dorsal fin on the crown, twin chubby side pectoral flippers, stubby rear tail fin, and a cute jagged white toothy grin band."
+  },
+  {
+    "id": "desk_binder_ring_upright",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      64,
+      268,
+      314
+    ],
+    "joints": [],
+    "tri_budget": 160,
+    "tier": "7b-auto",
+    "prompt": "Thick 3-ring office binder standing upright at z=0 (64 x 268 x 314 mm): angled wedge spine in navy plastic (#264A7A) with white spine label bar and chrome (#D8DDE3) finger-pull ring grommet, enclosing a recessed cream (#F2EFE6) paper block >=36 mm thick between twin 10 mm thick hard cover boards."
+  },
+  {
+    "id": "desk_binder_row_4",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      260,
+      268,
+      314
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Shelf-filling row of 4 thick office ring binders standing snugly side by side at z=0 (260 x 268 x 314 mm combined) in navy (#264A7A), crimson (#B8342E), forest green (#2E6B4B), and charcoal (#34383F) plastic spines, each with white label stripe, chrome finger ring, and cream internal page block."
+  }
+]

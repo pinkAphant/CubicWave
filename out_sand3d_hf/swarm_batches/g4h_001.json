@@ -1,0 +1,242 @@
+[
+  {
+    "id": "mirror_full_leaning_oak",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "hallway",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      660,
+      260,
+      1740
+    ],
+    "joints": [],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Full-length wall-leaning oak floor mirror angled back at 8 degrees 660x260x1740mm, reflective face toward -Y, resting base at z=0. Wide mitered chamfered oak frame (64mm border, 46mm thick, oak #A57848) trimmed flat at the bottom contact rail with rubber floor pads (rubber #25282C), framing a tall inset reflective mirror glass slab (532x12x1612mm, glass #D6E4EC) over a birch backer."
+  },
+  {
+    "id": "nightstand_cabinet_door_drawer",
+    "category": "bedroom_and_bedding",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      540,
+      460,
+      660
+    ],
+    "joints": [
+      "drawer_top",
+      "cabinet_door"
+    ],
+    "tri_budget": 940,
+    "tier": "7b-auto",
+    "prompt": "Bedside cabinet nightstand with top sliding drawer and lower hinged door 540x460x660mm, front at -Y, floor z=0, top z=660mm. Painted soft-cream birch carcass (birch #E6DFD2) topped with chamfered oak slab (oak #A47647, 30mm thick); upper drawer cavity (480x410x130mm) + lower cupboard cavity (480x410x380mm clear, mid-shelf at z=260mm). Top drawer slides via s3d.joint('drawer_top', drawer, kind='prismatic', axis='-Y', range=(0, 300)); lower paneled door with brass knob (brass #C99C3D) swings via s3d.joint('cabinet_door', door, kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "stove_electric_smooth_home",
+    "category": "kitchen_and_dining",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      650,
+      1140
+    ],
+    "joints": [
+      "oven_door",
+      "storage_drawer"
+    ],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "760mm residential glass-top electric range stove with hinged oven door and storage drawer 760x650x1140mm, front at -Y, floor z=0, cooktop z=900mm. Brushed_steel housing (brushed_steel #B4BCC2) with smooth black ceramic-glass cooktop (glass #181B1F) marked by four subtle red-tinted burner rings (ceramic #5A2828), sloped rear control panel (z=900..1140) with 5 dial knobs; hollowed oven cavity (620x500x460mm, 2 racks) behind a windowed drop-down oven door via s3d.joint('oven_door', door, kind='revolute', axis='-X', range=(0, 90)) and lower pan storage drawer via s3d.joint('storage_drawer', dr, kind='prismatic', axis='-Y', range=(0, 380))."
+  },
+  {
+    "id": "armchair_wingback_velvet",
+    "category": "living_room",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "study"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      820,
+      840,
+      1060
+    ],
+    "joints": [],
+    "tri_budget": 1150,
+    "tier": "7b-auto",
+    "prompt": "High-back velvet wingback armchair 820x840x1060mm, front at -Y, z=0. Four tapered dark walnut legs (48x48x200mm, walnut #4A2F1C); seat frame box (760x760x140mm at z=200, velvet #264A5E); rolled-profile armrests (110x740x360mm at z=280), tall sloped backrest (680x150x720mm at z=340..1060) flanked by two faceted forward-angled cheek wings (80x260x480mm at z=580..1060), and one plump removable-look chamfered velvet seat cushion (580x600x130mm at z=340, seat top z=470mm, velvet #2E5970)."
+  },
+  {
+    "id": "kit_dish_insert_glassware_row",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "dining"
+    ],
+    "mount_surface": "cabinet_interior",
+    "dims_mm": [
+      420,
+      240,
+      216
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Open-air pre-arranged interior shelf glassware insert cluster (420 x 240 x 216 mm, no enclosure) sized for kitchen shelf cavities: front row of 4 faceted 12-gon clear glass (#D4ECEF) 80 x 134 mm tumblers and back row of 3 chunky stemmed glass wine goblets (84 x 216 mm), all seated cleanly at z=0 with >=10 mm solid bases/walls."
+  },
+  {
+    "id": "kit_dish_insert_mugs_cluster",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "dining",
+      "office"
+    ],
+    "mount_surface": "cabinet_interior",
+    "dims_mm": [
+      400,
+      240,
+      104
+    ],
+    "joints": [],
+    "tri_budget": 840,
+    "tier": "7b-auto",
+    "prompt": "Open-air pre-arranged interior shelf mug cluster (400 x 240 x 104 mm, no enclosure): 6 chunky glazed ceramic coffee mugs (90 mm dia x 104 mm with D-handles) arranged in a lively 3x2 grid with varied handle rotations in crimson (#C93D33), mustard (#E5B342), teal (#3B8686), cream (#F3EFE5), cobalt (#2D5D91), and terracotta (#CD6F4B); every mug seated directly at z=0."
+  },
+  {
+    "id": "kit_dish_insert_pantry_cans",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "closet"
+    ],
+    "mount_surface": "cabinet_interior",
+    "dims_mm": [
+      520,
+      260,
+      300
+    ],
+    "joints": [],
+    "tri_budget": 720,
+    "tier": "7b-auto",
+    "prompt": "Open-air pre-arranged pantry shelf dry-goods cluster (520 x 260 x 300 mm, no enclosure): tall yellow cereal box (200 x 72 x 300 mm) on left, two tall glass (#D5ECEF) pasta and rice canisters with walnut stoppers in center, and a 2-tier stack of 4 colorful soup cans (red, green, gold) on right; every bottom unit seated at z=0."
+  },
+  {
+    "id": "kit_dutch_oven_enamel",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "dining"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      300,
+      240,
+      185
+    ],
+    "joints": [
+      "lid_lift"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Chunky heirloom enameled painted_metal (#C9342B cherry red outside, #F4EFE3 cream inside) Dutch oven pot (240 mm dia x 135 mm body, 16-gon, >=12 mm thick wall) with twin thick side ear handles (300 mm total width) and stepped matching enameled lid with brass (#D9AE50) knob on prismatic joint `lid_lift` (axis='Z', range=(0, 120))."
+  },
+  {
+    "id": "kit_flatware_place_setting",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "dining",
+      "kitchen"
+    ],
+    "mount_surface": "table",
+    "dims_mm": [
+      440,
+      310,
+      38
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Complete single-seat dining place setting cluster (440 x 310 x 38 mm): 10 mm thick woven fabric (#C8B79E) rectangular placemat seated at z=0 supporting a centered 260 mm cream ceramic (#F5F1E8) dinner plate, chunky brushed_steel (#D0D5DB) fork on the left, butter knife and soup spoon on the right, and folded navy fabric (#2C4364) napkin tucked beside the fork; every piece physically contacts the placemat (>=10 mm thick)."
+  },
+  {
+    "id": "kit_french_press",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen",
+      "dining"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      150,
+      110,
+      230
+    ],
+    "joints": [
+      "plunger_slide"
+    ],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Countertop glass (#D5EBF0) French press coffee maker (110 mm dia x 230 mm) wrapped in a chunky chrome (#D8DDE3) base ring, top collar, and 3 vertical cage ribs (>=10 mm wide), black plastic (#222528) handle on +X, domed lid, and vertical chrome plunger rod + top knob on prismatic joint `plunger_slide` (axis='Z', range=(-90, 0))."
+  },
+  {
+    "id": "kit_frying_pan_skillet",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      280,
+      460,
+      64
+    ],
+    "joints": [],
+    "tri_budget": 280,
+    "tier": "7b-auto",
+    "prompt": "Heavy dark steel (#2C2F34) cast skillet frying pan (280 mm pan dia, 460 mm total depth w/ handle, 64 mm high): 16-gon flared circular skillet wall hollowed cleanly via s3d.cut (>=12 mm bottom and wall), twin wedge pour spouts on +/-X, small helper tab on -Y, and chunky 28 x 180 x 18 mm steel handle with hanging hole on +Y."
+  },
+  {
+    "id": "kit_stockpot_lidded",
+    "category": "kitchenware_clutter",
+    "placement_class": "metric",
+    "room_roles": [
+      "kitchen"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      290,
+      240,
+      250
+    ],
+    "joints": [
+      "lid_lift"
+    ],
+    "tri_budget": 420,
+    "tier": "7b-auto",
+    "prompt": "Tall brushed_steel (#C3C8CE) soup stockpot (240 mm dia x 195 mm tall, hollowed >=12 mm wall, 16-gon) with paired riveted chrome (#DCE1E6) side loop handles spanning 290 mm wide, topped by a domed steel lid with arched chrome handle attached via prismatic joint `lid_lift` (axis='Z', range=(0, 140))."
+  }
+]

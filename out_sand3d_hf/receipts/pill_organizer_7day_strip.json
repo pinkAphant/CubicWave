@@ -1,0 +1,25 @@
+{
+  "id": "pill_organizer_7day_strip",
+  "prompt": "175x42x26 mm seven-compartment weekly pill organizer strip in translucent `plastic` (#DCEEF5) with seven color-coded snap-tab lids (`plastic` #4EA8DE..#E05A6D). Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      26.0,
+      42.0,
+      175.0
+    ],
+    "world_xyz_mm": [
+      175.0,
+      26.0,
+      42.0
+    ],
+    "tris": 224,
+    "nodes": 8,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\pill_organizer_7day_strip.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

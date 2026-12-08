@@ -1,0 +1,25 @@
+{
+  "id": "easter_watering_can_floral",
+  "prompt": "Metric 240x140x260 mm pastel mint metal watering can with daffodils seated at z=0: `painted_metal` (#a7f3d0) flared watering can brimming with `plastic` (#fde047) trumpet daffodils and `plastic` (#15803d) stems. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      140.0,
+      240.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      240.0,
+      260.0,
+      140.0
+    ],
+    "tris": 332,
+    "nodes": 11,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_watering_can_floral.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

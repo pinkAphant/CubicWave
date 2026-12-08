@@ -1,0 +1,25 @@
+{
+  "id": "party_cake_pop_stand_acrylic",
+  "prompt": "Metric 260x190x160 mm tiered clear acrylic stand with 12 sprinkle cake pops seated at z=0: 2-step `glass` (#e6f4f8) display block holding 12 `fabric` (#faf7f2) lollipop sticks topped with pastel `ceramic` (#f472b6, #38bdf8) sprinkle spheres. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      159.0,
+      190.0,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      159.0,
+      190.0
+    ],
+    "tris": 516,
+    "nodes": 31,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_cake_pop_stand_acrylic.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

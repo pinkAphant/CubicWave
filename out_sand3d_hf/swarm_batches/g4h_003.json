@@ -1,0 +1,240 @@
+[
+  {
+    "id": "inst_drum_djembe",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      320,
+      320,
+      610
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Goblet-shaped hand-carved walnut (#664024) African djembe drum standing at z=0 (320 mm dia x 610 mm, 16-gon): flared open foot pedestal, narrow waist, wide rounded bowl head crowned with a stretched parchment leather (#E8DEC6) drumskin and chunky corded dark fabric (#332E2A) zig-zag tuning collar band."
+  },
+  {
+    "id": "inst_drum_floor_tom",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      480,
+      620
+    ],
+    "joints": [],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Standalone 16-inch acoustic floor tom drum (480 x 480 x 620 mm, 16-gon): ruby glossy_plastic (#B8292F) cylindrical shell (410 mm dia x 410 mm tall) capped top and bottom with cream plastic (#F2EFE6) drumheads and chrome (#D5DAE0) tension hoops + lugs, supported cleanly on 3 vertical 14 mm chrome legs with rubber tips at z=0."
+  },
+  {
+    "id": "inst_drum_kick_22",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      640,
+      580,
+      640
+    ],
+    "joints": [
+      "beater_hinge"
+    ],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Standalone 22-inch acoustic bass kick drum (640 x 580 x 640 mm, 16-gon): deep metallic crimson glossy_plastic (#B8292F) horizontal drum shell (560 mm dia x 460 mm deep) ringed by twin natural birch (#D7B482) hoops and chrome tension lugs, cream plastic (#F2ECE0) resonant front head, twin angled steel floor spurs touching z=0, and a rear kick footplate with felt-ball beater arm on revolute joint `beater_hinge` (axis='X', range=(-35, 0))."
+  },
+  {
+    "id": "inst_drum_machine_retro",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      380,
+      320,
+      96
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Iconic 1990s hip-hop beat sampler and drum machine (380 x 320 x 96 mm): chunky warm-beige plastic (#DBD4C3) sloped workstation chassis with a 4x4 grid of thick soft-grey rubber (#9499A1) velocity drum trigger pads on the left, tilted backlit cyan light (#4AD0E8) LCD screen at top center, big data-wheel dial, and red/black transport buttons."
+  },
+  {
+    "id": "inst_drum_rack_tom_pair",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      640,
+      480,
+      1040
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Paired 10-inch and 12-inch ruby glossy_plastic (#B8292F) rack toms mounted side by side on a double tripod chrome (#D4D9DF) floor tom stand (640 x 480 x 1040 mm, 12-gon): tripod rubber-tipped base at z=0, central post with twin angled L-rod clamps holding both tilted white-headed toms cleanly."
+  },
+  {
+    "id": "inst_drum_snare_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      460,
+      460,
+      820
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "14-inch chrome (#D6DBE1) acoustic snare drum mounted on a tripod concert basket stand (460 x 460 x 820 mm, 16-gon): three splayed chrome legs with black rubber (#23262A) feet at z=0, vertical center tube, 3-arm cradle basket gripping a gleaming chrome snare shell (360 mm dia x 150 mm) with white matte plastic (#F3F2EE) batter head, chrome rim hoops, and side throw-off lever."
+  },
+  {
+    "id": "inst_drum_throne",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      460,
+      460,
+      540
+    ],
+    "joints": [
+      "seat_swivel"
+    ],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Padded drummer throne stool (460 x 460 x 540 mm, 12-gon): sturdy double-braced chrome (#D4D9DF) tripod base with oversized black rubber (#23262A) feet at z=0, threaded spindle post, and thick 330 mm dia x 92 mm round black leather (#26292E) cushioned seat spinning on revolute joint `seat_swivel` (axis='Z', range=(0, 360))."
+  },
+  {
+    "id": "inst_guitar_acoustic_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      430,
+      380,
+      1060
+    ],
+    "joints": [],
+    "tri_budget": 740,
+    "tier": "7b-auto",
+    "prompt": "Dreadnought acoustic guitar resting securely in an oak (#A87A46) folding X-cradle floor stand at z=0 (430 x 380 x 1060 mm): figure-8 lofted birch (#E3C28A) soundboard top and walnut (#6B4426) sides/back (108 mm deep body), deeply recessed dark sound hole with concentric rosette trim, walnut bridge, tortoiseshell pickguard, walnut neck, and 3x3 brass headstock tuners."
+  },
+  {
+    "id": "inst_guitar_amp_combo",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      580,
+      280,
+      500
+    ],
+    "joints": [],
+    "tri_budget": 540,
+    "tier": "7b-auto",
+    "prompt": "Vintage tweed guitar vacuum-tube combo amplifier standing on 4 rubber feet at z=0 (580 x 280 x 500 mm): chamfered tan woven fabric (#C8A972) enclosure with dark leather (#3A271C) corner guards and top strap handle, recessed oxblood fabric (#6E2E2B) speaker grille cloth with brass logo bar, and top chrome (#D8DDE3) control panel loaded with 6 chicken-head knobs, toggle switches, and a glowing ruby pilot light (#FF3B30)."
+  },
+  {
+    "id": "inst_guitar_amp_halfstack",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      760,
+      380,
+      1080
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Stage rock guitar amplifier half-stack seated at z=0 (760 x 380 x 1080 mm): lower angled-baffle 4x12 black leather (#222428) sealed speaker enclosure (760 x 360 x 760 mm) with dark charcoal fabric (#363A42) grille, white piping trim, and recessed side grab pockets, directly topped at z=760 mm by a matching 100W tube amplifier head (740 x 280 x 320 mm) with brushed brass (#DFB24C) front control panel, 8 rotary knobs, and glowing amber switch light (#FF9E2C)."
+  },
+  {
+    "id": "inst_guitar_bass_stand",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "studio",
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      420,
+      360,
+      1190
+    ],
+    "joints": [],
+    "tri_budget": 700,
+    "tier": "7b-auto",
+    "prompt": "Long-scale 4-string electric bass guitar resting upright in a tubular black steel (#24272B) floor stand at z=0 (420 x 360 x 1190 mm): contoured metallic midnight-blue glossy_plastic (#264A7A) body with cream pickguard, split black pickup blocks, heavy chrome bridge, extended birch (#DEC08E) neck, and 4 oversized cloverleaf chrome tuners."
+  },
+  {
+    "id": "inst_guitar_classical_layflat",
+    "category": "musical_instruments",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      370,
+      990,
+      118
+    ],
+    "joints": [],
+    "tri_budget": 580,
+    "tier": "7b-auto",
+    "prompt": "Nylon-string classical acoustic guitar lying flat on its back at z=0 (370 x 990 x 118 mm) for bed or sofa placement: warm cedar-pine (#CC9258) top, deep walnut (#633D22) back and ribs, recessed sound hole, tied walnut bridge, wide flat dark fretboard, and slotted headstock with ivory-white plastic tuning buttons."
+  }
+]

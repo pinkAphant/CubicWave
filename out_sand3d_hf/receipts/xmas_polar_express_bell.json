@@ -1,0 +1,25 @@
+{
+  "id": "xmas_polar_express_bell",
+  "prompt": "Metric 85x85x125 mm heavy silver sleigh bell in velvet gift box seated at z=0: open `velvet` (#15803d) hinged presentation box cradling a gleaming `chrome` (#dce2e8) spherical bell with `oak` (#7a4e2d) leather strap. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      85.0,
+      85.0,
+      125.0
+    ],
+    "world_xyz_mm": [
+      85.0,
+      125.0,
+      85.0
+    ],
+    "tris": 236,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\xmas_polar_express_bell.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

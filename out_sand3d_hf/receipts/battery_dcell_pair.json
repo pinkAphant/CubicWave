@@ -1,0 +1,25 @@
+{
+  "id": "battery_dcell_pair",
+  "prompt": "68x34x62 mm two chunky D-cell batteries side by side (`s3d.facets(18)`) with `painted_metal` (#2B3A6B) sleeves, `brass` (#D4AA46) positive nibs, and `chrome` (#CFD5DC) base plates. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      34.0,
+      66.0,
+      68.0
+    ],
+    "world_xyz_mm": [
+      68.0,
+      66.0,
+      34.0
+    ],
+    "tris": 216,
+    "nodes": 6,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\battery_dcell_pair.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

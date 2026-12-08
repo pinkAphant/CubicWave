@@ -1,0 +1,27 @@
+{
+  "id": "hallow_candy_dispenser_skull",
+  "prompt": "Metric 165x185x290 mm lever-jaw skull tabletop candy dispenser seated at z=0: `glass` (#e6f4f8) brain dome filled with `plastic` (#f97316) candies atop a `ceramic` (#e5e0d5) skull whose hinged jaw chute dispenses treats. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0. Declare exact `s3d.joint` mechanism(s): `jaw_pull`.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      165.0,
+      185.0,
+      290.0
+    ],
+    "world_xyz_mm": [
+      165.0,
+      290.0,
+      185.0
+    ],
+    "tris": 452,
+    "nodes": 9,
+    "joints": [
+      "jaw_pull"
+    ],
+    "physics_joints": 1,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\hallow_candy_dispenser_skull.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

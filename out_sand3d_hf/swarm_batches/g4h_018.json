@@ -1,0 +1,248 @@
+[
+  {
+    "id": "garage_wheel_rim_steel",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      420,
+      180,
+      420
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Lootable stamped grey-steel utilitarian spare wheel rim seated at z=0 (420x180x420 mm, dynamic loot prop ~9.5 kg): heavy dark-grey painted_metal (#565C64) stepped outer rim barrel (d=420, depth=180 mm, facets(14)) with dished central face pierced by 8 circular ventilation holes via s3d.hole() around a 5-bolt center hub ring."
+  },
+  {
+    "id": "arcade_ticket_counter_case",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1800,
+      680,
+      1020
+    ],
+    "joints": [
+      "prize_door_l",
+      "prize_door_r"
+    ],
+    "tri_budget": 1520,
+    "tier": "7b-auto",
+    "prompt": "Arcade ticket-redemption glass prize showcase counter seated at z=0 (1800x680x1020 mm): deep purple painted_metal (#4A2C7A) lower kick pedestal (z=0..240), clear glass (#E0F2F6, opacity=0.28) front, top, and end display enclosure framed in anodized aluminium (#C4CCD2) with 3 lit glass shelves stocked with bright chunky toys, sunglasses, and plushie prize silhouettes, closed on the clerk side by twin hinged framed glass doors via s3d.joint('prize_door_l', ..., kind='revolute', axis='-Z', range=(0, 105)) and s3d.joint('prize_door_r', ..., kind='revolute', axis='Z', range=(0, 105))."
+  },
+  {
+    "id": "arcade_token_kiosk",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      620,
+      520,
+      1680
+    ],
+    "joints": [
+      "kiosk_vault_door"
+    ],
+    "tri_budget": 1340,
+    "tier": "7b-auto",
+    "prompt": "Arcade brass-token and card-reload kiosk machine seated at z=0 (620x520x1680 mm): vivid purple and gold painted_metal (#5A2C8A, #F0C422) armored pedestal cabinet with glowing magenta light (#FF42A8) TOKENS marquee canopy, recessed bill acceptor, brass token dispenser cup, and a real heavy lower hinged service vault door via s3d.joint('kiosk_vault_door', ..., kind='revolute', axis='-Z', range=(0, 105))."
+  },
+  {
+    "id": "bank_check_writing_kiosk",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "bank",
+      "post_office",
+      "lobby"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      620,
+      1120
+    ],
+    "joints": [
+      "kiosk_base_door"
+    ],
+    "tri_budget": 980,
+    "tier": "7b-auto",
+    "prompt": "Freestanding bank lobby check-and-deposit-slip standing desk seated at z=0 (1200x620x1120 mm): fluted walnut (#563520) base pedestal hollowed for form storage with a real hinged rear access door via s3d.joint('kiosk_base_door', ..., kind='revolute', axis='Z', range=(0, 105)); thick cream marble (#EBE5D8) writing tabletop at z=960..1010 topped by a central brass-and-glass deposit-slip cubby divider with two chained black pens and a built-in waste slip chute."
+  },
+  {
+    "id": "bank_safety_deposit_wall",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "bank"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      580,
+      2000
+    ],
+    "joints": [
+      "box_door_upper",
+      "box_door_lower"
+    ],
+    "tri_budget": 1520,
+    "tier": "7b-auto",
+    "prompt": "Bank vault modular safety-deposit lockbox wall nest seated at z=0 (1200x580x2000 mm): heavy matte steel (#343840) cabinet body faced with a grid of recessed brushed_steel (#C4CCD2) and brass (#D4A446) dual-key lockbox faceplates (12 mm beveled grooves) plus TWO genuinely hollowed hero deposit compartments with pull-out black steel bond tins inside closed by real hinged steel box doors via s3d.joint('box_door_upper', ..., kind='revolute', axis='-Z', range=(0, 110)) and s3d.joint('box_door_lower', ..., kind='revolute', axis='-Z', range=(0, 110))."
+  },
+  {
+    "id": "bank_stanchion_rope_pair",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "bank",
+      "lobby",
+      "arcade",
+      "bar"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1600,
+      320,
+      960
+    ],
+    "joints": [],
+    "tri_budget": 740,
+    "tier": "7b-auto",
+    "prompt": "Matched pair of heavy brass bank queue stanchion posts linked by a draped velvet rope seated at z=0 (1600x320x960 mm): two weighted dome-base brass (#D8A84A) stanchion posts (base d=320, post d=50, h=960 mm, facets(12)) with spherical ball finials, linked by a faceted drooping catenary crimson velvet (#8E1C26) rope tube (d=34 mm, facets(8)) with brass end clips."
+  },
+  {
+    "id": "clinic_autoclave_sterilizer",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic",
+      "pharmacy"
+    ],
+    "mount_surface": "countertop",
+    "dims_mm": [
+      460,
+      560,
+      400
+    ],
+    "joints": [
+      "autoclave_door"
+    ],
+    "tri_budget": 960,
+    "tier": "7b-auto",
+    "prompt": "Countertop brushed_steel clinic steam autoclave sterilizer seated at z=0 (460x560x400 mm): white painted_metal (#E8ECE8) outer jacket with top pressure gauge dial and green/amber status switches, deeply hollowed circular brushed_steel (#C4CCD2) sterilization pressure chamber (d=250, depth=420 mm, facets(14)) holding two stainless instrument trays, closed by a heavy machined brushed_steel latch door hinged via s3d.joint('autoclave_door', ..., kind='revolute', axis='-Z', range=(0, 110))."
+  },
+  {
+    "id": "clinic_biohazard_bin",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic",
+      "pharmacy"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      400,
+      380,
+      620
+    ],
+    "joints": [
+      "bio_lid_hinge"
+    ],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Red foot-pedal hospital biohazard waste bin seated at z=0 (400x380x620 mm): tapered crimson glossy_plastic (#C82424) hollowed waste tub with protruding front brushed_steel foot treadle pedal and black biohazard emblem plaque on the front wall, closed by a fitted red dome-beveled lid hinged along the rear edge via s3d.joint('bio_lid_hinge', ..., kind='revolute', axis='X', range=(0, 85))."
+  },
+  {
+    "id": "clinic_doctor_stool",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic",
+      "pharmacy",
+      "salon"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      480,
+      480,
+      560
+    ],
+    "joints": [
+      "stool_swivel"
+    ],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Rolling 5-caster chrome medical exam doctor stool seated at z=0 (480x480x560 mm): 5-star polished chrome (#D4DCE2) spider leg base on black rubber hooded casters, central pneumatic cylinder with under-seat height lever, topped by a thick circular slate-blue leather (#366A94) padded seat cushion (d=360, h=90 mm, facets(14)) rotating via s3d.joint('stool_swivel', ..., kind='revolute', axis='Z', range=(-180, 180))."
+  },
+  {
+    "id": "clinic_eyechart_lightbox",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      340,
+      110,
+      680
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted illuminated clinic Snellen eye-exam light box (340x110x680 mm): brushed aluminium (#C4CCD2) beveled box housing a bright frosted white light (#F8FCFF) diffuser face inlaid with 7 descending rows of crisp dark plastic (#1A1D20) geometric optotype letter bars plus green and red horizontal calibration bars."
+  },
+  {
+    "id": "clinic_glove_sanitizer_wall",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic",
+      "pharmacy",
+      "restaurant_kitchen"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      480,
+      130,
+      420
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted clinic triple glove-box holder and hand-sanitizer dispenser station (480x130x420 mm): white painted_metal (#EFF2F0) open wire-rack bracket holding 3 stacked teal-and-white plastic exam-glove cartons (small/medium/large) with recessed pull slots, mounted alongside a white plastic automatic sanitizer dispenser with clear reservoir window and drip tray."
+  },
+  {
+    "id": "clinic_iv_drip_stand",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      540,
+      540,
+      1980
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Rolling 5-caster chrome hospital IV drip stand seated at z=0 (540x540x1980 mm): weighted 5-star brushed_steel (#BCC4CC) base with 5 black rubber casters, telescoping chrome (#DCE2E8) central vertical mast (d=32..22, h=1860 mm, facets(10)) with black plastic height-lock collar, top twin curved ram-horn hooks, and a translucent glass (#D8F2F6, opacity=0.45) saline IV fluid pillow bag hanging from one hook."
+  }
+]

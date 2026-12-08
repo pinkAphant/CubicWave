@@ -1,0 +1,25 @@
+{
+  "id": "easter_carrot_garland_felt",
+  "prompt": "Metric 1200x45x180 mm hanging felt carrot & bunny-tail mantel garland seated at z=0: jute `oak` (#b5895a) cord stringing 6 plush `velvet` (#f97316) carrots with `velvet` (#22c55e) leafy tops alternating with `snow` (#faf7f2) pom-poms. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      45.0,
+      180.0,
+      1200.0
+    ],
+    "world_xyz_mm": [
+      1200.0,
+      180.0,
+      45.0
+    ],
+    "tris": 372,
+    "nodes": 16,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_carrot_garland_felt.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

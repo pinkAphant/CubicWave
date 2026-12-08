@@ -1,0 +1,25 @@
+{
+  "id": "candy_dish_swan_centerpiece",
+  "prompt": "190x128x168 mm sculpted `glass` (#E4F0F4) swan candy dish with oval fluted bowl body, gracefully curved S-neck and beak, and twin swept wing rims. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      127.47,
+      171.0,
+      188.25
+    ],
+    "world_xyz_mm": [
+      188.25,
+      171.0,
+      127.47
+    ],
+    "tris": 484,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\candy_dish_swan_centerpiece.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

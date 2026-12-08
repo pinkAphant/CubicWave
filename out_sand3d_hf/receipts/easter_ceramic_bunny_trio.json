@@ -1,0 +1,25 @@
+{
+  "id": "easter_ceramic_bunny_trio",
+  "prompt": "Metric 260x120x210 mm trio of glossy white ceramic spring bunnies seated at z=0: standing, sitting, and crouching sculpted `ceramic` (#faf7f2) rabbits with `brass` (#d4a843) inner-ear accents. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      120.0,
+      209.75,
+      260.0
+    ],
+    "world_xyz_mm": [
+      260.0,
+      209.75,
+      120.0
+    ],
+    "tris": 324,
+    "nodes": 19,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\easter_ceramic_bunny_trio.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

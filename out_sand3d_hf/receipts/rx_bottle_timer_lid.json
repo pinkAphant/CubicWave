@@ -1,0 +1,25 @@
+{
+  "id": "rx_bottle_timer_lid",
+  "prompt": "52x52x108 mm smart pill bottle with amber `plastic` (#C96B1B) cylinder body and oversized white `plastic` (#EAEEF2) digital timer cap showing a `light` (#42D96B) elapsed-hours readout. Seated flush at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      52.0,
+      52.0,
+      108.0
+    ],
+    "world_xyz_mm": [
+      52.0,
+      108.0,
+      52.0
+    ],
+    "tris": 224,
+    "nodes": 5,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\rx_bottle_timer_lid.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

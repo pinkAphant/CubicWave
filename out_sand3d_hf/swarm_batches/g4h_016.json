@@ -1,0 +1,238 @@
+[
+  {
+    "id": "garage_obd_diagnostic_cart",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      660,
+      540,
+      1280
+    ],
+    "joints": [
+      "diag_drawer_slide"
+    ],
+    "tri_budget": 1240,
+    "tier": "7b-auto",
+    "prompt": "Rolling automotive ECU diagnostic computer trolley seated at z=0 (660x540x1280 mm): dark-blue and black painted_metal (#22447A, #262A30) castered workshop cart with lower battery shelf, mid hollowed drawer housing fitted with a sliding keyboard/cable drawer via s3d.joint('diag_drawer_slide', ..., kind='prismatic', axis='-Y', range=(0, 300)), angled top monitor hood with glowing green light (#3EE876) oscilloscope screen, and coiled black OBD diagnostic cable."
+  },
+  {
+    "id": "garage_oil_bottles_pack",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "bodega"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      320,
+      220,
+      240
+    ],
+    "joints": [],
+    "tri_budget": 780,
+    "tier": "7b-auto",
+    "prompt": "Shop carry tray of 6 chunky 1-quart motor oil bottles seated at z=0 (320x220x240 mm, dynamic loot prop ~5.5 kg): shallow open tan pine/cardboard-colored plastic (#C29B68) 6-pack carton tray holding 6 angled long-neck glossy_plastic oil bottles (2 cobalt #2255A4, 2 crimson #C82E28, 2 gold #E0AE20) with ribbed caps."
+  },
+  {
+    "id": "garage_oil_drain_caddy",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      520,
+      520,
+      1420
+    ],
+    "joints": [],
+    "tri_budget": 860,
+    "tier": "7b-auto",
+    "prompt": "Upright rolling 18-gallon waste-oil drain caddy seated at z=0 (520x520x1420 mm): cylindrical red painted_metal (#C42E28) pressurized reservoir drum (d=440, h=660 mm, facets(14)) mounted on 2 rear wheels and 2 front caster wheels with tubular push handle and clear fluid level sight-tube, topped by a telescoping chrome vertical standpipe rising to a wide black plastic (#24282C) conical oil catch funnel (d=420, h=140 mm, facets(14))."
+  },
+  {
+    "id": "garage_oil_drain_pan_low",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      580,
+      960,
+      180
+    ],
+    "joints": [],
+    "tri_budget": 640,
+    "tier": "7b-auto",
+    "prompt": "Low-profile rolling under-car motor oil drain pan seated at z=0 (580x960x180 mm, dynamic prop ~6 kg): molded matte-black plastic (#202226) hollowed rectangular catch tank (580x780x140 mm) on 4 low rubber caster wheels, dark steel perforated splash screen resting over glossy dark-brown oil surface, rear pour spout, and a folding chrome tubular T-pull handle."
+  },
+  {
+    "id": "garage_oil_jug_5qt",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "bodega"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      220,
+      120,
+      310
+    ],
+    "joints": [],
+    "tri_budget": 460,
+    "tier": "7b-auto",
+    "prompt": "Lootable 5-quart ribbed motor oil jug seated at z=0 (220x120x310 mm, dynamic loot prop ~4.8 kg): chamfered gold-yellow glossy_plastic (#E6B422) rectangular oil jug with cut-through molded side grip handle, embossed front label recess plaque in black-and-red plastic, and an offset ribbed red screw cap."
+  },
+  {
+    "id": "garage_parts_washer_tank",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      780,
+      560,
+      940
+    ],
+    "joints": [
+      "washer_lid_hinge"
+    ],
+    "tri_budget": 1080,
+    "tier": "7b-auto",
+    "prompt": "Red recirculating garage solvent parts-washer tank seated at z=0 (780x560x940 mm): four angle-steel red painted_metal (#C62B24) legs with lower drip shelf supporting a deeply hollowed red steel wash tub (760x520x280 mm) fitted with a perforated brushed_steel work grate, side solvent pump housing, curved chrome flexible rinse nozzle, and a safety lid hinged along the back edge via s3d.joint('washer_lid_hinge', ..., kind='revolute', axis='X', range=(0, 88))."
+  },
+  {
+    "id": "garage_pegboard_tool_wall",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "wall",
+    "dims_mm": [
+      1220,
+      120,
+      880
+    ],
+    "joints": [],
+    "tri_budget": 1160,
+    "tier": "7b-auto",
+    "prompt": "Wall-mounted garage steel mechanic pegboard loaded with hand tools (1220x120x880 mm): dark-grey painted_metal (#363B42) framed pegboard backing (24 mm thick) holding a graduated row of 5 chunky chrome box-end wrenches, 4 red-and-blue handled screwdrivers, a birch-handled claw hammer, pliers, hack saw silhouette, and a bottom row of 4 red plastic small-parts tilt bins."
+  },
+  {
+    "id": "garage_spare_alternator",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      190,
+      180,
+      180
+    ],
+    "joints": [],
+    "tri_budget": 580,
+    "tier": "7b-auto",
+    "prompt": "Lootable cast-aluminium car alternator seated at z=0 (190x180x180 mm, dynamic loot prop ~5.5 kg): vented octagonal cast aluminium (#C2C8CE) cylindrical housing (d=145, l=130 mm, facets(12)) with twin bolt-mounting ears, internal copper (#B86836) stator winding glimpsed through vents, front ribbed dark-steel serpentine drive pulley (d=68 mm), and black rear voltage-regulator cap."
+  },
+  {
+    "id": "garage_spare_brake_rotor",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      340,
+      140,
+      340
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Lootable vented steel disc brake rotor paired with red brake caliper seated at z=0 (340x140x340 mm, dynamic loot prop ~9 kg): machined brushed_steel (#BCC4CC) circular brake rotor disc (d=320, t=28 mm, facets(16)) with stepped center top-hat hub and 5 stud holes, clamped along one edge by a chunky crimson painted_metal (#CC2824) twin-piston caliper saddle."
+  },
+  {
+    "id": "garage_spare_car_bumper",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1740,
+      440,
+      420
+    ],
+    "joints": [],
+    "tri_budget": 680,
+    "tier": "7b-auto",
+    "prompt": "Salvage front sedan bumper fascia resting at z=0 (1740x440x420 mm, dynamic loot prop ~11 kg): wrap-around matte charcoal plastic (#2C3036) molded C-profile bumper shell with chrome (#D4DCE0) top rub strip, central cut-out lower radiator intake grille bay with horizontal slats, license-plate plinth, and twin recessed amber fog-light pockets."
+  },
+  {
+    "id": "garage_spare_car_hood",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop",
+      "warehouse"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1480,
+      1260,
+      120
+    ],
+    "joints": [],
+    "tri_budget": 520,
+    "tier": "7b-auto",
+    "prompt": "Salvage primer-grey stamped-steel sedan car hood panel resting flat at z=0 (1480x1260x120 mm, dynamic loot prop ~18 kg): slightly crowned chamfered primer painted_metal (#888E94) trapezoid sheet panel (24 mm thick with perimeter under-hem lip) featuring a bold central raised power-bulge ridge and twin recessed rear windshield spray nozzle nubs."
+  },
+  {
+    "id": "garage_spare_coilover_strut",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      160,
+      160,
+      580
+    ],
+    "joints": [],
+    "tri_budget": 760,
+    "tier": "7b-auto",
+    "prompt": "Lootable automotive coilover suspension strut seated at z=0 (160x160x580 mm, dynamic loot prop ~6.5 kg): anodized brushed_steel (#B4BCC4) threaded shock damper tube with lower clevis fork mount, chrome piston rod, 6 stacked/inclined thick safety-yellow painted_metal (#E8B820) coil spring torus rings (d=130, d_wire=18 mm, facets(12)), and a dark aluminium 3-bolt top strut mount hat."
+  }
+]

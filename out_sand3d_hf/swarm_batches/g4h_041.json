@@ -1,0 +1,220 @@
+[
+  {
+    "id": "arcade_skeeball_lane",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "arcade"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      820,
+      2900,
+      2060
+    ],
+    "joints": [],
+    "tri_budget": 2050,
+    "tier": "hero-gemini",
+    "prompt": "Classic arcade skee-ball alley rolling lane seated at z=0 (820x2900x2060 mm): long oak (#B8844A) and crimson painted_metal (#B82828) inclined bowling lane with low side bumper rails, curved jump-ramp lip at the far end, tall netted target headbox housing 5 concentric circular scoring rings (facets(12)) with recessed ball holes, right-side ball return gutter with 5 oak balls, and an illuminated yellow-and-red light (#FFD43B) score marquee hood rising to z=2060."
+  },
+  {
+    "id": "bank_teller_counter_3m",
+    "category": "civic_services_office",
+    "placement_class": "c12",
+    "room_roles": [
+      "bank"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      960,
+      2150
+    ],
+    "joints": [
+      "teller_drawer_l",
+      "teller_drawer_r"
+    ],
+    "tri_budget": 2380,
+    "tier": "hero-gemini",
+    "prompt": "C12 3 m armored bank teller counter bay seated at z=0 (3000x960x2150 mm): stately walnut (#52331E) panelled front counter with brass (#D4A446) recessed toe-kick, thick cream marble (#E8E2D6) customer writing ledge at z=1040..1100, tall clear bullet-resistant glass (#DDF0F4, opacity=0.28) bandit barrier screen rising to z=2150 framed by 3 solid brass mullions with twin brushed_steel recessed cash deal trays and circular brass speak-through voice grilles; open clerk workspace behind fitted with two real sliding steel cash drawers via s3d.joint('teller_drawer_l', ..., kind='prismatic', axis='Y', range=(0, 380)) and s3d.joint('teller_drawer_r', ..., kind='prismatic', axis='Y', range=(0, 380))."
+  },
+  {
+    "id": "bank_vault_door_3m",
+    "category": "civic_services_office",
+    "placement_class": "c12",
+    "room_roles": [
+      "bank"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      560,
+      3000
+    ],
+    "joints": [
+      "vault_door_hinge",
+      "vault_wheel_spin"
+    ],
+    "tri_budget": 3180,
+    "tier": "hero-gemini",
+    "prompt": "C12 3 m heavy bank vault blast-door wall module seated at z=0 (3000x560x3000 mm): thick reinforced concrete (#8C9094) and brushed_steel (#AEB6BE) armored surround wall with a deeply cut walk-through circular-arch vault doorway (1160x560x2120 mm), massive 240 mm-thick brushed_steel (#C4CCD4) armored vault door slab ringed by 10 protruding solid chrome (#E0E6EC) cylindrical locking bolts (d=56 mm, facets(10)) and twin combination dial bezels, mounted on an oversized twin-knuckle steel crane hinge assembly via s3d.joint('vault_door_hinge', ..., kind='revolute', axis='-Z', range=(0, 115)), plus a central 3-spoke brass-and-chrome locking capstan wheel rotating via s3d.joint('vault_wheel_spin', ..., kind='revolute', axis='Y', range=(-360, 360))."
+  },
+  {
+    "id": "clinic_exam_table",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      740,
+      1520,
+      880
+    ],
+    "joints": [
+      "step_slide",
+      "exam_drawer_1",
+      "exam_drawer_2",
+      "exam_drawer_3"
+    ],
+    "tri_budget": 2120,
+    "tier": "hero-gemini",
+    "prompt": "Medical clinic examination table seated at z=0 (740x1520x880 mm): putty-white painted_metal (#E8EAE4) heavy pedestal base hollowed for a sliding front patient footstep with dark rubber tread on s3d.joint('step_slide', ..., kind='prismatic', axis='-Y', range=(0, 280)) plus 3 side-mounted supply drawers with chrome pulls via s3d.joint('exam_drawer_1', ..., kind='prismatic', axis='X', range=(0, 340)), s3d.joint('exam_drawer_2', ..., kind='prismatic', axis='X', range=(0, 340)), and s3d.joint('exam_drawer_3', ..., kind='prismatic', axis='X', range=(0, 340)); topped by a thick teal leather (#2F8A8C) upholstered exam bed with an elevated inclined backrest and crisp white paper-roll holder."
+  },
+  {
+    "id": "laundry_coin_washer",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "laundromat",
+      "utility_room"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      720,
+      820,
+      1120
+    ],
+    "joints": [
+      "washer_porthole_door"
+    ],
+    "tri_budget": 1920,
+    "tier": "hero-gemini",
+    "prompt": "Commercial front-load coin-operated laundromat washing machine seated at z=0 (720x820x1120 mm): brushed_steel (#C4CCD2) and cobalt painted_metal (#2E5A88) heavy bolted chassis with top angled coin-slide meter box, soap-dispenser funnel lid, dark rubber (#1E2024) circular door boot, deeply cut circular perforated brushed_steel wash drum cavity (d=500, depth=460 mm, facets(16)), and a real thick chrome (#D8E0E6) porthole bezel with domed clear glass (#DFF0F4, opacity=0.35) window and latch handle hinged via s3d.joint('washer_porthole_door', ..., kind='revolute', axis='-Z', range=(0, 125))."
+  },
+  {
+    "id": "laundry_stacked_dryer",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "laundromat",
+      "utility_room"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      800,
+      960,
+      1980
+    ],
+    "joints": [
+      "dryer_door_top",
+      "dryer_door_bot"
+    ],
+    "tri_budget": 2480,
+    "tier": "hero-gemini",
+    "prompt": "Commercial twin-deck stacked coin-op laundromat tumble dryer seated at z=0 (800x960x1980 mm): white painted_metal (#EBEFE8) and brushed_steel (#C2C8CE) tall cabinet with center horizontal coin-box and glowing green light (#3EE876) timer display strip at z=940..1080, lower lint-trap grille vent, TWO deeply hollowed circular stainless tumble drums (d=580 mm, facets(16)) at z=460 and z=1460, each closed by a real hinged circular chrome-and-glass porthole door via s3d.joint('dryer_door_top', ..., kind='revolute', axis='-Z', range=(0, 125)) and s3d.joint('dryer_door_bot', ..., kind='revolute', axis='-Z', range=(0, 125))."
+  },
+  {
+    "id": "office_cubicle_bay_3m",
+    "category": "civic_services_office",
+    "placement_class": "c12",
+    "room_roles": [
+      "office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      3000,
+      1600,
+      1560
+    ],
+    "joints": [
+      "overhead_bin_flap",
+      "pedestal_drawer"
+    ],
+    "tri_budget": 2020,
+    "tier": "hero-gemini",
+    "prompt": "C12 3 m L-shaped office cubicle workstation bay seated at z=0 (3000x1600x1560 mm): 3-sided modular cool-grey fabric (#8A929A) acoustic partition walls framed in aluminium (#6E767E) trim, wrap-around birch (#DAC29A) corner desktop at z=720..760 with dark cable-pass grommets, under-desk grey steel file pedestal with a real sliding drawer via s3d.joint('pedestal_drawer', ..., kind='prismatic', axis='-Y', range=(0, 340)), and a wall-hung overhead steel binder hutch closed by an upward-flipping steel door via s3d.joint('overhead_bin_flap', ..., kind='revolute', axis='X', range=(0, 95))."
+  },
+  {
+    "id": "office_photocopier_mfp",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bank",
+      "post_office",
+      "clinic"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      880,
+      680,
+      1140
+    ],
+    "joints": [
+      "scanner_lid_hinge",
+      "paper_tray_1",
+      "paper_tray_2"
+    ],
+    "tri_budget": 2120,
+    "tier": "hero-gemini",
+    "prompt": "Floor-standing enterprise multifunction office photocopier seated at z=0 (880x680x1140 mm): two-tone cool-grey and charcoal plastic (#DCE0E2, #32363C) castered copier body with projecting left-side collator finisher tray, angled touch-screen control bezel with glowing cyan light (#48C6F0) menu screen and green start button, TWO hollowed front paper-cassette bays fitted with real sliding trays holding white paper reams via s3d.joint('paper_tray_1', ..., kind='prismatic', axis='-Y', range=(0, 340)) and s3d.joint('paper_tray_2', ..., kind='prismatic', axis='-Y', range=(0, 340)), plus a glass scanner platen at z=960 covered by a heavy hinged automatic document-feeder lid via s3d.joint('scanner_lid_hinge', ..., kind='revolute', axis='X', range=(0, 75))."
+  },
+  {
+    "id": "office_server_rack_42u",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "server_room",
+      "office",
+      "utility_room",
+      "bank"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      640,
+      1020,
+      2060
+    ],
+    "joints": [
+      "rack_mesh_door"
+    ],
+    "tri_budget": 2380,
+    "tier": "hero-gemini",
+    "prompt": "42U enterprise data-center server rack cabinet seated at z=0 (640x1020x2060 mm): matte-black painted_metal (#1D2024) steel enclosure on leveling feet with roof cable-entry cutouts and side ventilation louvers, deeply hollowed rack interior populated from z=160 to z=1900 with 8 stacked 2U/4U dark steel server blades, patch panels, and UPS battery units sporting tiny glowing green and cyan light (#2EF078, #38C6FF) status LED bars, closed in front by a real hinged perforated-bar & smoked-glass steel door with vertical lock handle via s3d.joint('rack_mesh_door', ..., kind='revolute', axis='-Z', range=(0, 120))."
+  },
+  {
+    "id": "post_po_box_bank",
+    "category": "civic_services_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "post_office",
+      "lobby",
+      "office"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      1200,
+      420,
+      1620
+    ],
+    "joints": [
+      "po_door_a",
+      "po_door_b"
+    ],
+    "tri_budget": 1760,
+    "tier": "hero-gemini",
+    "prompt": "Post office brass-and-aluminium P.O. Box wall bank seated at z=0 (1200x420x1620 mm): dark oak (#5C3C24) moulded surround frame (z=0..1620) with recessed lower kick panel, housing a 4x5 grid of brushed brass (#D4A446) postal lockbox faces featuring tiny glass peek windows and circular combination dial knobs, with TWO full-depth hollowed hero P.O. boxes holding envelope stacks closed by real hinged brass doors via s3d.joint('po_door_a', ..., kind='revolute', axis='-Z', range=(0, 115)) and s3d.joint('po_door_b', ..., kind='revolute', axis='-Z', range=(0, 115))."
+  }
+]

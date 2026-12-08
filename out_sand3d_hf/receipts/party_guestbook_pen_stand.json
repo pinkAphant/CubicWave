@@ -1,0 +1,25 @@
+{
+  "id": "party_guestbook_pen_stand",
+  "prompt": "Metric 320x240x85 mm open linen party guestbook with gold feather pen seated at z=0: lay-flat `velvet` (#faf7f2) bound guestbook with `fabric` (#f5f2eb) lined pages beside a `brass` (#d4a843) weighted pen holder and quill pen. Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0.",
+  "tier": "7b-auto",
+  "check": {
+    "world_dims_sorted_mm": [
+      85.0,
+      240.0,
+      320.0
+    ],
+    "world_xyz_mm": [
+      320.0,
+      85.0,
+      240.0
+    ],
+    "tris": 136,
+    "nodes": 7,
+    "joints": [],
+    "physics_joints": 0,
+    "preview_png": "D:\\CubicWave\\out_sand3d_hf\\party_guestbook_pen_stand.png",
+    "problems": [],
+    "validator": "VALID (0 errors, 0 warnings)",
+    "ok": true
+  }
+}

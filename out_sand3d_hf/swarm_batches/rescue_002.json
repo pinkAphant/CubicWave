@@ -1,0 +1,163 @@
+[
+  {
+    "id": "plush_bear_polar_sleepy",
+    "category": "plushies_decor_holiday",
+    "placement_class": "metric",
+    "room_roles": [
+      "bedroom",
+      "living"
+    ],
+    "mount_surface": "bed",
+    "dims_mm": [
+      210,
+      360,
+      160
+    ],
+    "joints": [],
+    "tri_budget": 620,
+    "tier": "7b-auto",
+    "prompt": "Sprawled belly-down sleepy polar bear plushie resting flat at z=0 (210 x 360 x 160 mm, 12-gon facets): elongated snow-white velvet (#F3F5F7) loaf torso, four stubby paws splayed flat forward and back, resting chin-down oval head with tiny round top ears, dark charcoal plastic (#22252A) snout button nose, and pale-ice fabric (#9BC4E2) knit neck scarf."
+  },
+  {
+    "id": "desk_book_row_angled_shelf",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom",
+      "office"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      380,
+      180,
+      264
+    ],
+    "joints": [],
+    "tri_budget": 600,
+    "tier": "7b-auto",
+    "prompt": "Lived-in bookcase shelf-filler book row (380 x 180 x 264 mm): 6 varied hardcover books standing vertically on the left flush at z=0, plus 2 chunky hardcover volumes leaning diagonally at 22 deg and 34 deg against the rightmost upright book with bottom corners resting firmly at z=0; rich jewel-tone fabric spines and cream page blocks."
+  },
+  {
+    "id": "desk_globe_mini",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      210,
+      210,
+      310
+    ],
+    "joints": [
+      "globe_spin"
+    ],
+    "tri_budget": 440,
+    "tier": "7b-auto",
+    "prompt": "Classic desktop terrestrial globe (210 x 210 x 310 mm): turned circular walnut (#633F24) pedestal base at z=0, curved brass (#D6A84C) C-shaped meridian cradle arc tilted 23 deg, and a faceted 16-gon ocean-blue plastic (#3A78A8) globe sphere accented with raised olive leaf (#6F9954) continent patches spinning on revolute joint `globe_spin` (axis='Z', range=(0, 360))."
+  },
+  {
+    "id": "desk_pen_cup_filled",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom",
+      "studio"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      104,
+      104,
+      196
+    ],
+    "joints": [],
+    "tri_budget": 380,
+    "tier": "7b-auto",
+    "prompt": "Hexagonal glazed ceramic (#3B6B8C slate blue) desk pen cup (92 mm dia x 114 mm, hollowed >=10 mm wall) stuffed with chunky >=10 mm dia stationery resting on the cup floor and leaning against the rim: 2 yellow plastic (#F0C234) pencils with pink rubber erasers, 2 bold red and black markers, and a flat 180 mm brushed_steel (#C8CDD3) desk ruler."
+  },
+  {
+    "id": "desk_tape_dispenser",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "office",
+      "bedroom"
+    ],
+    "mount_surface": "desk",
+    "dims_mm": [
+      68,
+      164,
+      84
+    ],
+    "joints": [],
+    "tri_budget": 260,
+    "tier": "7b-auto",
+    "prompt": "Weighted desktop scotch-tape dispenser (68 x 164 x 84 mm): sloped black glossy_plastic (#22252A) curved saddle body with side cutout bay holding a removable-look plastic hub wheel and translucent amber glass/plastic (#E6C87A) cylindrical tape roll, ending at a brushed_steel (#CFD4DA) serrated tear bridge at the front nose."
+  },
+  {
+    "id": "game_cartridge_stack",
+    "category": "tech_gaming_office",
+    "placement_class": "metric",
+    "room_roles": [
+      "living",
+      "bedroom"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      134,
+      118,
+      84
+    ],
+    "joints": [],
+    "tri_budget": 200,
+    "tier": "7b-auto",
+    "prompt": "Stack of 4 chunky retro game cartridges (each 132 x 114 x 20 mm with stepped lower edge connector notch and top grip ridges) stacked neatly at z=0..84 mm: three matte grey plastic (#B9BCB7) shells and one prized metallic brass (#D8AC42) gold-edition cartridge on top."
+  },
+  {
+    "id": "garage_tool_cart_2drawer",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "floor",
+    "dims_mm": [
+      780,
+      460,
+      960
+    ],
+    "joints": [
+      "cart_top_lid",
+      "cart_drawer_1",
+      "cart_drawer_2"
+    ],
+    "tri_budget": 1460,
+    "tier": "7b-auto",
+    "prompt": "Compact matte-black mechanic rolling service tool cart seated at z=0 (780x460x960 mm): charcoal painted_metal (#262A30) 4-post angle frame on 4 casters with lower deep open parts shelf (z=140..220), side chrome push bar and spray-can caddy, upper hollowed drawer chest with 2 real sliding drawers via s3d.joint('cart_drawer_1', ..., kind='prismatic', axis='-Y', range=(0, 320)) and s3d.joint('cart_drawer_2', ..., kind='prismatic', axis='-Y', range=(0, 320)), plus a top tool tray covered by a flip-up lid hinged via s3d.joint('cart_top_lid', ..., kind='revolute', axis='X', range=(0, 95))."
+  },
+  {
+    "id": "garage_wheel_rim_steel",
+    "category": "auto_garage",
+    "placement_class": "metric",
+    "room_roles": [
+      "garage",
+      "workshop"
+    ],
+    "mount_surface": "shelf",
+    "dims_mm": [
+      420,
+      180,
+      420
+    ],
+    "joints": [],
+    "tri_budget": 660,
+    "tier": "7b-auto",
+    "prompt": "Lootable stamped grey-steel utilitarian spare wheel rim seated at z=0 (420x180x420 mm, dynamic loot prop ~9.5 kg): heavy dark-grey painted_metal (#565C64) stepped outer rim barrel (d=420, depth=180 mm, facets(14)) with dished central face pierced by 8 circular ventilation holes via s3d.hole() around a 5-bolt center hub ring."
+  }
+]
