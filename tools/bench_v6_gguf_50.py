@@ -22,7 +22,9 @@ from __future__ import annotations
 import argparse
 import json
 import statistics
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.request
 from pathlib import Path
@@ -31,7 +33,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_BATCH = Path(
     r"C:\Users\pifre\.gemini\antigravity\brain\622817e1-d848-4a6f-b313-0c2def6fcddd\scratch\supervised_50_batch.json"
 )
-DEFAULT_TOKENIZER = Path(r"D:\AI\merged\sand3d-v6-qwen4-sft-only")
+# Tokenizer files are identical across base and merged dirs (the merger copies them verbatim).
+DEFAULT_TOKENIZER = Path(r"D:\AI\models\Qwen4-35B-A3B")
 OUT_DIR = ROOT / "renders" / "bench_v6"
 
 
@@ -41,6 +44,35 @@ def _post(url: str, payload: dict, timeout: float) -> dict:
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read())
+
+
+def score_with_breakdown(trainer_mod, grpo_mod, code: str, ex: dict) -> dict:
+    """Same path as make_rlvr_reward_fn (bpy subprocess + score_metrics_bundle), but keeps the per-term
+    breakdown, reasons and raw problems instead of only the scalar reward."""
+    py = str(ROOT / ".venv-sand3d" / "Scripts" / "python.exe")
+    metrics: dict = {"exec_ok": False, "problems": ["timeout"]}
+    with tempfile.TemporaryDirectory() as td:
+        ip, op = Path(td) / "in.json", Path(td) / "out.json"
+        ip.write_text(json.dumps([{"code": code, "dims_mm": ex["dims_mm"], "joints": ex["joints"]}]), encoding="utf-8")
+        try:
+            p = subprocess.run([py, "-c", trainer_mod._BPY_REWARD_SUBPROCESS, str(ROOT / "tools"), str(ip), str(op)],
+                               capture_output=True, text=True, timeout=25.0)
+            if p.returncode == 0 and op.is_file():
+                metrics = json.loads(op.read_text(encoding="utf-8"))[0]
+            else:
+                metrics = {"exec_ok": False, "problems": [(p.stderr or p.stdout or "").strip()[-400:]]}
+        except subprocess.TimeoutExpired:
+            pass
+    spec = {"prompt": ex["raw_prompt_text"], "dims_mm": ex["dims_mm"], "joints": ex["joints"],
+            "tri_budget": ex["tri_budget"], "ref_part_count": ex["ref_part_count"],
+            "ref_tris": ex["ref_tris"], "ref_fill_ratio": ex["ref_fill_ratio"]}
+    scored = grpo_mod.score_metrics_bundle(metrics, spec, code)
+    return {
+        "reward": float(scored["reward"]),
+        "breakdown": scored.get("breakdown"),
+        "reasons": scored.get("reasons"),
+        "metrics": {k: v for k, v in metrics.items() if k != "traceback"},
+    }
 
 
 def run_bench(args: argparse.Namespace) -> None:
@@ -53,11 +85,7 @@ def run_bench(args: argparse.Namespace) -> None:
         items = items[: args.limit]
     # Same loader as training (hf_train_sand3d_v6_rlvr.py L646): Qwen's own Qwen4ChatEncoder from the base repo.
     tok = AutoTokenizer.from_pretrained(str(args.tokenizer), trust_remote_code=True)
-    reward_fn = trainer_mod.make_rlvr_reward_fn(
-        bundle_dir=ROOT / "tools",
-        grpo_mod=__import__("grpo_reward_v6"),
-        python_exe=str(ROOT / ".venv-sand3d" / "Scripts" / "python.exe"),
-    )
+    grpo_mod = __import__("grpo_reward_v6")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out_path = OUT_DIR / f"{args.label}.jsonl"
@@ -90,22 +118,17 @@ def run_bench(args: argparse.Namespace) -> None:
             n_tok = int(resp.get("tokens_predicted", 0))
             truncated = bool(resp.get("truncated")) or resp.get("stop_type") == "limit"
 
-            reward = reward_fn(
-                [text],
-                dims_mm=[ex["dims_mm"]],
-                joints=[ex["joints"]],
-                tri_budget=[ex["tri_budget"]],
-                ref_part_count=[ex["ref_part_count"]],
-                ref_tris=[ex["ref_tris"]],
-                ref_fill_ratio=[ex["ref_fill_ratio"]],
-                raw_prompt_text=[ex["raw_prompt_text"]],
-            )[0]
+            sc = score_with_breakdown(trainer_mod, grpo_mod, trainer_mod.extract_python_code(text), ex)
+            reward = sc["reward"]
 
             row = {
                 "id": r["id"],
                 "bucket": r.get("bucket"),
                 "category": r.get("category"),
                 "reward": reward,
+                "breakdown": sc["breakdown"],
+                "reasons": sc["reasons"],
+                "metrics": sc["metrics"],
                 "tokens": n_tok,
                 "hit_limit": truncated,
                 "gen_s": round(gen_s, 2),
