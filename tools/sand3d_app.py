@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Local Gradio app: prompt -> local sand3d v6 model (llama-server) -> build GLB -> reward score -> 3D preview.
-Includes a Gallery tab to browse/preview/vote on generated & wishlist-accepted assets, and a Batch tab for live progress.
+Includes Gallery (browse/preview/vote) and Batch (start/stop wishlist run, live status, queue new items).
 
   uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece \
      --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools/sand3d_app.py
@@ -8,9 +8,11 @@ Includes a Gallery tab to browse/preview/vote on generated & wishlist-accepted a
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import time
+import urllib.request
 import uuid
 from pathlib import Path
 
@@ -26,11 +28,14 @@ SERVER = "http://127.0.0.1:8080"
 GALLERY = ROOT / "renders" / "app_gallery"
 WISHLIST_ACC = ROOT / "renders" / "wishlist_run" / "accepted"
 WISHLIST_RES = ROOT / "renders" / "wishlist_run" / "results.jsonl"
+WISHLIST_QUEUE = ROOT / "docs" / "metropolis-work-orders" / "mega_wishlist_queue.jsonl"
 WISHLIST_LOG = Path(r"D:\AI\wishlist_run.log")
 GALLERY.mkdir(parents=True, exist_ok=True)
 PY = str(ROOT / ".venv-sand3d" / "Scripts" / "python.exe")
 grpo_mod = __import__("grpo_reward_v6")
 tok = AutoTokenizer.from_pretrained(str(bench.DEFAULT_TOKENIZER), trust_remote_code=True)
+
+_batch_proc: subprocess.Popen | None = None
 
 BUILD = """
 import importlib.util, sys
@@ -71,6 +76,17 @@ def generate(prompt: str, w: float, d: float, h: float, tri_budget: int, tempera
     return glb, code, status + "\n" + json.dumps(sc["breakdown"]), pid
 
 
+def queue_to_wishlist(prompt: str, w: float, d: float, h: float, tri_budget: int, item_id: str):
+    pid = (item_id or "").strip() or ("custom_" + uuid.uuid4().hex[:8])
+    dims = sorted([int(w), int(d), int(h)]) if all((w, d, h)) else [1000, 1000, 1000]
+    row = {"id": pid, "category": "custom", "placement_class": "metric", "room_roles": [],
+           "mount_surface": "floor", "dims_mm": dims, "joints": [], "tri_budget": int(tri_budget) or 1200,
+           "tier": "custom", "prompt": prompt}
+    with WISHLIST_QUEUE.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(row) + "\n")
+    return f"Added `{pid}` to {WISHLIST_QUEUE.name}"
+
+
 def vote(pid: str, v: str):
     if pid:
         with (GALLERY / "votes.jsonl").open("a", encoding="utf-8") as f:
@@ -99,6 +115,35 @@ def load_item(source: str, item_id: str):
     return (str(glb_path) if glb_path.is_file() else None), code, f"Loaded {item_id}", item_id
 
 
+def _server_ok() -> str:
+    try:
+        with urllib.request.urlopen(f"{SERVER}/health", timeout=2) as r:
+            return r.read().decode("utf-8", errors="replace").strip()
+    except Exception as e:
+        return f"DOWN ({e})"
+
+
+def start_batch():
+    global _batch_proc
+    if _batch_proc is not None and _batch_proc.poll() is None:
+        return f"Already running (PID {_batch_proc.pid})"
+    logf = WISHLIST_LOG.open("a", encoding="utf-8")
+    _batch_proc = subprocess.Popen(
+        [sys.executable, "-u", str(ROOT / "tools" / "run_wishlist.py")],
+        cwd=str(ROOT), stdout=logf, stderr=subprocess.STDOUT,
+        env=os.environ.copy(),
+    )
+    return f"Started run_wishlist.py (PID {_batch_proc.pid})"
+
+
+def stop_batch():
+    global _batch_proc
+    if _batch_proc is not None and _batch_proc.poll() is None:
+        _batch_proc.terminate()
+        return f"Terminated PID {_batch_proc.pid}"
+    return "No app-managed batch process running (if started externally, stop it in its terminal)"
+
+
 def batch_status():
     lines = WISHLIST_RES.read_text(encoding="utf-8").splitlines() if WISHLIST_RES.is_file() else []
     rows = [json.loads(l) for l in lines if l.strip()]
@@ -106,13 +151,15 @@ def batch_status():
     kept = sum(1 for r in rows if r.get("reward", 0) >= 0.85)
     zeros = sum(1 for r in rows if r.get("reward", 0) == 0)
     mean = sum(r.get("reward", 0) for r in rows) / n if n else 0.0
-    summary = f"done={n}/3453  accepted(>=0.85)={kept} ({(100*kept/n if n else 0):.1f}%)  zeros={zeros}  mean={mean:.3f}"
+    srv = _server_ok()
+    proc_s = f"app-PID={_batch_proc.pid}" if (_batch_proc and _batch_proc.poll() is None) else "external/idle"
+    summary = f"server={srv} | batch={proc_s} | done={n}  accepted(>=0.85)={kept} ({(100*kept/n if n else 0):.1f}%)  zeros={zeros}  mean={mean:.3f}"
     tail = "\n".join(WISHLIST_LOG.read_text(encoding="utf-8", errors="replace").splitlines()[-15:]) if WISHLIST_LOG.is_file() else "(no log)"
     return summary, tail
 
 
 with gr.Blocks(title="sand3d local") as demo:
-    gr.Markdown("# sand3d v6 — local\nDescribe a game prop, browse generated assets, or check the wishlist batch.")
+    gr.Markdown("# sand3d v6 — local\nGenerate 3D props, browse/vote on assets, queue new wishlist items, and start/stop the batch.")
     with gr.Tabs():
         with gr.Tab("Generate"):
             prompt = gr.Textbox(label="Prompt", lines=3, value="Metric 800x800x1800 mm weathered oak grandfather clock seated at z=0: `oak` case, `brass` pendulum, `glass` face.")
@@ -120,15 +167,19 @@ with gr.Blocks(title="sand3d local") as demo:
                 w, d, h = (gr.Number(label=n, value=v) for n, v in (("W mm", 800), ("D mm", 800), ("H mm", 1800)))
                 tri = gr.Number(label="Tri budget", value=1200)
                 temp = gr.Slider(0, 1, value=0.2, label="Temperature")
-            go = gr.Button("Generate", variant="primary")
+            with gr.Row():
+                go = gr.Button("Generate", variant="primary")
+                q_id = gr.Textbox(label="Optional Wishlist ID", placeholder="custom_clock_01", scale=1)
+                q_btn = gr.Button("Add to Wishlist Queue")
             model = gr.Model3D(label="Preview", clear_color=(0.1, 0.1, 0.1, 1))
-            status = gr.Textbox(label="Score", lines=3)
+            status = gr.Textbox(label="Score / Queue", lines=3)
             code = gr.Code(language="python", label="sand3d program")
             pid = gr.State("")
             with gr.Row():
                 up, down = gr.Button("👍"), gr.Button("👎")
             msg = gr.Markdown()
             go.click(generate, [prompt, w, d, h, tri, temp], [model, code, status, pid])
+            q_btn.click(queue_to_wishlist, [prompt, w, d, h, tri, q_id], status)
             up.click(lambda p: vote(p, "up"), pid, msg)
             down.click(lambda p: vote(p, "down"), pid, msg)
 
@@ -153,9 +204,14 @@ with gr.Blocks(title="sand3d local") as demo:
             g_down.click(lambda p: vote(p, "down"), g_pid, g_msg)
 
         with gr.Tab("Batch"):
-            b_btn = gr.Button("Refresh batch status", variant="primary")
+            with gr.Row():
+                b_start = gr.Button("Start Batch", variant="primary")
+                b_stop = gr.Button("Stop Batch", variant="stop")
+                b_btn = gr.Button("Refresh Status")
             b_sum = gr.Textbox(label="Summary", lines=1)
             b_log = gr.Textbox(label="D:\\AI\\wishlist_run.log (tail)", lines=15)
+            b_start.click(start_batch, None, b_sum)
+            b_stop.click(stop_batch, None, b_sum)
             b_btn.click(batch_status, None, [b_sum, b_log])
 
 if __name__ == "__main__":
