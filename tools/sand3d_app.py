@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Local Gradio app: prompt -> local sand3d v6 model (llama-server) -> build GLB -> reward score -> 3D preview.
-Includes Gallery (browse/preview/vote) and Batch (start/stop wishlist run, live status, queue new items).
+Includes a visual Gallery (gr.Gallery of rendered PNGs -> click to load 3D GLB + code + vote) and Batch controls.
 
   uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece \
      --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools/sand3d_app.py
@@ -27,10 +27,12 @@ from transformers import AutoTokenizer  # noqa: E402
 SERVER = "http://127.0.0.1:8080"
 GALLERY = ROOT / "renders" / "app_gallery"
 WISHLIST_ACC = ROOT / "renders" / "wishlist_run" / "accepted"
+WISHLIST_PREV = ROOT / "renders" / "wishlist_run" / "previews"
 WISHLIST_RES = ROOT / "renders" / "wishlist_run" / "results.jsonl"
 WISHLIST_QUEUE = ROOT / "docs" / "metropolis-work-orders" / "mega_wishlist_queue.jsonl"
 WISHLIST_LOG = Path(r"D:\AI\wishlist_run.log")
 GALLERY.mkdir(parents=True, exist_ok=True)
+WISHLIST_PREV.mkdir(parents=True, exist_ok=True)
 PY = str(ROOT / ".venv-sand3d" / "Scripts" / "python.exe")
 grpo_mod = __import__("grpo_reward_v6")
 tok = AutoTokenizer.from_pretrained(str(bench.DEFAULT_TOKENIZER), trust_remote_code=True)
@@ -94,18 +96,31 @@ def vote(pid: str, v: str):
     return f"saved {v} for {pid}"
 
 
-def list_items(source: str):
-    if source == "app_gallery":
-        ids = sorted((p.stem for p in GALLERY.glob("*.py")), reverse=True)
-    else:
-        ids = sorted((p.stem for p in WISHLIST_ACC.glob("*.py")), reverse=True) if WISHLIST_ACC.is_dir() else []
-    return gr.Dropdown(choices=ids, value=ids[0] if ids else None)
+def get_gallery_items():
+    imgs = sorted((p for p in WISHLIST_PREV.glob("*.png") if p.name != "contact_sheet.png"),
+                  key=lambda p: p.stat().st_mtime, reverse=True)
+    return [(str(p), p.stem) for p in imgs]
 
 
-def load_item(source: str, item_id: str):
-    if not item_id:
-        return None, "", "No item selected", ""
-    py_path = (GALLERY if source == "app_gallery" else WISHLIST_ACC) / f"{item_id}.py"
+def render_more_thumbs():
+    rendered = {p.stem for p in WISHLIST_PREV.glob("*.png")}
+    todo = [p for p in sorted(WISHLIST_ACC.glob("*.py")) if p.stem not in rendered][:24] if WISHLIST_ACC.is_dir() else []
+    if todo:
+        n_total = len(rendered) + len(todo)
+        subprocess.run([PY, str(ROOT / "tools" / "render_wishlist_sheet.py"), str(n_total)],
+                       cwd=str(ROOT), capture_output=True, text=True, timeout=180)
+    items = get_gallery_items()
+    return items, f"Gallery: {len(items)} thumbnails"
+
+
+def on_gallery_select(evt: gr.SelectData):
+    items = get_gallery_items()
+    if evt.index >= len(items):
+        return None, "", "Invalid selection", ""
+    item_id = items[evt.index][1]
+    py_path = WISHLIST_ACC / f"{item_id}.py"
+    if not py_path.is_file():
+        py_path = GALLERY / f"{item_id}.py"
     glb_path = GALLERY / f"{item_id}.glb"
     code = py_path.read_text(encoding="utf-8") if py_path.is_file() else ""
     if not glb_path.is_file() and py_path.is_file():
@@ -159,7 +174,7 @@ def batch_status():
 
 
 with gr.Blocks(title="sand3d local") as demo:
-    gr.Markdown("# sand3d v6 — local\nGenerate 3D props, browse/vote on assets, queue new wishlist items, and start/stop the batch.")
+    gr.Markdown("# sand3d v6 — local\nGenerate 3D props, browse visual thumbnails, queue new wishlist items, and start/stop the batch.")
     with gr.Tabs():
         with gr.Tab("Generate"):
             prompt = gr.Textbox(label="Prompt", lines=3, value="Metric 800x800x1800 mm weathered oak grandfather clock seated at z=0: `oak` case, `brass` pendulum, `glass` face.")
@@ -185,21 +200,19 @@ with gr.Blocks(title="sand3d local") as demo:
 
         with gr.Tab("Gallery"):
             with gr.Row():
-                src = gr.Radio(["wishlist_accepted", "app_gallery"], value="wishlist_accepted", label="Source")
-                refresh_btn = gr.Button("Refresh list")
-            init_ids = sorted((p.stem for p in WISHLIST_ACC.glob("*.py")), reverse=True) if WISHLIST_ACC.is_dir() else []
-            item_dd = gr.Dropdown(choices=init_ids, value=init_ids[0] if init_ids else None, label="Item")
-            load_btn = gr.Button("Load / Build 3D", variant="primary")
-            g_model = gr.Model3D(label="Preview", clear_color=(0.1, 0.1, 0.1, 1))
-            g_status = gr.Textbox(label="Status", lines=2)
+                refresh_btn = gr.Button("Refresh Thumbnails")
+                render_btn = gr.Button("Render 24 More Thumbnails", variant="primary")
+            g_gal = gr.Gallery(value=get_gallery_items(), label="Click any thumbnail to load 3D", columns=6, height=480, object_fit="contain")
+            g_status = gr.Textbox(label="Status", lines=1)
+            g_model = gr.Model3D(label="3D Preview", clear_color=(0.1, 0.1, 0.1, 1))
             g_code = gr.Code(language="python", label="sand3d program")
             g_pid = gr.State("")
             with gr.Row():
                 g_up, g_down = gr.Button("👍"), gr.Button("👎")
             g_msg = gr.Markdown()
-            src.change(list_items, src, item_dd)
-            refresh_btn.click(list_items, src, item_dd)
-            load_btn.click(load_item, [src, item_dd], [g_model, g_code, g_status, g_pid])
+            refresh_btn.click(lambda: (get_gallery_items(), f"Gallery: {len(get_gallery_items())} thumbnails"), None, [g_gal, g_status])
+            render_btn.click(render_more_thumbs, None, [g_gal, g_status])
+            g_gal.select(on_gallery_select, None, [g_model, g_code, g_status, g_pid])
             g_up.click(lambda p: vote(p, "up"), g_pid, g_msg)
             g_down.click(lambda p: vote(p, "down"), g_pid, g_msg)
 
