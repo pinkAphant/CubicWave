@@ -53,7 +53,7 @@ def score_with_breakdown(trainer_mod, grpo_mod, code: str, ex: dict) -> dict:
     metrics: dict = {"exec_ok": False, "problems": ["timeout"]}
     with tempfile.TemporaryDirectory() as td:
         ip, op = Path(td) / "in.json", Path(td) / "out.json"
-        ip.write_text(json.dumps([{"code": code, "dims_mm": ex["dims_mm"], "joints": ex["joints"]}]), encoding="utf-8")
+        ip.write_text(json.dumps([{"code": code, "dims_mm": ex["dims_mm"], "joints": ex["joints"], "prompt": ex["raw_prompt_text"]}]), encoding="utf-8")
         try:
             p = subprocess.run([py, "-c", trainer_mod._BPY_REWARD_SUBPROCESS, str(ROOT / "tools"), str(ip), str(op)],
                                capture_output=True, text=True, timeout=25.0)

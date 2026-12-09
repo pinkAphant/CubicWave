@@ -147,6 +147,200 @@ try:
 except Exception:
     HAS_KHR = False
 
+
+# --- Stage-3 geometry gates (ported from tools/kolmogorov_mini3d.py): wafer, z-fight, per-vertex-island
+# --- connectivity with BVH contact + joint links + floor rule. Emits the exact tokens grpo_reward_v6.py
+# --- line 254 looks for ("wafer", "zfight", "disconnected"), which this subprocess never emitted before.
+import re as _re
+import mathutils as _mu
+from mathutils.bvhtree import BVHTree as _BVH
+from collections import deque as _deque
+
+_SET_TOKENS = {"pair", "pairs", "duo", "trio", "set", "sets", "cones", "pins", "beanbags", "stepping", "bales"}
+_WAFER_EXEMPT = ("paper", "glass", "pane", "blade", "keyhole", "label", "decal", "screen", "mirror", "slat", "louver")
+
+
+def _geom_problems(obj, mech, prompt_text):
+    out = []
+    tol = 0.65
+    wafers = []
+    coplanar = []
+    isl_lbl, isl_lo, isl_hi, isl_bvh, isl_obj = [], [], [], [], []
+    for o in [o for o in bpy.data.objects if o.type == "MESH"]:
+        dims_b = [round(d, 2) for d in o.dimensions]
+        if min(dims_b) < 8.0 and not any(k in o.name.lower() for k in _WAFER_EXEMPT):
+            wafers.append(f"{o.name}({min(dims_b)}mm)")
+        bm = bmesh.new()
+        bm.from_mesh(o.data)
+        bm.transform(o.matrix_world)
+        bm.normal_update()
+        for f in bm.faces:
+            if f.calc_area() < 25.0 or f.normal.length < 1e-6:
+                continue
+            n = f.normal
+            nq = (round(n.x, 2), round(n.y, 2), round(n.z, 2))
+            d_pl = round(n.dot(f.calc_center_median()), 1)
+            dom = max(range(3), key=lambda k: abs(n[k]))
+            au, av = ((1, 2) if dom == 0 else ((0, 2) if dom == 1 else (0, 1)))
+            us = [fv.co[au] for fv in f.verts]
+            vs = [fv.co[av] for fv in f.verts]
+            coplanar.append((o.name, nq, d_pl, au, av, min(us), max(us), min(vs), max(vs)))
+        bmesh.ops.triangulate(bm, faces=bm.faces[:])
+        bm.normal_update()
+        bm.verts.ensure_lookup_table()
+        seen = set()
+        k_isl = 0
+        for v in bm.verts:
+            if v.index in seen:
+                continue
+            comp = []
+            q = _deque([v])
+            seen.add(v.index)
+            while q:
+                cv = q.popleft()
+                comp.append(cv.index)
+                for e in cv.link_edges:
+                    nv = e.other_vert(cv)
+                    if nv.index not in seen:
+                        seen.add(nv.index)
+                        q.append(nv)
+            vset = set(comp)
+            remap = {oi: ni for ni, oi in enumerate(comp)}
+            pts = [bm.verts[i].co.copy() for i in comp]
+            pts_inf = [(bm.verts[i].co + bm.verts[i].normal * tol).copy() for i in comp]
+            tris = [[remap[fv.index] for fv in f.verts] for f in bm.faces if f.verts[0].index in vset]
+            isl_lbl.append(o.name if k_isl == 0 else f"{o.name}#island{k_isl}")
+            isl_lo.append([min(p[k] for p in pts) for k in range(3)])
+            isl_hi.append([max(p[k] for p in pts) for k in range(3)])
+            if tris:
+                isl_bvh.append((_BVH.FromPolygons(pts, tris, epsilon=tol), _BVH.FromPolygons(pts_inf, tris, epsilon=tol), pts))
+            else:
+                isl_bvh.append((None, None, pts))
+            isl_obj.append(o.as_pointer())
+            k_isl += 1
+        bm.free()
+
+    if wafers:
+        out.append(f"wafer: thin sub-8mm part(s) require >=10mm thickness: {', '.join(wafers[:5])}")
+
+    # coplanar same-normal z-fight (crossed-strip corners exempt), verbatim thresholds from kolmogorov_mini3d.py
+    zf, seen_pairs = [], set()
+    for i in range(len(coplanar)):
+        na, nqa, da, ua, va, u0a, u1a, v0a, v1a = coplanar[i]
+        for j in range(i + 1, len(coplanar)):
+            nb, nqb, db, ub, vb, u0b, u1b, v0b, v1b = coplanar[j]
+            if na == nb or ua != ub or va != vb:
+                continue
+            pk = (min(na, nb), max(na, nb))
+            if pk in seen_pairs or abs(da - db) > 0.35:
+                continue
+            if nqa[0] * nqb[0] + nqa[1] * nqb[1] + nqa[2] * nqb[2] < 0.99:
+                continue
+            ov_u = min(u1a, u1b) - max(u0a, u0b)
+            ov_v = min(v1a, v1b) - max(v0a, v0b)
+            if ov_u > 6.0 and ov_v > 6.0:
+                su_a, sv_a = max(u1a - u0a, 1.0), max(v1a - v0a, 1.0)
+                su_b, sv_b = max(u1b - u0b, 1.0), max(v1b - v0b, 1.0)
+                crossed = (
+                    (su_a >= 2.0 * sv_a and sv_b >= 2.0 * su_b and ov_u <= su_b + 2.0 and ov_v <= sv_a + 2.0 and min(ov_u, ov_v) <= 90.0)
+                    or (sv_a >= 2.0 * su_a and su_b >= 2.0 * sv_b and ov_u <= su_a + 2.0 and ov_v <= sv_b + 2.0 and min(ov_u, ov_v) <= 90.0)
+                )
+                if crossed:
+                    continue
+                seen_pairs.add(pk)
+                zf.append(f"{na} & {nb}")
+    if zf:
+        out.append(f"zfight: coplanar overlapping faces: {'; '.join(zf[:4])}")
+
+    n = len(isl_lbl)
+    if n <= 1:
+        return out
+
+    def _touch(a, b):
+        if not all(min(isl_hi[a][k], isl_hi[b][k]) + tol >= max(isl_lo[a][k], isl_lo[b][k]) for k in range(3)):
+            return False
+        ta, tai, pa = isl_bvh[a]
+        tb, tbi, pb = isl_bvh[b]
+        if ta is None or tb is None:
+            return True
+        if ta.overlap(tb) or tai.overlap(tbi) or tai.overlap(tb) or ta.overlap(tbi):
+            return True
+        for p in pa:
+            loc, _, _, d = tb.find_nearest(p, tol)
+            if loc is not None and d <= tol:
+                return True
+        for p in pb:
+            loc, _, _, d = ta.find_nearest(p, tol)
+            if loc is not None and d <= tol:
+                return True
+        return False
+
+    par = list(range(n))
+
+    def _find(i):
+        while par[i] != i:
+            par[i] = par[par[i]]
+            i = par[i]
+        return i
+
+    def _union(a, b):
+        ra, rb = _find(a), _find(b)
+        if ra != rb:
+            par[ra] = rb
+
+    # joint parent<->child links (hinged/sliding parts with shadow gaps count as attached)
+    try:
+        obj_isls = {}
+        for ii, optr in enumerate(isl_obj):
+            obj_isls.setdefault(optr, []).append(ii)
+        body_isls = {}
+        for ob in mech.members:
+            if ob.type != "MESH":
+                continue
+            b = mech.body(ob)
+            if b is not None:
+                body_isls.setdefault(b.as_pointer(), []).extend(obj_isls.get(ob.as_pointer(), []))
+        for b in mech.bodies:
+            p = s3d_J.parent_of(b)
+            if p is None:
+                continue
+            p_isls = obj_isls.get(p.as_pointer(), []) or body_isls.get(p.as_pointer(), [])
+            b_isls = body_isls.get(b.as_pointer(), [])
+            if p_isls and b_isls:
+                b_main = max(b_isls, key=lambda i: (isl_hi[i][0] - isl_lo[i][0] + 1.0)
+                             * (isl_hi[i][1] - isl_lo[i][1] + 1.0) * (isl_hi[i][2] - isl_lo[i][2] + 1.0))
+                for pi in p_isls:
+                    _union(pi, b_main)
+    except Exception:
+        pass
+
+    for a in range(n):
+        for b in range(a + 1, n):
+            if _find(a) != _find(b) and _touch(a, b):
+                _union(a, b)
+
+    comps = {}
+    for i in range(n):
+        comps.setdefault(_find(i), []).append(i)
+    comps = list(comps.values())
+    if len(comps) <= 1:
+        return out
+
+    def _zmin(c):
+        return min(isl_lo[i][2] for i in c)
+
+    floating = [c for c in comps if _zmin(c) > 1.0]
+    grounded = [c for c in comps if _zmin(c) <= 1.0]
+    if floating:
+        desc = [f"{isl_lbl[c[0]]}(+{len(c) - 1}, z>={_zmin(c):.0f})" for c in floating[:6]]
+        out.append(f"disconnected floating mesh(es) with no floor or structural contact: {', '.join(desc)}")
+    words = set(_re.split(r"[^a-z0-9]+", (prompt_text or "").lower()))
+    if len(grounded) > 1 and not (words & _SET_TOKENS):
+        desc = [isl_lbl[c[0]] for c in sorted(grounded, key=len)[:6]]
+        out.append(f"disconnected assembly: {len(grounded)} separate floor pieces for a single-object prompt: {', '.join(desc)}")
+    return out
+
+
 payload = json.loads(in_json.read_text(encoding="utf-8"))
 results = []
 
@@ -211,6 +405,13 @@ with tempfile.TemporaryDirectory() as td_s:
             if part_count == 0 or tri_count == 0 or g_lo[0] > g_hi[0]:
                 results.append({"exec_ok": False, "problems": ["empty_mesh"]})
                 continue
+
+            try:
+                problems.extend(_geom_problems(obj, mech, item.get("prompt") or ""))
+            except TimeoutError:
+                raise
+            except Exception as g_exc:
+                problems.append(f"geom_gate_error: {str(g_exc)[:120]}")
 
             if has_default_mat:
                 problems.append("kit_default material")
@@ -463,7 +664,7 @@ def make_rlvr_reward_fn(bundle_dir: Path, grpo_mod: Any, python_exe: str | None 
         raw_prompts = kwargs.get("raw_prompt_text") or ["" for _ in codes]
 
         batch_payload = [
-            {"code": c, "dims_mm": dims_list[i], "joints": joints_list[i]}
+            {"code": c, "dims_mm": dims_list[i], "joints": joints_list[i], "prompt": raw_prompts[i]}
             for i, c in enumerate(codes)
         ]
 
@@ -576,6 +777,7 @@ def main() -> int:
     ap.add_argument("--smoke", action="store_true", default=os.environ.get("SMOKE") == "1")
     ap.add_argument("--qlora", action="store_true", default=os.environ.get("QLORA") == "1")
     ap.add_argument("--sft-only", action="store_true")
+    ap.add_argument("--extra-s2", default=os.environ.get("EXTRA_S2", ""), help="Extra stage-2 SFT jsonl ({messages:[...]}) appended to stage2_train; local path inside the job, e.g. a -v mounted /inputs/x.jsonl")
     ap.add_argument("--grpo-only", action="store_true")
     ap.add_argument("--preflight-only", action="store_true")
     ap.add_argument("--resume-lora", default="")
@@ -657,6 +859,11 @@ def main() -> int:
                 "s2_valid": "data/stage2_valid.jsonl",
             },
         )
+        if args.extra_s2:
+            from datasets import concatenate_datasets
+            _extra = load_dataset("json", data_files=args.extra_s2, split="train").select_columns(["messages"])
+            ds["s2_train"] = concatenate_datasets([ds["s2_train"].select_columns(["messages"]), _extra])
+            print(f"[v7] appended {len(_extra)} extra stage-2 rows from {args.extra_s2} -> {len(ds['s2_train'])} total", flush=True)
 
         def _to_pretokenized(max_len: int):
             def _fn(row: dict[str, Any]) -> dict[str, Any]:

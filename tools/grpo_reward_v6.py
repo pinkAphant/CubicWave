@@ -251,11 +251,14 @@ def score_metrics_bundle(metrics: dict[str, Any], spec: dict[str, Any], code: st
         reasons.append(f"solid_brick_fill:{fill_ratio:.2f}")
 
     has_phys_err = any(
-        any(tok in p for tok in ("floating island", "disconnected", "zfight", "wafer"))
+        any(tok in p for tok in ("floating island", "disconnected", "wafer"))
         for p in reasons
     ) or solid_brick
+    # Z-fight is a cosmetic flicker (flush leg/apron faces), not a broken object: small penalty only,
+    # so it never zeroes connectivity or cuts structural fidelity. Rendered audit: renders/wishlist_run/rescore/.
+    has_zfight = any("zfight" in p for p in reasons)
     if not has_phys_err:
-        breakdown["s3_connectivity_and_zfight"] = 0.25
+        breakdown["s3_connectivity_and_zfight"] = 0.22 if has_zfight else 0.25
 
     # Stage 4 (+0.15): Exact required `s3d.joint` names (including `*_lock`!) + clean GLB parse
     has_joint_err = any(p.startswith("joints ") or p.startswith("glb_parse") for p in reasons)
