@@ -2,7 +2,7 @@
 
 CLAIMED BY: Kimi urban-skin worker
 STARTED: 2026-11-30
-FILES EXPECTED: `renders/kolmogorov/urban-expansion/**`, `out/textures/kolmogorov/urban-expansion/**`, `delivery/urban-skins/**`, `tools/urban_skins_generate.py`, and `tools/test_urban_skins_generate.py`.
+FILES: `renders/kolmogorov/urban-expansion/**`, `out/textures/kolmogorov/urban-expansion/**`, and `delivery/urban-skins/**`. The former one-shot generator and its tests live outside CubicWave in KolmoTextureGenerator's ignored local legacy storage.
 
 ## Result
 
@@ -31,15 +31,6 @@ No doors, windows, mullions, railings, stairs, openings, text, or logos are bake
 
 The texture and geometry gates do not claim a 40 m scene-camera validation. The supplied swatches and seam sheets are material proofs, not replacements for an assembled-scene render.
 
-## Reproduce and verify
+## Historical verification
 
-```bash
-PYTHONDONTWRITEBYTECODE=1 python tools/urban_skins_generate.py
-PYTHONDONTWRITEBYTECODE=1 python tools/urban_skins_generate.py --check
-PYTHONDONTWRITEBYTECODE=1 python -m unittest \
-  tools/test_urban_skins_generate.py \
-  tools/test_kolmogorov_generate.py \
-  tools/test_kolmogorov_texture.py
-```
-
-Final verification: 16 tests ran and passed. The standalone tile check passed 63 textures with maximum opposite-edge channel delta 0. The material-only gate passed 18 bindings with zero generated GLBs and no source GLB modification.
+The delivered assets were verified on 2026-11-30: 16 tests ran and passed. The standalone tile check passed 63 textures with maximum opposite-edge channel delta 0. The material-only gate passed 18 bindings with zero generated GLBs and no source GLB modification. The one-shot generator was removed during the image-factory extraction; this section is a receipt, not a current command workflow.

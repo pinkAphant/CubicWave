@@ -72,7 +72,7 @@ When a piece features a 45° or 30° angle, author the angle directly in the mes
 - Placeholder look: graph paper, 0.250 m minor lines, 1.000 m major lines, warm paper base,
   registration ticks in the corners. It should read "I am a template, replace me" and still look
   deliberate on screen.
-- Kolmogorov set: generate material studies locally with `tools/kolmogorov_generate.py` and the paid architecture LoRA, then finish them with `tools/kolmogorov_texture.py`. Standard tiles are 512 × 512 px per 1 m; HD variants are 1024 × 1024 px at the same UV density. Use nearest sampling and `REPEAT` wrapping, preserve generation receipts in `out/textures/kolmogorov/manifest.json`, and swap materials without changing geometry.
+- Kolmogorov set: generate new material studies in the sibling `KolmoTextureGenerator` app with plain Hugging Face base models. Standard tiles are 512 × 512 px per 1 m; HD variants are 1024 × 1024 px at the same UV density. Use nearest sampling and `REPEAT` wrapping, preserve generation receipts in `out/textures/kolmogorov/manifest.json`, and swap materials without changing geometry.
 
 ## 7. Build order
 

@@ -10,14 +10,6 @@
   ```bash
   .venv-sand3d/bin/python sand3d/render_previews.py <id>
   ```
-- **Local Image / Texture Factory (`Kolmogorov-LoRA/`):**
-  - Trained on **Krea 2 RAW** (`fal-ai/krea-2-trainer`), inferred locally in Draw Things on **Krea 2 Turbo** (`krea_2_turbo_q6p.ckpt`, 8 steps, CFG 1, LoRA weight 0.85).
-  - Datasets: `LoRAs/round1/{car,person,world}/` and `LoRAs/round2/`.
-  - Single image: `python3 tools/kolmogorov_generate.py generate <architecture|person|vehicle> --prompt "..." --output renders/kolmogorov/<name>.png`
-  - AFK batch + RGB555 dither: `python3 tools/kolmogorov_night_factory.py --out /Users/nate/Documents/GitHub/CubicWave/renders/night_factory --backend local --size 512`
-  - Vote & export Round-2 `.zip`s (Arena Voter): `python3 tools/arena_server.py --port 8790` (`http://127.0.0.1:8790`)
-  - 4-grid Nano Banana 2 riffing + Round-2 builder (Riff Studio): `uv run --with "google-genai>=1.0.0" --with pillow --with fal-client python3 tools/riff_studio.py --port 8795` (`http://127.0.0.1:8795`)
-  - Train Round-2 LoRA: `FAL_KEY=... python3 Kolmogorov-LoRA/train.py <landscape|person|vehicle> --zip LoRAs/round2/<deck>.zip --tag round2`
 
 ## `sand3d` House Rules (Do Not Violate)
 1. `at(z=...)` places the part's **base** at `z`; `at(x=...)` places the **frame origin** `x`.

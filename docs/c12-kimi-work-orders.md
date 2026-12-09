@@ -4,7 +4,7 @@
 **Owner:** CAD KIMI and every builder who picks up a work order  
 **Mission:** Build a joyful, exact, reusable city kit with real geometry, real physics, memorable silhouettes, and a distinctive Kolmogorov surface language. Every finished piece should make the world more useful, more beautiful, and more fun to explore.
 
-**Creative direction:** RuneScape readability, Majora’s Mask silhouette, Crazy Taxi color, GTA III streets, Shinobi rooflines, Rust construction clarity, and The Long Drive’s roadside charm, delivered as crisp Dreamcast++ / PS2 geometry. Architecture, people, and vehicles share the paid Kolmogorov Krea 2 LoRA aesthetic: blunt faceted forms, dense chunky point-sampled detail, clear daylight, confident color, and instantly readable shapes.
+**Creative direction:** RuneScape readability, Majora’s Mask silhouette, Crazy Taxi color, GTA III streets, Shinobi rooflines, Rust construction clarity, and The Long Drive’s roadside charm, delivered as crisp Dreamcast++ / PS2 geometry. Architecture, people, and vehicles share blunt faceted forms, clear daylight, confident color, and instantly readable shapes; surface detail is chosen per asset rather than imposed by an image adapter.
 
 **Working spirit:** Dream generously. Build precisely. Test everything. Celebrate the receipt.
 
@@ -15,7 +15,7 @@
 - **Runtime:** `@khr3/core` owns GLB loading, colliders, joints, mass properties, cloning, and static compounding. `@khr3/roads` owns arc-length roads and frontage. `@khr3/c12` owns placement and settlement planning.
 - **Exact recipes:** `threejs-khr-house/src/engine/houseRecipes.ts` serializes complete `poseToJSON` values. Reuse that representation for reliable exchange.
 - **Closure proof:** `tools/c12_ring_closure.mjs` proves six-triangle closure and the fae crown’s lattice alignment. Keep this proof in the acceptance loop.
-- **Local visual production:** Draw Things and Krea 2 Turbo run the three paid Kolmogorov LoRAs on the owner’s M1 Pro. The local weights, prompts, presets, sample renders, and texture outputs live under `Kolmogorov-LoRA/` and `renders/kolmogorov/`.
+- **Texture production:** the sibling `KolmoTextureGenerator` app generates material studies with plain Hugging Face base models. CubicWave keeps only finished texture assets and their provenance needed by its 3D scenes.
 
 ## 2. Exact-math and craftsmanship rules
 
@@ -26,7 +26,7 @@
 5. Preserve joint pivot, axis, limits, drive, role, mass, center of mass, and collider ownership in the manifest and exported GLB. A moving leaf is dynamic geometry with a real joint and a satisfying interaction.
 6. Keep the current Sand3D and KHR validation gates. Add C12 gates beside them so millimetre assets and `√3` assets share one reliable kit.
 7. Reuse generators, recipes, physics helpers, and validators. Add focused code where a new capability creates clear value.
-8. Use the Kolmogorov architecture LoRA for buildings, streets, props, and material sheets; the people LoRA for inhabitants; and the vehicle LoRA for cars, trucks, scooters, and mobile props. Mixed scenes may combine compatible LoRAs at measured strengths.
+8. Keep concept and texture generation outside CubicWave. Import only approved, engine-ready assets and preserve their generation receipts.
 9. Generated skins use seamless, point-sampled, low-frequency-readable textures with stable texel density. Geometry carries the silhouette and functional detail; textures add material identity, wear, color rhythm, and delight.
 
 ## 3. Shared part-manifest extension
@@ -88,9 +88,9 @@ The example shows tuple shape only. Use `poseToJSON` output from the actual part
 
 ### WO-C12-006: Kolmogorov geometry, skins, and materials
 
-**Build:** a shared palette, bevel rules, texel-density guide, flat/controlled shading, roofline silhouettes, readable entrances, LOD1 impostors, and a local Krea 2 texture pipeline. Use the three paid LoRAs as the default visual language for Sand3D skins and generated material studies.
+**Build:** a shared palette, bevel rules, texel-density guide, flat/controlled shading, roofline silhouettes, readable entrances, and LOD1 impostors. Choose the visual language deliberately for each Sand3D skin and material study.
 
-**Local flow:** `tools/kolmogorov_generate.py` wraps Draw Things, selects the correct LoRA for each subject, records prompts and seeds, and writes generation receipts. `tools/kolmogorov_texture.py` turns approved generations into seamless, point-sampled material tiles and a manifest for constructed Sand3D assets.
+**Texture flow:** use the sibling `KolmoTextureGenerator` app to create material studies with plain Hugging Face base models, seamless tiles, deterministic seeds, and generation receipts. Image-adapter training and the former local image factory are not part of CubicWave.
 
 **Accept:** entrances read at 40 m; zone type reads by silhouette and material rhythm; textures tile cleanly at the kit’s declared density; surfaces stay readable under clear light; basic recognition works without normal maps. Deliver orthographic front/side/top, perspective, wireframe, socket-overlay, and material-swatch renders from shipped GLBs.
 
@@ -108,7 +108,7 @@ The example shows tuple shape only. Use `poseToJSON` output from the actual part
 
 ### WO-C12-009: People, vehicles, and street life
 
-**Build:** a coordinated starter cast and vehicle family using the people and vehicle LoRAs for concept, skin, and color studies. Translate the approved studies into efficient Sand3D geometry with readable poses, wheels, glazing, lights, and functional runtime metadata.
+**Build:** a coordinated starter cast and vehicle family using externally authored concept, skin, and color studies. Translate the approved studies into efficient Sand3D geometry with readable poses, wheels, glazing, lights, and functional runtime metadata.
 
 **Accept:** each character and vehicle reads at gameplay distance; people share the city’s proportions and palette; vehicles preserve named wheel nodes, collision ownership, seating, steering, and engine contracts; repeated assets retain deterministic variation. Deliver a lively street-corner proof with architecture, people, vehicles, and props sharing one visual world.
 

@@ -1,7 +1,6 @@
 # CubicWave Metropolis Work Orders — Master Index & Batch Spec
 
 **Compiled Master Queue:** [`master_queue.jsonl`](master_queue.jsonl)  
-**Companion Hardware & LoRA Roster:** [`../windows-4070s-master-work-roster.md`](../windows-4070s-master-work-roster.md)  
 **Verified Total:** **1,147** unique, buildable `sand3d` 1.7.0 work-order items (`804,118` bytes · `sha256: df933f9a2ffc079e`)
 
 This directory holds the full metropolis expansion corpus for CubicWave's procedural `sand3d` 1.7.0 pipeline and KHR3 automatic room/block furnishing algorithm. Every item is sized in exact integer millimetres (`+Z` up, floor seated at `z = 0`, minimum feature thickness `>= 10 mm` to clear the anti-wafer gate), uses only valid `sand3d` 1.7.0 material presets, and enforces **NO FAKE DOORS** (every door, drawer, gate, lid, cabinet, cooler, vault, blind, and operable window declares real `s3d.joint` mechanisms unless explicitly designed as an open-aperture / open-front / doorless shell).
@@ -184,7 +183,6 @@ The master queue is pre-sorted so **Wave 1 (`7b-auto`, lines `1–854`)** execut
        "logged_at": "2026-12-06T00:00:00+00:00"
      }
      ```
-4. **Full copy-paste batch driver & Windows 11 RTX 4070 Super setup:** See [`../windows-4070s-master-work-roster.md`](../windows-4070s-master-work-roster.md) (Sections 3.2–3.4) for exact Ollama `Modelfile` registration, LAN verification, and the ready-to-run Python batch loop (`ONLY_TIER="7b-auto"` or `ONLY_TIER="all"`).
 
 ---
 
@@ -197,4 +195,4 @@ The master queue is pre-sorted so **Wave 1 (`7b-auto`, lines `1–854`)** execut
 | Valid `sand3d` 1.7.0 material presets (`0` invalid `stone`/`brick`/`wood` directives) | **PASS** — `0` violations |
 | NO FAKE DOORS audit (articulated joints vs explicit open-aperture/doorless design) | **PASS** — `376` articulated items (`600` joints), `0` fake doors |
 | Volume & zero hand-wavy filler (`>= 1,000` unique actionable items, zero `etc.`/`various`/placeholders) | **PASS** — `1,147` unique items, `0` filler hits |
-| Companion [`docs/windows-4070s-master-work-roster.md`](../windows-4070s-master-work-roster.md) path, CLI flag, & dataset audit | **PASS** — all repo paths, CLI flags/subcommands, `LoRAs/round1` (`40`) & `LoRAs/round2` (`430`) counts, and 43-prompt JSON verified against live repo files |
+| Historical companion roster | Moved out with the retired image factory; this queue now retains only the procedural 3D work orders |

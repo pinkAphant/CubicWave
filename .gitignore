@@ -188,18 +188,6 @@ package-lock.json
 .venv-mini3d/
 LoRAs/sand3d_mlx/
 
-# CubicWave Style Studio secrets & generated data
-style_studio/.env
-style_studio/data/
-lora_dataset/
-
-# Local image-generation executables, base models, and paid LoRA weights
-Kolmogorov-LoRA/local/bin/
-Kolmogorov-LoRA/local/models/
-Kolmogorov-LoRA/local/loras/
-renders/night_factory/
-LoRAs/round2/
-
 # macOS & local agent logs
 .DS_Store
 .zwork/
@@ -210,7 +198,7 @@ LoRAs/round2/
 /LoRAs/sand3d_7b_v4_mlx_4bit
 *.safetensors
 
-# Heavy binary renders, LoRA plates & compiled GLBs (backed up in pifreak/cubicwave-lora-vault; keep code/JSON/TXT captions <10MB)
+# Heavy binary renders & compiled GLBs (keep code/JSON/TXT captions <10MB)
 preview/**/*.png
 preview/*.png
 delivery/**/*.glb
@@ -232,8 +220,6 @@ out_sand3d_hf/contact_sheets/
 out_sand3d_hf/shard_logs/
 out/**/*.png
 out/**/*.glb
-riff/**/*.png
-riff/*.png
 
 
 **/_stage/

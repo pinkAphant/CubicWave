@@ -3,17 +3,6 @@
 A 3.0 m modular architectural kit, generated directly from procedural Python code and exported as glTF 2.0 binary:
 every vertex is placed by `tools/` and `sand3d/` from exact integer millimetres, so the numbers in the manifest match the numbers in the file.
 
-## Kolmogorov local image factory
-
-Architecture, people, vehicles, and Sand3D material studies use the three paid Kolmogorov **Krea 2** LoRAs (trained on Krea 2 RAW via `fal-ai/krea-2-trainer`, inferred locally on Krea 2 Turbo in Draw Things). Round 1 training datasets live in `LoRAs/round1/`, Round 2 curated exports in `LoRAs/round2/`, and setup/commands in `Kolmogorov-LoRA/README.md`. Prompts and generation receipts travel with every approved render and texture.
-
-```bash
-python3 tools/kolmogorov_generate.py doctor
-python3 tools/kolmogorov_generate.py generate architecture --output renders/kolmogorov/architecture.png
-python3 tools/kolmogorov_generate.py generate texture_sandstone --output renders/kolmogorov/texture_sandstone.png
-python3 tools/kolmogorov_texture.py renders/kolmogorov/texture_sandstone.png out/textures/kolmogorov/sandstone.png --receipt renders/kolmogorov/receipts/texture_sandstone.json
-```
-
 ## Current verified state
 
 Fresh local checks on 2026-12-01 confirm that the core asset and runtime paths are real and operational:
