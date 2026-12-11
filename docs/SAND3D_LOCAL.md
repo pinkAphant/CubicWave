@@ -73,6 +73,22 @@ Check progress:
 Get-Content D:\AI\wishlist_run.log -Tail 5
 ```
 
+## 4. Re-roll the failed wishlist items (4070S background job)
+
+The first pass gave each item one try at temperature 0. This gives every item that fails the fixed scorer
+up to 4 sampled tries (temperature 0.5) and keeps the first that scores >= 0.85. Doors, windows, mirrors,
+gates, hatches, shutters, portholes and garage items go first. Same model server as section 1.
+
+```powershell
+cd D:\CubicWave
+$env:UV_CACHE_DIR='D:\AI\caches\uv'; $env:HF_HOME='D:\AI\caches\huggingface'
+uv run --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece --with protobuf --with datasets --with peft --with trl --with huggingface_hub python -u tools\retry_wishlist.py --only-openings 2>&1 | Tee-Object -FilePath D:\AI\retry_openings.log
+```
+
+- 110 openings items fail today; at ~20 s a try that is at most ~2.5 h. Drop `--only-openings` for all 2,359 (at most ~2 days; Ctrl+C any time, it resumes).
+- Outputs in `renders/wishlist_retry/`: `attempts.jsonl` (every try), `accepted/<id>.py`, `rescore/fixed_scores.jsonl`.
+- Fold the rescued ones into v7: `python tools\build_v7_rows.py --max-box-error 0.2 --also renders/wishlist_retry`.
+
 ---
 
 ## What the score means
