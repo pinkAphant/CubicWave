@@ -1,0 +1,27 @@
+{
+  "exported_at": 1796515097,
+  "dedupe_arena_pairs": true,
+  "decks": {
+    "cars": {
+      "round1_anchors": 13,
+      "arena_curated": 0,
+      "fresh_curated_added": 22,
+      "total_pairs": 35,
+      "zip": "LoRAs\\round2\\kolmogorov-vehicle-round2.zip"
+    },
+    "people": {
+      "round1_anchors": 14,
+      "arena_curated": 0,
+      "fresh_curated_added": 9,
+      "total_pairs": 23,
+      "zip": "LoRAs\\round2\\kolmogorov-person-round2.zip"
+    },
+    "world": {
+      "round1_anchors": 13,
+      "arena_curated": 0,
+      "fresh_curated_added": 7,
+      "total_pairs": 20,
+      "zip": "LoRAs\\round2\\kolmogorov-landscape-round2.zip"
+    }
+  }
+}

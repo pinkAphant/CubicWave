@@ -254,7 +254,7 @@ def _geom_problems(obj, mech, prompt_text):
 
     n = len(isl_lbl)
     if n <= 1:
-        return out
+        return out, n
 
     def _touch(a, b):
         if not all(min(isl_hi[a][k], isl_hi[b][k]) + tol >= max(isl_lo[a][k], isl_lo[b][k]) for k in range(3)):
@@ -324,7 +324,7 @@ def _geom_problems(obj, mech, prompt_text):
         comps.setdefault(_find(i), []).append(i)
     comps = list(comps.values())
     if len(comps) <= 1:
-        return out
+        return out, len(comps)
 
     def _zmin(c):
         return min(isl_lo[i][2] for i in c)
@@ -338,7 +338,7 @@ def _geom_problems(obj, mech, prompt_text):
     if len(grounded) > 1 and not (words & _SET_TOKENS):
         desc = [isl_lbl[c[0]] for c in sorted(grounded, key=len)[:6]]
         out.append(f"disconnected assembly: {len(grounded)} separate floor pieces for a single-object prompt: {', '.join(desc)}")
-    return out
+    return out, len(comps)
 
 
 payload = json.loads(in_json.read_text(encoding="utf-8"))
@@ -406,8 +406,10 @@ with tempfile.TemporaryDirectory() as td_s:
                 results.append({"exec_ok": False, "problems": ["empty_mesh"]})
                 continue
 
+            island_count = None
             try:
-                problems.extend(_geom_problems(obj, mech, item.get("prompt") or ""))
+                geom_problems, island_count = _geom_problems(obj, mech, item.get("prompt") or "")
+                problems.extend(geom_problems)
             except TimeoutError:
                 raise
             except Exception as g_exc:
@@ -457,6 +459,7 @@ with tempfile.TemporaryDirectory() as td_s:
                 "part_count": part_count,
                 "tri_count": tri_count,
                 "fill_ratio": fill_ratio,
+                "island_count": island_count,
                 "problems": problems,
             })
         except Exception as exc:
@@ -641,8 +644,18 @@ def format_grpo_example(tok: Any, r: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _default_bpy_python() -> str:
+    env_py = os.environ.get("SAND3D_BPY_PYTHON", "").strip()
+    if env_py:
+        return env_py
+    win_py = Path(__file__).resolve().parents[1] / ".venv-sand3d" / "Scripts" / "python.exe"
+    if win_py.is_file():
+        return str(win_py)
+    return sys.executable
+
+
 def make_rlvr_reward_fn(bundle_dir: Path, grpo_mod: Any, python_exe: str | None = None):
-    py_bin = python_exe or sys.executable
+    py_bin = python_exe or _default_bpy_python()
 
     def sand3d_rlvr_reward(completions: list[Any], **kwargs: Any) -> list[float]:
         codes: list[str] = []
