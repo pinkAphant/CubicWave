@@ -8,7 +8,7 @@ There are three pieces. Each one is a separate window/process.
 | Piece | What it does | Address |
 |---|---|---|
 | **1. Model server** | Runs the model. The other two talk to it. | `http://127.0.0.1:8080` |
-| **2. App** | Type a prompt, get a 3D model + score. | `http://127.0.0.1:7860` |
+| **2. App** | Type a prompt, get a 3D model + score. | `http://127.0.0.1:3141` |
 | **3. Wishlist batch** | Runs the model over all 3,599 items in `docs/metropolis-work-orders/mega_wishlist_queue.jsonl`. | log: `D:\AI\wishlist_run.log` |
 
 The server must be running before 2 or 3 work. 2 and 3 can run at the same time (they take turns on the GPU).
@@ -30,13 +30,24 @@ D:\AI\llama-b13054-cuda12.4\llama-server.exe -m D:\AI\gguf\sand3d-v6-qwen4-sft-o
 
 ## 2. Start the app
 
+One command starts the model server too, if it isn't already running:
+
+```powershell
+cd D:\CubicWave
+powershell -ExecutionPolicy Bypass -File tools\sand3d_app.ps1
+```
+
+Point the Cloudflare tunnel at `http://127.0.0.1:3141`. Compile Edited Code runs any Python it is given on this PC, so set a login before opening the tunnel: `$env:SAND3D_APP_AUTH = "nat:yourpassword"`, then run the command above. A different port: add `-Port 8000`.
+
+By hand, with the model server already up:
+
 ```powershell
 cd D:\CubicWave
 $env:UV_CACHE_DIR='D:\AI\caches\uv'; $env:HF_HOME='D:\AI\caches\huggingface'
 uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools\sand3d_app.py
 ```
 
-Open `http://127.0.0.1:7860`.
+Open `http://127.0.0.1:3141` (the app reads `SAND3D_APP_PORT`; 3141 is the default).
 
 How to use it:
 1. **Prompt** — describe the prop. Best results copy the wishlist style: size in mm, `material` names in backticks with hex colours, the parts, and "seated at z=0". Example:

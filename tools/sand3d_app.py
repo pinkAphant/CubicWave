@@ -5,6 +5,8 @@ and live Batch telemetry with progress bar, ETA, and 5s auto-refresh.
 
   uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece \
      --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools/sand3d_app.py
+
+Or one command that also starts the model server: powershell -ExecutionPolicy Bypass -File tools\\sand3d_app.ps1
 """
 from __future__ import annotations
 
@@ -375,4 +377,8 @@ with gr.Blocks(title="sand3d local", fill_width=True, css=STUDIO_CSS) as demo:
             gr.Timer(5).tick(batch_status, None, [b_prog, b_sum, b_log])
 
 if __name__ == "__main__":
-    demo.launch(server_name="127.0.0.1", server_port=7860)
+    # Port 3141 is where the Cloudflare tunnel points. SAND3D_APP_AUTH="user:password" adds a login page,
+    # because Compile Edited Code runs any Python it is given on this PC.
+    _auth = os.environ.get("SAND3D_APP_AUTH")
+    demo.launch(server_name="127.0.0.1", server_port=int(os.environ.get("SAND3D_APP_PORT", "3141")),
+                auth=tuple(_auth.split(":", 1)) if _auth else None)
