@@ -10653,5 +10653,41 @@
     ],
     "joints": [],
     "tri_budget": 2000
+  },
+  {
+    "id": "mt_track_stadium_wall_fence",
+    "family": "mt_track",
+    "out": "mt_track_stadium_wall_fence.glb",
+    "dims_mm": [
+      6000,
+      520,
+      3000
+    ],
+    "joints": [],
+    "tri_budget": 1500
+  },
+  {
+    "id": "mt_track_car_crush_wedge",
+    "family": "mt_track",
+    "out": "mt_track_car_crush_wedge.glb",
+    "dims_mm": [
+      3000,
+      3000,
+      1000
+    ],
+    "joints": [],
+    "tri_budget": 1500
+  },
+  {
+    "id": "mt_smash_porta_potty",
+    "family": "mt_smash",
+    "out": "mt_smash_porta_potty.glb",
+    "dims_mm": [
+      1200,
+      1200,
+      2300
+    ],
+    "joints": [],
+    "tri_budget": 800
   }
 ]

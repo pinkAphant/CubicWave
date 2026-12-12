@@ -30,6 +30,7 @@ def main() -> None:
     ap.add_argument("--server", default="http://127.0.0.1:8080")
     ap.add_argument("--tokenizer", default=str(bench.DEFAULT_TOKENIZER))
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--queue", default=str(QUEUE), help="wishlist jsonl (default: mega_wishlist_queue.jsonl)")
     ap.add_argument("--accept", type=float, default=0.85)
     ap.add_argument("--max-tokens", type=int, default=1536)
     ap.add_argument("--seed", type=int, default=7)
@@ -43,7 +44,7 @@ def main() -> None:
     grpo_mod = __import__("grpo_reward_v6")
     tok = AutoTokenizer.from_pretrained(args.tokenizer, trust_remote_code=True)
 
-    items = [json.loads(l) for l in QUEUE.read_text(encoding="utf-8").splitlines() if l.strip()]
+    items = [json.loads(l) for l in Path(args.queue).read_text(encoding="utf-8").splitlines() if l.strip()]
     built = {p.stem for p in (ROOT / "out_sand3d_hf").glob("*.py")}
     items = [r for r in items if r["id"] not in built]
     random.Random(args.seed).shuffle(items)
