@@ -3,19 +3,25 @@
 A 3.0 m modular architectural kit, generated directly from procedural Python code and exported as glTF 2.0 binary:
 every vertex is placed by `tools/` and `sand3d/` from exact integer millimetres, so the numbers in the manifest match the numbers in the file.
 
-## Current verified state
+## Current State (Updated 2026-12-13)
 
-Fresh local checks on 2026-12-01 confirm that the core asset and runtime paths are real and operational:
+- **100% Local Asset Factory (`RTX 4070 Super 12 GB + 64 GB RAM`, Windows 11 `D:\CubicWave`):**
+  - Active flagship weights: `pifreak/sand3d-khr-qwen4-35b-a3b-v6-GGUF` (`Qwen/Qwen4-35B-A3B` **SFT-only**; 25-step GRPO was benchmarked and discarded at `p = 0.87`), served locally via `llama-server.exe` on `http://127.0.0.1:8080` (`$0` API spend).
+  - Studio UI (`tools/sand3d_app.py`): `http://127.0.0.1:3141` — see [docs/SAND3D_LOCAL.md](docs/SAND3D_LOCAL.md).
+  - **Kimi Vivace / Kimi Code is retired** — all wishlist generation and compiler-diagnostic repairs run 100% locally (`tools/run_wishlist.py`, `tools/retry_wishlist.py`, `HANDOFF.md`).
+  - **V7 Clean-Up & Strict Zero-Z-Fight Pipeline:** `tools/apply_v7_clean_patch.py` enforces strict `zfight` rejection + `BVHTree` connectivity + `--max-box-error 0.05` + paired studio/batch prompt formatting — see [HANDOFF.md](HANDOFF.md).
+  - **Downstream Engine Target:** `@pinkaphant/kolmo` + `@pinkaphant/ecctrl@beta` + `@khr3/c12` (Y2K HD crisp-faceted C12 cyclotomic snap metropolis).
+
+### Historical Core Kit Receipt (2026-12-01)
+
+Local checks on 2026-12-01 confirmed the core asset and legacy viewer paths:
 
 - `python3 tools/verify_kit.py`: **14/14** original GLBs match their manifests.
 - The elevator, escalator, and automatic hotel entrance rebuild with exact dimensions and Khronos `VALID` results; their C12 gates pass.
-- `../threejs-khr-world`: TypeScript, production build, and runtime tests pass.
-- All **5/5 browser tests** pass, including real Ecctrl + luggage elevator and escalator rides, drawbridge controls, and the vehicle schedule test.
-- `delivery/vertical-city/verification-report.json` is a fresh `overall: "passed"` receipt for three stable city reloads, both elevators, both escalators, six curtain packs, and all 13 traversal routes.
+- Legacy `../threejs-khr-world`: TypeScript, production build, runtime tests, and **5/5 browser tests** passed, including Ecctrl + luggage elevator/escalator rides, drawbridge controls, and vehicle schedule tests.
+- `delivery/vertical-city/verification-report.json`: `overall: "passed"` receipt (**54 unique GLBs across 625 instances**, three city reloads, elevators, escalators, six curtain packs, 13 traversal routes).
 
-The vertical-city recipe reuses **54 unique GLBs across 625 instances**. Its receipt proves the shipped geometry, exact recipe reload, Three/Rapier mechanism behavior, browser controls, dynamic-capsule traversal, and bounded resource lifecycle. It does not claim a finished production game, GPU-upload profiling, or a drivable-car hotel-arrival sequence.
-
-The historical urban implementation receipt is in `docs/c12-urban-expansion-work-orders.md`. Use fresh command output and receipt timestamps for current status; older counts elsewhere in this README describe earlier stages.
+Historical urban work-order notes are in `docs/c12-urban-expansion-work-orders.md`. Always rely on fresh command output and `HANDOFF.md` / `AGENTS.md` for active workflow state.
 
 ## Run the live world
 

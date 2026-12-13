@@ -1,7 +1,7 @@
 # Mega Wishlist Queue Summary
 
 - **Total unique items:** 3599
-- **Kimi shards (12 items/shard):** 300
+- **Execution runtime:** 100% local RTX 4070 Super (`http://127.0.0.1:8080`, `Qwen/Qwen4-35B-A3B` SFT-only GGUF; Kimi Vivace retired 2026-12-13)
 - **Cross-part / catalog collisions dropped:** 1
 
 ## Source Parts
@@ -114,26 +114,18 @@
 | `wizard_staves` | 15 |
 | `arcade_coinop` | 14 |
 
-## Run with 47 Kimi Agents
+## Run Locally on RTX 4070 Super (`http://127.0.0.1:8080`)
 
-```bash
-.venv-sand3d/bin/python tools/run_kimi_vivace_shards.py \
-  --queue docs/metropolis-work-orders/mega_wishlist_queue.jsonl \
-  run --concurrency 47 --model kimi-code/kimi-for-coding
+Kimi Vivace is retired (`tools/run_kimi_vivace_shards.py` removed). Run the queue and compiler-diagnostic repairs 100% locally against `llama-server.exe` (see `docs/SAND3D_LOCAL.md` and `HANDOFF.md`):
+
+```powershell
+# Initial pass (resumable, skips existing renders/out_sand3d_hf outputs)
+python -u tools\run_wishlist.py
+
+# Error-guided single-turn diagnostic repair pass (after tools/apply_v7_clean_patch.py)
+python -u tools\retry_wishlist.py --server http://127.0.0.1:8080
 ```
 
 ## README & Benchmark Contract Audit
 
 - **Schema & material contract:** `0` invalid `placement_class`, `0` invalid `mount_surface`, `0` non-ASCII IDs, `0` sub-14mm dimensions, `0` unapproved material presets, `0` missing `s3d.joint` mentions, and `0` overlaps across `master_queue.jsonl`, `out_sand3d_hf/`, `sand3d/programs/`, `sand3d/queue.json`, and `out_sand3d_mashup/`.
-
-## Recommended Pincer Swarm (`kimi-code` 30x Pool)
-
-```bash
-.venv-sand3d/bin/python tools/run_kimi_vivace_shards.py \
-  --queue docs/metropolis-work-orders/mega_wishlist_queue.jsonl \
-  run --model kimi-code/kimi-for-coding --thinking low --concurrency 24
-
-.venv-sand3d/bin/python tools/run_kimi_vivace_shards.py \
-  --queue docs/metropolis-work-orders/mega_wishlist_queue.jsonl \
-  run --model kimi-code/kimi-for-coding --thinking low --concurrency 23 --reverse
-```

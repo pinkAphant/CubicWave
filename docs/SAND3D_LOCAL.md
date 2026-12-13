@@ -1,15 +1,15 @@
-# sand3d v6 — Local Manual
+# sand3d v6 / v7 — Local Manual (Updated 2026-12-13)
 
-Your fine-tuned model (`sand3d-v6-qwen4-sft-only`, Q4_K_M, 33 GB) runs on your PC.
-It writes `sand3d` Python programs; those build into game-ready `.glb` files.
+Your fine-tuned model (`sand3d-v6-qwen4-sft-only`, `Qwen/Qwen4-35B-A3B` SFT-only Q4_K_M, ~33 GB — GRPO was discarded at `p = 0.87`) runs **100% locally** on your PC (`$0` API spend; Kimi Vivace is retired).
+It writes `sand3d` Python programs; those build into game-ready Khronos-VALID `.glb` files.
 
 There are three pieces. Each one is a separate window/process.
 
 | Piece | What it does | Address |
 |---|---|---|
-| **1. Model server** | Runs the model. The other two talk to it. | `http://127.0.0.1:8080` |
-| **2. App** | Type a prompt, get a 3D model + score. | `http://127.0.0.1:7860` |
-| **3. Wishlist batch** | Runs the model over all 3,599 items in `docs/metropolis-work-orders/mega_wishlist_queue.jsonl`. | log: `D:\AI\wishlist_run.log` |
+| **1. Model server** | Runs `Qwen/Qwen4-35B-A3B` SFT-only. The other two talk to it. | `http://127.0.0.1:8080` |
+| **2. App** | Type a prompt, get a 3D model + score + triage votes. | `http://127.0.0.1:3141` |
+| **3. Wishlist / Retry batch** | Runs `tools/run_wishlist.py` or error-guided `tools/retry_wishlist.py` locally over queues. | log: `D:\AI\wishlist_run.log` |
 
 The server must be running before 2 or 3 work. 2 and 3 can run at the same time (they take turns on the GPU).
 
@@ -36,7 +36,7 @@ $env:UV_CACHE_DIR='D:\AI\caches\uv'; $env:HF_HOME='D:\AI\caches\huggingface'
 uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools\sand3d_app.py
 ```
 
-Open `http://127.0.0.1:7860`.
+Open `http://127.0.0.1:3141` (set `SAND3D_APP_PORT` to override; older builds used `7860`).
 
 How to use it:
 1. **Prompt** — describe the prop. Best results copy the wishlist style: size in mm, `material` names in backticks with hex colours, the parts, and "seated at z=0". Example:
@@ -103,9 +103,10 @@ The score runs from 0 to 1 and is the same scorer used in training (`tools/grpo_
 Mean is 0.832. It is **not** half failing: 2 in 3 are kept, 1 in 17 crashes.
 Known weak spot: doors, windows and mirrors come out as solid slabs with no cut-out openings.
 
-## Turning outputs into v7 training data
+## Turning outputs into v7 training data (Strict Zero-Z-Fight)
 
-1. Build each kept program with the gate (AGENTS.md rule): copy it to `sand3d/programs/<id>.py`, register it in `sand3d/queue.json`, then run
-   `.venv-sand3d\Scripts\python.exe sand3d\build_and_check.py --only <id>` and check it exits 0.
-2. Look at the `.glb`. Drop anything ugly.
-3. Rows that pass become v7 SFT examples. The 0-score and < 0.7 items become RL prompts aimed at the failures.
+Follow [HANDOFF.md](../HANDOFF.md) for the exact v7 pipeline:
+1. Run `python tools\apply_v7_clean_patch.py` to activate the strict zero-Z-fight Stage-3 gate and install `rescore_fixed.py`, `retry_wishlist.py`, and `build_v7_rows.py`.
+2. Run `python tools\rescore_fixed.py --workers 6` to filter strictly connected, zero-Z-fight programs.
+3. Run `python tools\retry_wishlist.py --server http://127.0.0.1:8080` for single-turn compiler-diagnostic repairs (100% local on RTX 4070S).
+4. Run `python tools\build_v7_rows.py --also renders\wishlist_retry --max-box-error 0.05` to build `stage2_train_wishlist_v7.jsonl` (paired studio + batch prompt templates; SFT-only, no GRPO).

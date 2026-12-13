@@ -631,7 +631,7 @@ def failing_ids(queue: dict[str, dict], only_new_pack: bool) -> list[str]:
         return [
             json.loads(l)["id"]
             for l in pack_p.read_text(encoding="utf-8").splitlines()
-            if l.strip() and json.loads(l).get("tier") != "kimi-hero"
+            if l.strip()
         ]
     run = ROOT / "renders" / "wishlist_run"
     ran = {json.loads(l)["id"] for l in (run / "results.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()}
@@ -658,7 +658,7 @@ def main() -> None:
     ap.add_argument("--timeout", type=float, default=300)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only-openings", action="store_true")
-    ap.add_argument("--world-furnish", action="store_true", help="run all 4070s-tier items from world_furnish_c12_pack.jsonl")
+    ap.add_argument("--world-furnish", action="store_true", help="run all items from world_furnish_c12_pack.jsonl locally on RTX 4070S")
     ap.add_argument("--python", default=RF.default_py())
     args = ap.parse_args()
 

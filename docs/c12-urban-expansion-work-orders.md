@@ -4,9 +4,9 @@
 **Scope:** CubicWave assets first, with explicit KHR3 runtime orders where geometry alone cannot prove behavior.
 **Planning mode:** repository inspection only. No build, test, render, server, or asset generator was run while stacking these orders.
 
-## 1. Read-only repository verdict
+## 1. Read-only repository verdict (Historical 2026-11-30 receipt)
 
-CubicWave is sane enough for another KIMI to work in, provided each worker claims a narrow order and leaves receipts.
+CubicWave is modular enough for parallel asset workers to build in, provided each worker claims a narrow order and leaves receipts. *(Note: historical Kimi runner/board files were retired and deleted on 2026-12-13; see `AGENTS.md` and `HANDOFF.md` for the active 100%-local RTX 4070 Super workflow.)*
 
 What is already real:
 
@@ -27,7 +27,7 @@ Important limits:
 ## 2. Relationship to the existing boards
 
 - `docs/fae-work-orders.md` is complete except its separately parked WO-FAE-005 viewer item. Do not reopen finished fae orders here.
-- `docs/c12-kimi-work-orders.md` owns WO-C12-001..009. These orders do not renumber or silently edit that board.
+- Historical WO-C12-001..009 board (`docs/c12-kimi-work-orders.md`) was retired and removed on 2026-12-13. These later orders retain their original WO numbers for git history continuity.
 - WO-C12-017..019 specialize the bridge portion of WO-C12-003. The existing road-first order retains ordinary roads, road centerlines, and generic road-to-lot behavior.
 - WO-C12-011 expands WO-C12-004 into concrete, furnished shape families; it does not ask two workers to build the same generic RCI kit.
 - WO-C12-012 expands WO-C12-006 with named skin packs and compatibility receipts; the base material pipeline remains owned by WO-C12-006.
