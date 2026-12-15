@@ -10689,5 +10689,26 @@
     ],
     "joints": [],
     "tri_budget": 800
+  },
+  {
+    "id": "car_2door_trunk_4450mm",
+    "family": "vehicles",
+    "out": "car_2door_trunk_4450mm.glb",
+    "dims_mm": [
+      4460,
+      1780,
+      1320
+    ],
+    "joints": [
+      "hood",
+      "door_fl",
+      "door_fr",
+      "trunk"
+    ],
+    "colliderMode": "box",
+    "doorframe": false,
+    "socketType": "floor",
+    "tri_budget": 6000,
+    "ok": true
   }
 ]
