@@ -599,8 +599,16 @@ def export_piece(obj, path, meta=None):
         pjoints.append({"limits": linear, "drives": drive})
         j_idx = len(pjoints) - 1
         role = (meta.get("roles") or {}).get(name, f"{family}_leaf")
+        # The moving node is at the pivot. Give the other body the same attachment
+        # point in its local frame. Static roots here have translation only.
+        root = g.nodes[parent_idx]
+        origin = root.get("translation", (0, 0, 0))
+        anchor = [round(pivot_gl[k] - origin[k], 6) for k in range(3)]
+        anchor_idx = len(g.nodes)
+        g.nodes.append({"translation": anchor})
+        root.setdefault("children", []).append(anchor_idx)
         physics_node(node, tris, moving=True, mass=mass, com=com, joint_idx=j_idx,
-                     parent_idx=parent_idx, role=role, name=name)
+                     parent_idx=anchor_idx, role=role, name=name)
         summary["joints"].append(jname)
 
     if shapes:
