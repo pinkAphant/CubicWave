@@ -325,6 +325,35 @@ def _server_ok() -> str:
         return f"DOWN ({e})"
 
 
+def chat_reply(message: str, history: list):
+    """Simple chat passthrough to the local llama-server (OpenAI-compatible /v1/chat/completions)."""
+    msgs = [{"role": "system", "content": "You are a helpful local assistant running on the user's CubicWave/sand3d workstation. Be clear and concise."}]
+    for h in (history or []):
+        if isinstance(h, dict):
+            role, content = h.get("role"), h.get("content")
+            if role in ("user", "assistant") and isinstance(content, str):
+                msgs.append({"role": role, "content": content})
+        elif isinstance(h, (list, tuple)) and len(h) == 2:
+            u, a = h
+            if u:
+                msgs.append({"role": "user", "content": str(u)})
+            if a:
+                msgs.append({"role": "assistant", "content": str(a)})
+    msgs.append({"role": "user", "content": message})
+    payload = {"model": "local", "messages": msgs, "temperature": 0.4, "max_tokens": 1024, "stream": False}
+    try:
+        req = urllib.request.Request(
+            f"{SERVER}/v1/chat/completions",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(req, timeout=300) as r:
+            data = json.loads(r.read().decode("utf-8", errors="replace"))
+        return (data.get("choices") or [{}])[0].get("message", {}).get("content", "").strip() or "(empty response)"
+    except Exception as e:
+        return f"(chat error: {e}. Is llama-server running on {SERVER}?)"
+
+
 def start_batch():
     global _batch_proc
     if _batch_proc is not None and _batch_proc.poll() is None:
@@ -473,5 +502,9 @@ with gr.Blocks(title="sand3d local", fill_width=True, css=STUDIO_CSS) as demo:
             b_btn.click(batch_status, None, [b_prog, b_sum, b_log])
             gr.Timer(5).tick(batch_status, None, [b_prog, b_sum, b_log])
 
+        with gr.Tab("Chat", id="chat"):
+            gr.Markdown("Chat with the local model (llama-server on `127.0.0.1:8080`). Handy on the road via your tunnel.")
+            gr.ChatInterface(fn=chat_reply, title=None)
+
 if __name__ == "__main__":
-    demo.launch(server_name="127.0.0.1", server_port=7860)
+    demo.launch(server_name="127.0.0.1", server_port=3141)
