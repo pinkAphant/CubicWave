@@ -66,6 +66,34 @@ OPEN_FRAME_KEYWORDS = (
     "crate",
 )
 
+# Local review patch (Dec 19): match OPEN_FRAME_KEYWORDS as whole words (optional plural), not
+# substrings, so "corrugated" no longer reads as "gate" and "potted"/"depot" no longer read as "pot".
+OPEN_FRAME_RE = re.compile(
+    r"\b(?:" + "|".join(re.escape(k) for k in OPEN_FRAME_KEYWORDS) + r")(?:s|es)?\b",
+    flags=re.IGNORECASE,
+)
+# A prompt that states its clear opening ("clear 1000 x 2200 mm ...opening") bounds the honest fill:
+# a wall that keeps that opening open fills at most 1 - opening / face. The bound applies only when the
+# bpy worker has looked through the piece and found that opening empty (metrics "stated_opening_clear");
+# fill alone cannot tell an open doorway from one plugged with a 30 mm slab.
+STATED_OPENING_RE = re.compile(r"clear (\d+(?:\.\d+)?) x (\d+(?:\.\d+)?) mm[^.;]*?opening", flags=re.IGNORECASE)
+
+
+def open_volume_fill_limit(prompt: str, dims_mm, opening_clear=None) -> float:
+    """0.58, or the stated opening's honest bound when the prompt names a clear opening and the box and the
+    worker found that opening empty."""
+    limit = 0.58
+    if opening_clear is not True:
+        return limit
+    m = STATED_OPENING_RE.search(prompt or "")
+    if m and dims_mm and len(dims_mm) == 3:
+        d = sorted(float(v) for v in dims_mm)
+        face = d[1] * d[2]
+        if face > 0:
+            limit = max(limit, 1.0 - float(m.group(1)) * float(m.group(2)) / face + 0.05)
+    return limit
+
+
 RICH_PROMPT_CUES = re.compile(
     r"\b(hollow|recess|recessed|groove|channel|slot|aperture|opening|cutout|bore|hole|"
     r"pipe|column|post|cylinder|cylindrical|round|circular|octagonal|hexagonal|dome|domed|"
@@ -133,6 +161,8 @@ def compute_structural_fidelity_reward(
     ref_part_count: int | None = None,
     ref_tris: int | None = None,
     ref_fill_ratio: float | None = None,
+    dims_mm=None,
+    opening_clear=None,
 ) -> tuple[float, list[str]]:
     """Compute Stage-5 (`0.00 .. +0.25`) structural fidelity score (and optional negative penalty
     on 2-box hinge cheats) so Dr.GRPO cannot game `1.0` with minimal Lego boxes."""
@@ -164,15 +194,15 @@ def compute_structural_fidelity_reward(
 
     # Sub-term 5B (+0.08): Fill-ratio & triangle density honesty
     prompt_lower = prompt.lower()
-    needs_open_volume = any(k in prompt_lower for k in OPEN_FRAME_KEYWORDS) or bool(want_j)
+    needs_open_volume = bool(OPEN_FRAME_RE.search(prompt_lower)) or bool(want_j)
     fill_ok = True
     if ref_fill_ratio is not None and ref_fill_ratio > 0:
         if abs(fill_ratio - ref_fill_ratio) > 0.28:
             fill_ok = False
             notes.append(f"fill_ratio_drift:{fill_ratio:.2f}!=ref({ref_fill_ratio:.2f})")
-    elif needs_open_volume and fill_ratio > 0.58:
+    elif needs_open_volume and fill_ratio > (fill_limit := open_volume_fill_limit(prompt, dims_mm, opening_clear)):
         fill_ok = False
-        notes.append(f"solid_proxy_brick:fill_ratio={fill_ratio:.2f}>0.58")
+        notes.append(f"solid_proxy_brick:fill_ratio={fill_ratio:.2f}>{fill_limit:.2f}")
     elif fill_ratio <= 0.002:
         fill_ok = False
         notes.append(f"degenerate_empty_volume:fill_ratio={fill_ratio:.4f}")
@@ -242,13 +272,18 @@ def score_metrics_bundle(metrics: dict[str, Any], spec: dict[str, Any], code: st
     # Stage 3 (+0.25): BVHTree + joint connectivity (preserving *_lock!), no wafers, no Z-fight, no solid-brick cheat
     prompt = spec.get("prompt") or spec.get("description") or ""
     fill_ratio = float(metrics.get("fill_ratio", 0.0))
+    opening_clear = metrics.get("stated_opening_clear")
     solid_brick = (
-        any(k in prompt.lower() for k in OPEN_FRAME_KEYWORDS)
-        and fill_ratio > 0.58
+        bool(OPEN_FRAME_RE.search(prompt))
+        and fill_ratio > open_volume_fill_limit(prompt, spec.get("dims_mm"), opening_clear)
         and (spec.get("ref_fill_ratio") is None or float(spec["ref_fill_ratio"]) <= 0.55)
     )
     if solid_brick:
         reasons.append(f"solid_brick_fill:{fill_ratio:.2f}")
+    if opening_clear is False:
+        # the prompt states a clear opening and nothing of that size is open: a plugged or missing opening
+        reasons.append("stated_opening_blocked")
+        solid_brick = True
 
     has_phys_err = any(
         any(tok in p for tok in ("floating island", "disconnected", "zfight", "wafer"))
@@ -274,6 +309,8 @@ def score_metrics_bundle(metrics: dict[str, Any], spec: dict[str, Any], code: st
         ref_part_count=spec.get("ref_part_count"),
         ref_tris=spec.get("ref_tris"),
         ref_fill_ratio=spec.get("ref_fill_ratio"),
+        dims_mm=spec.get("dims_mm"),
+        opening_clear=opening_clear,
     )
     reasons.extend(s5_notes)
     if s5_raw < 0:

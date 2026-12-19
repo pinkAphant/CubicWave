@@ -122,6 +122,49 @@ _BPY_REWARD_SUBPROCESS = r"""
 import importlib.util, json, signal, sys, tempfile
 from pathlib import Path
 
+def _opening_clear(tris, lo, hi, prompt, cell=10.0):
+    # Local review patch: when the prompt states "clear W x H mm ... opening", look through the piece's
+    # thinnest axis and say whether a W x H window (H along Z) is empty of geometry anywhere on the face.
+    # None when the prompt states no opening or Z is the thinnest axis.
+    import re as _re
+    import numpy as _np
+    m = _re.search(r"clear (\d+(?:\.\d+)?) x (\d+(?:\.\d+)?) mm[^.;]*?opening", prompt, flags=_re.IGNORECASE)
+    if not m:
+        return None
+    W, H = float(m.group(1)), float(m.group(2))
+    span = [hi[k] - lo[k] for k in range(3)]
+    thin = 0 if span[0] <= span[1] else 1
+    if span[2] <= span[thin]:
+        return None
+    u = 1 - thin
+    nu, nz = int(span[u] // cell) + 1, int(span[2] // cell) + 1
+    cov = _np.zeros((nu, nz), dtype=bool)
+    cu = lo[u] + (_np.arange(nu) + 0.5) * cell
+    cz = lo[2] + (_np.arange(nz) + 0.5) * cell
+    for t in tris:
+        (a0, a1), (b0, b1), (c0, c1) = ((p[u], p[2]) for p in t)
+        den = (b1 - c1) * (a0 - c0) + (c0 - b0) * (a1 - c1)
+        if abs(den) < 1e-9:
+            continue
+        i0 = max(0, int((min(a0, b0, c0) - lo[u]) // cell)); i1 = min(nu - 1, int((max(a0, b0, c0) - lo[u]) // cell))
+        j0 = max(0, int((min(a1, b1, c1) - lo[2]) // cell)); j1 = min(nz - 1, int((max(a1, b1, c1) - lo[2]) // cell))
+        if i1 < i0 or j1 < j0:
+            continue
+        X, Z = _np.meshgrid(cu[i0:i1 + 1], cz[j0:j1 + 1], indexing="ij")
+        l1 = ((b1 - c1) * (X - c0) + (c0 - b0) * (Z - c1)) / den
+        l2 = ((c1 - a1) * (X - c0) + (a0 - c0) * (Z - c1)) / den
+        l3 = 1 - l1 - l2
+        e = 1e-6
+        cov[i0:i1 + 1, j0:j1 + 1] |= (l1 >= -e) & (l2 >= -e) & (l3 >= -e)
+    kw, kh = int(W // cell) - 2, int(H // cell) - 2
+    if kw < 1 or kh < 1 or kw > nu or kh > nz:
+        return False
+    S = _np.zeros((nu + 1, nz + 1), dtype=_np.int64)
+    S[1:, 1:] = cov.astype(_np.int64).cumsum(0).cumsum(1)
+    win = S[kw:, kh:] - S[:-kw, kh:] - S[kw:, :-kh] + S[:-kw, :-kh]
+    return bool((win == 0).any())
+
+
 def _alarm_handler(signum, frame):
     raise TimeoutError("per-item 6s bpy timeout")
 
@@ -385,6 +428,7 @@ with tempfile.TemporaryDirectory() as td_s:
             g_hi = [-1e18, -1e18, -1e18]
             has_default_mat = False
             has_dup_suffix = False
+            open_tris = []  # local review patch: world triangles for the stated-opening clearance test
             for o in mesh_objs:
                 if any(o.name.endswith(f".{n:03d}") for n in range(1, 50)):
                     has_dup_suffix = True
@@ -396,6 +440,8 @@ with tempfile.TemporaryDirectory() as td_s:
                 bmesh.ops.triangulate(bm, faces=bm.faces[:])
                 tri_count += len(bm.faces)
                 total_vol += abs(bm.calc_volume(signed=True))
+                if not any(t in o.name.lower() for t in ("glass", "pane", "paper")):
+                    open_tris.extend([tuple(tuple(v.co) for v in f.verts) for f in bm.faces])
                 for v in bm.verts:
                     for k in range(3):
                         if v.co[k] < g_lo[k]: g_lo[k] = v.co[k]
@@ -431,6 +477,12 @@ with tempfile.TemporaryDirectory() as td_s:
                 if any(abs(spans[k] - sw[k]) > tol for k in range(3)):
                     problems.append(f"world sorted extents {spans} mm != target {sw} mm")
 
+            stated_opening_clear = None
+            try:
+                stated_opening_clear = _opening_clear(open_tris, g_lo, g_hi, item.get("prompt") or "")
+            except Exception:
+                stated_opening_clear = None
+
             mech_joints = []
             for b in mech.bodies:
                 for jd in s3d_J.joints_of(b):
@@ -460,6 +512,7 @@ with tempfile.TemporaryDirectory() as td_s:
                 "tri_count": tri_count,
                 "fill_ratio": fill_ratio,
                 "island_count": island_count,
+                "stated_opening_clear": stated_opening_clear,
                 "problems": problems,
             })
         except Exception as exc:
