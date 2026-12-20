@@ -846,6 +846,7 @@ def main() -> int:
     ap.add_argument("--qlora", action="store_true", default=os.environ.get("QLORA") == "1")
     ap.add_argument("--sft-only", action="store_true")
     ap.add_argument("--extra-s2", default=os.environ.get("EXTRA_S2", ""), help="Extra stage-2 SFT jsonl ({messages:[...]}) appended to stage2_train; local path inside the job, e.g. a -v mounted /inputs/x.jsonl")
+    ap.add_argument("--s2-file", default=os.environ.get("S2_FILE", ""), help="Stage-2 SFT jsonl ({messages:[...]}) used INSTEAD of the hub data/stage2_train.jsonl; local path inside the job, e.g. a -v mounted /inputs/x.jsonl")
     ap.add_argument("--grpo-only", action="store_true")
     ap.add_argument("--preflight-only", action="store_true")
     ap.add_argument("--resume-lora", default="")
@@ -919,14 +920,13 @@ def main() -> int:
 
     s1_ds = s2_train_ds = s2_valid_ds = None
     if not args.grpo_only:
-        ds = load_dataset(
-            args.data,
-            data_files={
-                "s1": "data/stage1_train.jsonl",
-                "s2_train": "data/stage2_train.jsonl",
-                "s2_valid": "data/stage2_valid.jsonl",
-            },
-        )
+        data_files = {"s1": "data/stage1_train.jsonl", "s2_valid": "data/stage2_valid.jsonl"}
+        if not args.s2_file:
+            data_files["s2_train"] = "data/stage2_train.jsonl"
+        ds = load_dataset(args.data, data_files=data_files)
+        if args.s2_file:
+            ds["s2_train"] = load_dataset("json", data_files=args.s2_file, split="train").select_columns(["messages"])
+            print(f"[v7] stage-2 train = {len(ds['s2_train'])} rows from {args.s2_file} (hub stage2_train.jsonl not used)", flush=True)
         if args.extra_s2:
             from datasets import concatenate_datasets
             _extra = load_dataset("json", data_files=args.extra_s2, split="train").select_columns(["messages"])
@@ -1154,18 +1154,21 @@ def main() -> int:
             print("[v6] SMOKE OK!", flush=True)
         return 0
 
-    # Push final v6 LoRA (SFT + Dr.GRPO)
-    Path("/tmp/v6_final_lora").mkdir(parents=True, exist_ok=True)
-    model.save_pretrained("/tmp/v6_final_lora")
-    _fix_adapter_base_path("/tmp/v6_final_lora")
-    tok.save_pretrained("/tmp/v6_final_lora")
-    api.create_repo(out_repo + "-lora", private=True, exist_ok=True)
-    api.upload_folder(
-        repo_id=out_repo + "-lora",
-        folder_path="/tmp/v6_final_lora",
-        commit_message=f"v6 Final SFT + Dr.GRPO LoRA on {canonical_base}@{base_sha[:10]}",
-    )
-    print("[v6] PUSHED FINAL LORA:", out_repo + "-lora", flush=True)
+    # Push final v6 LoRA (SFT + Dr.GRPO). With --sft-only this is the same adapter already pushed to -sft-lora.
+    if args.sft_only:
+        print("[v6] --sft-only: final adapter is", out_repo + "-sft-lora", "(skipping the duplicate -lora upload)", flush=True)
+    else:
+        Path("/tmp/v6_final_lora").mkdir(parents=True, exist_ok=True)
+        model.save_pretrained("/tmp/v6_final_lora")
+        _fix_adapter_base_path("/tmp/v6_final_lora")
+        tok.save_pretrained("/tmp/v6_final_lora")
+        api.create_repo(out_repo + "-lora", private=True, exist_ok=True)
+        api.upload_folder(
+            repo_id=out_repo + "-lora",
+            folder_path="/tmp/v6_final_lora",
+            commit_message=f"v6 Final SFT + Dr.GRPO LoRA on {canonical_base}@{base_sha[:10]}",
+        )
+        print("[v6] PUSHED FINAL LORA:", out_repo + "-lora", flush=True)
 
     do_merge = args.merge_bf16 or (preset["export_merged_bf16"] and not args.qlora)
     if do_merge:

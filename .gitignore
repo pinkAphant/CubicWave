@@ -224,3 +224,6 @@ out/**/*.glb
 
 **/_stage/
 /Kolmogorov-LoRA
+
+# v6 Stage-2 download for tools/rescore_v6_stage2.py
+data_v6_hub/
