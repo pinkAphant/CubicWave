@@ -8,7 +8,7 @@ There are three pieces. Each one is a separate window/process.
 | Piece | What it does | Address |
 |---|---|---|
 | **1. Model server** | Runs `Qwen/Qwen4-35B-A3B` SFT-only. The other two talk to it. | `http://127.0.0.1:8080` |
-| **2. App** | Type a prompt, get a 3D model + score + triage votes. | `http://127.0.0.1:3141` |
+| **2. App** | Type a prompt, get a 3D model + score + triage votes. | `http://192.168.0.171:3141` |
 | **3. Wishlist / Retry batch** | Runs `tools/run_wishlist.py` or error-guided `tools/retry_wishlist.py` locally over queues. | log: `D:\AI\wishlist_run.log` |
 
 The server must be running before 2 or 3 work. 2 and 3 can run at the same time (they take turns on the GPU).
@@ -32,25 +32,27 @@ D:\AI\llama-b13054-cuda12.4\llama-server.exe -m D:\AI\gguf\sand3d-v6-qwen4-sft-o
 
 ```powershell
 cd D:\CubicWave
-$env:UV_CACHE_DIR='D:\AI\caches\uv'; $env:HF_HOME='D:\AI\caches\huggingface'
-uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools\sand3d_app.py
+$env:SAND3D_APP_AUTH = "nat:yourpassword"
+powershell -ExecutionPolicy Bypass -File tools\sand3d_app.ps1
 ```
 
-Open `http://127.0.0.1:3141` (set `SAND3D_APP_PORT` to override; older builds used `7860`).
+The launcher also starts the model server if it isn't up. The app needs the login and won't start without it.
+Open `http://192.168.0.171:3141`, the address the Cloudflare tunnel sends traffic to (`-BindHost` and `-Port` change it).
 
 How to use it:
 1. **Prompt** — describe the prop. Best results copy the wishlist style: size in mm, `material` names in backticks with hex colours, the parts, and "seated at z=0". Example:
    `Metric 800x800x1800 mm oak grandfather clock seated at z=0: `oak` (#5c3a21) case, `brass` (#d4a843) pendulum, `glass` (#cfe8f0) face.`
-2. **W / D / H mm** — the target bounding box. The score checks the result against it.
-3. **Tri budget** — max triangles. 1200 is a sane default for props.
-4. **Temperature** — 0 = same output every time; 0.2–0.5 = variations. Hit Generate again for a different take.
-5. **Generate** — ~15–25 s. You get the 3D preview (drag to rotate), the score, and the program.
-6. **👍 / 👎** — saves your vote. This is human preference data for the next training round.
+2. **W / D / H mm** (under *Size, triangle limit, randomness*) — the target bounding box, checked by the score. Leave at 0 to use the `WxDxH mm` written in the prompt; with neither, size isn't checked.
+3. **Max triangles** — max triangles. 1200 is a sane default for props.
+4. **Randomness** — 0 = same output every time. **Another take** reruns the prompt at 0.5.
+5. **Make it** — ~15–25 s. You get the 3D preview (drag to rotate), the score, any z-fight or dimension failure, and the program.
+6. **👍 / 👎** — saves your rating with the optional note. The **Rate** tab shows unrated items one at a time, newest first; a thumb saves and moves on. **Browse** opens any older item.
+7. **Chat** — plain streaming chat with the same model.
 
 Where it saves: `renders/app_gallery/`
 - `<id>.py` — the program, `<id>.glb` — the model
 - `gallery.jsonl` — every generation with prompt, score, breakdown
-- `votes.jsonl` — your 👍/👎
+- `ratings.jsonl` — your 👍/👎: prompt, program, score, rating, note, timestamp, model file
 
 ## 3. Start the wishlist batch
 
