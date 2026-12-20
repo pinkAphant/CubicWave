@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Local Gradio app: prompt -> local sand3d v6 model (llama-server) -> build GLB -> reward score -> 3D preview.
-Compact studio layout with 540px 3D viewport, live metric pills, filtered Gallery -> Generate auto-switch,
-and live Batch telemetry with progress bar, ETA, and 5s auto-refresh.
+Phone-first tabs: Request, Rate (one unrated item at a time), Chat; plus Browse and Batch.
 
   uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece \
      --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools/sand3d_app.py
@@ -48,11 +47,14 @@ tok = AutoTokenizer.from_pretrained(str(bench.DEFAULT_TOKENIZER), trust_remote_c
 
 _batch_proc: subprocess.Popen | None = None
 
-DEFAULT_PROMPT = (
-    "500x320x1950 mm weathered oak grandfather clock seated at z=0: `oak` (#5c3a21) tall stepped case with plinth base and arched bonnet, "
-    "`brass` (#d4a843) pendulum bob, weights, and bezel, `glass` (#cfe8f0) dial door. "
-    "Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0."
-)
+EXAMPLES = [
+    "900x400x750 mm pine workbench seated at z=0: `pine` (#c89b6a) top, four square legs and a lower shelf",
+    "500x320x1950 mm oak grandfather clock seated at z=0: `oak` (#5c3a21) stepped case, `brass` (#d4a843) pendulum, `glass` (#cfe8f0) dial door",
+    "450x450x900 mm steel bar stool seated at z=0: `steel` (#8a8f98) legs and foot ring, `leather` (#6b3e26) round seat",
+]
+SCORE_PARTS = {"s1_exec_and_materials": ("runs + materials", 0.15), "s2_floor_and_dims": ("floor + size", 0.20),
+               "s3_connectivity_and_zfight": ("connected, no z-fight", 0.25), "s4_joints_and_khr": ("joints + GLB", 0.15),
+               "s5_structural_fidelity": ("real detail", 0.25)}
 
 BUILD = """
 import importlib.util, sys
@@ -68,15 +70,18 @@ rp.render(sys.argv[1].removesuffix(".py"), sys.argv[5])  # absolute paths overri
 """
 
 STUDIO_CSS = """
-.gradio-container { max-width: 100% !important; padding: 8px 14px !important; }
-.pill-wrap { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 6px 0; }
-.pill { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px;
-        font-size: 12px; font-weight: 600; background: #1f2937; color: #e5e7eb; border: 1px solid #374151; }
-.pill-ok { background: #064e3b; color: #a7f3d0; border-color: #059669; }
-.pill-warn { background: #78350f; color: #fde68a; border-color: #d97706; }
-.pill-bad { background: #7f1d1d; color: #fecaca; border-color: #dc2626; }
-.prog-outer { width: 100%; height: 14px; background: #1f2937; border-radius: 999px; overflow: hidden; border: 1px solid #374151; }
-.prog-inner { height: 100%; background: linear-gradient(90deg, #f97316, #22c55e); transition: width 0.3s ease; }
+.gradio-container { max-width: 1100px !important; margin: 0 auto !important; padding: 0 !important; box-sizing: border-box; }
+.gradio-container .main.fillable { padding: 8px 12px !important; box-sizing: border-box; }
+.pill { display: inline-block; margin: 2px 4px 2px 0; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 600;
+        background: #374151; color: #e5e7eb; }
+.pill-ok { background: #064e3b; color: #a7f3d0; }
+.pill-warn { background: #78350f; color: #fde68a; }
+.pill-bad { background: #7f1d1d; color: #fecaca; }
+.score { font-size: 26px; font-weight: 700; margin-right: 10px; }
+.why { margin: 6px 0; overflow-wrap: anywhere; }
+.thumb button, button.thumb { min-height: 56px; font-size: 24px; }
+.prog-outer { width: 100%; height: 14px; background: #1f2937; border-radius: 999px; overflow: hidden; }
+.prog-inner { height: 100%; background: #22c55e; transition: width 0.3s ease; }
 """
 
 
@@ -89,26 +94,31 @@ def _build_glb(py_path: Path, glb_path: Path) -> str | None:
 
 def _format_score_html(pid: str, reward: float | None, breakdown: dict | None, meta: str = "", err: str | None = None,
                        reasons: list[str] | None = None) -> str:
+    tag = html.escape(" • ".join(x for x in (pid, meta) if x))
     if reward is None:
-        return f"<div class='pill-wrap'><span class='pill'>{pid or 'Ready'}</span><span class='pill'>{meta}</span></div>"
-    pills = [f"<span class='pill'>technical reward {reward:.3f}</span>"]
-    if pid:
-        pills.append(f"<span class='pill'>{pid}</span>")
-    if meta:
-        pills.append(f"<span class='pill'>{meta}</span>")
-    for k, v in (breakdown or {}).items():
-        if isinstance(v, (int, float)):
-            cls = "pill-ok" if v >= 0.99 else ("pill-warn" if v > 0 else "pill-bad")
-            pills.append(f"<span class='pill {cls}'>{k}: {v:.2f}</span>")
-        else:
-            pills.append(f"<span class='pill'>{k}: {v}</span>")
-    out = f"<div class='pill-wrap'>{''.join(pills)}</div>"
+        return f"<div class='why'>{tag}</div>"
+    out = f"<div><span class='score'>{reward:.2f}</span><span style='opacity:.7'>{tag}</span></div>"
+    if reasons == []:
+        out += "<div class='why'><span class='pill pill-ok'>No problems found</span></div>"
     for why in reasons or []:
-        label = "Z-FIGHT" if "zfight" in why else "DIMENSIONS" if "world sorted extents" in why else "note"
-        out += f"<div><span class='pill {'pill-warn' if label == 'note' else 'pill-bad'}'>{label}</span> {html.escape(why)}</div>"
+        size = re.search(r"world sorted extents \[(.*?)\] mm != target \[(.*?)\]", why)
+        if "zfight" in why:
+            label, cls, text = "Z-fighting", "pill-bad", why.split("faces:")[-1]
+        elif size:
+            got, want = (" × ".join(f"{float(x):.0f}" for x in g.split(",")) for g in size.groups())
+            label, cls, text = "Wrong size", "pill-bad", f"got {got} mm, wanted {want} mm (smallest side first)"
+        elif "disconnected" in why:
+            label, cls, text = "Not connected", "pill-bad", why.split(": ", 1)[-1]
+        else:
+            label, cls, text = ("Problem", "pill-bad", why) if reward == 0 else ("Note", "pill-warn", why)
+        out += f"<div class='why'><span class='pill {cls}'>{label}</span>{html.escape(text)}</div>"
     if err:
-        out += f"<pre style='color:#fca5a5;font-size:11px;margin:4px 0 0;white-space:pre-wrap;'>{html.escape(err)}</pre>"
-    return out
+        out += f"<pre class='why' style='white-space:pre-wrap;font-size:12px'>{html.escape(err)}</pre>"
+    parts = ""
+    for k, v in (breakdown or {}).items():
+        name, top = SCORE_PARTS.get(k, (k, 1.0))
+        parts += f"<span class='pill {'pill-ok' if v >= top - 0.005 else 'pill-warn' if v > 0 else 'pill-bad'}'>{name} {v:.2f}/{top:.2f}</span>"
+    return out + (f"<details class='why'><summary>Score breakdown</summary>{parts}</details>" if parts else "")
 
 
 def _spec(pid: str, prompt: str, w: float = 0, d: float = 0, h: float = 0, tri_budget: float = 0) -> dict:
@@ -171,14 +181,18 @@ def _initial_state():
 
 
 def generate(prompt: str, w: float, d: float, h: float, tri_budget: int, temperature: float):
+    if not prompt.strip():
+        raise gr.Error("Type what you want first.", print_exception=False)
     r = _spec("app_" + uuid.uuid4().hex[:8], prompt, w, d, h, tri_budget)
     t0 = time.time()
+    yield gr.skip(), gr.skip(), _format_score_html("", None, None, "Step 1 of 2: the model is writing the program (about 15 s)…"), gr.skip()
     resp = bench._post(f"{SERVER}/completion", {"prompt": trainer_mod.format_grpo_example(tok, r)["prompt"], "n_predict": 1536,
                                                 "temperature": temperature, "seed": int(time.time()) % 100000, "cache_prompt": False}, timeout=300)
     code = trainer_mod.extract_python_code(resp.get("content", ""))
+    yield gr.skip(), code, _format_score_html("", None, None, "Step 2 of 2: building, rendering and scoring…"), gr.skip()
     meta_s = f"{resp.get('tokens_predicted')} tok • {time.time()-t0:.0f}s"
     glb, status_html = _build_score_save(r, code, Path(resp.get("model") or "").name or None, meta_s)
-    return glb, code, status_html, r["id"]
+    yield glb, code, status_html, r["id"]
 
 
 def compile_code(code: str, source_pid: str, prompt: str, w: float, d: float, h: float, tri_budget: int):
@@ -215,6 +229,30 @@ def rate(pid: str, rating: str, note: str):
         "rating": rating, "note": (note or "").strip(), "timestamp": triage.utc_timestamp(), "model": row.get("model"),
     }])
     return f"Saved {rating} for {pid}", ""
+
+
+def next_unrated(skipped: list[str]):
+    """Newest rendered item without a rating. Returns (id, picture, request + score html)."""
+    rated = {json.loads(l)["id"] for l in RATINGS.read_text(encoding="utf-8").splitlines() if l.strip()} if RATINGS.is_file() else set()
+    meta = _load_gallery_meta()
+    todo = [p for p in WISHLIST_PREV.glob("*.png") if p.stem in meta and p.stem not in rated and p.stem not in skipped]
+    if not todo:
+        return "", None, "<div class='why'>Nothing left to rate. Request something new.</div>"
+    png = max(todo, key=lambda p: p.stat().st_mtime)
+    m = meta[png.stem]
+    return png.stem, str(png), (f"<div class='why'>{html.escape(m.get('prompt') or '')}</div>"
+                                + _format_score_html(png.stem, m.get("reward"), m.get("breakdown"), f"{len(todo)} left", reasons=m.get("reasons")))
+
+
+def rate_and_next(pid: str, rating: str, note: str, skipped: list[str]):
+    if not pid:
+        return *next_unrated(skipped), note, skipped
+    if rating == "skip":
+        skipped = [*skipped, pid]
+    else:
+        msg, note = rate(pid, rating, note)
+        gr.Info(msg, duration=2)
+    return *next_unrated(skipped), note, skipped
 
 
 def _asset_paths(asset_id: str) -> tuple[str | None, str | None]:
@@ -437,53 +475,55 @@ def batch_status():
 
 init_glb, init_code, init_status, init_pid = _initial_state()
 
-with gr.Blocks(title="sand3d local", fill_width=True) as demo:
-    gr.Markdown("### sand3d - local studio (HTTP 3141)\nRate outputs, request new items, or chat with the local model.")
+with gr.Blocks(title="sand3d studio", fill_width=True, analytics_enabled=False) as demo:
     with gr.Tabs() as tabs:
         with gr.Tab("Request", id="gen"):
+            prompt = gr.Textbox(label="What should it make?", lines=3, max_lines=8, info="Include the size, like 900x400x750 mm, to have it checked.",
+                                placeholder="900x400x750 mm pine workbench, four legs, lower shelf")
             with gr.Row():
-                with gr.Column(scale=1):
-                    prompt = gr.Textbox(label="Prompt (put the size in it, e.g. 800x400x750 mm, or fill in W/D/H)", lines=2, value=DEFAULT_PROMPT)
-                    with gr.Row():
-                        w = gr.Number(label="W mm", value=0, scale=1)
-                        d = gr.Number(label="D mm", value=0, scale=1)
-                        h = gr.Number(label="H mm", value=0, scale=1)
-                        tri = gr.Number(label="Tri budget", value=1200, scale=1)
-                        temp = gr.Slider(0, 1, value=0.0, label="Temp", scale=2)
-                    with gr.Row():
-                        go = gr.Button("Generate", variant="primary")
-                        compile_btn = gr.Button("Compile Edited Code (bpy only)")
-                    with gr.Row():
-                        q_id = gr.Textbox(label="Optional Wishlist ID", placeholder="custom_clock_01", scale=2)
-                        q_btn = gr.Button("Add to Wishlist Queue", scale=1)
-                    code = gr.Code(language="python", label="sand3d program", value=init_code, lines=17)
-                with gr.Column(scale=1):
-                    model = gr.Model3D(label="Preview", value=init_glb, height=540, clear_color=(0.1, 0.1, 0.1, 1))
-                    status = gr.HTML(value=init_status)
-                    pid = gr.State(init_pid)
-                    with gr.Row():
-                        note = gr.Textbox(label="Optional rating note", lines=1, scale=3)
-                        up, down = gr.Button("👍"), gr.Button("👎")
-                    msg = gr.Markdown()
-                    gr.Markdown("**Human triage** — independent of technical reward; originals are never overwritten.")
-                    triage_reason = gr.Textbox(label="Optional human reason", lines=1, placeholder="Why keep, repair, or regenerate?")
-                    with gr.Row():
-                        keep_btn = gr.Button("Keep", variant="primary")
-                        repair_btn = gr.Button("Queue Repair")
-                        regenerate_btn = gr.Button("Queue Regenerate")
-                        untriaged_btn = gr.Button("Untriaged")
-                    triage_msg = gr.Textbox(label="Triage Status", lines=1)
-                    with gr.Accordion("Related-asset repair queue", open=False):
-                        with gr.Row():
-                            related_scope = gr.Dropdown(["Same ID family", "Same category"], value="Same ID family", label="Relationship")
-                            related_find = gr.Button("Find Related")
-                        related_assets = gr.CheckboxGroup(label="Related assets (select to queue)", choices=[])
-                        related_queue = gr.Button("Queue Selected for Repair")
-                    with gr.Row():
-                        export_btn = gr.Button("Export Human-Kept Manifest")
-                        manifest_download = gr.DownloadButton("Download Manifest", value=None)
-            go.click(generate, [prompt, w, d, h, tri, temp], [model, code, status, pid])
-            compile_btn.click(compile_code, [code, pid, prompt, w, d, h, tri], [model, status, pid])
+                go = gr.Button("Make it", variant="primary", scale=2)
+                again = gr.Button("Another take", scale=1)
+            gr.Examples(EXAMPLES, prompt, label="Examples", example_labels=["Workbench", "Clock", "Bar stool"])
+            model = gr.Model3D(label="Drag to rotate", value=init_glb, height="45vh", clear_color=(0.1, 0.1, 0.1, 1))
+            status = gr.HTML(value=init_status)
+            pid = gr.State(init_pid)
+            note = gr.Textbox(label="Note (optional)", lines=1, placeholder="What's good or wrong with it?")
+            with gr.Row(elem_classes="thumb"):
+                up, down = gr.Button("👍", min_width=120), gr.Button("👎", min_width=120)
+            msg = gr.Markdown()
+            with gr.Accordion("Size, triangle limit, randomness", open=False):
+                with gr.Row():
+                    w = gr.Number(label="W mm (0 = use prompt)", value=0, min_width=120)
+                    d = gr.Number(label="D mm", value=0, min_width=120)
+                    h = gr.Number(label="H mm", value=0, min_width=120)
+                    tri = gr.Number(label="Max triangles", value=1200, min_width=120)
+                temp = gr.Slider(0, 1, value=0.0, label="Randomness (0 = same result every time)")
+            with gr.Accordion("Edit the code", open=False):
+                code = gr.Code(language="python", label="sand3d program", value=init_code, lines=17)
+                compile_btn = gr.Button("Build edited code")
+            with gr.Accordion("Library and repair queue", open=False):
+                triage_reason = gr.Textbox(label="Reason (optional)", lines=1)
+                with gr.Row():
+                    keep_btn = gr.Button("Keep in library", min_width=140)
+                    repair_btn = gr.Button("Queue repair", min_width=140)
+                    regenerate_btn = gr.Button("Queue regenerate", min_width=140)
+                    untriaged_btn = gr.Button("Clear", min_width=140)
+                with gr.Row():
+                    related_scope = gr.Dropdown(["Same ID family", "Same category"], value="Same ID family", label="Related items")
+                    related_find = gr.Button("Find related")
+                related_assets = gr.CheckboxGroup(label="Select to queue", choices=[])
+                related_queue = gr.Button("Queue selected for repair")
+                with gr.Row():
+                    q_id = gr.Textbox(label="Wishlist ID (optional)", placeholder="custom_clock_01")
+                    q_btn = gr.Button("Add prompt to wishlist batch")
+                with gr.Row():
+                    export_btn = gr.Button("Export kept list")
+                    manifest_download = gr.DownloadButton("Download kept list", value=None)
+                triage_msg = gr.Textbox(label="Status", lines=1, interactive=False)
+            made = [model, code, status, pid]
+            go.click(generate, [prompt, w, d, h, tri, temp], made, scroll_to_output=True, show_progress="minimal", concurrency_id="llm")
+            again.click(generate, [prompt, w, d, h, tri, gr.State(0.5)], made, scroll_to_output=True, show_progress="minimal", concurrency_id="llm")
+            compile_btn.click(compile_code, [code, pid, prompt, w, d, h, tri], [model, status, pid], scroll_to_output=True)
             q_btn.click(queue_to_wishlist, [prompt, w, d, h, tri, q_id], status)
             up.click(lambda p, n: rate(p, "up", n), [pid, note], [msg, note])
             down.click(lambda p, n: rate(p, "down", n), [pid, note], [msg, note])
@@ -495,14 +535,31 @@ with gr.Blocks(title="sand3d local", fill_width=True) as demo:
             related_queue.click(queue_related_repairs, [related_assets, triage_reason], triage_msg)
             export_btn.click(export_kept_library, None, manifest_download)
 
-        with gr.Tab("Rate (gallery)", id="gal"):
+        with gr.Tab("Rate", id="rate") as rate_tab:
+            r_pid, r_skipped = gr.State(""), gr.State([])
+            r_img = gr.Image(show_label=False, height="45vh", interactive=False, buttons=["fullscreen"])
+            with gr.Row(elem_classes="thumb"):
+                r_down, r_skip, r_up = (gr.Button(x, min_width=90) for x in ("👎", "Skip", "👍"))
+            r_info = gr.HTML()
+            r_note = gr.Textbox(label="Note (optional, saved with your next thumb)", lines=1)
+            rate_tab.select(next_unrated, r_skipped, [r_pid, r_img, r_info])
+            for btn, rating in ((r_down, "down"), (r_skip, "skip"), (r_up, "up")):
+                btn.click(rate_and_next, [r_pid, gr.State(rating), r_note, r_skipped], [r_pid, r_img, r_info, r_note, r_skipped], show_progress="minimal")
+
+        with gr.Tab("Chat", id="chat"):
+            gr.ChatInterface(fn=chat_reply, autofocus=False, concurrency_limit=1,
+                             chatbot=gr.Chatbot(height="65vh", show_label=False, buttons=["copy", "copy_all"],  # no share button: it uploads
+                                                 placeholder="Chat with the local sand3d model"),
+                             textbox=gr.Textbox(placeholder="Message", container=False, scale=7, submit_btn=True, stop_btn=True))
+
+        with gr.Tab("Browse", id="gal"):
             with gr.Row():
                 g_search = gr.Textbox(label="Filter by ID/category", placeholder="clock, chair, lamp...", scale=2)
                 g_triage = gr.Dropdown(["All", "Untriaged", "Keep", "Repair", "Regenerate"], value="All", label="Human triage", scale=1)
                 g_sort = gr.Dropdown(["Newest", "Recently triaged", "Technical reward: High → Low", "Technical reward: Low → High", "Name A → Z"], value="Newest", label="Sort", scale=1)
                 refresh_btn = gr.Button("Refresh", scale=1)
                 render_btn = gr.Button("Render 24 More", variant="primary", scale=1)
-            g_gal = gr.Gallery(value=get_gallery_items, label="Click a thumbnail to open it in Request, then rate it there", columns=6, height=560, object_fit="contain")
+            g_gal = gr.Gallery(value=get_gallery_items, label="Click a thumbnail to open it in Request, then rate it there", columns=[2, 3, 5], height="70vh", object_fit="contain", buttons=["fullscreen"])
             g_status = gr.Textbox(label="Gallery Status", lines=1)
             gallery_inputs = [g_search, g_sort, g_triage]
             g_search.change(get_gallery_items, gallery_inputs, g_gal)
@@ -525,9 +582,6 @@ with gr.Blocks(title="sand3d local", fill_width=True) as demo:
             b_btn.click(batch_status, None, [b_prog, b_sum, b_log])
             gr.Timer(5).tick(batch_status, None, [b_prog, b_sum, b_log])
 
-        with gr.Tab("Chat", id="chat"):
-            gr.Markdown("Chat with the local model (llama-server on `127.0.0.1:8080`). Handy on the road via your Cloudflare tunnel to local HTTP 3141.")
-            gr.ChatInterface(fn=chat_reply, title=None)
 
 if __name__ == "__main__":
     # Port 3141 is where the Cloudflare tunnel points. The login is required because Compile Edited Code
@@ -536,4 +590,4 @@ if __name__ == "__main__":
     if not (_user and _password):
         raise SystemExit('Set SAND3D_APP_AUTH="user:password" first; the app does not start without a login.')
     demo.launch(server_name="127.0.0.1", server_port=int(os.environ.get("SAND3D_APP_PORT", "3141")),
-                auth=(_user, _password), css=STUDIO_CSS)
+                auth=(_user, _password), css=STUDIO_CSS, footer_links=[])

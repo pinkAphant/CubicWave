@@ -42,11 +42,11 @@ Open `http://127.0.0.1:3141` (use `-Port` to change it). The Cloudflare tunnel p
 How to use it:
 1. **Prompt** — describe the prop. Best results copy the wishlist style: size in mm, `material` names in backticks with hex colours, the parts, and "seated at z=0". Example:
    `Metric 800x800x1800 mm oak grandfather clock seated at z=0: `oak` (#5c3a21) case, `brass` (#d4a843) pendulum, `glass` (#cfe8f0) face.`
-2. **W / D / H mm** — the target bounding box, checked by the score. Leave at 0 to use the `WxDxH mm` written in the prompt; with neither, size isn't checked.
-3. **Tri budget** — max triangles. 1200 is a sane default for props.
-4. **Temperature** — 0 = same output every time; 0.2–0.5 = variations. Hit Generate again for a different take.
-5. **Generate** — ~15–25 s. You get the 3D preview (drag to rotate), the score, any z-fight or dimension failure, and the program.
-6. **👍 / 👎** — saves your rating with the optional note. To rate an older item, click it in the **Rate (gallery)** tab first.
+2. **W / D / H mm** (under *Size, triangle limit, randomness*) — the target bounding box, checked by the score. Leave at 0 to use the `WxDxH mm` written in the prompt; with neither, size isn't checked.
+3. **Max triangles** — max triangles. 1200 is a sane default for props.
+4. **Randomness** — 0 = same output every time. **Another take** reruns the prompt at 0.5.
+5. **Make it** — ~15–25 s. You get the 3D preview (drag to rotate), the score, any z-fight or dimension failure, and the program.
+6. **👍 / 👎** — saves your rating with the optional note. The **Rate** tab shows unrated items one at a time, newest first; a thumb saves and moves on. **Browse** opens any older item.
 7. **Chat** — plain streaming chat with the same model.
 
 Where it saves: `renders/app_gallery/`
