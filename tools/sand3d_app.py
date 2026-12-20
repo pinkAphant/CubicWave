@@ -589,5 +589,5 @@ if __name__ == "__main__":
     _user, _, _password = os.environ.get("SAND3D_APP_AUTH", "").partition(":")
     if not (_user and _password):
         raise SystemExit('Set SAND3D_APP_AUTH="user:password" first; the app does not start without a login.')
-    demo.launch(server_name="127.0.0.1", server_port=int(os.environ.get("SAND3D_APP_PORT", "3141")),
+    demo.launch(server_name=os.environ.get("SAND3D_APP_HOST", "127.0.0.1"), server_port=int(os.environ.get("SAND3D_APP_PORT", "3141")),
                 auth=(_user, _password), css=STUDIO_CSS, footer_links=[])

@@ -8,7 +8,7 @@ There are three pieces. Each one is a separate window/process.
 | Piece | What it does | Address |
 |---|---|---|
 | **1. Model server** | Runs `Qwen/Qwen4-35B-A3B` SFT-only. The other two talk to it. | `http://127.0.0.1:8080` |
-| **2. App** | Type a prompt, get a 3D model + score + triage votes. | `http://127.0.0.1:3141` |
+| **2. App** | Type a prompt, get a 3D model + score + triage votes. | `http://192.168.0.171:3141` |
 | **3. Wishlist / Retry batch** | Runs `tools/run_wishlist.py` or error-guided `tools/retry_wishlist.py` locally over queues. | log: `D:\AI\wishlist_run.log` |
 
 The server must be running before 2 or 3 work. 2 and 3 can run at the same time (they take turns on the GPU).
@@ -37,7 +37,7 @@ powershell -ExecutionPolicy Bypass -File tools\sand3d_app.ps1
 ```
 
 The launcher also starts the model server if it isn't up. The app needs the login and won't start without it.
-Open `http://127.0.0.1:3141` (use `-Port` to change it). The Cloudflare tunnel points at 3141.
+Open `http://192.168.0.171:3141`, the address the Cloudflare tunnel sends traffic to (`-BindHost` and `-Port` change it).
 
 How to use it:
 1. **Prompt** — describe the prop. Best results copy the wishlist style: size in mm, `material` names in backticks with hex colours, the parts, and "seated at z=0". Example:

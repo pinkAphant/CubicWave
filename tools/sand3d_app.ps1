@@ -4,6 +4,7 @@
 # Required login (the Cloudflare tunnel points at this port):  $env:SAND3D_APP_AUTH = "nat:yourpassword"  before running.
 param(
     [int]$Port = 3141,
+    [string]$BindHost = "192.168.0.171",  # the address the Cloudflare tunnel sends traffic to
     [string]$LlamaServer = "D:\AI\llama-b13054-cuda12.4\llama-server.exe",
     [string]$Model = "D:\AI\gguf\sand3d-v6-qwen4-sft-only-Q4_K_M.gguf",
     [string]$CudaBin = "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\bin"
@@ -43,7 +44,8 @@ if (Test-ModelServer) {
 $env:UV_CACHE_DIR = "D:\AI\caches\uv"
 $env:HF_HOME = "D:\AI\caches\huggingface"
 $env:SAND3D_APP_PORT = "$Port"
+$env:SAND3D_APP_HOST = $BindHost
 Set-Location $Root
-Write-Host "App: http://127.0.0.1:$Port"
+Write-Host "App: http://${BindHost}:$Port"
 uv run --with gradio --with "transformers>=5.26" --with torch --with xgrammar --with tiktoken --with sentencepiece `
     --with protobuf --with datasets --with peft --with trl --with huggingface_hub python tools\sand3d_app.py
