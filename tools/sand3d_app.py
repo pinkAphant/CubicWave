@@ -10,6 +10,7 @@ Or one command that also starts the model server: powershell -ExecutionPolicy By
 """
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -26,6 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import bench_v6_gguf_50 as bench  # noqa: E402
 import hf_train_sand3d_v6_rlvr as trainer_mod  # noqa: E402
+import rescore_fixed as strict  # noqa: E402
 import sand3d_triage as triage  # noqa: E402
 from transformers import AutoTokenizer  # noqa: E402
 
@@ -36,18 +38,18 @@ WISHLIST_PREV = ROOT / "renders" / "wishlist_run" / "previews"
 WISHLIST_RES = ROOT / "renders" / "wishlist_run" / "results.jsonl"
 WISHLIST_QUEUE = ROOT / "docs" / "metropolis-work-orders" / "mega_wishlist_queue.jsonl"
 WISHLIST_LOG = Path(r"D:\AI\wishlist_run.log")
+RATINGS = GALLERY / "ratings.jsonl"
 TRIAGE_LOG = GALLERY / "human_triage.jsonl"
 KEPT_MANIFEST = GALLERY / "human_kept_library.json"
 GALLERY.mkdir(parents=True, exist_ok=True)
 WISHLIST_PREV.mkdir(parents=True, exist_ok=True)
 PY = str(ROOT / ".venv-sand3d" / "Scripts" / "python.exe")
-grpo_mod = __import__("grpo_reward_v6")
 tok = AutoTokenizer.from_pretrained(str(bench.DEFAULT_TOKENIZER), trust_remote_code=True)
 
 _batch_proc: subprocess.Popen | None = None
 
 DEFAULT_PROMPT = (
-    "Weathered oak grandfather clock seated at z=0: `oak` (#5c3a21) tall stepped case with plinth base and arched bonnet, "
+    "500x320x1950 mm weathered oak grandfather clock seated at z=0: `oak` (#5c3a21) tall stepped case with plinth base and arched bonnet, "
     "`brass` (#d4a843) pendulum bob, weights, and bezel, `glass` (#cfe8f0) dial door. "
     "Use `s3d.facets(8)` for curved solids and keep all parts grounded cleanly at z=0."
 )
@@ -59,6 +61,10 @@ from export_khr import export_piece
 spec = importlib.util.spec_from_file_location("piece", sys.argv[1]); m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 export_piece(m.build(), sys.argv[2], getattr(m, "PIECE_META", None))
+import bpy, mathutils, render_previews as rp
+rp.mathutils = mathutils
+rp.s3d.empty_scene()
+rp.render(sys.argv[1].removesuffix(".py"), sys.argv[5])  # absolute paths override rp's own folders
 """
 
 STUDIO_CSS = """
@@ -75,12 +81,14 @@ STUDIO_CSS = """
 
 
 def _build_glb(py_path: Path, glb_path: Path) -> str | None:
-    p = subprocess.run([PY, "-c", BUILD, str(py_path), str(glb_path), str(ROOT / "sand3d"), str(ROOT)],
-                       capture_output=True, text=True, timeout=60)
+    p = subprocess.run([PY, "-c", BUILD, str(py_path), str(glb_path), str(ROOT / "sand3d"), str(ROOT),
+                        str(WISHLIST_PREV / f"{py_path.stem}.png")],
+                       capture_output=True, text=True, timeout=120)
     return None if glb_path.is_file() else (p.stderr or p.stdout)[-600:]
 
 
-def _format_score_html(pid: str, reward: float | None, breakdown: dict | None, meta: str = "", err: str | None = None) -> str:
+def _format_score_html(pid: str, reward: float | None, breakdown: dict | None, meta: str = "", err: str | None = None,
+                       reasons: list[str] | None = None) -> str:
     if reward is None:
         return f"<div class='pill-wrap'><span class='pill'>{pid or 'Ready'}</span><span class='pill'>{meta}</span></div>"
     pills = [f"<span class='pill'>technical reward {reward:.3f}</span>"]
@@ -94,17 +102,38 @@ def _format_score_html(pid: str, reward: float | None, breakdown: dict | None, m
             pills.append(f"<span class='pill {cls}'>{k}: {v:.2f}</span>")
         else:
             pills.append(f"<span class='pill'>{k}: {v}</span>")
-    html = f"<div class='pill-wrap'>{''.join(pills)}</div>"
+    out = f"<div class='pill-wrap'>{''.join(pills)}</div>"
+    for why in reasons or []:
+        label = "Z-FIGHT" if "zfight" in why else "DIMENSIONS" if "world sorted extents" in why else "note"
+        out += f"<div><span class='pill {'pill-warn' if label == 'note' else 'pill-bad'}'>{label}</span> {html.escape(why)}</div>"
     if err:
-        html += f"<pre style='color:#fca5a5;font-size:11px;margin:4px 0 0;white-space:pre-wrap;'>{err}</pre>"
-    return html
+        out += f"<pre style='color:#fca5a5;font-size:11px;margin:4px 0 0;white-space:pre-wrap;'>{html.escape(err)}</pre>"
+    return out
 
 
-def _score_code_for_ui(pid: str, code: str, prompt: str = DEFAULT_PROMPT, w: float = 500, d: float = 320, h: float = 1950, tri: int = 1200) -> dict:
-    dims = sorted([w, d, h]) if all((w, d, h)) else None
-    r = {"id": pid, "prompt": prompt, "dims_mm": dims, "joints": [], "tri_budget": int(tri) or None}
-    ex = trainer_mod.format_grpo_example(tok, r)
-    return bench.score_with_breakdown(trainer_mod, grpo_mod, code, ex)
+def _spec(pid: str, prompt: str, w: float = 0, d: float = 0, h: float = 0, tri_budget: float = 0) -> dict:
+    """Request row for the prompt formatter and scorer. Size boxes win; otherwise a 'WxDxH mm' in the prompt; otherwise no size check."""
+    size = re.search(r"(\d+)\s*[x×]\s*(\d+)\s*[x×]\s*(\d+)\s*mm", prompt)
+    dims = sorted([w, d, h]) if all((w, d, h)) else sorted(map(int, size.groups())) if size else None
+    return {"id": pid, "prompt": prompt, "dims_mm": dims, "joints": [], "tri_budget": int(tri_budget or 0) or None}
+
+
+def _score(r: dict, code: str) -> dict:
+    sc = strict.score_codes(trainer_mod._BPY_REWARD_SUBPROCESS, PY, [(r, code)])[0]
+    return {"reward": sc["new"], "breakdown": sc["breakdown"], "reasons": sc["reasons"]}
+
+
+def _build_score_save(r: dict, code: str, model: str | None, meta_s: str):
+    """Score + build + render one program and log it to gallery.jsonl. Returns (glb, status_html)."""
+    pid = r["id"]
+    sc = _score(r, code)
+    py_path, glb_path = GALLERY / f"{pid}.py", GALLERY / f"{pid}.glb"
+    py_path.write_text(code, encoding="utf-8")
+    err = _build_glb(py_path, glb_path)
+    glb = str(glb_path) if glb_path.is_file() else None
+    with (GALLERY / "gallery.jsonl").open("a", encoding="utf-8") as f:
+        f.write(json.dumps({**r, **sc, "glb": bool(glb), "model": model, "code": code}) + "\n")
+    return glb, _format_score_html(pid, sc["reward"], sc["breakdown"], meta_s, f"GLB build failed:\n{err}" if err else None, sc["reasons"])
 
 
 def _load_gallery_meta() -> dict[str, dict]:
@@ -133,52 +162,38 @@ def _initial_state():
         if meta and meta.get("breakdown") is not None:
             dims = meta.get("dims_mm")
             dim_s = "x".join(str(int(x)) for x in dims) + "mm" if dims else ""
-            return str(g), code, _format_score_html(g.stem, meta.get("reward", 0.0), meta.get("breakdown"), dim_s), g.stem
+            return str(g), code, _format_score_html(g.stem, meta.get("reward", 0.0), meta.get("breakdown"), dim_s, reasons=meta.get("reasons")), g.stem
         if code:
-            sc = _score_code_for_ui(g.stem, code)
-            return str(g), code, _format_score_html(g.stem, sc["reward"], sc["breakdown"], "startup"), g.stem
+            sc = _score(_spec(g.stem, ""), code)
+            return str(g), code, _format_score_html(g.stem, sc["reward"], sc["breakdown"], "startup", reasons=sc["reasons"]), g.stem
         return str(g), code, _format_score_html(g.stem, None, None, f"Loaded {g.name}"), g.stem
     return None, "", _format_score_html("", None, None, "Ready"), ""
 
 
 def generate(prompt: str, w: float, d: float, h: float, tri_budget: int, temperature: float):
-    pid = "app_" + uuid.uuid4().hex[:8]
-    dims = sorted([w, d, h]) if all((w, d, h)) else None
-    r = {"id": pid, "prompt": prompt, "dims_mm": dims, "joints": [], "tri_budget": int(tri_budget) or None}
-    ex = trainer_mod.format_grpo_example(tok, r)
+    r = _spec("app_" + uuid.uuid4().hex[:8], prompt, w, d, h, tri_budget)
     t0 = time.time()
-    resp = bench._post(f"{SERVER}/completion", {"prompt": ex["prompt"], "n_predict": 1536, "temperature": temperature,
-                                                "seed": int(time.time()) % 100000, "cache_prompt": False}, timeout=300)
+    resp = bench._post(f"{SERVER}/completion", {"prompt": trainer_mod.format_grpo_example(tok, r)["prompt"], "n_predict": 1536,
+                                                "temperature": temperature, "seed": int(time.time()) % 100000, "cache_prompt": False}, timeout=300)
     code = trainer_mod.extract_python_code(resp.get("content", ""))
-    sc = bench.score_with_breakdown(trainer_mod, grpo_mod, code, ex)
-    py_path, glb_path = GALLERY / f"{pid}.py", GALLERY / f"{pid}.glb"
-    py_path.write_text(code, encoding="utf-8")
-    err = _build_glb(py_path, glb_path)
-    glb = str(glb_path) if glb_path.is_file() else None
     meta_s = f"{resp.get('tokens_predicted')} tok • {time.time()-t0:.0f}s"
-    status_html = _format_score_html(pid, sc["reward"], sc["breakdown"], meta_s, f"GLB build failed:\n{err}" if err else None)
-    with (GALLERY / "gallery.jsonl").open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"id": pid, "prompt": prompt, "dims_mm": dims, "reward": sc["reward"], "breakdown": sc["breakdown"],
-                            "reasons": sc["reasons"], "glb": bool(glb), "vote": None, "code": code}) + "\n")
-    return glb, code, status_html, pid
+    glb, status_html = _build_score_save(r, code, Path(resp.get("model") or "").name or None, meta_s)
+    return glb, code, status_html, r["id"]
 
 
-def compile_code(code: str, prompt: str, w: float, d: float, h: float, tri_budget: int):
+def compile_code(code: str, source_pid: str, prompt: str, w: float, d: float, h: float, tri_budget: int):
+    """Edited code is scored against the request of the item it came from; the form is only used when there is none."""
     pid = "edit_" + uuid.uuid4().hex[:8]
-    t0 = time.time()
-    sc = _score_code_for_ui(pid, code, prompt, w, d, h, int(tri_budget) or 1200)
-    py_path, glb_path = GALLERY / f"{pid}.py", GALLERY / f"{pid}.glb"
-    py_path.write_text(code, encoding="utf-8")
-    err = _build_glb(py_path, glb_path)
-    glb = str(glb_path) if glb_path.is_file() else None
-    status_html = _format_score_html(pid, sc["reward"], sc["breakdown"], f"bpy-only • {time.time()-t0:.1f}s",
-                                     f"GLB build failed:\n{err}" if err else None)
+    src = _load_gallery_meta().get(source_pid)
+    r = {**_spec(pid, prompt, w, d, h, tri_budget), **{k: src[k] for k in ("prompt", "dims_mm", "joints", "tri_budget") if k in src}} if src \
+        else _spec(pid, prompt, w, d, h, tri_budget)
+    glb, status_html = _build_score_save(r, code, None, "edited by hand")
     return glb, status_html, pid
 
 
 def queue_to_wishlist(prompt: str, w: float, d: float, h: float, tri_budget: int, item_id: str):
     pid = (item_id or "").strip() or ("custom_" + uuid.uuid4().hex[:8])
-    dims = sorted([int(w), int(d), int(h)]) if all((w, d, h)) else [1000, 1000, 1000]
+    dims = [int(x) for x in _spec(pid, prompt, w, d, h)["dims_mm"] or (1000, 1000, 1000)]
     row = {"id": pid, "category": "custom", "placement_class": "metric", "room_roles": [],
            "mount_surface": "floor", "dims_mm": dims, "joints": [], "tri_budget": int(tri_budget) or 1200,
            "tier": "custom", "prompt": prompt}
@@ -187,11 +202,19 @@ def queue_to_wishlist(prompt: str, w: float, d: float, h: float, tri_budget: int
     return _format_score_html(pid, None, None, f"Added to {WISHLIST_QUEUE.name}")
 
 
-def vote(pid: str, v: str):
-    if pid:
-        with (GALLERY / "votes.jsonl").open("a", encoding="utf-8") as f:
-            f.write(json.dumps({"id": pid, "vote": v}) + "\n")
-    return f"saved {v} for {pid}"
+def rate(pid: str, rating: str, note: str):
+    """Append one self-contained rating row. Returns (message, note box value)."""
+    row = _load_gallery_meta().get(pid)
+    if not row:
+        return f"Not saved: no request is on record for {pid or 'an empty selection'}", note
+    source = _asset_paths(pid)[0]
+    triage.append_triage_records(RATINGS, [{
+        "id": pid, "prompt": row.get("prompt"), "dims_mm": row.get("dims_mm"), "tri_budget": row.get("tri_budget"),
+        "program": row.get("code") or (Path(source).read_text(encoding="utf-8") if source else None),
+        "score": row.get("reward"), "breakdown": row.get("breakdown"), "reasons": row.get("reasons"),
+        "rating": rating, "note": (note or "").strip(), "timestamp": triage.utc_timestamp(), "model": row.get("model"),
+    }])
+    return f"Saved {rating} for {pid}", ""
 
 
 def _asset_paths(asset_id: str) -> tuple[str | None, str | None]:
@@ -310,10 +333,10 @@ def on_gallery_select(evt: gr.SelectData, search: str, sort_by: str, triage_filt
             return None, code, _format_score_html(item_id, 0.0, None, "GLB failed", err), item_id, gr.Tabs(selected="gen")
     meta = _load_gallery_meta().get(item_id)
     if meta and meta.get("breakdown") is not None:
-        status_html = _format_score_html(item_id, meta.get("reward", 0.0), meta.get("breakdown"), "wishlist")
+        status_html = _format_score_html(item_id, meta.get("reward", 0.0), meta.get("breakdown"), "gallery", reasons=meta.get("reasons"))
     elif code:
-        sc = _score_code_for_ui(item_id, code)
-        status_html = _format_score_html(item_id, sc["reward"], sc["breakdown"], "wishlist")
+        sc = _score(_spec(item_id, ""), code)
+        status_html = _format_score_html(item_id, sc["reward"], sc["breakdown"], "gallery", reasons=sc["reasons"])
     else:
         status_html = _format_score_html(item_id, None, None, "Loaded")
     return (str(glb_path) if glb_path.is_file() else None), code, status_html, item_id, gr.Tabs(selected="gen")
@@ -328,32 +351,28 @@ def _server_ok() -> str:
 
 
 def chat_reply(message: str, history: list):
-    """Simple chat passthrough to the local llama-server (OpenAI-compatible /v1/chat/completions)."""
+    """Stream a chat reply from the local llama-server (OpenAI-compatible /v1/chat/completions)."""
     msgs = [{"role": "system", "content": "You are a helpful local assistant running on the user's CubicWave/sand3d workstation. Be clear and concise."}]
-    for h in (history or []):
-        if isinstance(h, dict):
-            role, content = h.get("role"), h.get("content")
-            if role in ("user", "assistant") and isinstance(content, str):
-                msgs.append({"role": role, "content": content})
-        elif isinstance(h, (list, tuple)) and len(h) == 2:
-            u, a = h
-            if u:
-                msgs.append({"role": "user", "content": str(u)})
-            if a:
-                msgs.append({"role": "assistant", "content": str(a)})
+    # Gradio 6 history content is a list of {"type": "text", "text": ...} blocks.
+    msgs += [{"role": h["role"], "content": "".join(b.get("text", "") for b in h["content"])} for h in history]
     msgs.append({"role": "user", "content": message})
-    payload = {"model": "local", "messages": msgs, "temperature": 0.4, "max_tokens": 1024, "stream": False}
+    payload = {"messages": msgs, "temperature": 0.4, "max_tokens": 2048, "stream": True,
+               "chat_template_kwargs": {"enable_thinking": False}}
+    req = urllib.request.Request(f"{SERVER}/v1/chat/completions", data=json.dumps(payload).encode("utf-8"),
+                                 headers={"Content-Type": "application/json"})
+    text = ""
     try:
-        req = urllib.request.Request(
-            f"{SERVER}/v1/chat/completions",
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-        )
         with urllib.request.urlopen(req, timeout=300) as r:
-            data = json.loads(r.read().decode("utf-8", errors="replace"))
-        return (data.get("choices") or [{}])[0].get("message", {}).get("content", "").strip() or "(empty response)"
+            for line in r:
+                if line.startswith(b"data: {"):
+                    choices = json.loads(line[6:]).get("choices") or [{}]
+                    text += choices[0].get("delta", {}).get("content") or ""
+                    if text:
+                        yield text
+        if not text:
+            yield "(empty response)"
     except Exception as e:
-        return f"(chat error: {e}. Is llama-server running on {SERVER}?)"
+        yield f"{text}\n\n(chat error: {e}. Is llama-server running on {SERVER}?)"
 
 
 def start_batch():
@@ -417,17 +436,17 @@ def batch_status():
 
 init_glb, init_code, init_status, init_pid = _initial_state()
 
-with gr.Blocks(title="sand3d local", fill_width=True, css=STUDIO_CSS) as demo:
-    gr.Markdown("### sand3d v6 — local studio")
+with gr.Blocks(title="sand3d local", fill_width=True) as demo:
+    gr.Markdown("### sand3d - local studio (HTTP 3141)\nRate outputs, request new items, or chat with the local model.")
     with gr.Tabs() as tabs:
-        with gr.Tab("Generate", id="gen"):
+        with gr.Tab("Request", id="gen"):
             with gr.Row():
                 with gr.Column(scale=1):
-                    prompt = gr.Textbox(label="Prompt (W/D/H injected automatically)", lines=2, value=DEFAULT_PROMPT)
+                    prompt = gr.Textbox(label="Prompt (put the size in it, e.g. 800x400x750 mm, or fill in W/D/H)", lines=2, value=DEFAULT_PROMPT)
                     with gr.Row():
-                        w = gr.Number(label="W mm", value=500, scale=1)
-                        d = gr.Number(label="D mm", value=320, scale=1)
-                        h = gr.Number(label="H mm", value=1950, scale=1)
+                        w = gr.Number(label="W mm", value=0, scale=1)
+                        d = gr.Number(label="D mm", value=0, scale=1)
+                        h = gr.Number(label="H mm", value=0, scale=1)
                         tri = gr.Number(label="Tri budget", value=1200, scale=1)
                         temp = gr.Slider(0, 1, value=0.0, label="Temp", scale=2)
                     with gr.Row():
@@ -442,6 +461,7 @@ with gr.Blocks(title="sand3d local", fill_width=True, css=STUDIO_CSS) as demo:
                     status = gr.HTML(value=init_status)
                     pid = gr.State(init_pid)
                     with gr.Row():
+                        note = gr.Textbox(label="Optional rating note", lines=1, scale=3)
                         up, down = gr.Button("👍"), gr.Button("👎")
                     msg = gr.Markdown()
                     gr.Markdown("**Human triage** — independent of technical reward; originals are never overwritten.")
@@ -462,10 +482,10 @@ with gr.Blocks(title="sand3d local", fill_width=True, css=STUDIO_CSS) as demo:
                         export_btn = gr.Button("Export Human-Kept Manifest")
                         manifest_download = gr.DownloadButton("Download Manifest", value=None)
             go.click(generate, [prompt, w, d, h, tri, temp], [model, code, status, pid])
-            compile_btn.click(compile_code, [code, prompt, w, d, h, tri], [model, status, pid])
+            compile_btn.click(compile_code, [code, pid, prompt, w, d, h, tri], [model, status, pid])
             q_btn.click(queue_to_wishlist, [prompt, w, d, h, tri, q_id], status)
-            up.click(lambda p: vote(p, "up"), pid, msg)
-            down.click(lambda p: vote(p, "down"), pid, msg)
+            up.click(lambda p, n: rate(p, "up", n), [pid, note], [msg, note])
+            down.click(lambda p, n: rate(p, "down", n), [pid, note], [msg, note])
             keep_btn.click(lambda p, r: triage_asset(p, "keep", r), [pid, triage_reason], triage_msg)
             repair_btn.click(lambda p, r: triage_asset(p, "repair", r), [pid, triage_reason], triage_msg)
             regenerate_btn.click(lambda p, r: triage_asset(p, "regenerate", r), [pid, triage_reason], triage_msg)
@@ -474,14 +494,14 @@ with gr.Blocks(title="sand3d local", fill_width=True, css=STUDIO_CSS) as demo:
             related_queue.click(queue_related_repairs, [related_assets, triage_reason], triage_msg)
             export_btn.click(export_kept_library, None, manifest_download)
 
-        with gr.Tab("Gallery (Wishlist + App)", id="gal"):
+        with gr.Tab("Rate (gallery)", id="gal"):
             with gr.Row():
                 g_search = gr.Textbox(label="Filter by ID/category", placeholder="clock, chair, lamp...", scale=2)
                 g_triage = gr.Dropdown(["All", "Untriaged", "Keep", "Repair", "Regenerate"], value="All", label="Human triage", scale=1)
                 g_sort = gr.Dropdown(["Newest", "Recently triaged", "Technical reward: High → Low", "Technical reward: Low → High", "Name A → Z"], value="Newest", label="Sort", scale=1)
                 refresh_btn = gr.Button("Refresh", scale=1)
                 render_btn = gr.Button("Render 24 More", variant="primary", scale=1)
-            g_gal = gr.Gallery(value=get_gallery_items(), label="Click a thumbnail to open editable source in Generate", columns=6, height=560, object_fit="contain")
+            g_gal = gr.Gallery(value=get_gallery_items, label="Click a thumbnail to open it in Request, then rate it there", columns=6, height=560, object_fit="contain")
             g_status = gr.Textbox(label="Gallery Status", lines=1)
             gallery_inputs = [g_search, g_sort, g_triage]
             g_search.change(get_gallery_items, gallery_inputs, g_gal)
@@ -505,12 +525,14 @@ with gr.Blocks(title="sand3d local", fill_width=True, css=STUDIO_CSS) as demo:
             gr.Timer(5).tick(batch_status, None, [b_prog, b_sum, b_log])
 
         with gr.Tab("Chat", id="chat"):
-            gr.Markdown("Chat with the local model (llama-server on `127.0.0.1:8080`). Handy on the road via your tunnel.")
+            gr.Markdown("Chat with the local model (llama-server on `127.0.0.1:8080`). Handy on the road via your Cloudflare tunnel to local HTTP 3141.")
             gr.ChatInterface(fn=chat_reply, title=None)
 
 if __name__ == "__main__":
-    # Port 3141 is where the Cloudflare tunnel points. SAND3D_APP_AUTH="user:password" adds a login page,
-    # because Compile Edited Code runs any Python it is given on this PC.
-    _auth = os.environ.get("SAND3D_APP_AUTH")
+    # Port 3141 is where the Cloudflare tunnel points. The login is required because Compile Edited Code
+    # runs any Python it is given on this PC.
+    _user, _, _password = os.environ.get("SAND3D_APP_AUTH", "").partition(":")
+    if not (_user and _password):
+        raise SystemExit('Set SAND3D_APP_AUTH="user:password" first; the app does not start without a login.')
     demo.launch(server_name="127.0.0.1", server_port=int(os.environ.get("SAND3D_APP_PORT", "3141")),
-                auth=tuple(_auth.split(":", 1)) if _auth else None)
+                auth=(_user, _password), css=STUDIO_CSS)
