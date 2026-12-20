@@ -3,7 +3,10 @@
 with the training reward, and keep the good ones as new dataset rows. Resumable.
 
   python tools/run_wishlist.py --server http://127.0.0.1:8080 --limit 200
-Outputs (renders/wishlist_run/):
+  python tools/run_wishlist.py --queue sand3d/catalog/world_catalog_v1_b01.jsonl --spec sft --out renders/world_catalog_run
+--spec sft writes the user turn exactly as the v6 SFT data did (kolmogorov_mini3d.format_user_spec);
+--spec grpo (default) keeps the RLVR prompt layout this script has always used.
+Outputs (renders/wishlist_run/ or --out):
   results.jsonl        every item: reward, breakdown, reasons, tokens, completion
   accepted/<id>.py     programs with reward >= --accept (candidates for v7 SFT; run build_and_check before trusting)
 Items already present in out_sand3d_hf/<id>.py are skipped. Order is a seeded shuffle so any prefix is representative.
@@ -36,12 +39,16 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--temperature", type=float, default=0.0)
     ap.add_argument("--timeout", type=float, default=300)
+    ap.add_argument("--spec", choices=["grpo", "sft"], default="grpo", help="user-turn layout sent to the model")
+    ap.add_argument("--out", default=str(OUT), help="output dir (default: renders/wishlist_run)")
     args = ap.parse_args()
+    out_dir = Path(args.out)
 
     import hf_train_sand3d_v6_rlvr as trainer_mod
     from transformers import AutoTokenizer
 
     grpo_mod = __import__("grpo_reward_v6")
+    import kolmogorov_mini3d as m3d
     tok = AutoTokenizer.from_pretrained(args.tokenizer, trust_remote_code=True)
 
     items = [json.loads(l) for l in Path(args.queue).read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -49,9 +56,9 @@ def main() -> None:
     items = [r for r in items if r["id"] not in built]
     random.Random(args.seed).shuffle(items)
 
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "accepted").mkdir(exist_ok=True)
-    res = OUT / "results.jsonl"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "accepted").mkdir(exist_ok=True)
+    res = out_dir / "results.jsonl"
     done = {json.loads(l)["id"] for l in res.read_text(encoding="utf-8").splitlines() if l.strip()} if res.exists() else set()
     todo = [r for r in items if r["id"] not in done]
     if args.limit:
@@ -62,6 +69,16 @@ def main() -> None:
     with res.open("a", encoding="utf-8") as f:
         for i, r in enumerate(todo, 1):
             ex = trainer_mod.format_grpo_example(tok, r)
+            if args.spec == "sft":
+                dims = r.get("dims_mm")
+                u_txt = m3d.format_user_spec(r["id"], r["prompt"], dims_mm=sorted(dims) if dims else None,
+                                             joints=r.get("joints") or [], tri_budget=r.get("tri_budget"))
+                msgs = [{"role": "system", "content": trainer_mod.LORA_SFT_SYSTEM}, {"role": "user", "content": u_txt}]
+                try:
+                    ex["prompt"] = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True,
+                                                           enable_thinking=False)
+                except TypeError:
+                    ex["prompt"] = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
             t0 = time.time()
             try:
                 resp = bench._post(f"{args.server}/completion", {
@@ -82,7 +99,7 @@ def main() -> None:
             f.flush()
             if sc["reward"] >= args.accept:
                 n_ok += 1
-                (OUT / "accepted" / f"{r['id']}.py").write_text(code, encoding="utf-8")
+                (out_dir / "accepted" / f"{r['id']}.py").write_text(code, encoding="utf-8")
             print(f"{i}/{len(todo)} {r['id']}: {sc['reward']:.3f} ({gen_s:.0f}s) accepted={n_ok}", flush=True)
 
 
