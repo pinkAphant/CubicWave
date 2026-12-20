@@ -1,7 +1,7 @@
 # Starts the sand3d v6 model server (if it isn't already up) and the Sand3D app on port 3141.
 #   cd D:\CubicWave
 #   powershell -ExecutionPolicy Bypass -File tools\sand3d_app.ps1
-# Optional login for the tunnel:  $env:SAND3D_APP_AUTH = "nat:yourpassword"  before running.
+# Required login (the Cloudflare tunnel points at this port):  $env:SAND3D_APP_AUTH = "nat:yourpassword"  before running.
 param(
     [int]$Port = 3141,
     [string]$LlamaServer = "D:\AI\llama-b13054-cuda12.4\llama-server.exe",
@@ -9,6 +9,7 @@ param(
     [string]$CudaBin = "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\bin"
 )
 $ErrorActionPreference = "Stop"
+if (-not $env:SAND3D_APP_AUTH) { throw 'Set the login first: $env:SAND3D_APP_AUTH = "nat:yourpassword"' }
 $Root = Split-Path -Parent $PSScriptRoot
 
 function Test-ModelServer {

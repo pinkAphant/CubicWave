@@ -353,8 +353,9 @@ def _server_ok() -> str:
 def chat_reply(message: str, history: list):
     """Stream a chat reply from the local llama-server (OpenAI-compatible /v1/chat/completions)."""
     msgs = [{"role": "system", "content": "You are a helpful local assistant running on the user's CubicWave/sand3d workstation. Be clear and concise."}]
-    # Gradio 6 history content is a list of {"type": "text", "text": ...} blocks.
-    msgs += [{"role": h["role"], "content": "".join(b.get("text", "") for b in h["content"])} for h in history]
+    # Gradio 6 history content is a list of text blocks from the browser, a plain string from the API.
+    msgs += [{"role": h["role"], "content": h["content"] if isinstance(h["content"], str) else
+              "".join(b.get("text", "") for b in h["content"])} for h in history]
     msgs.append({"role": "user", "content": message})
     payload = {"messages": msgs, "temperature": 0.4, "max_tokens": 2048, "stream": True,
                "chat_template_kwargs": {"enable_thinking": False}}
