@@ -281,7 +281,7 @@ def score_metrics_bundle(metrics: dict[str, Any], spec: dict[str, Any], code: st
     if solid_brick:
         reasons.append(f"solid_brick_fill:{fill_ratio:.2f}")
     if opening_clear is False:
-        # the prompt states a clear opening and nothing of that size is open: a plugged or missing opening
+        # the prompt states a clear opening and no window of that size is at most 35% covered: plugged or missing
         reasons.append("stated_opening_blocked")
         solid_brick = True
 

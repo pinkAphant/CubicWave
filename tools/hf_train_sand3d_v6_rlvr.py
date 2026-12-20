@@ -124,8 +124,10 @@ from pathlib import Path
 
 def _opening_clear(tris, lo, hi, prompt, cell=10.0):
     # Local review patch: when the prompt states "clear W x H mm ... opening", look through the piece's
-    # thinnest axis and say whether a W x H window (H along Z) is empty of geometry anywhere on the face.
-    # None when the prompt states no opening or Z is the thinnest axis.
+    # thinnest axis and say whether some W x H window (H along Z) on the face is at most 35% covered.
+    # Honest walls cover up to about 21% of it with a balcony rail or an awning valance in front; a slab,
+    # infill or board over the opening covers 59% to 99%. None when the prompt states no opening or Z is
+    # the thinnest axis.
     import re as _re
     import numpy as _np
     m = _re.search(r"clear (\d+(?:\.\d+)?) x (\d+(?:\.\d+)?) mm[^.;]*?opening", prompt, flags=_re.IGNORECASE)
@@ -162,7 +164,7 @@ def _opening_clear(tris, lo, hi, prompt, cell=10.0):
     S = _np.zeros((nu + 1, nz + 1), dtype=_np.int64)
     S[1:, 1:] = cov.astype(_np.int64).cumsum(0).cumsum(1)
     win = S[kw:, kh:] - S[:-kw, kh:] - S[kw:, :-kh] + S[:-kw, :-kh]
-    return bool((win == 0).any())
+    return bool(win.min() <= 0.35 * kw * kh)
 
 
 def _alarm_handler(signum, frame):
