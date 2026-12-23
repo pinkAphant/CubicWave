@@ -1,0 +1,19 @@
+{
+  "data": "data_v6_hub\\data\\stage2_train.jsonl",
+  "row_kinds": {
+    "repair": 5066,
+    "full": 2966,
+    "terse": 2533,
+    "work_order": 142
+  },
+  "programs": 2533,
+  "scored": 2533,
+  "pass": 1433,
+  "fail": 1100,
+  "fail_reasons": {
+    "disconnected": 586,
+    "low_reward": 1100,
+    "zfight": 579,
+    "wafer": 89
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "v6_rows_in": 10707,
+  "dropped_extra_copy": 330,
+  "dropped_failed_program": 2303,
+  "dropped_repair": 5066,
+  "dropped_work_order": 142,
+  "kept_full": 1433,
+  "kept_programs": 1433,
+  "kept_terse": 1433,
+  "v6_rows_kept": 2866,
+  "v7_rows": 1705,
+  "stage2_rows": 4571,
+  "stage2_steps": 572,
+  "est_minutes": 110.4,
+  "est_cost_usd_h200": 9.2,
+  "timeout": "130m",
+  "max_cost_usd_h200": 10.83,
+  "out": "D:\\CubicWave\\renders\\v7_s2\\stage2_train_v7_screened.jsonl"
+}

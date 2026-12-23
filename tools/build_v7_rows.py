@@ -172,10 +172,22 @@ def main() -> None:
             )
 
     openings_added = 0
+    worker = RF.bpy_worker_source()
+    py_exe = RF.default_py()
     for oref in OPENING_REFS:
         op_path = ROOT / "sand3d" / "programs" / f"{oref['id']}.py"
         if op_path.is_file() and oref["id"] not in bench:
             ocode = op_path.read_text(encoding="utf-8").rstrip("\n")
+            sc = RF.score_codes(worker, py_exe, [(oref, ocode)])[0]
+            oreasons = sc.get("reasons") or []
+            if (
+                sc["new"] < args.accept
+                or (not args.allow_zfight and any("zfight" in r for r in oreasons))
+                or (args.max_box_error is not None and box_error(sc) > args.max_box_error)
+            ):
+                raise RuntimeError(
+                    f"Opening reference {oref['id']} failed strict v7 gate: score={sc['new']} reasons={oreasons}"
+                )
             for u_txt in (
                 user_text_batch(oref),
                 user_text_studio(oref),

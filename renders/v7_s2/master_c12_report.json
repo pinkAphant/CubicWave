@@ -1,0 +1,12 @@
+{
+  "screened_v6_and_v7_rows": 4571,
+  "c12_building_rows_1_per_program": 2755,
+  "c12_set_planner_rows": 144,
+  "total_master_s2_rows": 7470,
+  "s2_steps": 934,
+  "est_minutes": 155.6,
+  "est_cost_usd_h200": 12.97,
+  "timeout_cap": "190m",
+  "max_cost_usd_h200": 15.83,
+  "out": "D:\\CubicWave\\renders\\v7_s2\\stage2_train_v7_master_c12.jsonl"
+}
