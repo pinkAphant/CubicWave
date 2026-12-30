@@ -1,0 +1,20 @@
+{
+  "name": "@khr3/dataset",
+  "version": "0.31.0",
+  "private": true,
+  "type": "module",
+  "description": "Native @khr3/cad@0.31.0 unified kolmo/v1 (KhrCadDocument JSON + YAML + ESM) dataset pipeline, <5 ms headless Node verifier/RLVR scorer, sand3d transpiler, and QLoRA/GRPO training kit",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "node scripts/verify_all.mjs",
+    "build:kolmo-v1": "node scripts/build_kolmo_v1_corpus.mjs",
+    "transpile": "node scripts/transpile_sand3d_to_khr3.mjs",
+    "mine": "node scripts/mine_and_convert.mjs"
+  },
+  "dependencies": {
+    "@khr3/core": "file:../khr3/packages/core",
+    "@khr3/cad": "file:../khr3/packages/cad",
+    "@khr3/c12": "file:../khr3/packages/c12",
+    "three": "file:../khr3/node_modules/three"
+  }
+}

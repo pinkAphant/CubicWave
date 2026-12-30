@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-12-30T18:05:25.640Z",
+  "khr3Version": "0.31.0",
+  "schemaFormat": "kolmo/v1",
+  "totalVerifiedRows": 3750,
+  "trainRowsCount": 3319,
+  "validRowsCount": 431,
+  "uniqueBaseAssetIdsCount": 2764,
+  "trainBaseAssetIdsCount": 2488,
+  "validBaseAssetIdsCount": 276,
+  "baseAssetIdLeakageCount": 0,
+  "trimeshCollidersCount": 0,
+  "verifierPassRateOnEmittedSplits": "100.0%",
+  "throughputMetrics": {
+    "candidatesEvaluated": 3756,
+    "nodeVerifyWallSeconds": 17.213,
+    "avgCompileAndGlbVerifyMsPerAsset": 4.583,
+    "assetsVerifiedPerSecond": 218.21,
+    "pythonSand3dLoweringWallSeconds": 11.225,
+    "totalPipelineWallSeconds": 17.474
+  },
+  "physicsAndGeometryTotals": {
+    "totalTriangles": 5730768,
+    "meanTrianglesPerAsset": 1528,
+    "totalImplicitColliders": 59915,
+    "totalConvexHullColliders": 40026,
+    "totalTrimeshColliders": 0,
+    "totalArticulatedJoints": 2450,
+    "articulatedRowsCount": 1324,
+    "socketedRowsCount": 824,
+    "totalCompiledGlbMegabytesVerified": 286.89
+  },
+  "sourceBreakdown": {
+    "cubicWaveSand3dPythonReport": {
+      "totalProgramsAttempted": 3057,
+      "loweredOkRaw": 2728,
+      "mirroredDuplicateStemsSkipped": 19,
+      "upgradedToSalvagedGarageOrArmory": 16,
+      "quarantinedCsgCount": 323,
+      "runtimeErrorCount": 6,
+      "quarantinedOpsBreakdown": {
+        "cut": 294,
+        "shell": 10,
+        "intersect": 8,
+        "hole": 7,
+        "pocket": 2,
+        "split": 2
+      },
+      "byCorpus": {
+        "sand3d/programs": {
+          "attempted": 532,
+          "lowered_ok": 477,
+          "deduplicated_unique": 474,
+          "mirrored_duplicate_skipped": 3,
+          "quarantined_csg": 55,
+          "runtime_errors": 0
+        },
+        "out_sand3d_mashup": {
+          "attempted": 1193,
+          "lowered_ok": 1125,
+          "deduplicated_unique": 1125,
+          "mirrored_duplicate_skipped": 0,
+          "quarantined_csg": 68,
+          "runtime_errors": 0
+        },
+        "out_sand3d_hf": {
+          "attempted": 1332,
+          "lowered_ok": 1126,
+          "deduplicated_unique": 1110,
+          "mirrored_duplicate_skipped": 16,
+          "quarantined_csg": 200,
+          "runtime_errors": 6
+        }
+      }
+    },
+    "nodeGlbVerificationBySource": {
+      "salvaged_garage": {
+        "attempted": 12,
+        "verifiedOk": 12,
+        "quarantined": 0
+      },
+      "salvaged_armory": {
+        "attempted": 15,
+        "verifiedOk": 15,
+        "quarantined": 0
+      },
+      "cubicwave_sand3d_programs": {
+        "attempted": 474,
+        "verifiedOk": 473,
+        "quarantined": 1
+      },
+      "cubicwave_out_sand3d_mashup": {
+        "attempted": 1109,
+        "verifiedOk": 1109,
+        "quarantined": 0
+      },
+      "cubicwave_out_sand3d_hf": {
+        "attempted": 1110,
+        "verifiedOk": 1105,
+        "quarantined": 5
+      },
+      "rust_c12_kit": {
+        "attempted": 70,
+        "verifiedOk": 70,
+        "quarantined": 0
+      },
+      "polyglot_archetype": {
+        "attempted": 6,
+        "verifiedOk": 6,
+        "quarantined": 0
+      },
+      "polyglot_parametric": {
+        "attempted": 960,
+        "verifiedOk": 960,
+        "quarantined": 0
+      }
+    }
+  },
+  "domainBreakdown": {
+    "car": 246,
+    "launcher": 177,
+    "prop": 1959,
+    "c12": 368,
+    "boat": 192,
+    "foliage": 248,
+    "junk": 374,
+    "heli": 166,
+    "melee": 20
+  },
+  "completionFormatBreakdown": {
+    "khr-cad-json": 2714,
+    "kolmo-v1-yaml": 794,
+    "kolmo-v1-json": 242
+  },
+  "quarantinedAtNodeGlbGateCount": 6,
+  "quarantinedAtNodeGlbGate": [
+    {
+      "id": "vice_jukebox_neon",
+      "baseAssetId": "vice_jukebox_neon",
+      "source": "cubicwave_sand3d_programs",
+      "domain": "prop",
+      "issues": [
+        "compile_cad_error: Invalid outline or overlapping cutouts"
+      ]
+    },
+    {
+      "id": "bodega_produce_bin_tiered",
+      "baseAssetId": "bodega_produce_bin_tiered",
+      "source": "cubicwave_out_sand3d_hf",
+      "domain": "prop",
+      "issues": [
+        "tri_budget_exceeded: 90852 > 80000"
+      ]
+    },
+    {
+      "id": "mirror_wall_arched_brass",
+      "baseAssetId": "mirror_wall_arched_brass",
+      "source": "cubicwave_out_sand3d_hf",
+      "domain": "prop",
+      "issues": [
+        "compile_cad_error: Invalid outline or overlapping cutouts"
+      ]
+    },
+    {
+      "id": "sunset_lamp_gimbal",
+      "baseAssetId": "sunset_lamp_gimbal",
+      "source": "cubicwave_out_sand3d_hf",
+      "domain": "prop",
+      "issues": [
+        "non_manifold_edges: \"u_gimbal_yoke\" has 13 non-manifold edges"
+      ]
+    },
+    {
+      "id": "val_cupid_bow_arrow_plaque",
+      "baseAssetId": "val_cupid_bow_arrow_plaque",
+      "source": "cubicwave_out_sand3d_hf",
+      "domain": "prop",
+      "issues": [
+        "non_manifold_edges: \"winged_recurve_bow\" has 1 non-manifold edges"
+      ]
+    },
+    {
+      "id": "wild_fox_sitting",
+      "baseAssetId": "wild_fox_sitting",
+      "source": "cubicwave_out_sand3d_hf",
+      "domain": "prop",
+      "issues": [
+        "non_manifold_edges: \"fox_tail\" has 2 non-manifold edges"
+      ]
+    }
+  ]
+}
