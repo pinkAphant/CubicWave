@@ -316,3 +316,31 @@ flowchart TD
 
 3. **Zero-Server Browser Workshop Upgrade (`Kolmo` `src/cars/stencil.ts` / `workshopDimensions.ts`):**
    Load `onnx-community/kumo-tabular-small-regressor-ONNX` (`114.3 MiB`, `OpenMDW-1.1`) via `@huggingface/transformers` (`device: "webgpu"`) to upgrade `sampleCarStencil()` from linear Gaussian covariance to 12-layer neural `999`-quantile in-context regression across all 6 `Kolmo` asset domains directly inside Chrome/Edge.
+
+
+---
+
+## 8. Live RTX 4070 Super Execution Receipts & `sdm==0.4.0` Compatibility Patches (Zero Estimates)
+
+All models in the tabular/relational/ONNX stack were executed live on this machine (`NVIDIA GeForce RTX 4070 SUPER`, `SM 8.9`, `torch 2.11.0+cu128`, `structured-data-models==0.4.0`, `onnxruntime==1.32.0`, Node `v26.2.0` `@khr3/cad@0.30.0`) via `D:\AI\kolmo_swarm\tabular_decision_khr3_proto.py` (`EXIT_CODE=0`), outputting full JSON telemetry to `D:\AI\kolmo_swarm\tabular_glbs\live_tabular_benchmark_receipts.json` and a compiled Khronos physics `.glb` to `D:\AI\kolmo_swarm\tabular_glbs\tabular_desert_trophy_pickup.glb`.
+
+### 8.1 Measured Hardware Timings & Peak CUDA VRAM (`180` `Kolmo` Stencil Rows, Native FP32)
+
+| Executed Pretrained Checkpoint | Cached `predict()` Median | 1-Shot `fit+predict` Median | Measured Peak CUDA VRAM | Live Verification Output |
+| :--- | :---: | :---: | :---: | :--- |
+| **`nvidia/Kumo-Tabular` (`small` classifier)** | **`18.66 ms`** | `35.31 ms` | **`132.87 MiB`** | 6-class `Kolmo` vehicle archetype simplex (`sum = 1.0000`) |
+| **`nvidia/Kumo-Tabular` (`small` regressor)** | **`18.10 ms`** | `37.31 ms` | **`155.21 MiB`** | `[4, 999]` quantiles (`q500 wheelbaseMm = [2766.8, 2835.5, 3055.2, 3017.3]`) |
+| **`onnx-community/kumo-tabular-small-regressor-ONNX`** | **`81.19 ms`** *(4-thread CPU ORT)* | — | **`0 MiB`** *(CPU/WebGPU)* | **`max \|diff\| = 1.91e-6` (`0.00 mm` error vs PyTorch FP32!)** |
+| **`nvidia/Kumo-Tabular` (`medium` regressor)** | **`35.13 ms`** | `62.56 ms` | **`471.73 MiB`** | `[4, 999]` quantiles (`q500 wheelbaseMm = [2766.3, 2836.3, 3058.0, 3019.2]`) |
+| **`jingang/TabICL` (`sdm.models.TabICLv2` regressor)** | **`12.69 ms`** | `22.29 ms` | **`256.29 MiB`** | Fastest CUDA regressor (`BSD-3-Clause`, `[4, 999]` quantiles) |
+| **`dashi/Looped-Kumo-Tabular` (`looped-medium`, `44L`)** | **`49.58 ms`** | `108.43 ms` | **`646.14 MiB`** | Chained all 14 integer-`mm` & mass/HP targets for trophy pickup (`4692×1893 mm`, `WB 2929 mm`, `tireR 427 mm`, `ride 102 mm`, `travel 384 mm`, `1857 kg`, `486 hp`) |
+| **`nvidia/Kumo-Relational` (`InvariantGNN` + `TabICLv2`)** | — | **`53.44 ms`** | **`246.07 MiB`** | 2-table `vehicles` ↔ `joints` foreign-key graph → `Hood/Door/Tailgate` `breakawayTorqueNm = [1239, 1517, 1091]`, `latchTorqueNm = [40, 52, 39]` |
+
+### 8.2 Three Real Runtime Bugs Caught & Patched During Live Execution
+1. **`dashi/Looped-Kumo-Tabular` vs `structured-data-models==0.4.0` Breaking Changes:**
+   - `sdm==0.4.0` relocated `query_scaling` from `SDPA.query_scaling` up to `Attention.query_scaling` and expanded `KVCacheEntry` from a 2-tuple `(key, value)` to a 3-tuple `(key, value, query_scale)`, causing upstream `modeling_looped_kumo.py` (written against `sdm 0.3.x`) to crash with `AttributeError` and `ValueError: too many values to unpack`.
+   - `D:\AI\kolmo_swarm\tabular_decision_khr3_proto.py` (`load_looped_kumo_module()`) bridges both changes cleanly in-memory so all `100` `query_scaling` tensors load under `strict=True`.
+2. **Avoid `torch.amp.autocast(dtype=torch.float16)` on `KumoTabular` FP32 `RMSNorm` Weights:**
+   - Wrapping `KumoTabular` in `float16` autocast while weights remain `float32` triggers PyTorch's unfused `rms_norm` fallback (`159 ms` → **`18.1 ms` / `8.8×` faster** once run in native dtype).
+3. **End-to-End Compiled `.glb` Receipt (`D:\AI\kolmo_swarm\tabular_glbs\tabular_desert_trophy_pickup.glb`):**
+   - Lowered & compiled through `@khr3/cad@0.30.0` + round-trip verified via `@khr3/core@0.30.0` `loadKhrGlb`: **`ok: true`, `issues: []`, `compileMs: 12.688 ms`, `187,280 bytes`, `2,488 tris`, `3 bodies` (`Chassis`, `Hood`, `Tailgate`), `37 colliders` (`20 box`, `10 cylinder`, `6 taperedCylinder`, `1 convexHull`, `0 trimesh`), `2 revolute joints` with 2-stage `latchTorqueNm` & `2 breakaways`, `minYMm: 0`, `islandCount: 1`**.

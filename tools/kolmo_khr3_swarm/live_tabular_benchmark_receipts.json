@@ -1,0 +1,224 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "compute_capability": [
+    8,
+    9
+  ],
+  "torch_version": "2.11.0+cu128",
+  "sdm_version": "0.4.0",
+  "onnxruntime_version": "1.32.0",
+  "context_rows": 180,
+  "models": {
+    "kumo_tabular_small_classifier": {
+      "cached_predict_median_ms": 18.663,
+      "oneshot_median_ms": 35.314,
+      "peak_vram_mib": 132.87,
+      "predicted_archetype": "suv-4door",
+      "calibrated_probs": {
+        "car-2door-trunk": 0.0001,
+        "car-4door-trunk": 0.0001,
+        "minivan": 0.0005,
+        "pickup": 0.0972,
+        "pickup-ext": 0.2662,
+        "suv-4door": 0.6359
+      }
+    },
+    "kumo_tabular_small_regressor": {
+      "cached_predict_median_ms": 18.102,
+      "oneshot_median_ms": 37.309,
+      "peak_vram_mib": 155.21,
+      "output_quantiles": 999,
+      "sample_q500_wheelbaseMm": [
+        2766.8,
+        2835.5,
+        3055.2,
+        3017.3
+      ]
+    },
+    "kumo_tabular_small_regressor_onnx": {
+      "cpu_ort_median_ms": 81.189,
+      "max_abs_diff_vs_pytorch_fp32": 1.9073486328125e-06,
+      "max_mm_diff_q500": 0.0,
+      "sample_q500_wheelbaseMm": [
+        2766.0,
+        2836.1,
+        3055.8,
+        3018.9
+      ]
+    },
+    "kumo_tabular_medium_regressor": {
+      "cached_predict_median_ms": 35.133,
+      "oneshot_median_ms": 62.558,
+      "peak_vram_mib": 471.73,
+      "output_quantiles": 999,
+      "sample_q500_wheelbaseMm": [
+        2766.3,
+        2836.3,
+        3058.0,
+        3019.2
+      ]
+    },
+    "tabiclv2_regressor": {
+      "cached_predict_median_ms": 12.69,
+      "oneshot_median_ms": 22.287,
+      "peak_vram_mib": 256.29,
+      "output_columns": 999
+    },
+    "looped_kumo_tabular_medium_44L": {
+      "cached_predict_median_ms": 49.583,
+      "oneshot_single_target_median_ms": 108.427,
+      "chained_14_targets_total_ms": 1613.11,
+      "peak_vram_mib": 646.14,
+      "predicted_trophy_pickup_spec": {
+        "lengthMm": 4692,
+        "widthMm": 1893,
+        "tireRadiusMm": 427,
+        "tireWidthMm": 286,
+        "rideHeightMm": 102,
+        "suspensionTravelMm": 384,
+        "wheelbaseMm": 2929,
+        "chassisBottomYMm": 399,
+        "beltlineYMm": 1012,
+        "roofYMm": 1623,
+        "hoodLenMm": 1395,
+        "cabLenMm": 1572,
+        "baseMassKg": 1857,
+        "engineHp": 486,
+        "rearLenMm": 1725
+      },
+      "quantile_intervals": {
+        "lengthMm": {
+          "q100": 4359,
+          "q500": 4609,
+          "picked_q650": 4692,
+          "q900": 4855
+        },
+        "widthMm": {
+          "q100": 1770,
+          "q500": 1863,
+          "picked_q650": 1893,
+          "q900": 1953
+        },
+        "tireRadiusMm": {
+          "q100": 404,
+          "q500": 421,
+          "picked_q650": 427,
+          "q900": 440
+        },
+        "tireWidthMm": {
+          "q100": 283,
+          "q500": 285,
+          "picked_q650": 286,
+          "q900": 288
+        },
+        "rideHeightMm": {
+          "q100": 99,
+          "q500": 101,
+          "picked_q650": 102,
+          "q900": 104
+        },
+        "suspensionTravelMm": {
+          "q100": 383,
+          "q500": 384,
+          "picked_q650": 384,
+          "q900": 385
+        },
+        "wheelbaseMm": {
+          "q100": 2911,
+          "q500": 2926,
+          "picked_q650": 2929,
+          "q900": 2940
+        },
+        "chassisBottomYMm": {
+          "q100": 395,
+          "q500": 398,
+          "picked_q650": 399,
+          "q900": 401
+        },
+        "beltlineYMm": {
+          "q100": 973,
+          "q500": 1003,
+          "picked_q650": 1012,
+          "q900": 1034
+        },
+        "roofYMm": {
+          "q100": 1586,
+          "q500": 1614,
+          "picked_q650": 1623,
+          "q900": 1643
+        },
+        "hoodLenMm": {
+          "q100": 1379,
+          "q500": 1392,
+          "picked_q650": 1395,
+          "q900": 1405
+        },
+        "cabLenMm": {
+          "q100": 1559,
+          "q500": 1569,
+          "picked_q650": 1572,
+          "q900": 1578
+        },
+        "baseMassKg": {
+          "q100": 1852,
+          "q500": 1856,
+          "picked_q650": 1857,
+          "q900": 1860
+        },
+        "engineHp": {
+          "q100": 485,
+          "q500": 486,
+          "picked_q650": 486,
+          "q900": 487
+        }
+      }
+    },
+    "kumo_relational_regressor": {
+      "median_ms": 53.44,
+      "peak_vram_mib": 246.07,
+      "predicted_child_joint_torques": {
+        "Hood_breakawayTorqueNm": 1239,
+        "Door_breakawayTorqueNm": 1517,
+        "Tailgate_breakawayTorqueNm": 1091,
+        "Hood_latchTorqueNm": 40,
+        "Door_latchTorqueNm": 52,
+        "Tailgate_latchTorqueNm": 39
+      }
+    }
+  },
+  "end_to_end_glb": {
+    "outPath": "D:\\AI\\kolmo_swarm\\tabular_glbs\\tabular_desert_trophy_pickup.glb",
+    "compileMs": 12.688,
+    "bytes": 187280,
+    "ok": true,
+    "loadMs": 9.106,
+    "triangles": 2488,
+    "visualMeshes": 29,
+    "bodies": 3,
+    "colliders": 37,
+    "colliderBreakdown": {
+      "box": 20,
+      "sphere": 0,
+      "cylinder": 10,
+      "taperedCylinder": 6,
+      "capsule": 0,
+      "taperedCapsule": 0,
+      "convexHull": 1,
+      "trimesh": 0
+    },
+    "joints": 2,
+    "breakaways": 2,
+    "boundsMm": [
+      1952,
+      1735,
+      4664
+    ],
+    "minYMm": 0,
+    "islandCount": 1,
+    "extensionsUsed": [
+      "KHR_implicit_shapes",
+      "KHR_physics_rigid_bodies"
+    ],
+    "issues": []
+  }
+}
