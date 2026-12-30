@@ -1,0 +1,646 @@
+{
+  "ok": true,
+  "pieceCount": 14,
+  "totalGlbBytes": 355012,
+  "pieces": [
+    {
+      "slug": "foundation_sq",
+      "c12Kind": "FoundationSquare",
+      "hostKind": null,
+      "role": "structural",
+      "tier": "stone",
+      "rustHp": 500,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\foundation_sq.glb",
+      "glbBytes": 26156,
+      "compileMs": 0.534,
+      "exportMs": 5.385,
+      "ok": true,
+      "triangles": 132,
+      "visualMeshes": 11,
+      "bodies": 1,
+      "colliders": 11,
+      "colliderBreakdown": {
+        "box": 11,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 0,
+        "trimesh": 0
+      },
+      "joints": 0,
+      "breakaways": 0,
+      "sockets": 5,
+      "sizeMm": [
+        3000,
+        600,
+        3000
+      ],
+      "centerMm": [
+        0,
+        -300,
+        0
+      ],
+      "minYMm": -600,
+      "maxYMm": 0,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "foundation_tri",
+      "c12Kind": "FoundationTriangle",
+      "hostKind": null,
+      "role": "structural",
+      "tier": "stone",
+      "rustHp": 500,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\foundation_tri.glb",
+      "glbBytes": 5948,
+      "compileMs": 0.391,
+      "exportMs": 0.775,
+      "ok": true,
+      "triangles": 24,
+      "visualMeshes": 3,
+      "bodies": 1,
+      "colliders": 3,
+      "colliderBreakdown": {
+        "box": 0,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 3,
+        "trimesh": 0
+      },
+      "joints": 0,
+      "breakaways": 0,
+      "sockets": 3,
+      "sizeMm": [
+        3000,
+        600,
+        2598
+      ],
+      "centerMm": [
+        0,
+        -300,
+        433
+      ],
+      "minYMm": -600,
+      "maxYMm": 0,
+      "extensionsUsed": [
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "wall_doorway",
+      "c12Kind": "Doorway",
+      "hostKind": null,
+      "role": "structural",
+      "tier": "sheet_metal",
+      "rustHp": 1000,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\wall_doorway.glb",
+      "glbBytes": 20168,
+      "compileMs": 0.687,
+      "exportMs": 1.824,
+      "ok": true,
+      "triangles": 116,
+      "visualMeshes": 9,
+      "bodies": 1,
+      "colliders": 9,
+      "colliderBreakdown": {
+        "box": 7,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 2,
+        "trimesh": 0
+      },
+      "joints": 0,
+      "breakaways": 0,
+      "sockets": 2,
+      "sizeMm": [
+        3000,
+        3000,
+        184
+      ],
+      "centerMm": [
+        0,
+        1500,
+        0
+      ],
+      "minYMm": 0,
+      "maxYMm": 3000,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "insert_single_door_armored_hatch",
+      "c12Kind": "DoorLeaf",
+      "hostKind": "Doorway",
+      "role": "aperture",
+      "tier": "armored",
+      "rustHp": 1000,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\insert_single_door_armored_hatch.glb",
+      "glbBytes": 30712,
+      "compileMs": 0.548,
+      "exportMs": 2.317,
+      "ok": true,
+      "triangles": 144,
+      "visualMeshes": 12,
+      "bodies": 3,
+      "colliders": 12,
+      "colliderBreakdown": {
+        "box": 12,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 0,
+        "trimesh": 0
+      },
+      "joints": 2,
+      "breakaways": 1,
+      "sockets": 2,
+      "sizeMm": [
+        920,
+        2120,
+        50
+      ],
+      "centerMm": [
+        0,
+        1080,
+        0
+      ],
+      "minYMm": 20,
+      "maxYMm": 2140,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "wall_window",
+      "c12Kind": "WindowWall",
+      "hostKind": null,
+      "role": "structural",
+      "tier": "stone",
+      "rustHp": 500,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\wall_window.glb",
+      "glbBytes": 17056,
+      "compileMs": 0.735,
+      "exportMs": 0.873,
+      "ok": true,
+      "triangles": 120,
+      "visualMeshes": 8,
+      "bodies": 1,
+      "colliders": 8,
+      "colliderBreakdown": {
+        "box": 4,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 4,
+        "trimesh": 0
+      },
+      "joints": 0,
+      "breakaways": 0,
+      "sockets": 2,
+      "sizeMm": [
+        3000,
+        3000,
+        192
+      ],
+      "centerMm": [
+        0,
+        1500,
+        0
+      ],
+      "minYMm": 0,
+      "maxYMm": 3000,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "insert_window_reinforced_glass",
+      "c12Kind": "WindowLeaf",
+      "hostKind": "WindowWall",
+      "role": "aperture",
+      "tier": "armored",
+      "rustHp": 350,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\insert_window_reinforced_glass.glb",
+      "glbBytes": 26600,
+      "compileMs": 0.424,
+      "exportMs": 1.142,
+      "ok": true,
+      "triangles": 132,
+      "visualMeshes": 11,
+      "bodies": 2,
+      "colliders": 11,
+      "colliderBreakdown": {
+        "box": 11,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 0,
+        "trimesh": 0
+      },
+      "joints": 1,
+      "breakaways": 1,
+      "sockets": 1,
+      "sizeMm": [
+        1180,
+        1120,
+        40
+      ],
+      "centerMm": [
+        0,
+        1500,
+        0
+      ],
+      "minYMm": 940,
+      "maxYMm": 2060,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "insert_window_shutters_pair",
+      "c12Kind": "WindowLeaf",
+      "hostKind": "WindowWall",
+      "role": "aperture",
+      "tier": "wood",
+      "rustHp": 200,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\insert_window_shutters_pair.glb",
+      "glbBytes": 34924,
+      "compileMs": 0.384,
+      "exportMs": 1.457,
+      "ok": true,
+      "triangles": 168,
+      "visualMeshes": 14,
+      "bodies": 3,
+      "colliders": 14,
+      "colliderBreakdown": {
+        "box": 14,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 0,
+        "trimesh": 0
+      },
+      "joints": 2,
+      "breakaways": 2,
+      "sockets": 1,
+      "sizeMm": [
+        1180,
+        1120,
+        40
+      ],
+      "centerMm": [
+        0,
+        1500,
+        0
+      ],
+      "minYMm": 940,
+      "maxYMm": 2060,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "wall_frame",
+      "c12Kind": "WallFrame",
+      "hostKind": null,
+      "role": "structural",
+      "tier": "armored",
+      "rustHp": 2000,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\wall_frame.glb",
+      "glbBytes": 11136,
+      "compileMs": 0.35,
+      "exportMs": 0.509,
+      "ok": true,
+      "triangles": 68,
+      "visualMeshes": 5,
+      "bodies": 1,
+      "colliders": 5,
+      "colliderBreakdown": {
+        "box": 3,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 2,
+        "trimesh": 0
+      },
+      "joints": 0,
+      "breakaways": 0,
+      "sockets": 2,
+      "sizeMm": [
+        3000,
+        3000,
+        184
+      ],
+      "centerMm": [
+        0,
+        1500,
+        0
+      ],
+      "minYMm": 0,
+      "maxYMm": 3000,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "insert_garage_door_rollup",
+      "c12Kind": "GarageDoor",
+      "hostKind": "WallFrame",
+      "role": "aperture",
+      "tier": "sheet_metal",
+      "rustHp": 600,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\insert_garage_door_rollup.glb",
+      "glbBytes": 64672,
+      "compileMs": 1.023,
+      "exportMs": 2.28,
+      "ok": true,
+      "triangles": 336,
+      "visualMeshes": 28,
+      "bodies": 2,
+      "colliders": 28,
+      "colliderBreakdown": {
+        "box": 28,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 0,
+        "trimesh": 0
+      },
+      "joints": 1,
+      "breakaways": 1,
+      "sockets": 1,
+      "sizeMm": [
+        2620,
+        2620,
+        80
+      ],
+      "centerMm": [
+        0,
+        1320,
+        0
+      ],
+      "minYMm": 10,
+      "maxYMm": 2630,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "insert_double_door",
+      "c12Kind": "DoubleDoor",
+      "hostKind": "WallFrame",
+      "role": "aperture",
+      "tier": "armored",
+      "rustHp": 1000,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\insert_double_door.glb",
+      "glbBytes": 37360,
+      "compileMs": 0.949,
+      "exportMs": 0.938,
+      "ok": true,
+      "triangles": 180,
+      "visualMeshes": 15,
+      "bodies": 3,
+      "colliders": 15,
+      "colliderBreakdown": {
+        "box": 15,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 0,
+        "trimesh": 0
+      },
+      "joints": 2,
+      "breakaways": 2,
+      "sockets": 1,
+      "sizeMm": [
+        2560,
+        2600,
+        50
+      ],
+      "centerMm": [
+        0,
+        1320,
+        0
+      ],
+      "minYMm": 20,
+      "maxYMm": 2620,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "floor_frame_sq",
+      "c12Kind": "FloorFrame",
+      "hostKind": null,
+      "role": "structural",
+      "tier": "sheet_metal",
+      "rustHp": 1000,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\floor_frame_sq.glb",
+      "glbBytes": 8068,
+      "compileMs": 0.494,
+      "exportMs": 0.458,
+      "ok": true,
+      "triangles": 64,
+      "visualMeshes": 2,
+      "bodies": 1,
+      "colliders": 8,
+      "colliderBreakdown": {
+        "box": 0,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 8,
+        "trimesh": 0
+      },
+      "joints": 0,
+      "breakaways": 0,
+      "sockets": 1,
+      "sizeMm": [
+        3000,
+        80,
+        3000
+      ],
+      "centerMm": [
+        0,
+        40,
+        0
+      ],
+      "minYMm": 0,
+      "maxYMm": 80,
+      "extensionsUsed": [
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "insert_ladder_hatch_sq",
+      "c12Kind": "LadderHatch",
+      "hostKind": "FloorFrame",
+      "role": "aperture",
+      "tier": "sheet_metal",
+      "rustHp": 250,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\insert_ladder_hatch_sq.glb",
+      "glbBytes": 36256,
+      "compileMs": 0.498,
+      "exportMs": 1.442,
+      "ok": true,
+      "triangles": 188,
+      "visualMeshes": 14,
+      "bodies": 3,
+      "colliders": 17,
+      "colliderBreakdown": {
+        "box": 13,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 4,
+        "trimesh": 0
+      },
+      "joints": 2,
+      "breakaways": 1,
+      "sockets": 1,
+      "sizeMm": [
+        1150,
+        80,
+        1150
+      ],
+      "centerMm": [
+        0,
+        40,
+        0
+      ],
+      "minYMm": 0,
+      "maxYMm": 80,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "floor_frame_tri",
+      "c12Kind": "FloorTriangleFrame",
+      "hostKind": null,
+      "role": "structural",
+      "tier": "sheet_metal",
+      "rustHp": 1000,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\floor_frame_tri.glb",
+      "glbBytes": 6916,
+      "compileMs": 0.53,
+      "exportMs": 0.462,
+      "ok": true,
+      "triangles": 48,
+      "visualMeshes": 2,
+      "bodies": 1,
+      "colliders": 6,
+      "colliderBreakdown": {
+        "box": 0,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 6,
+        "trimesh": 0
+      },
+      "joints": 0,
+      "breakaways": 0,
+      "sockets": 1,
+      "sizeMm": [
+        3000,
+        80,
+        2598
+      ],
+      "centerMm": [
+        0,
+        40,
+        433
+      ],
+      "minYMm": 0,
+      "maxYMm": 80,
+      "extensionsUsed": [
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    },
+    {
+      "slug": "insert_ladder_hatch_tri",
+      "c12Kind": "LadderHatchTriangle",
+      "hostKind": "FloorTriangleFrame",
+      "role": "aperture",
+      "tier": "sheet_metal",
+      "rustHp": 250,
+      "glbPath": "D:\\AI\\kolmo_swarm\\rust_c12_glbs\\insert_ladder_hatch_tri.glb",
+      "glbBytes": 29040,
+      "compileMs": 0.777,
+      "exportMs": 0.899,
+      "ok": true,
+      "triangles": 152,
+      "visualMeshes": 11,
+      "bodies": 3,
+      "colliders": 14,
+      "colliderBreakdown": {
+        "box": 9,
+        "cylinder": 0,
+        "capsule": 0,
+        "convexHull": 5,
+        "trimesh": 0
+      },
+      "joints": 2,
+      "breakaways": 1,
+      "sockets": 1,
+      "sizeMm": [
+        850,
+        80,
+        850
+      ],
+      "centerMm": [
+        0,
+        40,
+        0
+      ],
+      "minYMm": 0,
+      "maxYMm": 80,
+      "extensionsUsed": [
+        "KHR_implicit_shapes",
+        "KHR_physics_rigid_bodies"
+      ],
+      "issues": []
+    }
+  ],
+  "closedAirlockBaseAudit": {
+    "ok": true,
+    "sixTriHoneycombClosed": true,
+    "footprintExclusionVerified": true,
+    "socketExclusivityVerified": true,
+    "placedTotalPieces": 27,
+    "structuralPieces": 15,
+    "separateApertureEntities": 12,
+    "roomsExtracted": 4,
+    "mountedApertures": 12,
+    "interiorDeployablesPlaced": 2,
+    "satPairChecks": 1215,
+    "glbColliderPairChecks": 743,
+    "assembledWorldTriangles": 3648,
+    "worldCoplanarZFights": 0,
+    "frameInsertClearancesMm": {
+      "wall_doorway <-> insert_single_door_armored_hatch": 20,
+      "wall_window <-> insert_window_reinforced_glass": 40,
+      "wall_window <-> insert_window_shutters_pair": 40,
+      "wall_frame <-> insert_garage_door_rollup": 10,
+      "wall_frame <-> insert_double_door": 20,
+      "floor_frame_sq <-> insert_ladder_hatch_sq": 75,
+      "floor_frame_tri <-> insert_ladder_hatch_tri": 25.33
+    },
+    "issues": []
+  }
+}
