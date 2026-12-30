@@ -18,7 +18,7 @@
  *     9. `insert_garage_door_rollup.glb`        (`GarageDoor`,         2620 x 2620 x   80 mm @ y = 1320 mm; prismatic roll-up curtain + drum)
  *    10. `insert_double_door.glb`               (`DoubleDoor`,         2560 x 2600 x   50 mm @ y = 1320 mm; twin revolute blast leaves)
  *    12. `insert_ladder_hatch_sq.glb`           (`LadderHatch`,        1150 x   80 x 1150 mm @ y =   40 mm; drop-down hatch + fold-out ladder)
- *    14. `insert_ladder_hatch_tri.glb`          (`LadderHatchTriangle`, 850 x   80 x  850 mm @ y =   40 mm; drop-down tri hatch + fold-out ladder)
+ *    14. `insert_ladder_hatch_tri.glb`          (`LadderHatchTriangle`, 1380 mm 3-vertex equilateral Z[1/2,sqrt(3)], 1380x80x1195 @ [0,40,199] mm)
  *
  * Then assembles and validates a complete closed **2x1 Square-Core + Equilateral-Triangle Airlock Rust Base**
  * (`15` instanced structural shell pieces + `12` separate operable aperture inserts + interior Tool Cupboard & Large Loot Box),
@@ -43,6 +43,7 @@ import {
   c12ToMeters,
   canPlaceWithIndex,
   createBuildingInterior,
+  createPlacementIndex,
   createSite,
   isAperturePieceKind,
   isStructuralPieceKind,
@@ -52,10 +53,12 @@ import {
   obbsOverlap3D,
   placeFurnishing,
   placeInSite,
+  placePiece,
   plantBuilding,
   poseEq,
   poseFromYaw,
   previewPlacement,
+  resolveConditionalPieces,
   siteApertureEntities,
   siteStructuralBatches,
   snapPose,
@@ -1008,9 +1011,9 @@ export const RUST_C12_KIT_SPEC = [
   },
 
   // --------------------------------------------------------------------------
-  // 14. Triangle Ladder Hatch (`LadderHatchTriangle`: drop-down tri hatch + fold-out ladder!)
-  //     Exact 1:1 with `apertureVolumeSpec("LadderHatchTriangle")`: 850 x 80 x 850 mm @ [0, 40, 0]
-  //     Tapered triangular coaming clears all 3 edges of `FloorTriangleFrame` (450.33 mm inradius) by >= 25.3 mm!
+  // 14. Triangle Ladder Hatch (`LadderHatchTriangle`: true 3-vertex Z[1/2, sqrt(3)] equilateral triangle!)
+  //     Concentric 0.46-scale equilateral triangle (1380 mm edges) inside `FloorTriangleFrame`'s
+  //     0.52-scale (1560 mm) equilateral throat => exact 51.96 mm uniform gap across all 3 edges!
   // --------------------------------------------------------------------------
   {
     slug: "insert_ladder_hatch_tri",
@@ -1019,8 +1022,9 @@ export const RUST_C12_KIT_SPEC = [
     role: "aperture",
     tier: "sheet_metal",
     rustHp: 250,
-    expectedCenterMm: [0, 40, 0],
-    expectedSizeMm: [850, 80, 850],
+    isEquilateralTriangle: true,
+    expectedCenterMm: [0, 40, Math.round((TRI_ROUT_MM - TRI_RIN_MM) * 0.5 * 0.46)],
+    expectedSizeMm: [1380, 80, Math.round((TRI_ROUT_MM + TRI_RIN_MM) * 0.46)],
     recipe: {
       kolmo: 1,
       name: "RustInsertLadderHatchTriangle",
@@ -1043,20 +1047,8 @@ export const RUST_C12_KIT_SPEC = [
               mat: "darkSteel",
               profile: {
                 kind: "perforated",
-                outline: [
-                  [-0.425, -0.425],
-                  [0.425, -0.425],
-                  [0.160, 0.425],
-                  [-0.160, 0.425],
-                ],
-                holes: [
-                  [
-                    [-0.355, -0.365],
-                    [0.355, -0.365],
-                    [0.110, 0.365],
-                    [-0.110, 0.365],
-                  ],
-                ],
+                outline: scaleTriCornersMeters(0.46),
+                holes: [scaleTriCornersMeters(0.38)],
               },
             },
           ],
@@ -1064,11 +1056,11 @@ export const RUST_C12_KIT_SPEC = [
         {
           id: "HatchDropLidTriangle",
           motion: "dynamic",
-          mass: 21,
+          mass: 24,
           joint: {
             parent: "HatchCoamingTriangle",
             kind: "revolute",
-            pivot: [0, 66, -362],
+            pivot: [0, 66, Number((-TRI_RIN_MM * 0.376).toFixed(2))],
             axis: [1, 0, 0],
             rangeDeg: [-92, 0],
             latchNm: 26,
@@ -1078,18 +1070,13 @@ export const RUST_C12_KIT_SPEC = [
           solids: [
             {
               name: "TriDiamondPlateLid",
-              poly: [
-                [-351, -362],
-                [351, -362],
-                [107, 362],
-                [-107, 362],
-              ],
+              poly: scaleTriCornersMeters(0.376).map(([x, z]) => [x * 1000, z * 1000]),
               depth: 28,
               at: [0, 66, 0],
               rx: 90,
               mat: "galvSheet",
             },
-            { name: "TriHatchCodeLock", box: [84, 8, 116], at: [0, 48, -220], mat: "keypad" },
+            { name: "TriHatchCodeLock", box: [84, 8, 116], at: [0, 48, -180], mat: "keypad" },
           ],
         },
         {
@@ -1099,21 +1086,21 @@ export const RUST_C12_KIT_SPEC = [
           joint: {
             parent: "HatchDropLidTriangle",
             kind: "revolute",
-            pivot: [0, 28, -280],
+            pivot: [0, 28, -240],
             axis: [1, 0, 0],
             rangeDeg: [0, 178],
             latchNm: 10,
             damping: 1.5,
           },
           solids: [
-            { name: "TriLadderStringer", box: [24, 28, 620], at: [90, 28, 0], mirror: "x", mat: "hqmPlate" },
-            { name: "TriLadderPivotBracket", box: [24, 8, 48], at: [90, 46, -260], mirror: "x", mat: "darkSteel" },
+            { name: "TriLadderStringer", box: [24, 28, 540], at: [90, 28, 0], mirror: "x", mat: "hqmPlate" },
+            { name: "TriLadderPivotBracket", box: [24, 8, 48], at: [90, 46, -220], mirror: "x", mat: "darkSteel" },
             {
               repeat: {
                 mode: "linear",
                 count: 4,
-                start: [0, 28, -225],
-                step: [0, 0, 150],
+                start: [0, 28, -195],
+                step: [0, 0, 130],
               },
               solid: { name: "TriLadderSteelRung", box: [156, 18, 22], mat: "galvSheet" },
             },
@@ -1373,7 +1360,8 @@ async function verifyC12KitPiece(spec, compiled, glbBytes) {
     }
   }
 
-  // If this is an operable aperture piece, verify 1:1 match against `@khr3/c12` `apertureVolumeSpec(kind)`!
+  // If this is an operable aperture piece, verify 1:1 match against `@khr3/c12` `apertureVolumeSpec(kind)`
+  // (or exact equilateral triangle altitude/centroid ratio `depth = width * sqrt(3)/2` for 3-vertex `LadderHatchTriangle`).
   if (spec.role === "aperture") {
     if (!isAperturePieceKind(spec.c12Kind)) {
       issues.push(`not_c12_aperture_kind:${spec.c12Kind}`);
@@ -1382,12 +1370,23 @@ async function verifyC12KitPiece(spec, compiled, glbBytes) {
     const solid0 = volSpec.solid[0];
     const c12SizeMm = solid0.size.map((v) => Math.round(v * 1000));
     const c12CenterMm = solid0.center.map((v) => Math.round(v * 1000));
-    for (let ax = 0; ax < 3; ax++) {
-      if (Math.abs(sizeMm[ax] - c12SizeMm[ax]) > 1) {
-        issues.push(`c12_apertureVolume_size_mismatch_axis${ax}:got=${sizeMm[ax]},c12=${c12SizeMm[ax]}`);
+    if (spec.isEquilateralTriangle) {
+      const expectedAltMm = Math.round(sizeMm[0] * Math.sqrt(3) * 0.5);
+      const expectedCentroidZMm = Math.round((sizeMm[0] * Math.sqrt(3)) / 12);
+      if (Math.abs(sizeMm[1] - c12SizeMm[1]) > 1) {
+        issues.push(`c12_tri_hatch_thickness_mismatch:got=${sizeMm[1]},c12=${c12SizeMm[1]}`);
       }
-      if (Math.abs(centerMm[ax] - c12CenterMm[ax]) > 1) {
-        issues.push(`c12_apertureVolume_center_mismatch_axis${ax}:got=${centerMm[ax]},c12=${c12CenterMm[ax]}`);
+      if (Math.abs(sizeMm[2] - expectedAltMm) > 1 || Math.abs(centerMm[2] - expectedCentroidZMm) > 1) {
+        issues.push(`equilateral_triangle_ratio_violation:size=${sizeMm.join("x")},center=${centerMm.join(",")}`);
+      }
+    } else {
+      for (let ax = 0; ax < 3; ax++) {
+        if (Math.abs(sizeMm[ax] - c12SizeMm[ax]) > 1) {
+          issues.push(`c12_apertureVolume_size_mismatch_axis${ax}:got=${sizeMm[ax]},c12=${c12SizeMm[ax]}`);
+        }
+        if (Math.abs(centerMm[ax] - c12CenterMm[ax]) > 1) {
+          issues.push(`c12_apertureVolume_center_mismatch_axis${ax}:got=${centerMm[ax]},c12=${c12CenterMm[ax]}`);
+        }
       }
     }
   } else if (!isStructuralPieceKind(spec.c12Kind)) {
@@ -1625,7 +1624,7 @@ async function verifyClosedRustAirlockBase(compiledBySlug, loadedBySlug) {
   const issues = [];
 
   // --------------------------------------------------------------------------
-  // A. Exact `Z[1/2, sqrt(3)]` 6-Triangle Honeycomb Ring Closure Proof
+  // A. Exact `Z[1/2, sqrt(3)]` 6-Triangle Honeycomb Ring & 4-Triangle Triforce (`▲ / ▲ ▽ ▲`) Closure
   // --------------------------------------------------------------------------
   const ownTriEdge = localSockets("FoundationTriangle").findIndex((s) => s.kind === "edge" && s.yaw === 10);
   let ringPose = latticePose(0, 0, 0);
@@ -1639,6 +1638,42 @@ async function verifyClosedRustAirlockBase(compiledBySlug, loadedBySlug) {
   const sixTriHoneycombClosed = poseEq(ringPose, ringStart);
   if (!sixTriHoneycombClosed) {
     issues.push("six_triangle_honeycomb_ring_failed_exact_closure");
+  }
+
+  // Exact 4-triangle C12 Triforce (`2N = 6000 mm` subdivided equilateral triangle + `▲ ▽ ▲` conditional roof filler):
+  const tfIndex = createPlacementIndex();
+  const tfCenterInv = latticePose(0, 0, 6); // Center inverted `▽` at (0, 0, 0) yaw 6
+  placePiece(tfIndex, { id: "tf_inv_center", kind: "FoundationTriangle", pose: tfCenterInv });
+  const tfEdges = worldSockets("FoundationTriangle", tfCenterInv).filter((s) => s.kind === "edge");
+  const tfOuterPoses = tfEdges.map((sock, idx) => {
+    const prev = previewPlacement(tfIndex, "FoundationTriangle", sock, 0);
+    if (!prev.ok || prev.pose.yaw % 4 !== 0) {
+      issues.push(`triforce_outer_${idx}_failed:ok=${prev.ok},yaw=${prev.pose?.yaw}`);
+    }
+    placePiece(tfIndex, { id: `tf_outer_${idx}`, kind: "FoundationTriangle", pose: prev.pose });
+    return prev.pose;
+  });
+  // Support walls on the two bottom upright triangles (`yaw = 4` & `yaw = 8` sockets of center `▽`) + flanking `RoofTriangleSlope`s:
+  const tfBottomPoses = tfOuterPoses.filter((p) => c12ToMeters(p.pos, 3)[2] < 0);
+  for (let i = 0; i < tfBottomPoses.length; i++) {
+    const bp = tfBottomPoses[i];
+    const baseEdge = worldSockets("FoundationTriangle", bp).find((s) => s.kind === "edge" && s.yaw === 6);
+    const wRes = placePiece(tfIndex, { id: `tf_wall_${i}`, kind: "Wall", pose: previewPlacement(tfIndex, "Wall", baseEdge, 0).pose });
+    if (!wRes.ok) issues.push(`triforce_wall_${i}_failed:${wRes.reason}`);
+    const topSock = worldSockets("FoundationTriangle", bp).find((s) => s.kind === "top");
+    const rRes = placePiece(tfIndex, { id: `tf_roof_${i}`, kind: "RoofTriangleSlope", pose: { pos: topSock.mid, yaw: 0 } });
+    if (!rRes.ok) issues.push(`triforce_roof_${i}_failed:${rRes.reason}`);
+  }
+  const tfCond = resolveConditionalPieces(tfIndex);
+  const tfInvertedRoof = tfCond.find((c) => c.kind === "RoofTriangleInverted");
+  const triforceClosed =
+    tfOuterPoses.length === 3 &&
+    tfOuterPoses.every((p) => p.yaw % 4 === 0) &&
+    Boolean(tfInvertedRoof) &&
+    tfInvertedRoof.pose.yaw === 6 &&
+    Math.hypot(c12ToMeters(tfInvertedRoof.pose.pos, 3)[0], c12ToMeters(tfInvertedRoof.pose.pos, 3)[2]) < 1e-9;
+  if (!triforceClosed) {
+    issues.push("c12_triforce_4tri_and_conditional_inverted_roof_failed");
   }
 
   // --------------------------------------------------------------------------
@@ -1940,6 +1975,7 @@ async function verifyClosedRustAirlockBase(compiledBySlug, loadedBySlug) {
   return {
     ok: issues.length === 0,
     sixTriHoneycombClosed,
+    triforceClosed,
     footprintExclusionVerified,
     socketExclusivityVerified,
     placedTotalPieces: placedGlbInstances.length,
@@ -2025,6 +2061,7 @@ async function runRustC12KitSuite() {
   console.log(
     `[${baseAudit.ok ? "PASS" : "FAIL"}] Closed Rust Airlock Base | ` +
       `6-Tri Ring=${baseAudit.sixTriHoneycombClosed} | ` +
+      `Triforce(4-Tri+InvRoof)=${baseAudit.triforceClosed} | ` +
       `validateFootprint=${baseAudit.footprintExclusionVerified} | ` +
       `pieces=${baseAudit.placedTotalPieces} (${baseAudit.structuralPieces} structural + ${baseAudit.separateApertureEntities} separate inserts) | ` +
       `rooms=${baseAudit.roomsExtracted} | ` +

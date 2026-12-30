@@ -29,7 +29,7 @@ Facepunch Studios' **`Rust`** building loop separates base construction into two
         ├── WallFrame    (2700 x 2700 mm clear) ◄── DoubleDoor          (2560 x 2600 x   50 mm @ y = 1320 mm)
         │                                       ◄── GarageDoor          (2620 x 2620 x   80 mm @ y = 1320 mm)
         ├── FloorFrame   (1300 x 1300 mm clear) ◄── LadderHatch         (1150 x   80 x 1150 mm @ y =   40 mm)
-        └── FloorTriFrame(0.52x Tri, rIn=450.3) ◄── LadderHatchTriangle ( 850 x   80 x  850 mm @ y =   40 mm)
+        └── FloorTriFrame(0.52x Tri, rIn=450.3) ◄── LadderHatchTriangle (1380 mm 3-vertex equilateral, 1380x80x1195 @ [0,40,199] mm, 51.96 mm uniform gap)
 ```
 
 ---
@@ -152,7 +152,7 @@ Canonical `@khr3/c12` `PieceKind`: **`LadderHatch`** (`1150 × 80 × 1150 mm @ [
 | Separate `Rust` Item | `@khr3/c12` Kind | `Rust` Raid HP | Exact `.glb` Stowed Envelope `W × H × D (mm)` | Socket-Local Center `[X, Y, Z] (mm)` | Min Frame Gap `(mm)` | Rigid Bodies, `KHR_physics_rigid_bodies` Joints, 2-Stage Latch & Breakaway Spec |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Square Ladder Hatch** *(compiled: `insert_ladder_hatch_sq.glb`)* | `LadderHatch` | `250 HP` | `1150 × 80 × 1150` | `[0, 40, 0]` | `75 mm` (all 4 sides) | **`3` bodies:** fixed `HatchCoamingSquare` (`perforated` `1150²` outer / `990²` throat) + dynamic **`HatchDropLidSquare`** (`revolute` `@ z=-493`, `rangeDeg: [-92, 0]` downward drop, `latchNm: 38`, `breakaway: 45 kN`, code lock) + dynamic **`FoldOutLadderSquare`** (`revolute` `@ z=+420`, `rangeDeg: [0, 178]` unfolding into `ladder_drop` clearance `977.5 × 2900 × 977.5 mm`, stowed in `Y ∈ [10, 50 mm]` pocket!). |
-| **Triangle Ladder Hatch** *(compiled: `insert_ladder_hatch_tri.glb`)* | `LadderHatchTriangle` | `250 HP` | `850 × 80 × 850` (tapered `±425` base to `±160` apex) | `[0, 40, 0]` | `25.33 mm` (all 3 tri edges!) | **`3` bodies:** fixed `HatchCoamingTriangle` (trapezoidal-triangle coaming satisfying $\frac{\sqrt{3}}{2}|x| + \frac{1}{2}z \le 351.1 < 450.33\text{ mm}$ and $z \ge -425 > -450.33\text{ mm}$) + dynamic **`HatchDropLidTriangle`** (`revolute` `[-92, 0°]`, `latchNm: 26`, `breakaway: 40 kN`) + dynamic **`FoldOutLadderTriangle`** (`revolute` `[0, 178°]`, `4` steel rungs stowed in underside pocket). |
+| **Triangle Ladder Hatch** *(compiled: `insert_ladder_hatch_tri.glb`)* | `LadderHatchTriangle` | `250 HP` | `1380 × 80 × 1195` (`0.46×` 3-vertex equilateral) | `[0, 40, 199]` (`(0,40,0)` centroid) | `51.96 mm` (uniform on all 3 tri edges!) | **`3` bodies:** fixed `HatchCoamingTriangle` (true 3-vertex $\mathbb{Z}[1/2,\sqrt{3}]$ concentric `0.46`-scale `1380 mm` equilateral coaming around `0.38`-scale `1140 mm` throat, uniform $(0.52 - 0.46)\cdot 500\sqrt{3} = 51.96\text{ mm}$ gap inside `FloorTriangleFrame`) + dynamic **`HatchDropLidTriangle`** (`0.376`-scale 3-vertex equilateral lid, `revolute` `[-92, 0°]`, `latchNm: 26`, `breakaway: 40 kN`) + dynamic **`FoldOutLadderTriangle`** (`revolute` `[0, 178°]`, `4` steel rungs stowed in underside pocket). |
 | **Square Floor Grill** | `LadderHatch` (static grate) | `250 HP` | `1150 × 80 × 1150` | `[0, 40, 0]` | `75 mm` | `1` fixed body (`clearance: []` — zero downward drop volume so Large Furnaces stand directly underneath!): `1150 × 80 × 1150 mm` steel angle coaming + orthogonal grating bars (`extras: { permeableHeat: true, permeableProjectiles: true }`). |
 | **Triangle Floor Grill** | `LadderHatchTriangle` (static grate) | `250 HP` | `850 × 80 × 850` (tapered triangle) | `[0, 40, 0]` | `25.33 mm` | `1` fixed body (`clearance: []`): tapered triangular steel coaming + triangular bar grating above triangle furnace bays. |
 
@@ -198,10 +198,11 @@ Running `node D:\AI\kolmo_swarm\rust_c12_kit_proto.mjs` compiles all **14** stan
 | 11 | `floor_frame_sq.glb` | `FloorFrame` | Structural | `7.9` | `64` | `1` | `8` (`8` hull) | `0 (0)` | `3000 × 80 × 3000` | `[0, 40, 0]` | `1300 × 1300` clear |
 | 12 | `insert_ladder_hatch_sq.glb` | `LadderHatch` | **Insert** | `35.4` | `188` | `3` | `17` (`13` box, `4` hull) | `2 (1)` | **`1150 × 80 × 1150`** | **`[0, 40, 0]`** | **`75.00 mm`** |
 | 13 | `floor_frame_tri.glb` | `FloorTriangleFrame` | Structural | `6.8` | `48` | `1` | `6` (`6` hull) | `0 (0)` | `3000 × 80 × 2598` | `[0, 40, 433]` | `rIn = 450.33` clear |
-| 14 | `insert_ladder_hatch_tri.glb` | `LadderHatchTriangle` | **Insert** | `28.4` | `152` | `3` | `14` (`9` box, `5` hull) | `2 (1)` | **`850 × 80 × 850`** | **`[0, 40, 0]`** | **`25.33 mm`** |
+| 14 | `insert_ladder_hatch_tri.glb` | `LadderHatchTriangle` | **Insert** | `27.5` | `140` | `3` | `13` (`9` box, `4` hull) | `2 (1)` | **`1380 × 80 × 1195`** | **`[0, 40, 199]`** | **`51.96 mm`** |
 
-### 6.2 Closed 2x1 Square-Core + Equilateral-Triangle Airlock Base Audit (`PASS`)
+### 6.2 Closed 2x1 Square-Core + Equilateral-Triangle Airlock Base & 4-Triangle Triforce Audit (`PASS`)
 - **6-Triangle Cyclotomic Honeycomb Ring Closure:** `poseEq(ringPose, ringStart) === true` (`0` drift).
+- **4-Triangle Cyclotomic Triforce (`2N = 6000 mm` `▲ / ▲ ▽ ▲`) + Conditional Inverted Roof Closure:** Center inverted `FoundationTriangle` (`yaw = 6`) + 3 snapped upright `FoundationTriangle`s (`yaw % 4 === 0`) + flanking `RoofTriangleSlope`s auto-derive `RoofTriangleInverted` (`▽`) at `(0, +3.000 m, 0)` `yaw = 6` via `resolveConditionalPieces` (`triforceClosed === true`).
 - **External `validateFootprint` Monument/Road Exclusion:** `snapRay` onto a socket extending past `z < -6.0 m` returns `mode: "socket", ok: false, reason: "Blocked by Rust monument / road build-privilege exclusion zone"` (red-ghost socket priority).
 - **Socket Exclusivity:** Duplicate `DoorLeaf` / `DoubleDoor` insertion into an occupied `Doorway` / `WallFrame` returns `ok: false`.
 - **Strict Instanced Shell vs. Separate Entity Split:** `27` total placed pieces split cleanly into `15` static instanced structural pieces (`siteStructuralBatches`) and `12` separate world-posed operable inserts (`siteApertureEntities`, `0` apertures leaked into instanced batches).
