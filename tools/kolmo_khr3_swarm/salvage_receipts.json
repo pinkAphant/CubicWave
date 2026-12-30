@@ -1,0 +1,542 @@
+[
+  {
+    "id": "garage_coupe",
+    "domain": "garage",
+    "ms": 79.6,
+    "glbBytes": 409004,
+    "triangles": 4772,
+    "minYMm": 0,
+    "dimsMm": [
+      1850,
+      1395,
+      4465
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 69,
+    "collidersConvex": 36,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "garage_hatchback",
+    "domain": "garage",
+    "ms": 46.1,
+    "glbBytes": 418524,
+    "triangles": 4712,
+    "minYMm": 0,
+    "dimsMm": [
+      1784,
+      1439,
+      4130
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 77,
+    "collidersConvex": 34,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "garage_minivan",
+    "domain": "garage",
+    "ms": 45.67,
+    "glbBytes": 428068,
+    "triangles": 4788,
+    "minYMm": 0,
+    "dimsMm": [
+      2015,
+      1860,
+      4981
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 80,
+    "collidersConvex": 36,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "garage_pickup",
+    "domain": "garage",
+    "ms": 33.14,
+    "glbBytes": 323804,
+    "triangles": 3848,
+    "minYMm": 0,
+    "dimsMm": [
+      1852,
+      1531,
+      4550
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 49,
+    "collidersConvex": 34,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "garage_sedan",
+    "domain": "garage",
+    "ms": 42.29,
+    "glbBytes": 422108,
+    "triangles": 4872,
+    "minYMm": 0,
+    "dimsMm": [
+      1865,
+      1473,
+      4760
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 74,
+    "collidersConvex": 38,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "garage_suv",
+    "domain": "garage",
+    "ms": 85.46,
+    "glbBytes": 727240,
+    "triangles": 9744,
+    "minYMm": 0,
+    "dimsMm": [
+      1975,
+      1820,
+      4841
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 97,
+    "collidersConvex": 36,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "mashup_driver2_police_cruiser",
+    "domain": "garage",
+    "ms": 34.1,
+    "glbBytes": 389800,
+    "triangles": 4716,
+    "minYMm": 0,
+    "dimsMm": [
+      1977,
+      1590,
+      5320
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 61,
+    "collidersConvex": 38,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "mashup_fallout_nuclear_coupe",
+    "domain": "garage",
+    "ms": 36.11,
+    "glbBytes": 434464,
+    "triangles": 5828,
+    "minYMm": 0,
+    "dimsMm": [
+      2044,
+      1410,
+      5173
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 56,
+    "collidersConvex": 18,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "mashup_lada_wagon",
+    "domain": "garage",
+    "ms": 31.35,
+    "glbBytes": 405164,
+    "triangles": 4776,
+    "minYMm": 0,
+    "dimsMm": [
+      1740,
+      1685,
+      4169
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 68,
+    "collidersConvex": 36,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "mashup_runescape_wooden_cart",
+    "domain": "garage",
+    "ms": 29.28,
+    "glbBytes": 328496,
+    "triangles": 3236,
+    "minYMm": 0,
+    "dimsMm": [
+      1754,
+      1540,
+      3228
+    ],
+    "bodies": 3,
+    "joints": 2,
+    "sockets": 4,
+    "collidersImplicit": 73,
+    "collidersConvex": 64,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "mashup_rust_armored_scrap_truck",
+    "domain": "garage",
+    "ms": 58.62,
+    "glbBytes": 703380,
+    "triangles": 9488,
+    "minYMm": 0,
+    "dimsMm": [
+      2164,
+      1980,
+      5161
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 90,
+    "collidersConvex": 34,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "mashup_vice_sports_wedge",
+    "domain": "garage",
+    "ms": 50.45,
+    "glbBytes": 614380,
+    "triangles": 7876,
+    "minYMm": 0,
+    "dimsMm": [
+      2092,
+      1152,
+      4436
+    ],
+    "bodies": 5,
+    "joints": 4,
+    "sockets": 6,
+    "collidersImplicit": 89,
+    "collidersConvex": 37,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_bolt_rifle",
+    "domain": "armory",
+    "ms": 29.95,
+    "glbBytes": 181840,
+    "triangles": 3944,
+    "minYMm": 0,
+    "dimsMm": [
+      79,
+      206,
+      1064
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 21,
+    "collidersConvex": 16,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_cryo_cannon",
+    "domain": "armory",
+    "ms": 16.65,
+    "glbBytes": 149696,
+    "triangles": 1976,
+    "minYMm": 0,
+    "dimsMm": [
+      218,
+      250,
+      665
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 22,
+    "collidersConvex": 8,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_flare_launcher",
+    "domain": "armory",
+    "ms": 4.37,
+    "glbBytes": 50400,
+    "triangles": 472,
+    "minYMm": 0,
+    "dimsMm": [
+      60,
+      174,
+      292
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 10,
+    "collidersConvex": 11,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_grapple_launcher",
+    "domain": "armory",
+    "ms": 7.01,
+    "glbBytes": 89880,
+    "triangles": 860,
+    "minYMm": 0,
+    "dimsMm": [
+      145,
+      190,
+      423
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 21,
+    "collidersConvex": 10,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_harpoon_launcher",
+    "domain": "armory",
+    "ms": 7.66,
+    "glbBytes": 80728,
+    "triangles": 868,
+    "minYMm": 0,
+    "dimsMm": [
+      132,
+      162,
+      1055
+    ],
+    "bodies": 3,
+    "joints": 2,
+    "sockets": 3,
+    "collidersImplicit": 16,
+    "collidersConvex": 2,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_paintball_marker",
+    "domain": "armory",
+    "ms": 8.28,
+    "glbBytes": 109280,
+    "triangles": 1364,
+    "minYMm": 0,
+    "dimsMm": [
+      96,
+      304,
+      714
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 15,
+    "collidersConvex": 16,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_pistol",
+    "domain": "armory",
+    "ms": 3.45,
+    "glbBytes": 44844,
+    "triangles": 244,
+    "minYMm": 0,
+    "dimsMm": [
+      32,
+      146,
+      208
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 15,
+    "collidersConvex": 8,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_plasma_blaster",
+    "domain": "armory",
+    "ms": 25.45,
+    "glbBytes": 159308,
+    "triangles": 3712,
+    "minYMm": 0,
+    "dimsMm": [
+      68,
+      198,
+      408
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 16,
+    "collidersConvex": 11,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_potato_cannon",
+    "domain": "armory",
+    "ms": 23.02,
+    "glbBytes": 153996,
+    "triangles": 3696,
+    "minYMm": 0,
+    "dimsMm": [
+      145,
+      207,
+      888
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 14,
+    "collidersConvex": 12,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_revolver",
+    "domain": "armory",
+    "ms": 7.31,
+    "glbBytes": 80244,
+    "triangles": 804,
+    "minYMm": 0,
+    "dimsMm": [
+      44,
+      157,
+      335
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 17,
+    "collidersConvex": 9,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_rotary_gl",
+    "domain": "armory",
+    "ms": 9.96,
+    "glbBytes": 118784,
+    "triangles": 1384,
+    "minYMm": 0,
+    "dimsMm": [
+      122,
+      256,
+      662
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 22,
+    "collidersConvex": 8,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_rpg",
+    "domain": "armory",
+    "ms": 11.39,
+    "glbBytes": 109140,
+    "triangles": 1340,
+    "minYMm": 0,
+    "dimsMm": [
+      96,
+      218,
+      1144
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 17,
+    "collidersConvex": 10,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_scrap_nailgun",
+    "domain": "armory",
+    "ms": 6.43,
+    "glbBytes": 73608,
+    "triangles": 676,
+    "minYMm": 0,
+    "dimsMm": [
+      132,
+      244,
+      391
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 18,
+    "collidersConvex": 8,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_shotgun",
+    "domain": "armory",
+    "ms": 18.06,
+    "glbBytes": 117032,
+    "triangles": 3016,
+    "minYMm": 0,
+    "dimsMm": [
+      47,
+      172,
+      851
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 15,
+    "collidersConvex": 8,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  },
+  {
+    "id": "armory_smg",
+    "domain": "armory",
+    "ms": 5.75,
+    "glbBytes": 51628,
+    "triangles": 280,
+    "minYMm": 0,
+    "dimsMm": [
+      62,
+      224,
+      571
+    ],
+    "bodies": 2,
+    "joints": 1,
+    "sockets": 3,
+    "collidersImplicit": 18,
+    "collidersConvex": 8,
+    "collidersTrimesh": 0,
+    "closed2Manifold": true
+  }
+]
