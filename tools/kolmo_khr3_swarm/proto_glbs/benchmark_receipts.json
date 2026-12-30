@@ -1,0 +1,260 @@
+[
+  {
+    "slug": "01_fastback_coupe_car",
+    "domain": "car",
+    "format": "YAML",
+    "glbPath": "D:\\AI\\kolmo_swarm\\proto_glbs\\01_fastback_coupe_car.glb",
+    "glbBytes": 164212,
+    "lowerMs": 0.343,
+    "compileCadMs": 2.26,
+    "totalCompileMs": 2.603,
+    "glbExportMs": 9.211,
+    "loadRoundtripMs": 11.161,
+    "triangles": 1764,
+    "visualMeshes": 31,
+    "bodies": 4,
+    "colliders": 75,
+    "colliderBreakdown": {
+      "box": 17,
+      "sphere": 0,
+      "cylinder": 8,
+      "taperedCylinder": 0,
+      "capsule": 0,
+      "taperedCapsule": 0,
+      "convexHull": 50,
+      "trimesh": 0
+    },
+    "joints": 3,
+    "breakaways": 3,
+    "boundsMm": [
+      1812,
+      1290,
+      4232
+    ],
+    "minYMm": 0,
+    "islandCount": 1,
+    "extensionsUsed": [
+      "KHR_implicit_shapes",
+      "KHR_physics_rigid_bodies"
+    ],
+    "sourceChars": 4209,
+    "cadJsonChars": 6804,
+    "ok": true,
+    "issues": []
+  },
+  {
+    "slug": "02_pewpew_recoil_launcher",
+    "domain": "launcher",
+    "format": "JSON",
+    "glbPath": "D:\\AI\\kolmo_swarm\\proto_glbs\\02_pewpew_recoil_launcher.glb",
+    "glbBytes": 128652,
+    "lowerMs": 0.087,
+    "compileCadMs": 9.033,
+    "totalCompileMs": 9.12,
+    "glbExportMs": 3.829,
+    "loadRoundtripMs": 2.805,
+    "triangles": 3292,
+    "visualMeshes": 15,
+    "bodies": 3,
+    "colliders": 33,
+    "colliderBreakdown": {
+      "box": 9,
+      "sphere": 0,
+      "cylinder": 0,
+      "taperedCylinder": 3,
+      "capsule": 0,
+      "taperedCapsule": 1,
+      "convexHull": 20,
+      "trimesh": 0
+    },
+    "joints": 2,
+    "breakaways": 1,
+    "boundsMm": [
+      253,
+      300,
+      587
+    ],
+    "minYMm": 0,
+    "islandCount": 1,
+    "extensionsUsed": [
+      "KHR_implicit_shapes",
+      "KHR_physics_rigid_bodies"
+    ],
+    "sourceChars": 5201,
+    "cadJsonChars": 3280,
+    "ok": true,
+    "issues": []
+  },
+  {
+    "slug": "03_marina_cabin_cruiser_boat",
+    "domain": "boat",
+    "format": "YAML",
+    "glbPath": "D:\\AI\\kolmo_swarm\\proto_glbs\\03_marina_cabin_cruiser_boat.glb",
+    "glbBytes": 138672,
+    "lowerMs": 0.185,
+    "compileCadMs": 7.87,
+    "totalCompileMs": 8.055,
+    "glbExportMs": 2.598,
+    "loadRoundtripMs": 2.062,
+    "triangles": 3476,
+    "visualMeshes": 22,
+    "bodies": 3,
+    "colliders": 26,
+    "colliderBreakdown": {
+      "box": 16,
+      "sphere": 0,
+      "cylinder": 0,
+      "taperedCylinder": 4,
+      "capsule": 0,
+      "taperedCapsule": 1,
+      "convexHull": 5,
+      "trimesh": 0
+    },
+    "joints": 2,
+    "breakaways": 0,
+    "boundsMm": [
+      2122,
+      1756,
+      5185
+    ],
+    "minYMm": 0,
+    "islandCount": 1,
+    "extensionsUsed": [
+      "KHR_implicit_shapes",
+      "KHR_physics_rigid_bodies"
+    ],
+    "sourceChars": 2829,
+    "cadJsonChars": 4034,
+    "ok": true,
+    "issues": []
+  },
+  {
+    "slug": "04_scout_heli_rotorcraft",
+    "domain": "heli",
+    "format": "K3-DSL",
+    "glbPath": "D:\\AI\\kolmo_swarm\\proto_glbs\\04_scout_heli_rotorcraft.glb",
+    "glbBytes": 108536,
+    "lowerMs": 0.083,
+    "compileCadMs": 1.255,
+    "totalCompileMs": 1.338,
+    "glbExportMs": 1.347,
+    "loadRoundtripMs": 2.683,
+    "triangles": 1400,
+    "visualMeshes": 21,
+    "bodies": 3,
+    "colliders": 21,
+    "colliderBreakdown": {
+      "box": 8,
+      "sphere": 0,
+      "cylinder": 1,
+      "taperedCylinder": 7,
+      "capsule": 0,
+      "taperedCapsule": 0,
+      "convexHull": 5,
+      "trimesh": 0
+    },
+    "joints": 2,
+    "breakaways": 0,
+    "boundsMm": [
+      4480,
+      2216,
+      5800
+    ],
+    "minYMm": 0,
+    "islandCount": 1,
+    "extensionsUsed": [
+      "KHR_implicit_shapes",
+      "KHR_physics_rigid_bodies"
+    ],
+    "sourceChars": 2164,
+    "cadJsonChars": 3817,
+    "ok": true,
+    "issues": []
+  },
+  {
+    "slug": "05_roadside_junk_dumpster_prop",
+    "domain": "junk",
+    "format": "JSON",
+    "glbPath": "D:\\AI\\kolmo_swarm\\proto_glbs\\05_roadside_junk_dumpster_prop.glb",
+    "glbBytes": 46392,
+    "lowerMs": 0.094,
+    "compileCadMs": 1.614,
+    "totalCompileMs": 1.708,
+    "glbExportMs": 1.388,
+    "loadRoundtripMs": 1.942,
+    "triangles": 414,
+    "visualMeshes": 16,
+    "bodies": 2,
+    "colliders": 28,
+    "colliderBreakdown": {
+      "box": 26,
+      "sphere": 0,
+      "cylinder": 0,
+      "taperedCylinder": 1,
+      "capsule": 0,
+      "taperedCapsule": 0,
+      "convexHull": 1,
+      "trimesh": 0
+    },
+    "joints": 1,
+    "breakaways": 1,
+    "boundsMm": [
+      1830,
+      1134,
+      1194
+    ],
+    "minYMm": 0,
+    "islandCount": 1,
+    "extensionsUsed": [
+      "KHR_implicit_shapes",
+      "KHR_physics_rigid_bodies"
+    ],
+    "sourceChars": 4582,
+    "cadJsonChars": 2335,
+    "ok": true,
+    "issues": []
+  },
+  {
+    "slug": "06_phyllotaxis_tapered_pine_tree",
+    "domain": "foliage",
+    "format": "YAML",
+    "glbPath": "D:\\AI\\kolmo_swarm\\proto_glbs\\06_phyllotaxis_tapered_pine_tree.glb",
+    "glbBytes": 141608,
+    "lowerMs": 0.117,
+    "compileCadMs": 10.394,
+    "totalCompileMs": 10.511,
+    "glbExportMs": 2.354,
+    "loadRoundtripMs": 2.958,
+    "triangles": 4082,
+    "visualMeshes": 29,
+    "bodies": 1,
+    "colliders": 29,
+    "colliderBreakdown": {
+      "box": 0,
+      "sphere": 0,
+      "cylinder": 0,
+      "taperedCylinder": 3,
+      "capsule": 0,
+      "taperedCapsule": 1,
+      "convexHull": 25,
+      "trimesh": 0
+    },
+    "joints": 0,
+    "breakaways": 0,
+    "boundsMm": [
+      1780,
+      3480,
+      1661
+    ],
+    "minYMm": 0,
+    "islandCount": 1,
+    "extensionsUsed": [
+      "KHR_implicit_shapes",
+      "KHR_physics_rigid_bodies"
+    ],
+    "sourceChars": 1978,
+    "cadJsonChars": 2286,
+    "ok": true,
+    "issues": []
+  }
+]
