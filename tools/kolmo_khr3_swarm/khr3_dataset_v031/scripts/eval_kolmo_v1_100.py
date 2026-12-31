@@ -126,7 +126,7 @@ def main() -> None:
     ap.add_argument("--port", type=int, default=8091)
     ap.add_argument("--n", type=int, default=100)
     ap.add_argument("--seed", type=int, default=42)
-    ap.add_argument("--max-tokens", type=int, default=2048)
+    ap.add_argument("--max-tokens", type=int, default=4096)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--out", default="")
     args = ap.parse_args()
@@ -197,10 +197,8 @@ def main() -> None:
         bucket = by_fmt.setdefault(fmt, {"total": 0, "compiled": 0, "zero_trimesh_minY0": 0, "strict_ok": 0})
         bucket["total"] += 1
 
-        metrics = rep.get("metrics") or {}
+        metrics = rep.get("metrics") or rep
         issues = rep.get("issues") or []
-        did_compile = bool(metrics) and not any("Syntax" in str(x) or "parse" in str(x).lower() or "compile" in str(x).lower() for x in issues)
-        # More accurate: check if glbBytes > 0 (meaning @khr3/cad@0.31.0 compiled & exported a GLB!)
         did_compile = int(metrics.get("glbBytes") or 0) > 0
         trimesh_count = int(metrics.get("trimeshCount") or metrics.get("trimeshColliders") or 0)
         min_y_mm = metrics.get("minYMm")
@@ -246,6 +244,7 @@ def main() -> None:
         "valid_split": str(valid_path),
         "sample_n": n,
         "seed": args.seed,
+        "max_tokens": args.max_tokens,
         "elapsed_s": round(time.perf_counter() - t0, 2),
         "compiled_glb_count": compiled_ok,
         "compiled_glb_rate": round(compiled_ok / n, 4),
