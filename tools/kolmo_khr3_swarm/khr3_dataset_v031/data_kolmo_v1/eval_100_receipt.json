@@ -1,0 +1,1717 @@
+{
+  "model_gguf": "D:\\AI\\gguf\\khr3-qwen25-coder-3b-kolmo-v1-Q4_K_M.gguf",
+  "valid_split": "D:\\khr3-dataset\\data_kolmo_v1\\valid.jsonl",
+  "sample_n": 100,
+  "seed": 42,
+  "elapsed_s": 305.95,
+  "compiled_glb_count": 44,
+  "compiled_glb_rate": 0.44,
+  "zero_trimesh_and_minY0_count": 37,
+  "zero_trimesh_and_minY0_rate": 0.37,
+  "strict_verifier_ok_count": 23,
+  "strict_verifier_ok_rate": 0.23,
+  "by_format": {
+    "khr-cad-json": {
+      "total": 63,
+      "compiled": 31,
+      "zero_trimesh_minY0": 29,
+      "strict_ok": 17
+    },
+    "kolmo-v1-json": {
+      "total": 9,
+      "compiled": 2,
+      "zero_trimesh_minY0": 1,
+      "strict_ok": 0
+    },
+    "kolmo-v1-yaml": {
+      "total": 28,
+      "compiled": 11,
+      "zero_trimesh_minY0": 7,
+      "strict_ok": 6
+    }
+  },
+  "top_issues": [
+    [
+      "import_error",
+      32
+    ],
+    [
+      "compile_cad_error",
+      23
+    ],
+    [
+      "bounds_mismatch",
+      20
+    ],
+    [
+      "grounding_error",
+      7
+    ],
+    [
+      "empty_scene",
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "id": "motel_bed_iron_finials",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1711
+    },
+    {
+      "id": "pet_cat_tree_condo_3tier",
+      "completionFormat": "khr-cad-json",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4080
+    },
+    {
+      "id": "junk_pocket_watch_brass",
+      "completionFormat": "khr-cad-json",
+      "domain": "junk",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 3845
+    },
+    {
+      "id": "kcab_upper_900_double",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4184
+    },
+    {
+      "id": "hotdog_cart_stadium_double",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4116
+    },
+    {
+      "id": "radiation_barrel_tilted_leak",
+      "completionFormat": "khr-cad-json",
+      "domain": "junk",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4729
+    },
+    {
+      "id": "stall_spice_bazaar",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.7436,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [1900, 2200, 1710] mm vs expected [1994, 2275, 1361] mm (err 25.6% > 15.0%)"
+      ],
+      "outputChars": 2748
+    },
+    {
+      "id": "cb_radio_chrome_mobile",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1365
+    },
+    {
+      "id": "c12_rambler_bsmt_wall_half_3x1500",
+      "completionFormat": "khr-cad-json",
+      "domain": "c12",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Expected ',' or '}' after property value in JSON at position 890 (line 1 column 891)"
+      ],
+      "outputChars": 916
+    },
+    {
+      "id": "bookshelf_corner_5tier_walnut",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1215
+    },
+    {
+      "id": "jerrycan_twin_rack",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1049
+    },
+    {
+      "id": "bodega_counter_drink_cooler",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 2353
+    },
+    {
+      "id": "c12_rambler_wall_back_patio_3x3",
+      "completionFormat": "khr-cad-json",
+      "domain": "c12",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 2812
+    },
+    {
+      "id": "obelisk_desert_menaphos",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 2435
+    },
+    {
+      "id": "wasteland_tent_vault_relief",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 2331
+    },
+    {
+      "id": "retro_jukebox_starburst_atomic",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 3424
+    },
+    {
+      "id": "loveseat_roll_arm_fabric",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4157
+    },
+    {
+      "id": "coffee_table_glass_steel",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [1160, 655, 580] mm vs expected [1160, 420, 600] mm (err 56.0% > 15.0%)"
+      ],
+      "outputChars": 1645
+    },
+    {
+      "id": "wall_marquee_lobby",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1687
+    },
+    {
+      "id": "locker_wall_pegboard",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4047
+    },
+    {
+      "id": "smash_box_cardboard_medium",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1437
+    },
+    {
+      "id": "power_armor_frame_rail_mech",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4184
+    },
+    {
+      "id": "easter_macaron_pastel_stand",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 3961
+    },
+    {
+      "id": "xmas_santa_chair_velvet_throne",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4249
+    },
+    {
+      "id": "diner_booth_vault_mess",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4196
+    },
+    {
+      "id": "vending_medical_supply",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.7907,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [1040, 1960, 1040] mm vs expected [1060, 1900, 860] mm (err 20.9% > 15.0%)"
+      ],
+      "outputChars": 3261
+    },
+    {
+      "id": "c12_hotel_window_6x3",
+      "completionFormat": "khr-cad-json",
+      "domain": "c12",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1335
+    },
+    {
+      "id": "fence_chainlink_double_gate_6m",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4168
+    },
+    {
+      "id": "bath_wastebasket_pedal",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 3362
+    },
+    {
+      "id": "vault_locker_barracks_triple",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4126
+    },
+    {
+      "id": "melee_heavy_sword",
+      "completionFormat": "khr-cad-json",
+      "domain": "melee",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4250
+    },
+    {
+      "id": "potion_zamorak_brew",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4461
+    },
+    {
+      "id": "pill_fob_brass_keychain",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.43,
+      "glbBytes": 0,
+      "issues": [
+        "grounding_error: minY=24 mm (expected 0 \u00b1 2.5 mm)",
+        "bounds_mismatch: actual [24, 16, 24] mm vs expected [24, 64, 24] mm (err 75.0% > 15.0%)"
+      ],
+      "outputChars": 892
+    },
+    {
+      "id": "video_tape_return_drop",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4148
+    },
+    {
+      "id": "crt_terminal_bunker_wall",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 3992
+    },
+    {
+      "id": "rusted_fridge_motel_mini",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 2105
+    },
+    {
+      "id": "pill_case_magnetic_travel",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4079
+    },
+    {
+      "id": "nightstand_book_light_clip",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [32, 104, 32] mm vs expected [86, 152, 38] mm (err 62.8% > 15.0%)"
+      ],
+      "outputChars": 1034
+    },
+    {
+      "id": "c12_roof_urban_triangle_3m",
+      "completionFormat": "khr-cad-json",
+      "domain": "c12",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [1500, 210, 3464] mm vs expected [3000, 200, 2598] mm (err 50.0% > 15.0%)"
+      ],
+      "outputChars": 798
+    },
+    {
+      "id": "garage_jack_stands_pair",
+      "completionFormat": "khr-cad-json",
+      "domain": "car",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4052
+    },
+    {
+      "id": "geiger_stand_nixie_post",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.7917,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [480, 1520, 380] mm vs expected [520, 1536, 480] mm (err 20.8% > 15.0%)"
+      ],
+      "outputChars": 1017
+    },
+    {
+      "id": "shoe_bench_storage_hinged",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [1040, 500, 810] mm vs expected [1100, 500, 420] mm (err 92.9% > 15.0%)"
+      ],
+      "outputChars": 2283
+    },
+    {
+      "id": "desk_tape_roll_masking",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.47,
+      "glbBytes": 0,
+      "issues": [
+        "grounding_error: minY=-16 mm (expected 0 \u00b1 2.5 mm)",
+        "bounds_mismatch: actual [96, 96, 134] mm vs expected [108, 48, 108] mm (err 100.0% > 15.0%)"
+      ],
+      "outputChars": 1409
+    },
+    {
+      "id": "inst_mic_condenser_desk",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4077
+    },
+    {
+      "id": "c12_bleacher_wedge_outer_30",
+      "completionFormat": "khr-cad-json",
+      "domain": "c12",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [4620, 105, 1930] mm vs expected [4620, 2110, 3804] mm (err 95.0% > 15.0%)"
+      ],
+      "outputChars": 1501
+    },
+    {
+      "id": "alley_stairs_rooftop_caged",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4008
+    },
+    {
+      "id": "floor_lamp_tripod_oak",
+      "completionFormat": "khr-cad-json",
+      "domain": "foliage",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [312, 1502, 296] mm vs expected [560, 1580, 560] mm (err 47.1% > 15.0%)"
+      ],
+      "outputChars": 1514
+    },
+    {
+      "id": "ind_conveyor_incline_3m",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4518
+    },
+    {
+      "id": "corrugated_shack_outhouse",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [1260, 2380, 1810] mm vs expected [1260, 2380, 1311] mm (err 38.1% > 15.0%)"
+      ],
+      "outputChars": 1396
+    },
+    {
+      "id": "fire_hydrant_flanged_industrial",
+      "completionFormat": "khr-cad-json",
+      "domain": "junk",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4663
+    },
+    {
+      "id": "kit_toaster_2slice",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 3982
+    },
+    {
+      "id": "party_pinata_star_metallic",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 3391
+    },
+    {
+      "id": "plant_aloe_vera_ceramic",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4336
+    },
+    {
+      "id": "tower_hunting_blind",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 3062
+    },
+    {
+      "id": "diner_booth_nuka_cafe",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1790
+    },
+    {
+      "id": "ss_room_cell",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.6667,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [3000, 3000, 4000] mm vs expected [3000, 3000, 3000] mm (err 33.3% > 15.0%)"
+      ],
+      "outputChars": 596
+    },
+    {
+      "id": "c12_bleacher_wedge_inner_aisle_30",
+      "completionFormat": "khr-cad-json",
+      "domain": "c12",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4058
+    },
+    {
+      "id": "window_sash",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 2196
+    },
+    {
+      "id": "helmet_dragon_med",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [476, 500, 420] mm vs expected [545, 487, 271] mm (err 55.0% > 15.0%)"
+      ],
+      "outputChars": 1410
+    },
+    {
+      "id": "decor_vase_ceramic_tall",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4647
+    },
+    {
+      "id": "payphone_booth_double_kiosk",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 2342
+    },
+    {
+      "id": "litter_can_scatter_sixpack",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4565
+    },
+    {
+      "id": "bodega_open_chiller_case",
+      "completionFormat": "khr-cad-json",
+      "domain": "prop",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 4318
+    },
+    {
+      "id": "polyglot_boat_bay_runabout_v28",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "boat",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0,
+      "glbBytes": 0,
+      "issues": [
+        "import_error: Unexpected end of input"
+      ],
+      "outputChars": 3832
+    },
+    {
+      "id": "polyglot_heli_cargo_lifter_heli_v28",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "heli",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Expected ':' after property name in JSON at position 550 (line 1 column 551)"
+      ],
+      "outputChars": 2251
+    },
+    {
+      "id": "polyglot_heli_cargo_lifter_heli_v32",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "heli",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Expected ',' or '}' after property value in JSON at position 2022 (line 1 column 2023)"
+      ],
+      "outputChars": 2034
+    },
+    {
+      "id": "polyglot_boat_bay_runabout_v32",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "boat",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Unexpected non-whitespace character after JSON at position 238 (line 1 column 239)"
+      ],
+      "outputChars": 3024
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v08",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Expected double-quoted property name in JSON at position 596 (line 1 column 597)"
+      ],
+      "outputChars": 2110
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v12",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "launcher",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [174, 476, 982] mm vs expected [188, 294, 889] mm (err 61.9% > 15.0%)"
+      ],
+      "outputChars": 1429
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v08",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "launcher",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.4159,
+      "glbBytes": 0,
+      "issues": [
+        "grounding_error: minY=-26.82 mm (expected 0 \u00b1 2.5 mm)",
+        "bounds_mismatch: actual [181, 442, 722] mm vs expected [185, 282, 682] mm (err 56.7% > 15.0%)"
+      ],
+      "outputChars": 1371
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v20",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.05,
+      "glbBytes": 0,
+      "issues": [
+        "empty_scene: zero visual meshes"
+      ],
+      "outputChars": 2117
+    },
+    {
+      "id": "polyglot_heli_cargo_lifter_heli_v16",
+      "completionFormat": "kolmo-v1-json",
+      "domain": "heli",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Expected ',' or ']' after array element in JSON at position 565 (line 1 column 566)"
+      ],
+      "outputChars": 2125
+    },
+    {
+      "id": "polyglot_junk_dockside_cargo_tote_v27",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "junk",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1360
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v21",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "launcher",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Unknown CAD parameter \"RecoilSlide\" in \"(RecoilSlide) * 0.001\""
+      ],
+      "outputChars": 1628
+    },
+    {
+      "id": "polyglot_boat_bay_runabout_v05",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "boat",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.4432,
+      "glbBytes": 0,
+      "issues": [
+        "grounding_error: minY=-84.22 mm (expected 0 \u00b1 2.5 mm)",
+        "bounds_mismatch: actual [2298, 1756, 5450] mm vs expected [2380, 1518, 5160] mm (err 15.7% > 15.0%)"
+      ],
+      "outputChars": 2349
+    },
+    {
+      "id": "polyglot_junk_dockside_cargo_tote_v13",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "junk",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1443
+    },
+    {
+      "id": "polyglot_boat_bay_runabout_v30",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "boat",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.6,
+      "glbBytes": 0,
+      "issues": [
+        "grounding_error: minY=-190 mm (expected 0 \u00b1 2.5 mm)"
+      ],
+      "outputChars": 2951
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v06",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "foliage",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1627
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v23",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Unsupported Kolmogorov solid shorthand: {\"name\":\"Whorl1\",\"segs\":10,\"r\":92,\"dy\":320,\"az\":68,\"phyllotaxis\":[137.508,\"(0.42/0.32)\"],\"mat\":\"foliageDark\"}"
+      ],
+      "outputChars": 1111
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v11",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "launcher",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Invalid CAD expression"
+      ],
+      "outputChars": 1579
+    },
+    {
+      "id": "polyglot_heli_cargo_lifter_heli_v23",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "heli",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: pts.map is not a function"
+      ],
+      "outputChars": 2918
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v15",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "launcher",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Unknown CAD parameter \"RecoilSlide\" in \"(RecoilSlide) * 0.001\""
+      ],
+      "outputChars": 1743
+    },
+    {
+      "id": "polyglot_boat_bay_runabout_v25",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "boat",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.25,
+      "glbBytes": 0,
+      "issues": [
+        "grounding_error: minY=-1559.35 mm (expected 0 \u00b1 2.5 mm)",
+        "bounds_mismatch: actual [2701, 3095, 4740] mm vs expected [2380, 1518, 4520] mm (err 103.9% > 15.0%)"
+      ],
+      "outputChars": 2631
+    },
+    {
+      "id": "polyglot_heli_cargo_lifter_heli_v06",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "heli",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Invalid CAD expression"
+      ],
+      "outputChars": 2349
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v02",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "launcher",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Invalid CAD expression"
+      ],
+      "outputChars": 1597
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v27",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: hollowBox thickness 0.17 exceeds cavity bounds for size [0.062, 0.03, 0.583] (open +y)"
+      ],
+      "outputChars": 1538
+    },
+    {
+      "id": "polyglot_junk_dockside_cargo_tote_v21",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "junk",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1422
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v31",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: hollowBox thickness 0.381 exceeds cavity bounds for size [0.088, 0.062, 0.541] (open +y)"
+      ],
+      "outputChars": 1528
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v15",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: hollowBox thickness 0.27 exceeds cavity bounds for size [0.062, 0.032, 0.588] (open +y)"
+      ],
+      "outputChars": 1542
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v11",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "foliage",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": false,
+      "reward": 0.65,
+      "glbBytes": 0,
+      "issues": [
+        "bounds_mismatch: actual [900, 3972, 761] mm vs expected [2207, 4056, 2061] mm (err 63.1% > 15.0%)"
+      ],
+      "outputChars": 1418
+    },
+    {
+      "id": "polyglot_boat_bay_runabout_v19",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "boat",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.25,
+      "glbBytes": 0,
+      "issues": [
+        "grounding_error: minY=-1221.88 mm (expected 0 \u00b1 2.5 mm)",
+        "bounds_mismatch: actual [4005, 4682, 5200] mm vs expected [2270, 1628, 5480] mm (err 187.6% > 15.0%)"
+      ],
+      "outputChars": 2800
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v07",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "launcher",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: hollowBox thickness 0.018 exceeds cavity bounds for size [0.036, 0.016, 0.108] (open +y)"
+      ],
+      "outputChars": 1740
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v30",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "launcher",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Unknown CAD parameter \"RecoilSlide\" in \"(RecoilSlide) * 0.001\""
+      ],
+      "outputChars": 1563
+    },
+    {
+      "id": "polyglot_junk_dockside_cargo_tote_v19",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "junk",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1550
+    },
+    {
+      "id": "polyglot_junk_dockside_cargo_tote_v01",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "junk",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Cannot read properties of undefined (reading 'uAxis')"
+      ],
+      "outputChars": 1334
+    },
+    {
+      "id": "polyglot_heli_cargo_lifter_heli_v19",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "heli",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Invalid CAD expression"
+      ],
+      "outputChars": 2326
+    },
+    {
+      "id": "polyglot_launcher_gauss_carbine_v13",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "launcher",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Unknown CAD parameter \"RecoilSlide\" in \"(RecoilSlide) * 0.001\""
+      ],
+      "outputChars": 1568
+    },
+    {
+      "id": "polyglot_foliage_boreal_spruce_v14",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "foliage",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: hollowBox thickness 0.09 exceeds cavity bounds for size [0.062, 0.03, 0.581] (open +y)"
+      ],
+      "outputChars": 1525
+    },
+    {
+      "id": "polyglot_heli_cargo_lifter_heli_v09",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "heli",
+      "compiled": false,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": false,
+      "strictOk": false,
+      "reward": 0.02,
+      "glbBytes": 0,
+      "issues": [
+        "compile_cad_error: Invalid CAD expression"
+      ],
+      "outputChars": 2301
+    },
+    {
+      "id": "polyglot_junk_dockside_cargo_tote_v06",
+      "completionFormat": "kolmo-v1-yaml",
+      "domain": "junk",
+      "compiled": true,
+      "trimeshCount": 0,
+      "minYMm": null,
+      "expectedMinYMm": 0,
+      "zeroTrimeshAndMinY0": true,
+      "strictOk": true,
+      "reward": 1,
+      "glbBytes": 0,
+      "issues": [],
+      "outputChars": 1325
+    }
+  ]
+}
