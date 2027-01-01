@@ -359,7 +359,8 @@ def _motion_keys(j, axis_gl, pivot_gl):
         span_m = (hi - lo) / 1000.0
         open_t = tuple(round(pivot_gl[k] + axis_gl[k] * span_m, 6) for k in range(3))
         return (open_t, tuple(round(c, 6) for c in pivot_gl)), False
-    rad = math.radians(hi - lo)
+    # A free axle gets a quarter-turn preview, without a physics stop.
+    rad = math.pi / 2 if j["kind"] == "continuous" else math.radians(hi - lo)
     i, s = _principal(axis_gl)
     if i == 1 and abs(rad - math.pi / 2) < 1e-9:
         return (int(s), 0), True                     # exact quarter turns about +Y
@@ -590,6 +591,10 @@ def export_piece(obj, path, meta=None):
             drive = [{"type": "linear", "mode": "force", "axis": i, "positionTarget": 0.0,
                       "velocityTarget": 0.0, "stiffness": round(k_drive, 2),
                       "damping": round(0.6 * 2.0 * math.sqrt(k_drive * max(mass, 1.0)), 2)}]
+        elif j["kind"] == "continuous":
+            linear = [{"linearAxes": [0, 1, 2], "min": 0, "max": 0},
+                      {"angularAxes": [k for k in range(3) if k != i], "min": 0, "max": 0}]
+            drive = []
         else:
             rad = math.radians(j["range"][1] - j["range"][0])
             lo_a, hi_a = (0.0, rad * s) if s > 0 else (rad * s, 0.0)
@@ -599,13 +604,15 @@ def export_piece(obj, path, meta=None):
             drive = [{"type": "angular", "mode": "force", "axis": i, "positionTarget": 0.0,
                       "velocityTarget": 0.0, **ANGULAR_DRIVE}]
         drive_override = (meta.get("joint_drives") or {}).get(name) or {}
+        if drive_override and not drive:
+            raise ValueError(f"export_khr: drive specified for free axle {name!r}")
         if set(drive_override) - {"stiffness", "damping"}:
             raise ValueError(f"export_khr: unsupported joint_drives fields for {name!r}")
         for key, value in drive_override.items():
             if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
                 raise ValueError(f"export_khr: {name!r} {key} must be a finite non-negative number")
             drive[0][key] = round(float(value), 2)
-        pjoints.append({"limits": linear, "drives": drive})
+        pjoints.append({"limits": linear, "drives": drive} if drive else {"limits": linear})
         j_idx = len(pjoints) - 1
         role = (meta.get("roles") or {}).get(name, f"{family}_leaf")
         # The moving node is at the pivot. Give the other body the same attachment

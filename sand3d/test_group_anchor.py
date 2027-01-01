@@ -11,9 +11,11 @@ def test_static_group_hinge():
     pivot = s.local(base, 50, 0, 0)
     door = s.at(s.box("leaf", 800, 60, 1900), x=450)
     s.joint("hinge", door, pivot, kind="revolute", axis="+Z", range=(0, 90))
+    wheel = s.at(s.cylinder("wheel", 60, 20), z=2100)
+    s.joint("axle", wheel, s.local(base, 0, 0, 2100), kind="continuous", axis="+Z")
     with tempfile.TemporaryDirectory() as folder:
-        report = export_piece(s.assembly("doorway", base, door), Path(folder)/"door.glb")
-        assert len(report["joints"]) == 1
+        report = export_piece(s.assembly("doorway", base, door, wheel), Path(folder)/"door.glb")
+        assert len(report["joints"]) == 2
 
 if __name__ == "__main__":
     test_static_group_hinge()
