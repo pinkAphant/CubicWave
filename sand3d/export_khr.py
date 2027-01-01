@@ -567,6 +567,15 @@ def export_piece(obj, path, meta=None):
         # physics: dynamic body, hinge/slide limits, drive, anchored to its static parent
         parent = J.parent_of(body)
         parent_idx = node_of.get(parent.as_pointer()) if parent is not None else None
+        # An EMPTY assembly has no exported mesh node. A fixed member of that
+        # assembly shares its rigid frame. The anchor below is transformed from
+        # the world pivot into the selected member's translation-only frame.
+        if (parent_idx is None and parent is not None and parent.type == "EMPTY"
+                and body_of.get(parent.as_pointer()) is None):
+            descendants = {ob.as_pointer() for ob in parent.children_recursive}
+            parent_idx = next((node_of[ob.as_pointer()] for ob in statics
+                               if ob.as_pointer() in descendants
+                               and _core.given_name(ob) not in no_collider), None)
         if parent_idx is None:
             raise ValueError(f"export_khr: joint {jname!r} anchors on {getattr(parent, 'name', None)!r}, "
                              "which has no node — anchor it on a static part")
