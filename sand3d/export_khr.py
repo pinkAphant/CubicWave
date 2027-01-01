@@ -425,7 +425,20 @@ def export_piece(obj, path, meta=None):
             o.name,
         ),
     )
-    bodies = sorted(mech.bodies, key=lambda o: J.joints_of(o)[0]["name"])
+    # Emit a chain from its root outward even when the wrist sorts before the shoulder.
+    def body_order(body):
+        seen = set()
+        current = body
+        while current is not None:
+            ptr = current.as_pointer()
+            if ptr in seen:
+                raise ValueError("export_khr: cyclic joint ownership")
+            seen.add(ptr)
+            parent = J.parent_of(current)
+            current = body_of.get(parent.as_pointer()) if parent is not None else None
+        return len(seen), J.joints_of(body)[0]["name"]
+
+    bodies = sorted(mech.bodies, key=body_order)
     for b in bodies:
         if len(J.joints_of(b)) != 1:
             raise ValueError(f"export_khr: body {_core.given_name(b)!r} carries {len(J.joints_of(b))} joints; "
@@ -522,6 +535,13 @@ def export_piece(obj, path, meta=None):
     # -- moving parts: vertices rebased on the pivot, node named for the joint --
     for body in bodies:
         j = J.joints_of(body)[0]
+        linkage = None
+        if j.get("follows") is not None:
+            leader = J.joints_of(J.leader_of(body, 0))[j["follows"]]
+            if not leader.get("range"):
+                raise ValueError(f"export_khr: unbounded leader for {j['name']!r}")
+            linkage = {"leader": leader["name"], "ratio": j["ratio"]}
+            j = dict(j, range=sorted(v * j["ratio"] for v in leader["range"]))
         if j.get("axis") is None:
             raise ValueError(f"export_khr: joint {j['name']!r} has no axis; the kit needs axis-aligned joints")
         jname = j["name"]
@@ -541,6 +561,9 @@ def export_piece(obj, path, meta=None):
         else:
             mesh = g.add_multi_mesh(name, [(_geom(ptris), midx) for midx, ptris in by_mat.items()])
         node = g.add_moving_node(name, mesh, pivot_gl)
+        if linkage is not None:
+            # Consumers can apply this coupling. Core limits alone do not enforce it.
+            g.nodes[node].setdefault("extras", {})["sand3dFollower"] = linkage
         node_of[body.as_pointer()] = node
 
         # mass from the real mesh volume and its material
@@ -567,7 +590,9 @@ def export_piece(obj, path, meta=None):
 
         # physics: dynamic body, hinge/slide limits, drive, anchored to its static parent
         parent = J.parent_of(body)
-        parent_idx = node_of.get(parent.as_pointer()) if parent is not None else None
+        owner = body_of.get(parent.as_pointer()) if parent is not None else None
+        anchor_body = owner if owner is not None else parent
+        parent_idx = node_of.get(anchor_body.as_pointer()) if anchor_body is not None else None
         # An EMPTY assembly has no exported mesh node. A fixed member of that
         # assembly shares its rigid frame. The anchor below is transformed from
         # the world pivot into the selected member's translation-only frame.
